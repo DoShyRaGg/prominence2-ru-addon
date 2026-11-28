@@ -1,0 +1,20 @@
+{
+  "name": "Эффект замешательства",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/discombobulate_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 110,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_5",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 6 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго переворачивает движения головы и рук цели. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/discombobulate_effect.png"
+      ]
+    }
+  ]
+}

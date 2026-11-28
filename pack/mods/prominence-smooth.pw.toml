@@ -3,6 +3,6 @@ filename = "prominence-smooth-1.5.2.jar"
 side = "client"
 
 [download]
-url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.0/prominence-smooth-1.5.2.jar"
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.1/prominence-smooth-1.5.2.jar"
 hash-format = "sha512"
 hash = "1ccfb8cfc51d5add1c4508e16732ae414b939e2398542363fd066e2cc298e8af582756f65baecb9bb968da215e7a211dbf56d823610289c783957d2225b0b048"

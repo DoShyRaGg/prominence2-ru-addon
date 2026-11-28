@@ -6,7 +6,7 @@
  "distanthorizons.config.client.advanced.autoUpdater.enableSilentUpdates": "Включить автоматические обновления",
  "distanthorizons.config.client.advanced.autoUpdater.enableSilentUpdates.@tooltip": "Автоматически обновляет мод, когда доступно обновление.",
  "distanthorizons.config.client.advanced.autoUpdater.updateBranch": "Обновить ветку",
- "distanthorizons.config.client.advanced.autoUpdater.updateBranch.@tooltip": "Откуда скачать последнее обновление.\n\nАвто: загружаются стабильные или ночные сборки на основе текущего jar-файла.\nСтабильная: Стабильная сборка от Модринта.\nNightly: ночные сборки из Gitlab.",
+ "distanthorizons.config.client.advanced.autoUpdater.updateBranch.@tooltip": "Откуда скачать последнее обновление.\n\nАвто: загружаются стабильные или ночные сборки на основе текущего jar-файла.\nСтабильная: Стабильная сборка с Modrinth.\nNightly: ночные сборки из Gitlab.",
  "distanthorizons.config.client.advanced.debugging": "Отладка",
  "distanthorizons.config.client.advanced.debugging.allowUnsafeValues": "Разрешить небезопасные значения пользовательского интерфейса",
  "distanthorizons.config.client.advanced.debugging.allowUnsafeValues.@tooltip": "Если этот параметр включен, будет выполняться очень ограниченная проверка входных данных конфигурации.\n\nВнимание: включение этого параметра может привести к нестабильной работе или сбою, используйте на свой страх и риск.\nПримечание: эта опция не сохраняется между сеансами.",

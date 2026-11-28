@@ -197,6 +197,24 @@ for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.end
             print('  !! not a key = value pair', rel, x[:60])
 report['fancymenu strings'] = n_fm
 report['fancymenu tips'] = len(tips)
+# shorter Russian for buttons where the full translation doesn't fit (seen on screenshots, v1.1.1); key = the English text
+MENU_SHORT = {
+    'Issue Report & Feedback': 'Ошибки и отзывы',
+    'Performance Guide': 'Гайд по FPS',
+    'Accesibility': 'Доступность',
+    'Report an Issue or Bug': 'Сообщить об ошибке',
+    'Report an Issue': 'Сообщить об ошибке',
+    'CurseForge Page': 'На CurseForge',
+    'Join our discord!': 'Наш Discord!',
+    'Support us on Patreon': 'Поддержать на Patreon',
+    'Teleport to The Timekeep': 'В Хранилище времени',
+    'Listen to the Original Soundtrack': 'Саундтрек',
+}
+for e, r in MENU_SHORT.items():
+    if 'prominence.menu.' + md5(e) in addon_ru:
+        addon_ru['prominence.menu.' + md5(e)] = r
+    else:
+        print('  !! MENU_SHORT: no such menu text', e)
 os.makedirs(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang'), exist_ok=True)
 json.dump(addon_ru, open(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang', 'ru_ru.json'), 'w', encoding='utf-8', newline='\n'),
           ensure_ascii=False, indent=1, sort_keys=True)

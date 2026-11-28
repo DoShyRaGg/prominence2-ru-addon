@@ -1,0 +1,20 @@
+{
+  "name": "Эффект исцеления",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/heal_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 200,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Восстанавливает цели несколько сердец. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/heal_effect.png"
+      ]
+    }
+  ]
+}

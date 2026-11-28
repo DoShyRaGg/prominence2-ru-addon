@@ -54,21 +54,71 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 - Prism Launcher 8 or newer.
 - Prominence II: Hasturian Era **4.1.9** (Minecraft 1.20.1, Fabric Loader 0.20.1).
 - **Java 17 is the minimum supported.** Prism installs it by itself for Minecraft 1.20.1, nothing to set up. The addon and our mods run on it.
-- **Recommended: Java 21 with the ZGC garbage collector** — noticeably fewer stutters in a pack this big. How to turn it on (Edit Instance → Settings → Java):
-  1. Java installation: pick Java 21. If you don't have it, use Prism's Java download button (Temurin or Microsoft OpenJDK 21).
-  2. Tick *Skip Java compatibility checks*: Prism thinks 1.20.1 needs Java 17.
-  3. JVM arguments: `-XX:+UseZGC -XX:+ZGenerational`. Optionally add `-XX:ReservedCodeCacheSize=1024M -XX:NmethodSweepActivity=1` so the game doesn't spend a minute "warming up" after a long pause.
-  4. Memory: the same minimum and maximum, from the table below.
-- Memory for the game (Prism → Instance → Settings → Java → Memory) depends on your computer's RAM:
+- **Recommended: Java 21 with the ZGC garbage collector** — noticeably fewer stutters in a pack this big (how to turn it on — below).
+- Memory for the game (Prism → Edit Instance → Settings → Java → Memory), the same minimum and maximum:
 
-  | Computer RAM | Give the game (Max) |
+  | Computer RAM | Give the game |
   |---|---|
-  | 8 GB | not recommended; if you must, 6 GB without shaders and Distant Horizons |
-  | 16 GB | 8–10 GB |
-  | 24 GB | 10–12 GB |
-  | 32 GB or more | 12–16 GB |
+  | 8 GB | not recommended |
+  | 16 GB | 8 GB, without shaders, Distant Horizons off or short |
+  | 24 GB | 12 GB |
+  | 32 GB or more | 16 GB |
 
-  Leave Windows at least 6–8 GB, otherwise the game stutters after being minimized.
+  With 8 GB the game runs, but without headroom: on the test computer the heap stayed 86–91% full the whole time (details in the hardware guide below).
+
+<details>
+<summary><b>How to switch to Java 21 with ZGC</b></summary>
+
+Edit Instance → Settings → Java:
+1. Java installation: pick Java 21. If you don't have it, use Prism's Java download button (Temurin or Microsoft OpenJDK 21).
+2. Tick *Skip Java compatibility checks*: Prism thinks 1.20.1 needs Java 17.
+3. JVM arguments: `-XX:+UseZGC -XX:+ZGenerational`. Optionally add `-XX:ReservedCodeCacheSize=1024M -XX:NmethodSweepActivity=1` so the game doesn't spend a minute "warming up" after a long pause.
+4. Memory: the same minimum and maximum, from the table above.
+
+</details>
+
+<details>
+<summary><b>Hardware guide: what to expect and which settings to use</b></summary>
+
+> **Honestly:** everything was tested on one computer — the author's laptop: Intel Core i7-13700H, NVIDIA GeForce RTX 4060 Laptop (8 GB), 32 GB RAM, Windows 11. Only the "Mid" column was measured; "Budget" and "High-end" are estimates, not measurements.
+> Playing on other hardware? Share your specs, settings and FPS in an [issue](../../issues) — it will help fill in the table.
+
+**The first start and the first 15–20 minutes in a new world are slow for everyone. That's normal.**
+Java loads thousands of classes for the first time; the world is generated as you move (nothing is pregenerated); Distant Horizons builds its distant terrain (LODs) from scratch; some mods build their indexes once. It settles after that, and most of it can be done in advance with Chunky (below).
+
+| | Budget (doubtful) | Mid — tested | High-end |
+|---|---|---|---|
+| Example hardware | 6-core CPU, GTX 1660 / RX 6600 class, 16 GB RAM | i7-13700H, RTX 4060 Laptop 8 GB, 32 GB RAM | 8+ core desktop CPU, RTX 4070 class or better, 32 GB+ RAM |
+| Memory for the game (Min = Max) | 8 GB | 16 GB | 16 GB |
+| Java | 21 + ZGC | 21 + ZGC | 21 + ZGC |
+| Shader | none | Solas 3.9 | Solas or Bliss |
+| Distant Horizons | off, or 64 chunks | on, 192 chunks, quality High | on, 256 chunks |
+| GGTU render scale | 0.6–0.7 | 0.8 | 1.0 (or upscaling off) |
+| Render / simulation distance | 6 / 6 | 8 / 8 | 10 / 8 |
+| Graphics, particles | Fast, Minimal | Fast, Decreased | Fancy, All |
+| FPS limit | 60 | 70 | to taste |
+
+Where: memory — Prism → Edit Instance → Settings → Java; shader — Options → Video Settings → Shader Packs; Distant Horizons — the DH button in Video Settings → LOD distance; GGTU — Mod Menu → GGTU → Render scale.
+
+**What was measured on the test laptop:**
+- **16 GB, Java 21 + ZGC, Solas + Distant Horizons 192, an explored world, a 4-hour session:** the heap held 10–13.5 GB; about 230 frames per hour over 70 ms; 29 server stalls over 0.25 s in the whole session, the longest 2.2 s.
+- **8 GB, Java 17 as Prism sets it (G1, no flags), Solas + Distant Horizons 192, a fresh install and a brand-new world, flying in creative, 28 minutes:**
+  - memory: the heap stayed 86–91% full, the garbage collector ran about once a second (1,794 pauses, 33 s in total, the longest 0.34 s) — that's a constant small stutter, but garbage collection caused under 3 s of the long freezes;
+  - first run: chunk generation 35 s of server stalls (the longest single one 19 s), first-time class loading 24 s — these don't come back in an explored world;
+  - the rest: mob pathfinding 82 s and mob spawning 22 s of server stalls; 37–48 FPS in the overworld and 16–24 FPS in the Nether's Kingdom of Vaaz;
+  - in total the game took 14–16 GB of RAM with an 8 GB heap: shaders, Distant Horizons and mods use memory outside the heap as well.
+
+So 8 GB works but leaves no room, and on a 16 GB computer shaders and Distant Horizons are better off.
+
+**Pregenerate the world with Chunky** (optional, once, 15–30 minutes). Chunky generates the terrain around spawn in advance, so the game doesn't do it while you play, and Distant Horizons then builds its LODs from real terrain.
+Chunky together with Distant Horizons and C2ME crashes the world on load, so Distant Horizons has to be out of the game while Chunky runs:
+1. Turn the addon's pre-launch command off for this time (Edit Instance → Settings → Custom commands → untick), otherwise packwiz puts Distant Horizons back at start.
+2. Move `distanthorizons-*.jar` from `mods/` to any folder outside `mods/`. Download [Chunky](https://modrinth.com/plugin/chunky) for Fabric 1.20.1 into `mods/`.
+3. Enter the world, stand at spawn and run `/chunky center`, `/chunky radius 1000`, `/chunky start`. On the test laptop about 17,000 chunks took 17 minutes.
+   - The commands need cheats. If the world doesn't have them: Esc → Open to LAN → Allow Cheats: ON (until you quit). With the world open to LAN the game also doesn't pause in the Esc menu, so generation keeps going.
+4. When Chunky says it's done, quit the game, delete Chunky, put the Distant Horizons jar back into `mods/` and turn the pre-launch command on again.
+
+</details>
 
 ## Installation
 
@@ -90,7 +140,8 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 
 If anything goes wrong (no internet, a failed download, a script error), the game still starts — without updating the addon this time; the reason is in the log.
 
-## What the script changes on your computer
+<details>
+<summary><b>What the script changes on your computer</b></summary>
 
 Before every start `prominence-addon.jar`:
 1. Updates the addon files with packwiz.
@@ -102,16 +153,18 @@ Before every start `prominence-addon.jar`:
 
 Every file it changes is copied to `prominence-addon/backup/` before the first change. Nothing is applied twice; the state is kept in `prominence-addon/state.json`.
 
-## Updating
+</details>
 
+<details>
+<summary><b>Updating and rolling back</b></summary>
+
+**Updating**
 - **The addon** updates itself when the game starts.
 - **Don't press Update in Prism for this pack.** Updating Prominence overwrites settings and quests, and the addon may no longer match the new version. New Prominence versions get their own addon release.
 - If you did update or reinstall Prominence, apply the addon once more: start with the command
   `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar" --reapply`, then put the normal command back.
 
-## Rolling back
-
-Put one of these into the Pre-launch command, start the game once, then remove the command.
+**Rolling back.** Put one of these into the Pre-launch command, start the game once, then remove the command.
 
 | Command | What it does |
 |---|---|
@@ -122,27 +175,35 @@ Put one of these into the Pre-launch command, start the game once, then remove t
 
 You can also run them from a terminal in the game folder: `java -jar prominence-addon.jar --rollback`.
 
-## Recommendations (optional, the script doesn't change these)
+</details>
+
+<details>
+<summary><b>Recommended settings (the script doesn't change these)</b></summary>
 
 | What | Where | Advice |
 |---|---|---|
 | Language | Options → Language | Russian; Language Reload keeps English as the fallback |
 | Shader | Options → Video → Shader Packs | Solas 3.9 (the addon installs Solas, Photon and Bliss with their settings) |
-| Memory | Prism → Settings → Java | see the table above |
+| Memory | Prism → Settings → Java | see the table in Requirements |
 | FPS counter | Sodium Extra → Extra Settings → Show FPS | to taste |
 | Simply Swords hit volume | `config/simplyswords/general.toml`, `weaponImpactSoundsVolume` | 0.8 instead of 0.3 |
 | AE2 terminal | in game, terminal size button | medium |
 | Chunk updates | Sodium → Performance → Defer chunk updates | turn off on a fast CPU if chunks appear late |
 
-## For developers
+</details>
 
-- `mods-src/` — sources of our mods. Build: `set PROMINENCE_MC=<minecraft folder of an instance with the pack and the addon>` and `python build.py` in the mod's folder. The jars land in `build/libs/` (reproducible: same sources, same bytes).
-- `scripts/addon-tool/` — the launcher and the core of the install script (Java 17, no dependencies). Build: `python scripts/build_tools.py`.
+<details>
+<summary><b>For developers</b></summary>
+
+- `mods-src/` — sources of our mods. Build: `set PROMINENCE_MC=<minecraft folder of an instance with the pack and the addon>` and `python build.py` in the mod's folder (JDK 21; the `JAVAC` variable points to its `javac`). The jars land in `build/libs/` (reproducible: same sources, same bytes).
+- `scripts/addon-tool/` — the launcher and the core of the install script (Java 17, no dependencies). Build: `python scripts/build_tools.py`; the core takes its version from `pack/pack.toml`.
 - `scripts/gen_addon_data.py` — builds the core's data from a translated instance and the original `.mrpack`: setting patches, book dictionaries, skill tree and menu keys. No Prominence text in the output, only hashes of English strings.
-- `scripts/gen_tacz_balance_patches.py` — the TaCZ recipe balance as numbers; `scripts/release_entries.py` — packwiz entries for the jars in Releases; `scripts/gen_mods_md.py` — MODS.md and MODS.ru.md.
-- `resourcepack/tools/` — translation tools; `datapacks/tools/` — datapack and TaCZ balance generators.
+- `scripts/gen_tacz_balance_patches.py` — the TaCZ recipe balance as numbers; `scripts/release_entries.py --tag vX.Y.Z` — packwiz entries for the jars in Releases; `scripts/gen_mods_md.py` — MODS.md and MODS.ru.md.
+- `resourcepack/tools/` — translation tools (`modnames.py` and `propernames.py` check mod and proper names); `datapacks/tools/` — datapack and TaCZ balance generators.
 - `pack/` — the packwiz pack; the built translation is in `pack/resourcepacks/Prominence_RU/`, datapacks in `pack/config/paxi/datapacks/`.
 - `docs/CHANGES.md` — what the addon changes compared to the original.
+
+</details>
 
 ## License
 

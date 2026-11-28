@@ -1,0 +1,21 @@
+{
+  "name": "Эффект уменьшения",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/shrink_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 306,
+  "flag": "mod:pehkui",
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)На время делает цель меньше. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/shrink_effect.png"
+      ]
+    }
+  ]
+}

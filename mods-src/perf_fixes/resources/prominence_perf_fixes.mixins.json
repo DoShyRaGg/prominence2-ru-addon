@@ -25,7 +25,8 @@
     "DfrTextMixin",
     "SuffixArrayMixin",
     "LazySearchMixin",
-    "ModernFixModelCacheMixin"
+    "ModernFixModelCacheMixin",
+    "PatchouliOrdinalMixin"
   ],
   "injectors": {
     "defaultRequire": 0

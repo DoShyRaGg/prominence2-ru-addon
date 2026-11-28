@@ -1,0 +1,20 @@
+{
+  "name": "Эффект электричества",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/electric_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 102,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_2",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 2 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)На очень короткое время не даёт цели атаковать и пользоваться предметами. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/electric_effect.png"
+      ]
+    }
+  ]
+}

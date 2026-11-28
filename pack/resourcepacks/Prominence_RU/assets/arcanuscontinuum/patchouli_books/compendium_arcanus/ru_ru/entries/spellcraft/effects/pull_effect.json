@@ -1,0 +1,20 @@
+{
+  "name": "Эффект притяжения",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/pull_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 301,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_3",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 1 мана$(br)Перезарядка: 0 с$(br2)Описание:$(br)Немного притягивает цель к заклинателю. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/pull_effect.png"
+      ]
+    }
+  ]
+}

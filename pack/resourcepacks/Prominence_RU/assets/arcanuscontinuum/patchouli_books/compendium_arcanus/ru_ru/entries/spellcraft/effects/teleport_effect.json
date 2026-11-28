@@ -1,0 +1,20 @@
+{
+  "name": "Эффект телепортации",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/teleport_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 403,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_10",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 7,5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Телепортирует заклинателя, но недалеко. Цепочка увеличивает дальность."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/teleport_effect.png"
+      ]
+    }
+  ]
+}

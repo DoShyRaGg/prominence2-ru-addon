@@ -699,42 +699,42 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-anvil.pw.toml"
-hash = "b7ae62e34bf4253318d7f06118e5680f3d7a98bcc70397e748890f87b494fa02"
+hash = "64c731a5455e9771058254076915cd89618cab3a3bf2c375366182041dc66cf5"
 metafile = true
 
 [[files]]
 file = "mods/prominence-iris-dh-fix.pw.toml"
-hash = "eb0634674ef87763993370251274fea894122edabb5eb1d25e4f019974969574"
+hash = "002e896278b631ccc58954f385768448acfe85b498f9f573221c19add549158b"
 metafile = true
 
 [[files]]
 file = "mods/prominence-perf-fixes.pw.toml"
-hash = "dd53c123fd2c1649e4c6176736f256c507914725414de3722193ac9089402d92"
+hash = "3cebbdeefa6d0dbc68507e005f6c1116516de34c8cfa0a88837eaf853a2ddc10"
 metafile = true
 
 [[files]]
 file = "mods/prominence-seasonal-unlock.pw.toml"
-hash = "baf1de0a48146ffd5f7f03dc090b957f73c63abc2a2576cf8bfafe417152d006"
+hash = "b9e2059a0d8efd572a3c2cac4501f61df84611142e58ea92c3a689a2453881e4"
 metafile = true
 
 [[files]]
 file = "mods/prominence-smooth.pw.toml"
-hash = "b6aaa298ff6f38df34ddcc87ce75d296ff5f49816889b5cd993995f744a052cc"
+hash = "8f07a4478c2ffb13bdfcc432e30c04fd3f4ebca6d7db3542a7167aa80e4030ea"
 metafile = true
 
 [[files]]
 file = "mods/prominence-tacz-scaling.pw.toml"
-hash = "35cbcc96e6fcedcae9ffb228236f3d0e058cfa514cbaecc386f29f3f6b7278d5"
+hash = "177e9f852efe0fd21340a39fa34e6fa6a4c4f086cc5a91dc3db72aa9e32ad717"
 metafile = true
 
 [[files]]
 file = "mods/prominence-tooltips.pw.toml"
-hash = "6b28e21eb0f687912f9f40795a17ef8823a94ab2c85be9aca7f275b543f2d6c3"
+hash = "b46a325e8c33195e75c4266e3a88376ca511e0e29ca51798587cf118955374ca"
 metafile = true
 
 [[files]]
 file = "mods/prominence-trims.pw.toml"
-hash = "38ff57eb5cf8e854046c261d2e782a9f765f891c934a9517bee66bf41de555bd"
+hash = "b15741448ae459f3e984274192ba3cbb9eef5ccf8dc1ca5ce38068f9725afdf8"
 metafile = true
 
 [[files]]
@@ -899,7 +899,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "fa467681310b1e438a55ba97fe621f0411298780bfbf2438476398c5470890d3"
+hash = "e840967f56aeb76e6ade2f2903b99fb3ae62df71c212a18f836aef5990b7e792"
 metafile = true
 
 [[files]]
@@ -996,7 +996,7 @@ hash = "629869c524a9fa586938cf6b28ca54d7f96996bd6cb4d9b25551e50ac7c9bfb6"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/adventurez/lang/ru_ru.json"
-hash = "3301f58c62523cefe9f95f3ec8d534f6646a47f5bb9efa05e4d2f03f1de4cad7"
+hash = "260fb83f0dfc893c82608bd72ecfa2b68d4d7ccab7449daa9e17dcef2027779f"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/categories/block_category.json"
@@ -1648,7 +1648,7 @@ hash = "4b70071897e5b96019084126fb07d57276a249a4681167bfb5874b5d0f0cd91a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/alloy_forgery/lang/ru_ru.json"
-hash = "1358fcce66e4db7a80bcd6bcfd5d390e15d69ce0c76aea8f3e081ce277eac400"
+hash = "f4e2b10ee28583971bb89725fd9ff46763e307b9e1f27a50ae21394820f74bb7"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/allthetrims/lang/ru_ru.json"
@@ -1680,11 +1680,279 @@ hash = "62d62de1757058e7e126f11a80cabc2367c96f8d882ff15f7ba9cf502d5b905a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/aquamirae/lang/ru_ru.json"
-hash = "2b9839330bafb758a9ba842523598ac91922e68f8f65be79f0bb944e7c2dfd73"
+hash = "1dbcc02a458acc7695a7c18cc91f1ad7950f7ea45948c52592b32fe5f397c2e0"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/lang/ru_ru.json"
-hash = "312c9f85a62dea0048abbdd0150037b11b81ac1ac075f63a7e98a373fcb4fecb"
+hash = "a00b71aadef09d094292e8b563bd014c538559618ec07d21a4b6ef1e33030095"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/categories/artifice.json"
+hash = "539f05eba36b48e2bb41a6bcf0c334227cfe8dd5566fb84e02a57dc0c30a045a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/categories/basics.json"
+hash = "c403f861db993ed53bf8f3da18bed2e7bf06dc7236fcf31ff8c75c3e85ffedeb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/categories/mobs.json"
+hash = "ae1b1cb5acbefa3e70be134557b6bb3c7c95c63a4befbf9bae9bb984d7e34766"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/categories/spellcraft.json"
+hash = "b400c81e08d36244a4f0e6e495685ea89fdafb43a1d9ecc310990c331dd81273"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/categories/structures.json"
+hash = "87e21faf80de825f76a0c471cbadfb16d66800b3ba99c929cf3f7da2c49e5d60"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/arcane_workbench.json"
+hash = "f914574a02553b787cfaf3424f680bb4a43240d289d5f67d25623b4a45bf4d29"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/magic_door.json"
+hash = "4d7399eef84a2f50eaa467da2948dd0bb97db0a16a1c7a10573c2cc22527f89b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/scroll_of_knowledge.json"
+hash = "05fd150649d3216b14c90e93b35dee4ba44dd453c8431a01abafb7849a652113"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/spell_book.json"
+hash = "a9b9712a0be615747668ffb2461e2cda26bf49cf232dd7897a5e490f55432525"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/staff_items.json"
+hash = "d8f678f19c59113e8074e61c61fd555156893b5bd2adf6162b9f7dae59da83ef"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/artifice/wizard_armor.json"
+hash = "08f1ebe70d2d468412ede9395c087cdeed17aa96cd56d460f6b70d917e45f773"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/basics/casting_spells.json"
+hash = "4f19e3b5b3d7448b221b797799fbab17f275867545fa978fda34f0b1d9ac4ea8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/basics/crafting_spells.json"
+hash = "d3fde852064e8b9f9a5e7ed15f73feac0da4821943dc5cb02eee4900c2b48766"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/basics/mana.json"
+hash = "67418a0bf4607dce8db106b16c036aed08688ccd98d993532c9d68be51c24f61"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/mobs/opossum.json"
+hash = "e54144226e26f21f5b3c5989ca3267ccaee80bd9489a6c40fdf6dbd78ce2c2d4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/mobs/wizard.json"
+hash = "a910f819ba3687ebeecf31fd76041876b838f8277d76ca459db0b4175acb32a0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/anonymity_effect.json"
+hash = "30c403b0052c1ad4bfa6d54beeda8c43c450a34259e9465ee4980cb5dd0fda2b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/bouncy_effect.json"
+hash = "8a240c133286cc77bcc984e5c069814639f1172e22f146b9fb54e84897f0ea56"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/build_effect.json"
+hash = "f648a9a2df165771b35ebf9987ba0660d50c9b0ffffcbf0c6ccb4614d8a749f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/copper_curse_effect.json"
+hash = "b481809fa75db6f07ff12c19ea7913435187d2e4a5558b5a8c4c14e0fafd31a4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/damage_effect.json"
+hash = "1e8e6fcd998e3c6d00c2634e1a8fcf6b5082f785a72f4b6710ae3e7121e469cd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/danger_sense_effect.json"
+hash = "f47d2262b389fd7dee0b62eff06e1cadac1b20a4e63820d139f960792146e12b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/discombobulate_effect.json"
+hash = "d48ab26eba9bb5c19b22a62f4cc3f9fdda2e32616179c60be6ed140a1b6133ce"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/dispel_effect.json"
+hash = "1b769a6af5a4d197952f03d93ab19b8fc24b82bacbeaf7faed7374c0a6d8919f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/electric_effect.json"
+hash = "d1e69c841e26cca31aff910fbad02a9d3cccd020154f1bb0b12b2eac316232dd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/enlarge_effect.json"
+hash = "046889de1a65553c8c7f70b298244a9d96fd336a4c23d6262d8e1da4a90f2f22"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/feather_effect.json"
+hash = "4f474dcb7b66bddc0afe06c83f0785d4f3108bb59de97ac4ea9d3d835398a385"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/fire_effect.json"
+hash = "f6d0d713d6d03e6a7078ce3a7c9b7e4a03954894eb547ac660362f5cc83e97bc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/float_effect.json"
+hash = "85901b116bfaa908a0777d6fffd42cc3732cbd316e0ed3ec8ff79657c5c38f37"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/fortify_effect.json"
+hash = "94c813355c0f3ecc9348218add972411186e1d03e27c9636e50cfaa0956d5ba1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/growth_effect.json"
+hash = "cb0cf0f65844f64561fe02ee0977814f80dd34c2b0e93958bb01fcccd92a46af"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/haste_effect.json"
+hash = "8d931d969b411f56b05d74b04e96c1efa87106b389e1c12f55696d2bfcf0320c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/heal_effect.json"
+hash = "797f49f8dceb712faa9f3f3daa67ff7a43220520ec9079a2ddf0bfec6c46dfb0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/ice_effect.json"
+hash = "ecbc8e4f96d53e016c30ac07b729abdd13c10a1935c9d736c4812c2eba53b13e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/levitate_effect.json"
+hash = "d7e7872ffcaf05f840a5c81e243a00229d96bf5add299f1dbcfa2097b2fbdc53"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/mana_lock_effect.json"
+hash = "e71ac589176ca6901d155418153d98d36f54943a7411d7773b37f7c01542b746"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/mana_shield_effect.json"
+hash = "86394a8514722b75a5b40132c043555fffd55181f63038d2470884872a699530"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/mana_split_effect.json"
+hash = "45bae9da562b4079afc5b92ac9b0c482aa0d71b712c1aae89c92174968a445c3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/mana_wings_effect.json"
+hash = "8b50caeeafe49015f183bb457646d128e4caa19dc4c8892b6b620f8f775bc380"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/mine_effect.json"
+hash = "6cf3b12d3f8939c25fac70335e011b4e2de9d390a8a15c0054907ff327e0bbed"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/necromancy_effect.json"
+hash = "f44f73f9840c55ab21cb93e23ed9be653f721929eb5556a9a3dc86555252b6d9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/power_effect.json"
+hash = "4453ea01029ae38d19b38a3cecf8c9b65380f6c63f1fe750f7df1dd90eb78e41"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/pull_effect.json"
+hash = "bf556a5104b78452df8c61999ab12a433a61b0ad78ee3af550aa282c0c7059c0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/push_effect.json"
+hash = "137a4b8d654f86c0bf31e4f2ade2dac7bbc405eb8298af6b8eeea371c5324eb8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/regenerate_effect.json"
+hash = "285ee17916e4ba310631fd9bf26d65f68529ecfa9a44b74fd738ef3e9ce3e5cf"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/shrink_effect.json"
+hash = "6359b705259595856922d17cdab2cc5066c87c7184f95d0200eb2327a053e8af"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/spatial_rift_effect.json"
+hash = "75aa7b04af479e828c20306615747ffce4bed1a0d0bf3497c36dc396bfc4001a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/speed_effect.json"
+hash = "4bf240b50d73ab1f6bef8fd3522be3e0a18eeb77dfdb09cb8e593ebeb74b66de"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/stockpile_effect.json"
+hash = "9c0226bae6aecb4db0e24471412c0981a73f020a04d6ca5f6ec5acfff61212e5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/teleport_effect.json"
+hash = "269ca4ead44e2fb72daffb170f824c4ae19da153545fb4fc3c81d89b9da4ee3a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/vulnerability_effect.json"
+hash = "c1f9b99dad58672fb7a6a65da40a90184094c508e91af71c3746215d2953409d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/warding_effect.json"
+hash = "bacd205fae852882353330d5afdd264de7948435ba748635d0bde0d7eb197fa8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/effects/withering_effect.json"
+hash = "7ba8d06e4371664a312e5cdf6cfc783845d2225fef52ea59ed910a62bc87bbdb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/aggressorb_shape.json"
+hash = "9cd4dd934a3b69bfcf276244e750f2e74c10f3d454d6fb170bffe67e4379df74"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/aoe_shape.json"
+hash = "179487db03a8b6ab466ba8aeb72d5a4f4db431de395f8006ae4360dedb08a334"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/beam_shape.json"
+hash = "c1898c3f49db5a37e664f3496884fe3d50914b37ca721b44216df1e3d78288e0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/bolt_shape.json"
+hash = "a7c3453f1ec99052e2f48e37e364665126d3bc67586a04d31dc851dc99890c84"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/counter_shape.json"
+hash = "0321d518e9e954efd922d81fbd4ba2d0a9fb3915b4cdb5704ec6a9e7f1f4ec1a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/explosion_shape.json"
+hash = "8a88da9fda1052ff9a4761cf62006be6adf30e04047684aa0dd59c34126ca11b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/guardian_orb_shape.json"
+hash = "85e03f86832cad316c6e130fdc8730a0d33e20362d50b2914d753c0b1ff44e50"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/lob_shape.json"
+hash = "c32c178c09d4f67131f2570a483869505afd551a065a3fb71ab52bf7e409f370"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/projectile_shape.json"
+hash = "bf82d5b13eb424248dc0d88ce85197843bcc50e8a4b707ac790b1d81bde9a249"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/rune_shape.json"
+hash = "ed2b6ed555094b4a2046e3528df085e791d824c7ce8791c93f03c296df96d46d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/self_shape.json"
+hash = "bc2c5c6389e046dd717d091253bfa10812039310ad89ac7e6f9af280ad54c9fa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/smite_shape.json"
+hash = "9750ca19d73c354871a7e196a7600d23432bd430a94d4247a083b0e2f400abe5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/spellcraft/shapes/touch_shape.json"
+hash = "9368385bb6486254c7a5cf69a50782d555f1da5cf06caab4cd1b5a0707e25603"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/patchouli_books/compendium_arcanus/ru_ru/entries/structures/wizard_tower.json"
+hash = "70bfdd09c12ab69ed68f20f209397a10eb685c512b46b33f3b38c7546d9c0bcc"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/archers/lang/ru_ru.json"
@@ -1720,7 +1988,7 @@ hash = "ae3a2025846dcb32b0c987bd297612e0c4d9bdaf343f194e5dd96193fce49476"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/bclib/lang/ru_ru.json"
-hash = "928fe104e6e25ae7f946c8f26b97d2671fa86eac94e0fac19fe251f43a35b158"
+hash = "bcc960a1659559e58385ee88ac3caf4105dfcdedeb7d17416c77a42b3f2b57f9"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/better-trim-tooltips/lang/ru_ru.json"
@@ -2008,7 +2276,7 @@ hash = "1fa0c0bade0f530148f1a348c0513368d3207d3042357db3c35ba23512f5cdc6"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/distanthorizons/lang/ru_ru.json"
-hash = "e6904d8c7be6e985f9c1c591677737cec202edc24b39b87e6e501c7a6ce7890b"
+hash = "529fcd94f404ecdff4e6fa9f7d21a702b022188faaea43cb1553f1cedc5629b2"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/distraction_free_recipes/lang/ru_ru.json"
@@ -2052,7 +2320,7 @@ hash = "55c8fab0e4888983c3663192803ec198d1c7769a40892f18bd869a116cf33f39"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/elitex/lang/ru_ru.json"
-hash = "76039e0b5dc498f1084d0333408cabed10798a3bd521b171195c1c47bfa19c1d"
+hash = "5bc29f7cb0946720b5153379ff8f84e292cfe0a779c16b84d72d05ab83cf9f5f"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/emi/lang/ru_ru.json"
@@ -3048,7 +3316,7 @@ hash = "10e51a3bec4cd45f9809f98861b9e054cdd9ab71540fad9abb5af22c82f74887"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/jamlib/lang/ru_ru.json"
-hash = "f60b4f70e1b94f9d02e37ad0aeb79bbc330f54595ae6cec5b7b8994a47e14f88"
+hash = "9ef17a72d02e8b3aaade3043e8d9d75abbe8fdbf0baf82b29d010d43d24f41e5"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/justenoughstructures/lang/ru_ru.json"
@@ -3132,11 +3400,11 @@ hash = "df823fa3ea00b5c200c5ef44d4dd260ec2adc343c031750a8148ebbcfe2e8ace"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/mes/lang/ru_ru.json"
-hash = "b5e7ce3d30c0393d0b5ec65dfb53fee25174491054dbc9a5d8550b7d762f845f"
+hash = "dc154a46a7ee84664bb0c0e37c619aa96598827a4e1e54750bb7e5b12600249d"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/midnightlib/lang/ru_ru.json"
-hash = "7d489ee4854a6e761f2ab85b289547c0f84df62e1c55aabef63d6affd61227d0"
+hash = "c009261d457038a8cf2ea74e89aec9d74fa8bc5c83af21ffb9aa5838c0a03ace"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/milk/lang/ru_ru.json"
@@ -3152,7 +3420,7 @@ hash = "a1f7afcdd52d01d2c182eccfd7bb573fcc402940bb7822b64c96c6cebda35bc9"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/minecraft/lang/ru_ru.json"
-hash = "cc38c507fd93f2ef5ae1af04d3555a6b1b77f622e3f509337463a45b525ebd22"
+hash = "da340d6ba69d9e01d4608e801196666e8440fc471e79ccb40b89654462e33852"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/mmmindicators/lang/ru_ru.json"
@@ -3212,7 +3480,7 @@ hash = "e6983e157e71bf718594ff50ffe18591b3c044c1e79faefdee1dca276f7fc049"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/modmenu/lang/ru_ru.json"
-hash = "23804860cd5377865307bb44857ae739aa9cf20cff61259bb49b7a3c8f122174"
+hash = "05180b7d8cfe81cf1713293dd182cf9b3c25e5a1263a11f68ef5d30334f393f9"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/modonomicon/lang/ru_ru.json"
@@ -3220,7 +3488,7 @@ hash = "40038519ef6840b3a322009ca073fb5b5ae9c53d6a31673649da4929e3a97111"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/modpack-update-checker/lang/ru_ru.json"
-hash = "c9ef3a0cf32197db96b1aef3dd176bb7d6334dbbeda0d9d1091d4e823f93d38c"
+hash = "2dd9f35e33810fbefbbc83797bec4402bb206ab86216fc3a50b48a40285e8547"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/moogs_structures/lang/ru_ru.json"
@@ -3252,7 +3520,7 @@ hash = "c54cf0c6283bbd06c9d1bb6a51e8b77993ea4f105148b09d98e396815d367f7f"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/mvs/lang/ru_ru.json"
-hash = "b4dfce28900fe2542a905dc329775debb31dbb0e5148353e20f973096388884e"
+hash = "7850b821ba39d4478b5516fd7bbacedb9961dd453ff23e86dba70562e147b188"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/mythicmounts/lang/ru_ru.json"
@@ -3404,7 +3672,7 @@ hash = "5e12477f5489ba3a8d02a905b178af350f42d2a8826a0190c048540e96a49f89"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/numismatic-overhaul/lang/ru_ru.json"
-hash = "49f871a0f86a2fd14b8810da54698be85d2f17304df2a8a58d48469b1b017506"
+hash = "b78206f5a0a5f6524e173a0ab0060a0f61614da3bfc464a8e5f38cb972daddfe"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/obscure_api/lang/ru_ru.json"
@@ -3452,7 +3720,7 @@ hash = "ab8880a44dc9b5386b97bc5fc73882e00e2d051c2808229cfb800ec5827d7e07"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/patchouli/lang/ru_ru.json"
-hash = "3efd130e5be851dc736ac40fe1df85439752718a1a1c5460925596db9e8133a2"
+hash = "16e573e3f34b58047b10f4c3730862105635a0f58af190289ed0539d210cc2fd"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/pehkui/lang/ru_ru.json"
@@ -3500,7 +3768,7 @@ hash = "f52a15c83b703d14fcf62f8a9c7c683c5dda047f5a3b48c554f2a249a88505ae"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json"
-hash = "5a1e1780623a3678c0bfae6727eb4dd41e3d83d1161f9afbf931e1423d4b3618"
+hash = "84a041ba705525a87894eed0830f133e6139c3663213aee4c95d220826f95566"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
@@ -3508,11 +3776,11 @@ hash = "2a4d9cda1edd89738bc87964b03f5b1fd9bc6cba2e3fe34f4a59da1ecd69d793"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "c13075b50dfa1abc67cebf3541f5e3b95429756f27e2f133880c72d505fbacc9"
+hash = "94f4c5eace6a9ab07f78ebed20927279a22b74dfa5714f5370f7cef4a246f7db"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
-hash = "e54ab6c09359ec463e448d811ab8c778e0908c734a63f4676f8eb8d532be657c"
+hash = "483f87e4313614f6577a29f68c17ee0344a795b3d5379d4e47ee7a362169c659"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent_ost/lang/ru_ru.json"
@@ -3680,7 +3948,7 @@ hash = "db03913b1b625f4a6ecb331f0a761e57b956f25572518d365a5916a27b12a4b2"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/soulsweapons/lang/ru_ru.json"
-hash = "e7618d8e909b32e0c63ef162363c526629c049f570afa9c6759ad208b6740f3d"
+hash = "5a4c45594bbea7027a5f0d151f7ebfefc97a031b116c33e4754772cb008fc729"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/sound_physics_remastered/lang/ru_ru.json"
@@ -3696,7 +3964,7 @@ hash = "512393e29da3bf948d38e99e068b4ca9e28e3bc673bd4420ce1a6bf8677dc4bb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/spawnanimations/lang/ru_ru.json"
-hash = "1eab4ebd03487bb96f75c7e79a84d7accda380c9af7f0ab78e80525f86d5960f"
+hash = "23e6991ba7556035221b87eeb3da8a1ec46dd505bb0472f3b1c01cc152440922"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/species/lang/ru_ru.json"
@@ -3704,7 +3972,7 @@ hash = "8d84751e16669c6673b19714725096f227fdd360495b3abab9f720dcbf9d592a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/spectrum/lang/ru_ru.json"
-hash = "b990c85774ed8621e51dd54baa1a854f67730067d76d7ec7342493c631f678fe"
+hash = "b1f56c77c02588c05dd20b17501ac6e28dbae7f4c11ba6819dfc187572b5d79a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/spell_engine/lang/ru_ru.json"
@@ -3940,7 +4208,7 @@ hash = "962e6d04d3e6d4cc4f7511e4b7605c5585280747e5f8e0be2177cc4b95810324"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/twigs/lang/ru_ru.json"
-hash = "2f072b2fb19f44093b5eaa8ba8582a2bf5449a62a9dd7634436957fafdbb0527"
+hash = "ef85bf8eab0ed36f2fe6621565c7252c256bf1c7bb7025e93f7629bfc66312fe"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/unrestrictedench/lang/ru_ru.json"
@@ -4032,7 +4300,7 @@ hash = "c3d3434e6be476a8fac0c4d65bc02960830ec43501c44305b89d59ae3e9c2dcd"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/zeta/lang/ru_ru.json"
-hash = "11f782a8943f5d2e83af2bc416d0d00ce7f34caeffd50f8492990f4f263c7c20"
+hash = "5ee2048f576a1477449c71ab9fe533b67385b7659c5c942915016e696af79c1e"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/pack.mcmeta"

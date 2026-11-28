@@ -8,6 +8,6 @@
  "midnightlib.midnightconfig.midnighthats_description": "§nПолночные шляпы",
  "midnightlib.midnightconfig.midnightlib_description": "§nПолночная библиотека",
  "midnightlib.midnightconfig.special_hats": "Включить шляпы болельщика",
- "midnightlib.modrinth": "Модринт",
+ "midnightlib.modrinth": "Modrinth",
  "modmenu.descriptionTranslation.midnightlib": "Общая библиотека для модов Team MidnightDust.\nОбеспечивает API конфигурации, автоматическую интеграцию с другими модами, общие утилиты и косметические средства."
 }

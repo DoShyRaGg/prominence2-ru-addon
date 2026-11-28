@@ -3,7 +3,7 @@
   build/libs/addon-core.jar         core, installed and updated by packwiz into minecraft/prominence-addon/
   python scripts/build_tools.py [--pack=<url of pack.toml baked into the launcher>]
 env JAVAC / JAR: tool paths (default: javac / jar on PATH)."""
-import os, shutil, subprocess, sys, tempfile, zipfile
+import os, re, shutil, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'build', 'libs')
@@ -38,4 +38,7 @@ def build(name, src, main, extra=None):
 
 build('prominence-addon.jar', os.path.join(HERE, 'addon-tool', 'launcher', 'src'), 'prominence.addon.Launcher',
       {'prominence-addon.properties': f'# pack.toml of the addon (override: prominence-addon.properties next to the jar, or --pack=)\npack={PACK}\n'})
-build('addon-core.jar', os.path.join(HERE, 'addon-tool', 'core', 'src'), 'prominence.addon.core.Core')
+# the core reports the addon version it was built for (pack.toml), not a number in the code
+VERSION = re.search(r'^version = "([^"]+)"', open(os.path.join(HERE, '..', 'pack', 'pack.toml'), encoding='utf-8').read(), re.M).group(1)
+build('addon-core.jar', os.path.join(HERE, 'addon-tool', 'core', 'src'), 'prominence.addon.core.Core',
+      {'prominence/addon/core/version.txt': VERSION + '\n'})

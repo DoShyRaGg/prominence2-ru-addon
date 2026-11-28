@@ -1,0 +1,16 @@
+{
+  "name": "Посохи",
+  "icon": "arcanuscontinuum:wooden_staff",
+  "category": "arcanuscontinuum:artifice",
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы творить заклинания, волшебнику нужно, на чём сосредоточить ману. Чаще всего это посох, но такие предметы бывают самых разных форм и размеров."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arcanuscontinuum:crystal_staff"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Форма касания",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/touch_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 3,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень лёгкий$(br)Стоимость: 0 маны$(br)Множитель маны: +0%$(br)Модификатор силы: +20%$(br)Перезарядка: 1 с$(br2)Описание:$(br)Покрывает посох заклинателя магией, которая действует на всё, чего он касается. Отлично подходит для быстрых заклинаний в ближнем бою."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/touch_shape.png"
+      ]
+    }
+  ]
+}

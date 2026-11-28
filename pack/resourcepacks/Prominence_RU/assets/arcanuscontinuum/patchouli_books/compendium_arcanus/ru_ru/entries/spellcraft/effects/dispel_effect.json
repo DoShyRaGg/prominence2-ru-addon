@@ -1,0 +1,20 @@
+{
+  "name": "Эффект развеивания",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/dispel_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 201,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_6",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Снимает с цели вредные эффекты зелий. Цепочка снимает больше эффектов за раз. Также развеивает щиты маны."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/dispel_effect.png"
+      ]
+    }
+  ]
+}

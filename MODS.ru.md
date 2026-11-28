@@ -10,7 +10,7 @@
 |---|---|---|
 | Prominence: Anvil prior-work cap | `prominence-anvil-1.0.0.jar` | client |
 | Prominence: Iris DH Projection Fix | `prominence-iris-dh-fix-1.0.0.jar` | client |
-| Prominence: Performance & Stability Fixes | `prominence-perf-fixes-1.5.1.jar` | client |
+| Prominence: Performance & Stability Fixes | `prominence-perf-fixes-1.5.2.jar` | client |
 | Prominence: Year-round Scarred Night | `prominence-seasonal-unlock-1.0.0.jar` | client |
 | Prominence: Smooth Frames | `prominence-smooth-1.5.2.jar` | client |
 | Prominence: TACZ RPG Scaling | `prominence-tacz-scaling-1.7.0.jar` | both |

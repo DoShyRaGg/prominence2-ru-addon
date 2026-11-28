@@ -1,0 +1,20 @@
+{
+  "name": "Эффект скорости",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/speed_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 402,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_8",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 7 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго накладывает на цель скорость. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/speed_effect.png"
+      ]
+    }
+  ]
+}

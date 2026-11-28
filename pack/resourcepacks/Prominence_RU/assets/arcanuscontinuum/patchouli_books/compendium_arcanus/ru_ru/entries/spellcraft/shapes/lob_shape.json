@@ -1,0 +1,20 @@
+{
+  "name": "Форма навесного броска",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/lob_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 5,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_3",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: лёгкий$(br)Стоимость: 0 маны$(br)Множитель маны: +0%$(br)Модификатор силы: +0%$(br)Перезарядка: 1 с$(br2)Описание:$(br)Выпускает медленную сферу магической энергии, которая летит по дуге. Отлично подходит, чтобы перекинуть заклинание через укрытие врага!"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/lob_shape.png"
+      ]
+    }
+  ]
+}

@@ -16,9 +16,19 @@ import java.util.Set;
  * when a file changed (e.g. after a pack update); originals go to prominence-addon/backup before the first change.
  */
 public final class Core {
-    public static final String VERSION = "1.0.0";
+    /** the addon version the jar was built for: scripts/build_tools.py writes it from pack/pack.toml */
+    public static final String VERSION = readVersion();
 
     private Core() {
+    }
+
+    private static String readVersion() {
+        try (java.io.InputStream in = Core.class.getResourceAsStream("version.txt")) {
+            if (in != null) return new String(in.readAllBytes(), java.nio.charset.StandardCharsets.UTF_8).trim();
+        } catch (Exception ignored) {
+            // fall through
+        }
+        return "unknown";
     }
 
     public static void main(String[] args) {

@@ -1,0 +1,20 @@
+{
+  "name": "Эффект роста",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/growth_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 305,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_4",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 6 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ускоряет рост растений и животных, на которых направлен. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/growth_effect.png"
+      ]
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
  "button.modpack-update-checker.changelog-button": "Журнал изменений",
  "button.modpack-update-checker.changelog-button.info": "Информация о модпаке",
- "button.modpack-update-checker.changelog-button.update-available": "Доступно обновление",
+ "button.modpack-update-checker.changelog-button.update-available": "Есть обновление",
  "command.mpuc.error.hotfix-already-queued": "%s уже в очереди",
  "command.mpuc.error.invalid-hotfix": "%s недействительно",
  "fancymenu.modpack-update-checker.helper.ui.dynamicvariabletextfield.categories.modpack-update-checker": "Modpack Update Checker",

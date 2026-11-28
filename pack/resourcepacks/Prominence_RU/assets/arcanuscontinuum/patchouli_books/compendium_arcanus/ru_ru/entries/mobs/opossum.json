@@ -1,0 +1,30 @@
+{
+  "name": "Опоссумы",
+  "icon": "arcanuscontinuum:opossum_spawn_egg",
+  "category": "arcanuscontinuum:mobs",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Опоссумы — милые пушистые зверьки, которые живут только в подвалах башен волшебников. Их можно приручить морковью, и они будут ходить за вами, как любой питомец.$(br2)Но бойцы из них никакие: раненый опоссум убегает!"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/opossum.png"
+      ]
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "title": "Опоссум-волшебник!",
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/wizard_poss.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Ручному опоссуму можно надеть шляпу волшебника. Если вы думали, что это даст что-то, кроме лишней милоты, — увы.$(br2)Может, однажды они научатся магии..."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
 {
- "item.patchouli:intro_book.name": "Пачули"
+ "item.patchouli:intro_book.name": "Пачули",
+ "patchouli.gui.lexicon.edition_str": "%s-е издание"
 }

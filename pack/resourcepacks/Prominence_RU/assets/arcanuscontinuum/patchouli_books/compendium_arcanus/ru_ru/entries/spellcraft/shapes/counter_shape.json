@@ -1,0 +1,20 @@
+{
+  "name": "Форма контрудара",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/counter_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 10,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +20%$(br)Модификатор силы: +0%$(br)Перезарядка: 15 с$(br2)Описание:$(br)Окутывает цель магической аурой. Когда цель атакуют, аура обрушивает свои эффекты на нападающего."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/counter_shape.png"
+      ]
+    }
+  ]
+}

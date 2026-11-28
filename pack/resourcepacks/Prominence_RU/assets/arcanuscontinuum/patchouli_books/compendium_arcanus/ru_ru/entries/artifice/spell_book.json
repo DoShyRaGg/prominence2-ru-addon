@@ -1,0 +1,16 @@
+{
+  "name": "Книга заклинаний",
+  "icon": "arcanuscontinuum:spell_book",
+  "category": "arcanuscontinuum:artifice",
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Книги заклинаний — магические фолианты, в которых создаются заклинания. Если скрафтить книгу вместе с посохом, её содержимое привяжется к посоху, и волшебник сможет творить это заклинание."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arcanuscontinuum:spell_book"
+    }
+  ]
+}

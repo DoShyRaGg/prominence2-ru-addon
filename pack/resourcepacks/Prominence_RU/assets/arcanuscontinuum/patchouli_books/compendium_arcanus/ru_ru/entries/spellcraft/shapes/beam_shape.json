@@ -1,0 +1,20 @@
+{
+  "name": "Форма луча",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/beam_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 7,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_5",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: средний$(br)Стоимость: 0 маны$(br)Множитель маны: +25%$(br)Модификатор силы: +25%$(br)Перезарядка: 1,5 с$(br2)Описание:$(br)Протягивает между заклинателем и целью заряжающийся луч; через несколько секунд он применяет свои эффекты."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/beam_shape.png"
+      ]
+    }
+  ]
+}

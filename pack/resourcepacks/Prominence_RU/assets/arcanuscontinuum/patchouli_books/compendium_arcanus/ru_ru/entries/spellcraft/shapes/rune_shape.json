@@ -1,0 +1,20 @@
+{
+  "name": "Форма руны",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/rune_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 8,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +0%$(br)Модификатор силы: +0%$(br)Перезарядка: 2,5 с$(br2)Описание:$(br)Создаёт едва заметную магическую руну. Когда на неё наступают, она применяет свои эффекты и следующие формы цепочки."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/rune_shape.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Форма «Агрессорб»",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/aggressorb_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 14,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_10",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: −20%$(br)Модификатор силы: +0%$(br)Перезарядка: 10 с$(br2)Описание:$(br)Особая форма: сферы копятся на цели (по умолчанию — на заклинателе), до 8 штук, и все разом летят вперёд, когда цель бьёт в ближнем бою."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/aggressorb_shape.png"
+      ]
+    }
+  ]
+}
