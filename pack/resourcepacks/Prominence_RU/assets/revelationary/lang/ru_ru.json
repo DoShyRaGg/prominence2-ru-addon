@@ -5,5 +5,5 @@
  "text.autoconfig.Revelationary.option.NameForCloakedBlocks": "Имя для скрытых блоков",
  "text.autoconfig.Revelationary.option.NameForCloakedItems": "Имя для скрытых предметов",
  "text.autoconfig.Revelationary.option.UseTargetBlockOrItemNameInsteadOfScatter": "Используйте имя целевого блока/предмета вместо того, чтобы разбрасывать его.",
- "text.autoconfig.Revelationary.title": "Откровенный"
+ "text.autoconfig.Revelationary.title": "Revelationary"
 }

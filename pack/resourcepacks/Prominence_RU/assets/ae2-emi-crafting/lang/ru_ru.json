@@ -12,5 +12,5 @@
  "text.autoconfig.ae2-emi-crafting.option.bomsync.@Tooltip": "Позволяет EMI читать содержимое системы ME.",
  "text.autoconfig.ae2-emi-crafting.option.exmi": "Дополнительные интеграции модов",
  "text.autoconfig.ae2-emi-crafting.option.exmi.@Tooltip": "Удаляет рецепты ExMI AE2 из регистрации.",
- "text.autoconfig.ae2-emi-crafting.title": "Интеграция AE2 EMI Crafting"
+ "text.autoconfig.ae2-emi-crafting.title": "AE2 EMI Crafting Integration"
 }

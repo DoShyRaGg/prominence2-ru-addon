@@ -29,13 +29,13 @@
  "item.deeperdarker.warden_diving_helmet.tooltip.summary": "Вместе с _незеритовым_ баллоном или _баллоном_ _хранителя_ защищает от _экстремального_ _жара_. Для этого _ноги_ и _ступни_ должны быть защищены _незеритом_ или бронёй _хранителя_.",
  "item.deeperdarker.white_sculk_transmitter": "Белый скалковый передатчик",
  "item.deeperdarker.yellow_sculk_transmitter": "Жёлтый скалковый передатчик",
- "itemGroup.deeperdarker": "Глубже и темнее",
- "key.categories.deeperdarker": "Глубже и темнее",
+ "itemGroup.deeperdarker": "Deeper and Darker",
+ "key.categories.deeperdarker": "Deeper and Darker",
  "text.config.deeperdarker.option.client.sculkTransmitterLinkCooldownSeconds": "Перезарядка скалкового передатчика",
  "text.config.deeperdarker.option.client.sculkTransmitterLinkCooldownSeconds.tooltip": "В секундах. Задержка перед тем, как\nсвязать или отвязать уже связанный передатчик.",
  "text.config.deeperdarker.option.server.snapperDropLimit": "Лимит добычи со скалкового кусаки",
  "text.config.deeperdarker.option.server.sonorousStaffRange": "Дальность звучного посоха",
  "text.config.deeperdarker.option.server.sonorousStaffRange.tooltip": "Определяет дальность звукового\nудара звучного посоха.",
- "text.config.deeperdarker.title": "Глубже и темнее",
+ "text.config.deeperdarker.title": "Deeper and Darker",
  "tooltips.deeperdarker.sculk_transmitter.location_advanced": "Измерение: %s"
 }

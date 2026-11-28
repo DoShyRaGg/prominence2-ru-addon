@@ -1,6 +1,6 @@
 {
- "itemGroup.itemfilters.itemfilters": "Фильтры предметов",
- "itemGroup.itemfilters.main": "Фильтры предметов",
+ "itemGroup.itemfilters.itemfilters": "Item Filters",
+ "itemGroup.itemfilters.main": "Item Filters",
  "itemfilters.help_text.damage": "Item Damage\n▶ Может также включать операторы отношения, например. \"<10\" or \">=5\"\nи необязательно в процентах, например. «>50%»",
  "itemfilters.help_text.filter": "Фильтр (Нажмите ПКМ по, чтобы очистить)",
  "itemfilters.help_text.max_count": "Максимальный размер стека\n▶ Может также включать операторы отношения, например. \"<64\" or \">=16\"",

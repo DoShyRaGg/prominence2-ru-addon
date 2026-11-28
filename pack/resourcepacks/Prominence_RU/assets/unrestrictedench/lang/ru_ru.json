@@ -4,5 +4,5 @@
  "unrestr_ench.config_screen.category.restricted": "Ограниченная совместимость",
  "unrestr_ench.config_screen.op_required": "§4§lВнимание:§r§cЧтобы редактировать это, вы должны быть оператором сервера.§r",
  "unrestr_ench.config_screen.restricted.description": "Принуждает следующие идентификаторы чар §7(например, §6minecraft:sharpness§7)§fбыть §cнесовместимыми§fс выбранными чарами, имея приоритет над §6списками совместимости по умолчанию и разрешенными§f.",
- "unrestr_ench.config_screen.title": "Неограниченное зачарование"
+ "unrestr_ench.config_screen.title": "Unrestricted Enchanting"
 }

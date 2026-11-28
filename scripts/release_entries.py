@@ -1,6 +1,6 @@
 """Write packwiz url entries (pack/mods/*.pw.toml, pack/prominence-addon/addon-core.pw.toml) for the jars in build/libs
 that go to GitHub Releases, with sha512, then run `packwiz refresh`.
-  python scripts/release_entries.py --owner <github user/org> --repo <repo> [--tag v1.0.0]
+  python scripts/release_entries.py --owner <github user/org> --repo <repo> [--tag vX.Y.Z]
 The launcher (prominence-addon.jar) is not a packwiz entry: players put it into the instance once."""
 import argparse, glob, hashlib, json, os, re, subprocess, zipfile
 
@@ -9,7 +9,7 @@ ROOT = os.path.join(HERE, '..')
 ap = argparse.ArgumentParser()
 ap.add_argument('--owner', default='DoShyRaGg')
 ap.add_argument('--repo', default='prominence2-ru-addon')
-ap.add_argument('--tag', default='v1.0.0')
+ap.add_argument('--tag', default='v1.1.0')
 a = ap.parse_args()
 base = f'https://github.com/{a.owner}/{a.repo}/releases/download/{a.tag}/'
 libs = os.path.join(ROOT, 'build', 'libs')

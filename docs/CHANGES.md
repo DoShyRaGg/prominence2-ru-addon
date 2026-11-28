@@ -26,7 +26,7 @@ The full list with reasons is in [MODS.md](../MODS.md).
 
 ## Translation
 
-Russian translation of the mods, quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures.
+Russian translation of every mod in the pack: 115 mods without Russian translated from scratch, 88 completed, 117 keep their own translation. Plus quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures. Mod names stay in English.
 How it was made: [resourcepack/README.md](../resourcepack/README.md).
 
 ## Quests and skill trees

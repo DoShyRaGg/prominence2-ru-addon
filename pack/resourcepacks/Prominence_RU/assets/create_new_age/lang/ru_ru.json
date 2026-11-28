@@ -13,7 +13,7 @@
  "create.tooltip.create_new_age.connector_mode.pull": "Потянуть",
  "create.tooltip.create_new_age.mode": "Режим:",
  "create.tooltip.create_new_age.stress_limit_multiplier": "Множитель стрессоустойчивости",
- "create_new_age.monkey_edition": "Создать: Нью Эйдж [Monkey Edition]",
+ "create_new_age.monkey_edition": "Create: New Age [Monkey Edition]",
  "create_new_age.ponder.generation.text_7": "Примечание. КАТУШКИ ГЕНЕРАТОРА НЕ ГЕНЕРИРУЮТ ВРАЩЕНИЕ, ТОЛЬКО ЭЛЕКТРИЧЕСТВО.",
  "create_new_age.ponder.motor_extension.header": "Расширения двигателя",
  "create_new_age.ponder.motor_extension.text_1": "Устали от перенапряжения ваших двигателей? Используйте удлинитель двигателя!",
@@ -26,6 +26,6 @@
  "item.create_new_age.blank_circuit": "Пустая схема",
  "item.create_new_age.copper_circuit": "Медная схема",
  "item.create_new_age.incomplete_enchanted_golden_apple": "Незавершённое зачарованное золотое яблоко",
- "tab.create_new_age.tab": "Создать: Нью Эйдж",
+ "tab.create_new_age.tab": "Create: New Age",
  "tooltip.create_new_age.motor_extension": "Ставится позади мотора"
 }

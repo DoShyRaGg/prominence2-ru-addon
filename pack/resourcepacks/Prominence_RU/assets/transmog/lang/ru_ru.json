@@ -19,7 +19,7 @@
  "transmog.config.tooltip.none": "Нет",
  "transmog.config.tooltip.none.tooltip": "Вообще не добавляйте информацию о трансмогрифицированном предмете в его всплывающую подсказку.",
  "transmog.config_title": "Трансмогрификация",
- "transmog.creative_tab": "Трансмогрификация",
+ "transmog.creative_tab": "Transmog",
  "transmog.transmog_container": "Трансмогрификация",
  "transmog.transmog_description": "Трансмогрифицирован в:",
  "transmog.transmog_hidden": "Скрытый предмет"

@@ -6,7 +6,7 @@
  "hexcasting.page.creative_items.debug_media.title": "отладочный носитель",
  "hexcasting.page.vectors.11.link_text": "3синий1коричневый",
  "item.hexcasting.creative_unlocker.mod_name": "Порчи",
- "itemGroup.hexcasting.hexcasting": "Шестигранное литье",
+ "itemGroup.hexcasting.hexcasting": "Hex Casting",
  "matcher.hexcasting.pattern.example": "<ne,qaq><e,aa><ne,qaq><e,wa><e,wqaawdd><e,aawaawaa>",
  "text.autoconfig.hexcasting.category.client": "Клиент",
  "text.autoconfig.hexcasting.category.common": "Обычный",

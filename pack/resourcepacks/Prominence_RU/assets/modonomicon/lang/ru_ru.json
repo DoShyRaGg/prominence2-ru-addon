@@ -113,7 +113,7 @@
  "book.modonomicon.demo.other.root.name": "Корневая запись",
  "book.modonomicon.demo.tooltip": "Книга для демонстрации и тестирования возможностей Modonomicon.",
  "item.modonomicon.modonomicon": "Модономикон",
- "itemGroup.modonomicon": "Модономикон",
+ "itemGroup.modonomicon": "Modonomicon",
  "modonomicon.command.error.load_progress": "Неверный код разблокировки!",
  "modonomicon.command.error.load_progress_client": "Не удалось декодировать код разблокировки. Убедитесь, что в буфере обмена имеется действительный код разблокировки! Текущее содержимое буфера обмена: «%s»",
  "modonomicon.command.error.unknown_book": "Неизвестная книга: %s",

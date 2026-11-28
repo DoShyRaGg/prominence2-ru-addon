@@ -1,6 +1,6 @@
 {
  "moogs_structures.cloth_required.message": "Для экрана конфигурации Moog Structure Lib требуется Cloth Config API. Установите его для настройки в игре.",
- "moogs_structures.cloth_required.title": "Библиотека структур Муга",
+ "moogs_structures.cloth_required.title": "Moog's Structure Lib",
  "moogs_structures.config.all_of_mod": "Все %s",
  "moogs_structures.config.category.replace_vanilla": "Замените ванильные структуры",
  "moogs_structures.config.category.structures": "Структуры",

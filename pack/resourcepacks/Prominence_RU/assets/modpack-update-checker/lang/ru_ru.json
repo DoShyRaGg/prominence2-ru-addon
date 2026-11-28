@@ -4,7 +4,7 @@
  "button.modpack-update-checker.changelog-button.update-available": "Доступно обновление",
  "command.mpuc.error.hotfix-already-queued": "%s уже в очереди",
  "command.mpuc.error.invalid-hotfix": "%s недействительно",
- "fancymenu.modpack-update-checker.helper.ui.dynamicvariabletextfield.categories.modpack-update-checker": "Проверка обновлений модпаков",
+ "fancymenu.modpack-update-checker.helper.ui.dynamicvariabletextfield.categories.modpack-update-checker": "Modpack Update Checker",
  "fancymenu.modpack-update-checker.placeholder.current-modpack-version": "Текущая версия модпака",
  "fancymenu.modpack-update-checker.placeholder.current-modpack-version.description": "Текущая установленная версия модпака.",
  "fancymenu.modpack-update-checker.placeholder.latest-modpack-version": "Последняя версия модпака",

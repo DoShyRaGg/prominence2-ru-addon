@@ -3,7 +3,7 @@
  "gui.merequester.no_requesters": "Запрашивающие ME не найдены!",
  "gui.merequester.requester_terminal": "ME Треб. Терминал",
  "item.merequester.requester_terminal": "МЭ-терминал запросов",
- "itemGroup.merequester.tab": "МЭ-запросник",
+ "itemGroup.merequester.tab": "ME Requester",
  "merequester.midnightconfig.IDLE_ENERGY": "Запросчик потребляет энергию в режиме простоя",
  "merequester.midnightconfig.REQUESTS": "Запросов на отправителя запроса",
  "merequester.midnightconfig.REQUIRE_CHANNEL": "Запрашивающему требуется канал",

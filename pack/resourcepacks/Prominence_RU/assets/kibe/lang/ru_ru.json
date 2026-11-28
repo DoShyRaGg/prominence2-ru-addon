@@ -16,7 +16,7 @@
  "item.kibe.blue_glider": "Синий дельтаплан",
  "item.kibe.blue_rune": "Синяя руна",
  "item.kibe.measuring_tape": "Рулетка",
- "itemGroup.kibe.creative_tab": "Кибе",
+ "itemGroup.kibe.creative_tab": "Kibe",
  "tooltip.kibe.check_for_owner": "Проверять владельца",
  "tooltip.kibe.check_for_owner_status": "§9Проверять владельца: %s",
  "tooltip.kibe.lore.check_for_owner": "§5§oЗагрузчик чанков работает, только когда владелец в сети.",

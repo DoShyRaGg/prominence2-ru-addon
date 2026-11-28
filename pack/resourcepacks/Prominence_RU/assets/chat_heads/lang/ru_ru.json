@@ -4,5 +4,5 @@
  "text.autoconfig.chat_heads.option.drawShadow": "Рендеринг тени",
  "text.autoconfig.chat_heads.option.threeDeeNess": "3Dность",
  "text.autoconfig.chat_heads.option.threeDeeNess.@Tooltip": "Слой шляпы становится немного больше\n, чтобы головы чата выглядели менее плоскими.\nЭто может вызвать некоторые проблемы с рендерингом.\nПрисоединяйтесь к миру, чтобы увидеть предварительный просмотр!",
- "text.autoconfig.chat_heads.title": "Чат Руководители"
+ "text.autoconfig.chat_heads.title": "Chat Heads"
 }

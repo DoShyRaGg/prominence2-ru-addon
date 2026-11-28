@@ -28,7 +28,7 @@
  "item.justhammers.stone_impact_hammer": "Каменный ударный молот",
  "item.justhammers.stone_reinforced_hammer": "Каменный укреплённый молот",
  "item.justhammers.stone_reinforced_impact_hammer": "Каменный укреплённый ударный молот",
- "itemGroup.justhammers.justhammers_tab": "Просто молотки",
+ "itemGroup.justhammers.justhammers_tab": "Just Hammers",
  "justhammers.tooltip.durability_warning": "Прочность молота приближается к 0%!",
  "justhammers.tooltip.size": "Минирует территорию размером %sx%sx%s"
 }

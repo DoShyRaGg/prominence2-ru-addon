@@ -476,7 +476,7 @@
  "distanthorizons.general.unsupportedMcVersion": "ВЕР ЛОК",
  "distanthorizons.general.unsupportedMcVersion.@tooltip": "DH не поддерживает изменение этой опции в этой версии Minecraft.\nЛюбые значения конфигурационного файла или набора API будут игнорироваться.",
  "distanthorizons.general.yes": "Да",
- "distanthorizons.title": "Далекие горизонты",
+ "distanthorizons.title": "Distant Horizons",
  "distanthorizons.updater.later": "Не сейчас",
  "distanthorizons.updater.never": "Больше не показывать",
  "distanthorizons.updater.silent": "Всегда тихое обновление",

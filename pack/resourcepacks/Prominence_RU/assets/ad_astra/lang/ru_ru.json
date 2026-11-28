@@ -1,5 +1,5 @@
 {
- "advancements.ad_astra.ad_astra.title": "Ад Астра",
+ "advancements.ad_astra.ad_astra.title": "Ad Astra",
  "advancements.ad_astra.under_pressure.title": "Под давлением",
  "biome.ad_astra.glacio_ice_peaks": "Ледяные пики Гласио",
  "biome.ad_astra.glacio_snowy_barrens": "Снежные пустоши Гласио",
@@ -58,8 +58,8 @@
  "entity.ad_astra.air_vortex": "Воздушный вихрь",
  "entity.ad_astra.ice_spit": "Ледяной плевок",
  "entity.ad_astra.lunarian.toolsmith": "Лунарианский кузнец",
- "itemGroup.ad_astra.main": "Ад Астра",
- "key.categories.adastra": "Ад Астра",
+ "itemGroup.ad_astra.main": "Ad Astra",
+ "key.categories.adastra": "Ad Astra",
  "painting.ad_astra.alpha_centauri.author": "Факу",
  "painting.ad_astra.alpha_centauri.title": "Альфа Центавра",
  "painting.ad_astra.earth.author": "Факу",

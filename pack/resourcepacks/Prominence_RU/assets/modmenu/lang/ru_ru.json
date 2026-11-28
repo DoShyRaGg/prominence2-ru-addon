@@ -1,5 +1,5 @@
 {
- "category.modmenu.name": "Меню модов",
+ "category.modmenu.name": "Mod Menu",
  "modmenu.badge.forge": "Кузня",
  "modmenu.badge.minecraft": "Майнкрафт",
  "modmenu.buymeacoffee": "Купить мне кофе",
@@ -15,7 +15,7 @@
  "modmenu.modrinth": "Модринт",
  "modmenu.nameTranslation.java": "Ява",
  "modmenu.nameTranslation.minecraft": "Майнкрафт",
- "modmenu.nameTranslation.modmenu": "Меню модов",
+ "modmenu.nameTranslation.modmenu": "Mod Menu",
  "modmenu.opencollective": "Открытый коллектив",
  "modmenu.patreon": "Патреон",
  "modmenu.paypal": "PayPal",

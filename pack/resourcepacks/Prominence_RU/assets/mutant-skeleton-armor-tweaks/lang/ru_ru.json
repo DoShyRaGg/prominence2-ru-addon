@@ -13,7 +13,7 @@
  "msat.config_screen.group.armor_effects": "Эффекты брони",
  "msat.config_screen.group.armor_effects.description": "Настройте эффекты брони, предоставляемые набором «Скелет-мутант».",
  "msat.config_screen.op_required": "§4§lВнимание:§r§cЧтобы редактировать это, вы должны быть оператором сервера.§r",
- "msat.config_screen.title": "Улучшения брони скелетов-мутантов",
+ "msat.config_screen.title": "Mutant Skeleton Armor Tweaks",
  "msat.tooltip.chestplate_crossbow.disabled": "§7- Совместимость с арбалетами",
  "msat.tooltip.chestplate_crossbow.enabled": "§a- Совместимость с арбалетами",
  "msat.tooltip.chestplate_draw_speed.disabled": "§7- Более высокая скорость натяжения",

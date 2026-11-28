@@ -56,7 +56,7 @@
  "jade.input_signal": "Вход: %d",
  "jade.zombieConversion.time": "Время превращения: %s",
  "modmenu.descriptionTranslation.jade": "Показывает информацию о том, на что вы смотрите.",
- "modmenu.nameTranslation.jade": "Джейд",
+ "modmenu.nameTranslation.jade": "Jade",
  "narration.jade.category": "Категория: %s",
  "narration.jade.clear_content.usage": "ЛКМ, чтобы очистить содержимое"
 }

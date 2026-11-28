@@ -190,7 +190,8 @@ for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.end
             tips[md5(x)] = y; continue
         mx, my = KV.match(x), KV.match(y)
         if mx and my and mx.group(2) == my.group(2):
-            addon_ru['prominence.menu.' + md5(mx.group(3))] = my.group(3)
+            # FancyMenu's "local" placeholder goes through I18n.get = String.format: '%' (also in its %n% line breaks) must be '%%'
+            addon_ru['prominence.menu.' + md5(mx.group(3))] = my.group(3).replace('%', '%%')
             n_fm += 1
         else:
             print('  !! not a key = value pair', rel, x[:60])

@@ -86,7 +86,7 @@
  "ftbteamsconfig.ftbteams.display_name": "Отображаемое имя",
  "ftbteamsconfig.ftbteams.free_to_join": "Свободный вход",
  "ftbteamsconfig.ftbteams.max_msg_history_size": "Макс. размер истории сообщений",
- "key.categories.ftbteams": "Команды ФТБ",
+ "key.categories.ftbteams": "FTB Teams",
  "key.ftbteams.open_gui": "Открыть меню команд",
  "sidebar_button.ftbteams.my_team": "Моя команда"
 }

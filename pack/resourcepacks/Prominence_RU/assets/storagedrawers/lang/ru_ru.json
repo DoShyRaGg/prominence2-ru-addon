@@ -20,5 +20,5 @@
  "item.storagedrawers.push_upgrade.rate": "Толкает %d предметов за %d т.",
  "item.storagedrawers.push_upgrade_2": "Нажмите обновление (II)",
  "item.storagedrawers.push_upgrade_3": "Нажмите обновление (III)",
- "itemGroup.storagedrawers": "Ящики для хранения"
+ "itemGroup.storagedrawers": "Storage Drawers"
 }

@@ -3,6 +3,6 @@ filename = "prominence-seasonal-unlock-1.0.0.jar"
 side = "client"
 
 [download]
-url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.0.0/prominence-seasonal-unlock-1.0.0.jar"
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.0/prominence-seasonal-unlock-1.0.0.jar"
 hash-format = "sha512"
 hash = "50052a86d7864ab2374d01f37b999f8c55f6f58820d79692c2ce8ba1a18ba2af9b6ddf01bb3678f7503468b1853530943118cc6af89946c7002c785f990130b8"

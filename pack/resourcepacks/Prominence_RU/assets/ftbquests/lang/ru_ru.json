@@ -48,6 +48,6 @@
  "ftbquests.xlate.editing_locale.tooltip": "Язык, на котором редактируются тексты FTB Quests: названия глав, квестов, задач и таблиц наград, подзаголовки глав и квестов, описания квестов.\nЕсли пусто, используется текущий язык Minecraft.",
  "ftbquests.xlate.hilite_missing": "Подсвечивать отсутствующие переводы",
  "ftbquests.xlate.hilite_missing.tooltip": "Если включено, в режиме редактирования подсвечивается текст квестов без перевода на текущий язык (если язык редактирования не «en_us»)",
- "itemGroup.ftbquests.ftbquests": "Квесты ФТБ",
- "key.categories.ftbquests": "Квесты ФТБ"
+ "itemGroup.ftbquests.ftbquests": "FTB Quests",
+ "key.categories.ftbquests": "FTB Quests"
 }

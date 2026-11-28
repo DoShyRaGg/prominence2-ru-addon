@@ -80,7 +80,7 @@
  "item.death_knights.unholy_dk_ring.lore": "Прислушайтесь... услышьте боль и страдания проклятых душ внутри этого кольца.",
  "item.death_knights.unholy_spell_book": "Том нечестивых учений",
  "item.death_knights.unholy_stone": "Нечестивая руна",
- "itemGroup.death_knights.main": "Рыцари смерти",
+ "itemGroup.death_knights.main": "Death Knights",
  "spell.death_knights.agonizing_breath.description": "Выдохните конус мороза, нанося большой урон морозом всем врагам перед вами. Если не задета ни одна цель, дыхание прекратится.",
  "spell.death_knights.agonizing_breath.name": "Мучительное дыхание",
  "spell.death_knights.blood_boil.description": "Вскипятите кровь всех врагов в радиусе 8 блоков, нанося {damage} урона кровью и накладывая Кровавую чуму. Урон кровью по врагам с Кровавой чумой лечит вас на процент от макс. здоровья.",

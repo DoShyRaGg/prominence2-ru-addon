@@ -5,5 +5,5 @@
  "config.kleeslabs.dumpSlabs.tooltip": "В целях развития. Установите значение true, чтобы KleeSlabs выгружал список элементов, содержащих слово «slab» в своем имени, при загрузке мира.",
  "config.kleeslabs.mode": "Режим",
  "config.kleeslabs.mode.tooltip": "Контролируйте, должны ли KleeSlabs срабатывать ВСЕГДА, ONLY_WHEN_SNEAKING или ONLY_WHEN_NOT_SNEAKING",
- "config.kleeslabs.title": "КлееСлэбы"
+ "config.kleeslabs.title": "KleeSlabs"
 }

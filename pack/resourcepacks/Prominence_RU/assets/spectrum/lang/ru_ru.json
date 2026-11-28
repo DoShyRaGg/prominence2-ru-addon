@@ -40,7 +40,7 @@
  "item.spectrum.varia_cookbook": "Вария кулинарная книга",
  "item.spectrum.varia_cookbook.tooltip": "TODO",
  "item.spectrum.vittorias_roast": "Жаркое Виттории",
- "itemGroup.spectrum": "Спектр",
+ "itemGroup.spectrum": "Spectrum",
  "itemGroup.spectrum.blocks": "Блоки",
  "itemGroup.spectrum.colored_wood": "Цветное дерево",
  "itemGroup.spectrum.creative": "Креатив",
@@ -73,5 +73,5 @@
  "potion.potency.7": "VII",
  "potion.potency.8": "VIII",
  "spectrum.filled_map.undergrowth_manor_surveillance": "Карта наблюдения",
- "text.autoconfig.Spectrum.title": "Спектр"
+ "text.autoconfig.Spectrum.title": "Spectrum"
 }

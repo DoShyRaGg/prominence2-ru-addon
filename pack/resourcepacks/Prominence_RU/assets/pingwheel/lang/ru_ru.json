@@ -24,7 +24,7 @@
  "command.pingwheel.regen_time.get.response": "Текущее время регенерации: %s",
  "command.pingwheel.regen_time.set.description": "установите время для восстановления использования пинга",
  "command.pingwheel.regen_time.set.response": "Установите время регенерации на %s",
- "key.category.pingwheel.name": "Колесо Пинга",
+ "key.category.pingwheel.name": "Ping Wheel",
  "key.pingwheel.open_settings": "Открыть настройки",
  "key.pingwheel.ping_location": "Отметить место",
  "settings.pingwheel.channel": "Пинг-канал",

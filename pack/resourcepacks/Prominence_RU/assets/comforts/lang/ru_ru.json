@@ -34,6 +34,6 @@
  "item.comforts.hammock.placement.tooltip": "Для установки нужно: %s",
  "item.comforts.rope_and_nail.placement.tooltip": "Нужно для установки гамаков.",
  "item.comforts.sleeping_bag.auto_use.tooltip": "Автоматически пытается уснуть.\nЧтобы поставить, используйте присев.",
- "itemGroup.comforts": "Комфорт",
- "itemGroup.comforts.general": "Комфорт"
+ "itemGroup.comforts": "Comforts",
+ "itemGroup.comforts.general": "Comforts"
 }

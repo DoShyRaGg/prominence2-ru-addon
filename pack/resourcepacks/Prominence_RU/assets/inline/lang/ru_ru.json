@@ -7,7 +7,7 @@
  "config.inline.extras.createinterop.desc": "Разрешить встроенную визуализацию работать на досках объявлений.",
  "config.inline.extras.modicon": "Иконка мода в подсказке к предмету",
  "config.inline.extras.modicon.desc": "Добавляет значки модов рядом с названиями модов во всплывающих подсказках к предметам, обычно добавляемые jei/emi.",
- "config.inline.title": "Встроенный",
+ "config.inline.title": "Inline",
  "matcher.inline.entity.description": "Отображает объект на основе идентификатора его типа",
  "matcher.inline.entity.example": "[entity:pig]",
  "matcher.inline.entity.title": "Сущность",

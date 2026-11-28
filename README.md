@@ -1,16 +1,47 @@
-# Prominence II: Hasturian Era — unofficial addon (Russian translation and fixes)
+# Prominence II: Hasturian Era — Russian translation and improvements (unofficial addon)
 
 **English** | [Русский](README.ru.md)
 
-The addon installs **on top of** the original Prominence II: Hasturian Era 4.1.9 modpack
+An addon for the **Prominence II: Hasturian Era 4.1.9** modpack
 ([CurseForge](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era), [Modrinth](https://modrinth.com/modpack/prominence-2-fabric))
-in [Prism Launcher](https://prismlauncher.org/). It adds:
-- a Russian translation of the mods, quests, skill trees, menus and books;
-- 8 mods of our own: performance and stability fixes, TaCZ firearms balance, tooltips, armor trim effects;
-- about a hundred mods from Modrinth and CurseForge (see [MODS.md](MODS.md));
-- quest chapters, firearms skill trees and datapacks.
+in [Prism Launcher](https://prismlauncher.org/). It translates **the whole pack** into Russian — every mod, not only the quests and the interface —
+and adds performance fixes, about a hundred mods and new content.
 
-**Prominence II itself and third-party mods are not in this repository.** [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge, and a script on your computer changes the original pack's settings. There is not a single Prominence file in the repository.
+## What the addon does
+
+**Russian for every mod in the pack, including the ones that had no Russian at all.**
+With the addon the pack has 321 mods that show text in the game:
+
+| Mods | Before the addon | What the addon did |
+|---|---|---|
+| 115 | no Russian at all | translated from scratch |
+| 88 | Russian with gaps | missing strings added |
+| 117 | full Russian of their own | kept |
+
+After the addon 99.9% of the mods' 84,268 strings show in Russian. Mod names stay in English.
+
+The same goes for everything else the pack shows:
+- quests: every chapter of the original pack and 11 chapters of our own (4,489 strings);
+- skill trees, the main menu and the welcome screen, loading-screen tips;
+- 13 Patchouli books and about 180 pages of the AE2, ExtendedAE and Lavender guides;
+- advancements, books found in structures, NPC dialogue and mini-boss names.
+
+**Performance and fixes.** 8 mods of our own, written for this pack after profiling it:
+- fewer stutters and freezes (thread priorities, caches, memory after the game is minimized), a log of long frames;
+- Distant Horizons no longer shows through walls or drifts with shaders and TaCZ; the inventory and crafting table open faster;
+- TaCZ firearms damage grows with the ranged damage attribute; guns and ammo turn up in structure chests;
+- armor trim effects and exact enchantment numbers in tooltips, a cap on the anvil's prior-work penalty, Scarred Night all year round.
+
+**Content.** About a hundred added mods (Distant Horizons, TaCZ with gun packs, Deeper and Darker, Spectrum, Create add-ons, ships and planes, sound and particles…), 9 removed or replaced.
+7 firearms skill trees, TaCZ recipes fitted to the pack's economy, more ores for the Alloy Forgery, QoL recipes.
+A few settings changed where needed (AE2 channels ×4, experience kept on death, conflicting key bindings and others).
+
+Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md) — every added and removed mod, where it comes from and why.
+
+**How it is installed.** Prominence II itself and third-party mods are not in this repository. [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge,
+and a script on your computer adjusts the original pack's files (quests, menus, settings). Every change is backed up and can be rolled back. There is not a single Prominence file in the repository.
+
+## Language and translation quality
 
 **Language.** The addon is made for playing in Russian. Most of it (our mods, performance fixes, added mods, settings, balance) works in any game language, but some texts are replaced with Russian whatever language the game uses: loading-screen tips, books in structures, NPC dialogue and mini-boss names, a few Patchouli book descriptions and the AE2 / Lavender guide pages. A language-aware mode is planned for the next version.
 

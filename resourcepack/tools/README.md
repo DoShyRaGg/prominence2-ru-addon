@@ -24,6 +24,7 @@ The scripts were written to run inside the instance: some still write their resu
 | `chunks.py` | splits big string lists into parts for translation and merges them back into `cl_*.json` | — |
 | `build.py` | builds the resource pack: `cl_*.json` wins over machine translation, plus automatic fixes | `cl_*.json`, `mt_cache.json`, `todo.json` |
 | `leftovers.py` | what the pack still leaves in English | — |
+| `modnames.py` | puts English mod names back where the translation turned them into Russian words (creative tabs, key binding categories, config titles) | mod jars |
 | `scan_literal.py`, `scan_loot.py` | untranslatable text in configs, datapacks, loot | — |
 
 ## Books, guides, advancements, data

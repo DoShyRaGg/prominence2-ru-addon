@@ -7,7 +7,7 @@
  "ae2.guidebook.ContentFrom": "Контент из",
  "block.ae2.crystal_resonance_generator": "Кристаллический резонансный генератор",
  "dimension.ae2.spatial_storage": "Пространственное хранение",
- "gui.ae2.CreativeTab": "Прикладная энергетика 2",
+ "gui.ae2.CreativeTab": "Applied Energistics 2",
  "gui.ae2.EnergyGenerationCapacity": "Генерирующая мощность: %s",
  "gui.ae2.NoChannel": "Отсутствует канал",
  "gui.ae2.OCTunnel": "Открытые компьютеры",
@@ -15,6 +15,6 @@
  "gui.tooltips.ae2.InscriberBufferHigh": "Сложите до 64",
  "gui.tooltips.ae2.InscriberBufferLow": "Сложите до 4",
  "gui.tooltips.ae2.InscriberBufferSize": "Размер стека входного слота",
- "key.ae2.category": "Прикладная энергетика 2",
+ "key.ae2.category": "Applied Energistics 2",
  "waila.ae2.Suppressed": "Подавленный"
 }

@@ -280,6 +280,13 @@ final class Steps {
         Files.createDirectories(root.resolve("assets/prominence_local/lang"));
         Files.writeString(root.resolve("pack.mcmeta"), "{\"pack\":{\"pack_format\":15,\"description\":"
                 + Json.quote("§6Prominence II §f— английские строки квестов и меню (создано у вас установщиком аддона)") + "}}\n", StandardCharsets.UTF_8);
-        Files.writeString(root.resolve("assets/prominence_local/lang/en_us.json"), Json.write(en), StandardCharsets.UTF_8);
+        // FancyMenu's "local" placeholder goes through I18n.get = String.format: '%' (also in its %n% line breaks) must be '%%'.
+        // en_harvest.json keeps the player's text as it was; only the language file gets the escaping.
+        Map<String, Object> out = new java.util.LinkedHashMap<>();
+        for (Map.Entry<String, Object> e : en.entrySet()) {
+            Object v = e.getValue();
+            out.put(e.getKey(), e.getKey().startsWith("prominence.menu.") && v instanceof String s ? s.replace("%", "%%") : v);
+        }
+        Files.writeString(root.resolve("assets/prominence_local/lang/en_us.json"), Json.write(out), StandardCharsets.UTF_8);
     }
 }

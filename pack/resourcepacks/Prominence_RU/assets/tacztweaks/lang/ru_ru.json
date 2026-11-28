@@ -236,11 +236,11 @@
  "tacztweaks.config.option.keyActions.unload.enabled.name": "Включено",
  "tacztweaks.config.option.keyActions.unload.unloadRoundInChamber.description": "Выгружать ли патрон в патронник вместе с магазином при разряжении.",
  "tacztweaks.config.option.keyActions.unload.unloadRoundInChamber.name": "Разгрузить снаряд в камере",
- "tacztweaks.config.title": "Твики TaCZ",
+ "tacztweaks.config.title": "TaCZ Tweaks",
  "tacztweaks.datapack.bullet_sounds.sound_physics_missing": "Sound Physics Remastered требуется для полноценной работы некоторых установленных пакетов, но в настоящее время он не установлен.",
  "tacztweaks.datapack.data_manager.error": "При загрузке %1$s произошла ошибка.\nПодробнее проверьте журналы.",
  "tacztweaks.key.bolt": "Передёрнуть затвор",
- "tacztweaks.key.category.mod": "Твики TaCZ",
+ "tacztweaks.key.category.mod": "TaCZ Tweaks",
  "tacztweaks.key.reduceSensitivity": "Снизить чувствительность",
  "tacztweaks.key.tiltGun": "Наклонить оружие"
 }

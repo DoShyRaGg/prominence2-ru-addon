@@ -7,8 +7,8 @@
  "config.tacz.client.render.ocular_inflate.desc": "Дополнительное надувание в моделях Bedrock. Требуются расширенные глазные кубы. Перезагрузите клиентские ресурсы после изменения этого параметра.",
  "config.tacz.client.render.ocular_inflate_enable": "Развернуть глазные кубы",
  "config.tacz.client.render.ocular_inflate_enable.desc": "Попробуйте включить эту функцию, если при прицеливании вы видите мерцающие черные точки.\nРасширяет окулярные кубы при загрузке моделей насадок от первого лица. Перезагрузите клиентские ресурсы после изменения этого параметра.",
- "itemGroup.tab.tacz.other": "Вневременное и классическое оружие: ноль",
- "key.category.tacz": "Вневременное и классическое оружие: ноль",
+ "itemGroup.tab.tacz.other": "Timeless & Classics Guns: Zero",
+ "key.category.tacz": "Timeless & Classics Guns: Zero",
  "message.tacz.pre": "§a§l[TACZ]§r ",
  "painting.tacz.blood_strike_1.author": "Кровавый удар",
  "painting.tacz.blood_strike_2.author": "Кровавый удар"

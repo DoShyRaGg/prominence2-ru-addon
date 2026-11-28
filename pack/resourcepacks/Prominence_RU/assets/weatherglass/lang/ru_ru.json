@@ -41,7 +41,7 @@
  "weatherglass.config.style.0": "Капли",
  "weatherglass.config.style.1": "Струйки",
  "weatherglass.config.style.tooltip": "Капли: неподвижные капли разного размера; сливаясь и тяжелея, они стекают и оставляют мокрый след.\nСтруйки: тонкие ручейки, которые сбегают вниз и замирают каплей.",
- "weatherglass.config.title": "Погода на стёклах",
+ "weatherglass.config.title": "Weather Glass",
  "weatherglass.config.wind": "Ветер из %s",
  "weatherglass.config.wind.tooltip": "Дождь и пыль на окнах следуют ветру из %s: больше на стороне, куда он дует, меньше на другой, а капли сбегают по стеклу наискосок.\nВыкл.: падают так, будто ветра нет.",
  "weatherglass.fog.breath": "Дыхание на стекле",

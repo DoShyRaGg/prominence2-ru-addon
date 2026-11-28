@@ -10,6 +10,6 @@
  "item.onlyexcavators.stone_excavator": "Каменный экскаватор",
  "item.onlyexcavators.wooden_excavator": "Деревянный экскаватор",
  "itemGroup.onlyexcavators.onlyexcavators": "Только Экскаваторы",
- "key.category.onlyexcavators.showoutline": "ТолькоЭкскаваторы",
+ "key.category.onlyexcavators.showoutline": "OnlyExcavators",
  "key.onlyexcavators.showoutline": "Включить/отключить структуру"
 }
