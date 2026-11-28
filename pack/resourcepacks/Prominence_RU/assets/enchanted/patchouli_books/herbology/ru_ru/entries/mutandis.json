@@ -1,0 +1,17 @@
+{
+ "name": "Мутандис",
+ "icon": "enchanted:mutandis",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мутандис — мутаген, превращающий растения в другие виды, которые обычно не получить. Если применить его к небольшому растению — траве, саженцу или цветку, — оно мутирует в другое.$(br2)$(br2)$(br)$(bold)Добыча:$()$(br)Варится в котле."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/mutandis"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

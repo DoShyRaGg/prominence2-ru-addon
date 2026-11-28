@@ -1,0 +1,29 @@
+{
+ "name": "Чеснок",
+ "icon": "enchanted:textures/item/garlic.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чеснок — луковичное цветковое растение рода Allium — известен прежде всего как приправа во многих кухнях. $(br2)Менее известное применение — сильное средство от вампирских существ.$(br2)$(bold)Добыча:$()$(br)Выпадает из высокой травы"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:garlic[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

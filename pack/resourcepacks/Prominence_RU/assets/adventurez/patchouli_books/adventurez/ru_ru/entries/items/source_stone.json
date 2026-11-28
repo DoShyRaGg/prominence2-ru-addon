@@ -1,0 +1,16 @@
+{
+ "name": "Камень-источник",
+ "icon": "adventurez:source_stone",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:source_stone",
+   "text": "Камень-источник выпадает из Тени Пустоты. Это легендарный камень, созданный в древности тёмным магом, чьё имя давно забыто. ПКМ выпускает снаряд Пустоты. Shift+ПКМ пытается провести вас сквозь блоки"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

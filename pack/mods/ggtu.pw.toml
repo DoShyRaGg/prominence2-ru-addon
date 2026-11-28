@@ -1,0 +1,13 @@
+name = "GGTU"
+filename = "GGTU-5.2.2+mc1.20-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/yUGpMO4t/versions/fOkaJIM2/GGTU-5.2.2%2Bmc1.20-1.20.1.jar"
+hash-format = "sha512"
+hash = "f29504f8553e98db488b49980bb98def647880ab2f79cffbb8b7199226403bcd10f3a1528ed8f9af8a2ef0b8fdc36d7cd60c058a8b396899a2acc37491672597"
+
+[update]
+[update.modrinth]
+mod-id = "yUGpMO4t"
+version = "fOkaJIM2"

@@ -1,0 +1,17 @@
+{
+ "name": "Око",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Невиданное прежде Око высасывает из вас всю энергию, пока вы не станете трупом. Его можно призвать у святилища. Если установлен VoidZ, оно откроет портал в измерение Тени Пустоты"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:the_eye",
+   "offset": 0.6
+  }
+ ]
+}

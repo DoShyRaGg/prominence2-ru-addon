@@ -1,0 +1,20 @@
+{
+ "advancements.betterend.root.title": "ЛучшеКонец",
+ "item.betterend.debug.biome_loot": "Биомная добыча [dev]",
+ "item.betterend.debug.fill_air": "Заменить воздух в границах структурных блоков [dev]",
+ "item.betterend.debug.fill_base_void": "Заменить EndStone в границах структурного блока [dev]",
+ "item.betterend.debug.jigsaw_big_deco": "Большое украшение [dev]",
+ "item.betterend.debug.jigsaw_deco": "Маленькое украшение [dev]",
+ "item.betterend.debug.jigsaw_entrance": "Вход [dev]",
+ "item.betterend.debug.jigsaw_street": "Улица [dev]",
+ "item.betterend.debug.jigsaw_street_big_deco": "Заполнитель — большое украшение [dev]",
+ "item.betterend.debug.jigsaw_street_deco": "Заполнитель - маленькое украшение [dev]",
+ "item.betterend.debug.jigsaw_street_entrance": "Заполнитель - Вход [dev]",
+ "item.betterend.debug.village_bonus": "Бонусная добыча из деревни [dev]",
+ "item.betterend.debug.village_loot": "Деревенская добыча [dev]",
+ "item.betterend.debug.village_template": "Добыча из шаблона деревни [dev]",
+ "item.betterend.music_disc_endseeker.desc": "§5Огонь§r- §fИскатель Конца§r",
+ "item.betterend.music_disc_eo_dracona.desc": "§5Огонь§r- §fЭо Дракона§r",
+ "item.betterend.music_disc_grasping_at_stars.desc": "§5Огонь§r- §fЦепляясь за звезды§r",
+ "item.betterend.music_disc_strange_and_alien.desc": "§5Огонь§r- §fСтранный и пришелец§r"
+}

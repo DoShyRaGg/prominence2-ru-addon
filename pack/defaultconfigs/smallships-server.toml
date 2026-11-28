@@ -1,0 +1,4 @@
+# Prominence: keep vanilla boat speed (Small Ships slows them by 75% by default). Other keys are filled with defaults.
+[Ship]
+	[Ship.VanillaBoats]
+		vanillaBoatSlowdownEnable = false

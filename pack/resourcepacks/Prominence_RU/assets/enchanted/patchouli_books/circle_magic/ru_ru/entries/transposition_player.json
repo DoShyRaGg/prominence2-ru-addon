@@ -1,0 +1,26 @@
+{
+ "name": "Переместить игрока",
+ "icon": "minecraft:ender_pearl",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transpose Player",
+   "text": "Телепортирует заклинателя в место, записанное в привязанном путевом камне. $(br2)Известно, что при плохом исполнении иногда оставляет какие-то части позади."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transpose Player",
+   "text": "Телепортирует заклинателя в место, записанное в окроплённом кровью путевом камне. $(br2)Известно, что при плохом исполнении иногда оставляет какие-то части позади."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_caster_blooded"
+  }
+ ],
+ "read_by_default": true
+}

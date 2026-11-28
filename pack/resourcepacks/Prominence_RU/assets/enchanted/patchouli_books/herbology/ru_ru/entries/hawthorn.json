@@ -1,0 +1,29 @@
+{
+ "name": "Боярышник",
+ "icon": "enchanted:textures/block/hawthorn_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Этот вид Crataegus, обычно называемый боярышником, родом из Северной Европы и известен как дерево чистоты.$(br2)Помимо травяного применения, боярышник известен как действенное средство против вампиров.$(br2)$(bold)Добыча:$()$(br)Мутирует из небольших растений."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:hawthorn_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

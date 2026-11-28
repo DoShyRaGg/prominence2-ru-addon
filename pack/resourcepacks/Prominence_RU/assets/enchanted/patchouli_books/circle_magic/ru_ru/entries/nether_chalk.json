@@ -1,0 +1,16 @@
+{
+ "name": "Адский мел",
+ "icon": "enchanted:nether_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Адский мел — тёмно-красный мел, который словно горит. $(br2)Используется в большинстве обрядов, связанных с Незером, демоническими существами или огнём. Создаётся в котле."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/nether_chalk"
+  }
+ ],
+ "read_by_default": true
+}

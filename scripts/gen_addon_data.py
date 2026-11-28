@@ -1,0 +1,400 @@
+"""gen_addon_data.py: build the data the addon core applies on the player's machine, from a translated instance
+and the original Prominence II mrpack. Nothing of Prominence's own text goes into the output: only md5 hashes of
+English strings, our Russian text, config hunks of the keys we change, and our own files.
+
+  set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.9.mrpack
+  python scripts/gen_addon_data.py
+
+Writes into pack/:
+  prominence-addon/patches.json      config hunks (old -> new lines), applied only where the old text is still there
+  prominence-addon/data_i18n.json    direct Russian replacements for data files (structure/loot books, NPC dialogue,
+                                     mini-boss names) + FancyMenu tips: {md5: ru}; targets: which mod files to read
+  resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json   skill tree + menu keys
+  resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json  only the keys of OUR quest chapters
+  config/ftbquests/quests/chapters/<our chapters>, config/puffish_skills/categories/guns_*/  (our files)
+  config/paxi/datapacks/Prominence_RU_data.zip   the 8 Patchouli book.json (approved as files)
+"""
+import difflib, hashlib, io, json, os, re, shutil, sys, zipfile
+sys.stdout.reconfigure(encoding='utf-8')
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(HERE, 'lib'))
+import nbtio  # noqa: E402
+
+MC = os.environ.get('PROMINENCE_MC')
+MRPACK = os.environ.get('PROMINENCE_MRPACK')
+if not MC or not MRPACK:
+    raise SystemExit('set PROMINENCE_MC and PROMINENCE_MRPACK')
+PACK = os.path.join(HERE, '..', 'pack')
+ADDON = os.path.join(PACK, 'prominence-addon')
+RUPACK = os.path.join(PACK, 'resourcepacks', 'Prominence_RU')
+os.makedirs(ADDON, exist_ok=True)
+Z = zipfile.ZipFile(MRPACK)
+ORIG = {n[len('overrides/'):]: n for n in Z.namelist() if n.startswith('overrides/') and not n.endswith('/')}
+
+
+def md5(s):
+    return hashlib.md5(s.encode('utf-8')).hexdigest()[:12]
+
+
+def orig_text(rel):
+    return Z.read(ORIG[rel]).decode('utf-8').replace('\r\n', '\n')
+
+
+def mine_text(rel):
+    return open(os.path.join(MC, rel), encoding='utf-8').read().replace('\r\n', '\n')
+
+
+report = {}
+
+# ---------------------------------------------------------------- 1. config hunks
+ALL = lambda old, new: True  # noqa: E731
+PATCH_FILES = {
+    'config/ae2/common.json': ALL,
+    'config/blur.json': ALL,
+    'config/custom_entity_attributes/advanced.json5': ALL,
+    'config/emi_loot_config.toml': ALL,
+    'config/entity_model_features.json': ALL,
+    'config/lambdynlights.toml': lambda old, new: re.search(r'^\s*(self|mode|tnt)\s*=', '\n'.join(old + new), re.M),
+    'config/presencefootsteps/userconfig.json': ALL,
+    'config/resourcepackoverrides.json': ALL,
+    'config/spark/config.json': ALL,
+    'config/visuality.json': ALL,
+    'config/xaero/world-map/profiles/default.cfg': ALL,
+    'config/xaeroworldmap.txt': ALL,
+    'config/yigd.json': ALL,
+    'config/zenith/adventure.cfg': ALL,
+}
+RENAME = [('file/Prominence_RU.zip', 'file/Prominence_RU')]  # the pack ships as a folder
+
+
+def hunks(a, b, keep, rel):
+    """minimal unique (old, new) line snippets turning a into b"""
+    al, bl = a.split('\n'), b.split('\n')
+    out = []
+    sm = difflib.SequenceMatcher(None, al, bl, autojunk=False)
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == 'equal':
+            continue
+        if not keep(al[i1:i2], bl[j1:j2]):
+            continue
+        for ctx in range(0, 6):
+            s, e = max(0, i1 - ctx), min(len(al), i2 + ctx)
+            if ctx == 0 and i1 == i2:
+                continue  # pure insertion needs an anchor
+            old = '\n'.join(al[s:e])
+            new = '\n'.join(al[s:i1] + bl[j1:j2] + al[i2:e])
+            if old and a.count(old) == 1 and b.count(new) >= 1:
+                for x, y in RENAME:
+                    new = new.replace(x, y)
+                out.append({'old': old, 'new': new})
+                break
+        else:
+            print('  !! no unique context for a hunk in', rel, al[i1:i2][:1], bl[j1:j2][:1])
+    return out
+
+
+patches = []
+for rel, keep in PATCH_FILES.items():
+    hs = hunks(orig_text(rel), mine_text(rel), keep, rel)
+    patches.append({'file': rel, 'hunks': hs})
+    report.setdefault('patch hunks', {})[rel] = len(hs)
+
+# chapter_groups.snbt: our group line, applied after the quest key step (core runs quests first)
+src = open(os.path.join(MC, 'ru_translation_tools', 'quests.py'), encoding='utf-8').read().split('for f in glob.glob(qdir')[0]
+g = {}
+exec(src.replace('qdir, out = sys.argv[1], sys.argv[2]', 'qdir, out = None, None')
+     .replace("en = json.load(open(out, encoding='utf-8')) if os.path.exists(out) else {}", 'en = {}'), g)
+# options.txt style (key:value per line): per-key ops, old value checked
+def kv(text):
+    d = {}
+    for l in text.split('\n'):
+        if ':' in l:
+            k, v = l.split(':', 1)
+            d[k] = v
+    return d
+
+
+for rel in ('config/yosbr/options.txt',):
+    a, b = kv(orig_text(rel)), kv(mine_text(rel))
+    ops = []
+    for k in list(a) + [k for k in b if k not in a]:
+        if a.get(k) != b.get(k):
+            nv = b.get(k)
+            for x, y in RENAME:
+                nv = nv.replace(x, y) if nv else nv
+            ops.append({'key': k, 'old': a.get(k), 'new': nv})
+    patches.append({'file': rel, 'kv': ops})
+    report.setdefault('patch hunks', {})[rel] = f'{len(ops)} keys'
+pc = 'config/puffish_skills/config.json'
+a_c, b_c = json.loads(orig_text(pc))['categories'], json.loads(mine_text(pc))['categories']
+assert all(c in b_c for c in a_c), 'base categories removed?'
+added = [c for c in b_c if c not in a_c]
+patches.append({'file': pc, 'json_list_insert': {'path': ['categories'], 'after': b_c[b_c.index(added[0]) - 1], 'values': added}})
+report.setdefault('patch hunks', {})[pc] = 'insert ' + ', '.join(added)
+cg = 'config/ftbquests/quests/chapter_groups.snbt'
+patches.append({'file': cg, 'after': 'quests', 'hunks': hunks(g['process'](orig_text(cg)), mine_text(cg), ALL, cg)})
+json.dump({'version': 1, 'patches': patches}, open(os.path.join(ADDON, 'patches.json'), 'w', encoding='utf-8', newline='\n'),
+          ensure_ascii=False, indent=1)
+
+# ---------------------------------------------------------------- 2. skill trees + FancyMenu -> keys
+addon_ru = {}
+
+
+def pair_json(a, b, path, out):
+    if isinstance(a, str) and isinstance(b, str):
+        if a != b:
+            out.append((path, a, b))
+    elif isinstance(a, dict) and isinstance(b, dict):
+        for k in a:
+            if k in b:
+                pair_json(a[k], b[k], path + '.' + k, out)
+    elif isinstance(a, list) and isinstance(b, list) and len(a) == len(b):
+        for i, (x, y) in enumerate(zip(a, b)):
+            pair_json(x, y, path + f'[{i}]', out)
+    elif a != b:
+        out.append((path, a, b))
+
+
+nonstr = []
+n_sk = 0
+for rel in sorted(r for r in ORIG if r.startswith('config/puffish_skills/categories/') and r.endswith('.json')):
+    if not os.path.exists(os.path.join(MC, rel)):
+        continue
+    pairs = []
+    pair_json(json.loads(orig_text(rel)), json.loads(mine_text(rel)), '', pairs)
+    for p, a, b in pairs:
+        if isinstance(a, str) and isinstance(b, str):
+            addon_ru['prominence.skill.' + md5(a)] = b
+            n_sk += 1
+        else:
+            nonstr.append((rel, p, a, b))
+report['skill strings'] = n_sk
+report['skill non-text differences'] = nonstr[:10]
+
+KV = re.compile(r'^(\s*)([A-Za-z0-9_.\-]+)\s*=\s?(.*)$')
+tips = {}
+n_fm = 0
+for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.endswith('.txt')):
+    if not os.path.exists(os.path.join(MC, rel)):
+        continue
+    a, b = orig_text(rel).split('\n'), mine_text(rel).split('\n')
+    if a == b:
+        continue
+    if len(a) != len(b):
+        print('  !! line count differs', rel); continue
+    for x, y in zip(a, b):
+        if x == y:
+            continue
+        if rel.endswith('assets/tips.txt'):
+            tips[md5(x)] = y; continue
+        mx, my = KV.match(x), KV.match(y)
+        if mx and my and mx.group(2) == my.group(2):
+            addon_ru['prominence.menu.' + md5(mx.group(3))] = my.group(3)
+            n_fm += 1
+        else:
+            print('  !! not a key = value pair', rel, x[:60])
+report['fancymenu strings'] = n_fm
+report['fancymenu tips'] = len(tips)
+os.makedirs(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang'), exist_ok=True)
+json.dump(addon_ru, open(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang', 'ru_ru.json'), 'w', encoding='utf-8', newline='\n'),
+          ensure_ascii=False, indent=1, sort_keys=True)
+
+# ---------------------------------------------------------------- 3. data files: books in structures/loot, dialogue, mini-bosses
+DP = os.path.join(MC, 'config', 'paxi', 'datapacks')
+mods = {}
+for f in os.listdir(os.path.join(MC, 'mods')):
+    if f.endswith('.jar'):
+        try:
+            zz = zipfile.ZipFile(os.path.join(MC, 'mods', f))
+            m = re.search(r'"id"\s*:\s*"([^"]+)"', zz.read('fabric.mod.json').decode('utf-8', 'replace'))
+            mods[f] = (m.group(1) if m else None, zz)
+        except Exception:
+            pass
+
+
+def find_in_mods(path):
+    out = []
+    for f, (mid, zz) in sorted(mods.items()):
+        if f.startswith('prominence-'):
+            continue
+        if path in zz.NameToInfo:
+            out.append((mid, zz)); continue
+        for n in zz.namelist():  # jar-in-jar
+            if n.startswith('META-INF/jars/') and n.endswith('.jar'):
+                inner = zipfile.ZipFile(io.BytesIO(zz.read(n)))
+                if path in inner.NameToInfo:
+                    m = re.search(r'"id"\s*:\s*"([^"]+)"', inner.read('fabric.mod.json').decode('utf-8', 'replace'))
+                    out.append((m.group(1) if m else mid, inner))
+    return out
+
+
+direct = {}
+PAIRS = [0]
+targets = []
+unpaired = []
+dropped_puts = [0]
+puts = []      # our additions (lore books placed in empty lecterns/chests, new fields): applied on the player's copy
+
+
+def enc(tv):
+    """nbtio (type, payload) -> JSON-able [type, payload]"""
+    t, v = tv
+    if t == nbtio.COMPOUND:
+        return [t, [[n, enc(c)] for n, c in v]]
+    if t == nbtio.LIST:
+        et, items = v
+        return [t, [et, [enc((et, i))[1] for i in items]]]
+    return [t, list(v) if isinstance(v, (list, tuple)) else v]
+
+
+KEYED = {'blocks': ('pos',), 'entities': ('blockPos', 'pos'), 'Items': ('Slot',)}
+
+
+def key_of(c, names):
+    for nm in names:
+        v = nbtio.cget(c, nm)
+        if v is not None:
+            return nm, (list(v[1][1]) if v[0] == nbtio.LIST else v[1])
+    return None
+
+
+def pair_tree(a, b, segs):
+    """a/b: nbtio (type, payload) or json values; segs: path segments (str key, int index, {name: value} match)"""
+    if isinstance(a, tuple) and isinstance(b, tuple):  # NBT
+        ta, va = a
+        tb, vb = b
+        if ta != tb:
+            unpaired.append(segs); return
+        if ta == nbtio.STRING:
+            if va != vb:
+                direct[md5(va)] = vb
+                PAIRS[0] += 1
+        elif ta == nbtio.LIST:
+            (ea, ia), (eb, ib) = va, vb
+            last = segs[-1] if segs else None
+            if ea == nbtio.STRING and (len(ia) != len(ib) or last == 'pages'):
+                if ia != ib:
+                    direct['L' + md5('\x00'.join(ia))] = ib
+                    PAIRS[0] += 1
+            elif eb == nbtio.COMPOUND and last in KEYED and (ea == nbtio.COMPOUND or not ia):
+                ka = {repr(key_of(c, KEYED[last])): c for c in ia}
+                for c in ib:
+                    k = key_of(c, KEYED[last])
+                    if k is None:
+                        continue
+                    if repr(k) in ka:
+                        pair_tree((ea, ka[repr(k)]), (eb, c), segs + [{k[0]: k[1]}])
+                    else:
+                        puts.append({'path': segs, 'match': {k[0]: k[1]}, 'nbt': enc((eb, c))}); PAIRS[0] += 1
+            elif len(ia) == len(ib):
+                for i, (x, y) in enumerate(zip(ia, ib)):
+                    pair_tree((ea, x), (eb, y), segs + [i])
+            else:
+                unpaired.append(segs)
+        elif ta == nbtio.COMPOUND:
+            da = dict(va)
+            for n, tv in vb:
+                if n in ('palette', 'palettes', 'DataVersion'):
+                    continue
+                if n in da:
+                    pair_tree(da[n], tv, segs + [n])
+                else:
+                    puts.append({'path': segs + [n], 'nbt': enc(tv)}); PAIRS[0] += 1
+        elif va != vb:
+            unpaired.append(segs)
+        return
+    if isinstance(a, str) and isinstance(b, str):
+        if a != b:
+            direct[md5(a)] = b
+            PAIRS[0] += 1
+    elif isinstance(a, dict) and isinstance(b, dict):
+        for k in b:
+            if k in a:
+                pair_tree(a[k], b[k], segs + [k])
+            else:
+                puts.append({'path': segs + [k], 'json': b[k]}); PAIRS[0] += 1
+    elif isinstance(a, list) and isinstance(b, list):
+        if all(isinstance(x, str) for x in a + b) and len(a) != len(b):
+            direct['L' + md5('\x00'.join(a))] = b
+            PAIRS[0] += 1
+        elif len(a) == len(b):
+            for i, (x, y) in enumerate(zip(a, b)):
+                pair_tree(x, y, segs + [i])
+        else:
+            unpaired.append(segs)
+    elif a != b:
+        unpaired.append(segs)
+
+
+LOCAL = [('Prominence_RU_books.zip', None),
+         ('Prominence_RU_data.zip', re.compile(r'^data/(prominent/prominent/dialogue|zenith/minibosses)/'))]
+for dpname, only in LOCAL:
+    zr = zipfile.ZipFile(os.path.join(DP, dpname))
+    for n in sorted(zr.namelist()):
+        if n.endswith('/') or n == 'pack.mcmeta' or (only and not only.match(n)):
+            continue
+        src = find_in_mods(n)
+        if not src:
+            print('  !! no mod has', n); continue
+        mid, zz = src[0]
+        raw_o, raw_r = zz.read(n), zr.read(n)
+        if n.endswith('.nbt'):
+            a, b = nbtio.loads(raw_o)[1], nbtio.loads(raw_r)[1]
+            kind = 'nbt'
+        else:
+            a, b = json.loads(raw_o.decode('utf-8-sig'), strict=False), json.loads(raw_r.decode('utf-8-sig'), strict=False)
+            kind = 'json'
+        before, nput = PAIRS[0], len(puts)
+        pair_tree(a, b, [])
+        t = {'modid': mid, 'path': n, 'kind': kind}
+        # keep only our lore books (a put holding "pages", or a lectern Book/Page); other extra tags come from another mod version
+        mine = [x for x in puts[nput:] if 'nbt' in x and ('"pages"' in json.dumps(x['nbt']) or x['path'][-1:] in (['Book'], ['Page']))]
+        dropped_puts[0] += len(puts) - nput - len(mine)
+        if mine:
+            t['puts'] = mine
+            del puts[nput:]
+        if PAIRS[0] == before:
+            print('  .. unchanged, skipped:', n)
+        else:
+            targets.append(t)
+report['data targets'] = len(targets)
+report['data replacements'] = len(direct)
+report['data additions (our books/fields)'] = sum(len(t.get('puts', [])) for t in targets)
+report['data structural mismatches (ignored)'] = len(unpaired)
+report['extra tags of other mod versions (ignored)'] = dropped_puts[0]
+json.dump({'version': 1, 'direct': direct, 'tips': tips, 'targets': targets},
+          open(os.path.join(ADDON, 'data_i18n.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=0)
+
+# ---------------------------------------------------------------- 4. our own files
+own_keys = set(json.load(open(os.path.join(HERE, '..', '.work', 'own_quest_keys.json')))) \
+    if os.path.exists(os.path.join(HERE, '..', '.work', 'own_quest_keys.json')) else None
+qdir = os.path.join(MC, 'config', 'ftbquests', 'quests', 'chapters')
+ours = [f for f in sorted(os.listdir(qdir)) if 'config/ftbquests/quests/chapters/' + f not in ORIG]
+dst = os.path.join(PACK, 'config', 'ftbquests', 'quests', 'chapters')
+os.makedirs(dst, exist_ok=True)
+used = set()
+for f in ours:
+    shutil.copy2(os.path.join(qdir, f), os.path.join(dst, f))
+    used |= set(re.findall(r'\{(prominence\.quest\.[0-9a-f]{12})\}', open(os.path.join(qdir, f), encoding='utf-8').read()))
+report['our chapters'] = ours
+en_all = json.loads(open(os.path.join(RUPACK, 'assets', 'prominence_quests', 'lang', 'en_us.json'), encoding='utf-8').read())
+en_own = {k: v for k, v in en_all.items() if k in used}
+json.dump(en_own, open(os.path.join(RUPACK, 'assets', 'prominence_quests', 'lang', 'en_us.json'), 'w', encoding='utf-8', newline='\n'),
+          ensure_ascii=False, indent=1, sort_keys=True)
+report['en_us kept (our chapters) / dropped (generated locally or fallback)'] = (len(en_own), len(en_all) - len(en_own))
+sdir = os.path.join(MC, 'config', 'puffish_skills', 'categories')
+for d in sorted(os.listdir(sdir)):
+    if d.startswith('guns_'):
+        t = os.path.join(PACK, 'config', 'puffish_skills', 'categories', d)
+        if os.path.exists(t):
+            shutil.rmtree(t)
+        shutil.copytree(os.path.join(sdir, d), t)
+report['our skill trees'] = sorted(d for d in os.listdir(sdir) if d.startswith('guns_'))
+zr = zipfile.ZipFile(os.path.join(DP, 'Prominence_RU_data.zip'))
+with zipfile.ZipFile(os.path.join(PACK, 'config', 'paxi', 'datapacks', 'Prominence_RU_data.zip'), 'w', zipfile.ZIP_DEFLATED) as zw:
+    for n in zr.namelist():
+        if n == 'pack.mcmeta' or re.match(r'^data/[^/]+/patchouli_books/[^/]+/book\.json$', n):
+            zw.writestr(n, zr.read(n))
+for k, v in report.items():
+    print(f'{k}: {v}')

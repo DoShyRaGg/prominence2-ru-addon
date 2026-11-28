@@ -1,0 +1,38 @@
+{
+  "unlocked_by_default": true,
+  "exclusive_root": false,
+  "spent_points_limit": 8,
+  "title": "Гранатомёты",
+  "icon": {
+    "type": "texture",
+    "data": {
+      "texture": "prominence:textures/skill/rpg7.png"
+    }
+  },
+  "background": {
+    "texture": "prominence:textures/gui/bg_rpg.png",
+    "width": 2560,
+    "height": 720,
+    "position": "fill_height"
+  },
+  "colors": {
+    "connections": {
+      "locked": {
+        "fill": "#23211d",
+        "stroke": "#272521"
+      },
+      "available": {
+        "fill": "#595856",
+        "stroke": "#605e5c"
+      },
+      "unlocked": {
+        "fill": "#b37d12",
+        "stroke": "#bf8c26"
+      },
+      "excluded": {
+        "fill": "#b31212",
+        "stroke": "#bf2626"
+      }
+    }
+  }
+}

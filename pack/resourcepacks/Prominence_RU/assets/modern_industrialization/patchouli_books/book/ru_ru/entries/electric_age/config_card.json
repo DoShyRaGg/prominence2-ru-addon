@@ -1,0 +1,17 @@
+{
+  "name": "Продвинутая настройка труб",
+  "category": "modern_industrialization:electric_age",
+  "icon": "modern_industrialization:config_card",
+  "pages": [
+    {
+      "type": "crafting",
+      "recipe": "modern_industrialization:tools/config_card",
+      "text": "Конфигурационной платой можно маскировать трубы и копировать настройки предметных труб."
+    },
+    {
+      "type": "text",
+      "text": "Если держать плату во второй руке, её настройки будут автоматически применяться к каждой ставящейся предметной трубе."
+    }
+  ],
+  "sortnum": 102
+}

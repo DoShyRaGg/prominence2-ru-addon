@@ -1,0 +1,750 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_bestiary"
+	group: "3E586F2160161EEA"
+	icon: {
+		Count: 1
+		id: "mutantmonsters:hulk_hammer"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "6554E9E5DECEB42A"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.0da7a61d9ebe}"
+				""
+				"{prominence.quest.6cf66384a944}"
+			]
+			icon: {
+				Count: 1
+				id: "mutantmonsters:hulk_hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "70F3A59139FA497D"
+			rewards: [
+				{
+					id: "20DA491375C7C8DC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.c757c71777e6}"
+			tasks: [
+				{
+					id: "68EFF77C4C0D6010"
+					title: "{prominence.quest.7f8f25d058cd}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.21b5a0a5a703}"
+			x: 0.035d
+			y: 5.45d
+		}
+		{
+			dependencies: ["70F3A59139FA497D"]
+			description: ["{prominence.quest.b733bc3018eb}"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "6FFD59133D3C53AA"
+			rewards: [
+				{
+					id: "4E0EBD904B7E011A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3F41A3FEC3B97A19"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.7924f8de9c4b}"
+			x: 0.035d
+			y: 2.05d
+		}
+		{
+			dependencies: ["6FFD59133D3C53AA"]
+			description: ["{prominence.quest.2d95e333a3fc}"]
+			hide_until_deps_visible: true
+			icon: "mobs_of_mythology:kobold_spawn_egg"
+			id: "737F9B9F12AE39A0"
+			rewards: [
+				{
+					id: "674C17431D57C00E"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4C5E8F7363443553"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.ad3ad6446a46}"
+					to_observe: "mobs_of_mythology:kobold"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.8e8cfc2afa0a}"
+			x: -1.495d
+			y: 2.3d
+		}
+		{
+			dependencies: ["737F9B9F12AE39A0"]
+			description: ["{prominence.quest.8d646d899ff1}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mobs_of_mythology:kobold_spear"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3F93403EEC5BAF4D"
+			rewards: [
+				{
+					id: "435378FFDB726EB2"
+					type: "xp"
+					xp: 125
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "79E75ADEBF0F9DC9"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.30d960d11a2a}"
+					to_observe: "mobs_of_mythology:kobold_warrior"
+					type: "observation"
+				}
+				{
+					id: "10D972A03486D268"
+					item: {
+						Count: 1
+						id: "mobs_of_mythology:kobold_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5c0d74fca7ec}"
+			x: -3.025d
+			y: 2.54d
+		}
+		{
+			dependencies: ["6FFD59133D3C53AA"]
+			description: [
+				"{prominence.quest.53cf99021177}"
+				""
+				"{prominence.quest.0da5f02d9def}"
+			]
+			hide_until_deps_visible: true
+			icon: "mobs_of_mythology:cooked_chupacabra_meat"
+			id: "406B8BFE7FCB7ED6"
+			rewards: [
+				{
+					id: "4133A788ABE52666"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4C3AB2EF0A839446"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.24e4abbb3cf3}"
+					to_observe: "mobs_of_mythology:chupacabra"
+					type: "observation"
+				}
+				{
+					id: "1018844EE4AD2AF9"
+					item: "mobs_of_mythology:cooked_chupacabra_meat"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.99102149c730}"
+			x: -1.145d
+			y: 1.05d
+		}
+		{
+			dependencies: ["6FFD59133D3C53AA"]
+			description: ["{prominence.quest.7c8ef2fad98f}"]
+			hide_until_deps_visible: true
+			icon: "mobs_of_mythology:drake_spawn_egg"
+			id: "1B38EF29AC0FA032"
+			rewards: [
+				{
+					id: "17CFEB398F3914AD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3F5F5BE43C39DB73"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.7076c844377b}"
+					to_observe: "mobs_of_mythology:drake"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.b150f254e798}"
+			x: 0.035d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6FFD59133D3C53AA"]
+			description: [
+				"{prominence.quest.5399f2d5cf73}"
+				""
+				"{prominence.quest.907d76eb7e8d}"
+			]
+			hide_until_deps_visible: true
+			icon: "mobs_of_mythology:sporeling_spawn_egg"
+			id: "19BD136C7560A3E0"
+			rewards: [
+				{
+					id: "49C639794B698DBC"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "67AE0CB232122247"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.0d8a218ba965}"
+					to_observe: "mobs_of_mythology:sporeling"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.6bd2aa2ac66f}"
+			x: 1.215d
+			y: 1.05d
+		}
+		{
+			dependencies: ["6FFD59133D3C53AA"]
+			description: [
+				"{prominence.quest.7a435436d8a9}"
+				""
+				"{prominence.quest.2de7fca6d1c0}"
+			]
+			hide_until_deps_visible: true
+			icon: "mobs_of_mythology:gear"
+			id: "11FC7ED6650B7940"
+			rewards: [
+				{
+					id: "569E779A8B9A046C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1A5581588C55F3C3"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.b65bd735ccf3}"
+					to_observe: "mobs_of_mythology:automaton"
+					type: "observation"
+				}
+				{
+					id: "39F5EA7A195AE65C"
+					item: "mobs_of_mythology:gear"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.eb1c4294ed67}"
+			x: 1.565d
+			y: 2.3d
+		}
+		{
+			dependencies: ["70F3A59139FA497D"]
+			description: [
+				"{prominence.quest.67cf7a941d5b}"
+				""
+				"{prominence.quest.061c44df631c}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "2EC5871D7B64EA9F"
+			rewards: [
+				{
+					id: "3F0F50359FF7B038"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7C8062E1E7C36749"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.8e9fe913c9b3}"
+			x: 0.035d
+			y: 8.85d
+		}
+		{
+			dependencies: ["2EC5871D7B64EA9F"]
+			description: [
+				"{prominence.quest.964eb67e57a0}"
+				""
+				"{prominence.quest.88d04a243868}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mutantmonsters:hulk_hammer"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "147DCD21D7D9443D"
+			rewards: [
+				{
+					id: "13FE50EA6AD598CB"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "522F753993898E83"
+					item: {
+						Count: 1
+						id: "mutantmonsters:hulk_hammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5e3bf7102382}"
+			x: 1.525d
+			y: 9.27d
+		}
+		{
+			dependencies: ["2EC5871D7B64EA9F"]
+			description: [
+				"{prominence.quest.4a5240d7e61f}"
+				""
+				"{prominence.quest.fc60ab707e95}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mutantmonsters:mutant_skeleton_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "5FF2E621243E2A5E"
+			rewards: [
+				{
+					id: "7912986A4240B323"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "246CC945A7B0E8CF"
+					item: {
+						Count: 1
+						id: "mutantmonsters:mutant_skeleton_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.577f5568c2ee}"
+			x: 0.685d
+			y: 10.26d
+		}
+		{
+			dependencies: ["2EC5871D7B64EA9F"]
+			description: [
+				"{prominence.quest.eb19b823e218}"
+				""
+				"{prominence.quest.dc2a3e7b33ae}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mutantmonsters:creeper_shard"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6F9188133C692BDD"
+			rewards: [
+				{
+					id: "40CBC3FDE0650989"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "520A598155502FF2"
+					item: {
+						Count: 1
+						id: "mutantmonsters:creeper_shard"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f3d7ba8600a0}"
+			x: -0.615d
+			y: 10.26d
+		}
+		{
+			dependencies: ["2EC5871D7B64EA9F"]
+			description: [
+				"{prominence.quest.8fd94fcda72f}"
+				""
+				"{prominence.quest.b89ff4a4b8ec}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "mutantmonsters:endersoul_hand"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "3A9949932732BC61"
+			rewards: [
+				{
+					id: "14C7F10827254110"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "598673AA4FE706E2"
+					item: {
+						Count: 1
+						id: "mutantmonsters:endersoul_hand"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c967acdad57e}"
+			x: -1.455d
+			y: 9.27d
+		}
+		{
+			dependencies: [
+				"147DCD21D7D9443D"
+				"5FF2E621243E2A5E"
+				"6F9188133C692BDD"
+				"3A9949932732BC61"
+			]
+			description: [
+				"{prominence.quest.85a5550175d7}"
+				""
+				"{prominence.quest.e634f02a0b7c}"
+				""
+				"{prominence.quest.6794e2d76481}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "minecraft:potion"
+				tag: {
+					Potion: "mutantmonsters:chemical_x"
+				}
+			}
+			id: "2B98459A825480E0"
+			rewards: [
+				{
+					id: "12D6FF723C9CCA81"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "74884D5F1F4630B3"
+					item: {
+						Count: 1
+						id: "minecraft:potion"
+						tag: {
+							Potion: "mutantmonsters:chemical_x"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.2a80a324837a}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.999fa3b0373d}"
+			x: 3.025d
+			y: 9.68d
+		}
+		{
+			description: [
+				"{prominence.quest.f8ae9c73c3b0}"
+				""
+				"{prominence.quest.6b3595277e28}"
+			]
+			icon: "rottencreatures:dead_beard_head"
+			id: "633DE866B6F42BB6"
+			rewards: [
+				{
+					id: "55E195ED3F6E5E1D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "75691CBB2BD49E7B"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5c52463f3988}"
+			x: 0.0d
+			y: 18.23d
+		}
+		{
+			dependencies: ["633DE866B6F42BB6"]
+			description: ["{prominence.quest.b9b8ee597471}"]
+			icon: "rottencreatures:frostbitten_head"
+			id: "233FF0F7AB22DDCF"
+			rewards: [
+				{
+					id: "38439448F233728E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					entity: "rottencreatures:frostbitten"
+					id: "361298CA626ACD7A"
+					title: "{prominence.quest.15b9b3d51225}"
+					type: "kill"
+					value: 1
+				}
+			]
+			title: "{prominence.quest.190efc3c3637}"
+			x: 0.0d
+			y: 15.63d
+		}
+		{
+			dependencies: ["233FF0F7AB22DDCF"]
+			description: ["{prominence.quest.dad6e4f514b6}"]
+			hide_until_deps_visible: true
+			icon: "rottencreatures:dead_beard_head"
+			id: "69D1E186333744F4"
+			rewards: [
+				{
+					id: "53902A061AEBA9DF"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					entity: "rottencreatures:dead_beard"
+					id: "7D69E0649BEA3C63"
+					title: "{prominence.quest.000c29239ddc}"
+					type: "kill"
+					value: 1
+				}
+			]
+			title: "{prominence.quest.9e97d4a9cdcf}"
+			x: -0.6d
+			y: 14.26d
+		}
+		{
+			dependencies: ["233FF0F7AB22DDCF"]
+			description: ["{prominence.quest.47f20e866a12}"]
+			hide_until_deps_visible: true
+			icon: "rottencreatures:immortal_head"
+			id: "52CA02604A56F70A"
+			rewards: [
+				{
+					id: "47EA37227FFDED42"
+					type: "xp"
+					xp: 500
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					entity: "rottencreatures:immortal"
+					id: "20D144911094AD71"
+					title: "{prominence.quest.f646ba41c411}"
+					type: "kill"
+					value: 1
+				}
+			]
+			title: "{prominence.quest.9aba9f83ad4d}"
+			x: 0.6d
+			y: 14.26d
+		}
+		{
+			dependencies: ["633DE866B6F42BB6"]
+			description: ["{prominence.quest.f4cfd4887976}"]
+			id: "223DF4E1E8ADE2C5"
+			rewards: [
+				{
+					id: "32D0D6CA5F923E40"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "469E6E800E077B45"
+					item: "illagerinvasion:platinum_chunk"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.355deb050470}"
+			x: -0.0d
+			y: 20.83d
+		}
+		{
+			dependencies: ["223DF4E1E8ADE2C5"]
+			description: ["{prominence.quest.aad41c0d776a}"]
+			hide_until_deps_visible: true
+			id: "24EB161C2FB41CFD"
+			rewards: [
+				{
+					id: "2DE902C6D15A8733"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "27B2DBD4CCAA8E9C"
+					item: "illagerinvasion:imbuing_table"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3562da5e217d}"
+			x: 0.6d
+			y: 22.2d
+		}
+		{
+			dependencies: ["223DF4E1E8ADE2C5"]
+			description: ["{prominence.quest.c19e37211578}"]
+			hide_until_deps_visible: true
+			icon: "illagerinvasion:invoker_spawn_egg"
+			id: "28FE4865F1DB5313"
+			rewards: [
+				{
+					id: "60A6FCD09C197A9D"
+					type: "xp"
+					xp: 600
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					entity: "illagerinvasion:invoker"
+					id: "388297EA5B6D13A8"
+					title: "{prominence.quest.4e4ec99fc7af}"
+					type: "kill"
+					value: 1
+				}
+			]
+			title: "{prominence.quest.d30e3651b09d}"
+			x: -0.6d
+			y: 22.2d
+		}
+	]
+	title: "{prominence.quest.1ddb7a553148}"
+	autofocus_id: "70F3A59139FA497D"
+}

@@ -1,0 +1,13 @@
+{
+ "attribute.name.eternal_attributes.astral_power": "Астральная сила",
+ "attribute.name.eternal_attributes.blood_power": "Сила крови",
+ "attribute.name.eternal_attributes.corruption_power": "Сила осквернения",
+ "attribute.name.eternal_attributes.corruption_resistance": "Сопротивление осквернению",
+ "attribute.name.eternal_attributes.creation_power": "Сила Творения",
+ "attribute.name.eternal_attributes.death_power": "Сила Смерти",
+ "attribute.name.eternal_attributes.decaying_power": "Сила тлена",
+ "attribute.name.eternal_attributes.destruction_power": "Сила Разрушения",
+ "attribute.name.eternal_attributes.life_power": "Сила Жизни",
+ "attribute.name.eternal_attributes.nature_power": "Сила природы",
+ "attribute.name.eternal_attributes.unholy_power": "Нечестивая сила"
+}

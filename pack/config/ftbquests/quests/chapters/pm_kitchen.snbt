@@ -1,0 +1,2975 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_kitchen"
+	group: "170A3A84B9870F64"
+	icon: "farmersdelight:cooking_pot"
+	id: "15635B5C44DA646B"
+	images: [
+		{
+			height: 2.2d
+			image: "farmersdelight:textures/item/cooking_pot.png"
+			rotation: 0.0d
+			width: 2.2d
+			x: -6.605d
+			y: 1.1d
+		}
+		{
+			height: 1.6d
+			image: "farmersdelight:textures/item/iron_knife.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 6.905d
+			y: 12.11d
+		}
+		{
+			height: 1.8d
+			image: "herbalbrews:textures/item/green_tea_leaf.png"
+			rotation: 0.0d
+			width: 1.8d
+			x: -4.355d
+			y: 16.81d
+		}
+		{
+			height: 1.4d
+			image: "herbalbrews:textures/item/coffee_beans.png"
+			rotation: 0.0d
+			width: 1.4d
+			x: 4.555d
+			y: 16.81d
+		}
+		{
+			height: 2.2d
+			image: "brewery:textures/item/beer_mug.png"
+			rotation: 0.0d
+			width: 2.2d
+			x: -6.31d
+			y: 32.75d
+		}
+		{
+			height: 1.6d
+			image: "brewery:textures/item/hops.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 6.61d
+			y: 46.21d
+		}
+		{
+			height: 1.8d
+			image: "vinery:textures/item/red_grape.png"
+			rotation: 0.0d
+			width: 1.8d
+			x: -4.945d
+			y: 50.91d
+		}
+		{
+			height: 1.6d
+			image: "vinery:textures/item/white_grape.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 5.045d
+			y: 64.37d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.7ff2f106c4a2}"
+				""
+				"{prominence.quest.c4856118a53a}"
+				""
+				"{prominence.quest.05573b3a17b5}"
+			]
+			icon: "farmersdelight:cooking_pot"
+			id: "6FA7C387B24C963E"
+			rewards: [
+				{
+					id: "57CD4BC61F54DBBC"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.4123585ea2ff}"
+			tasks: [
+				{
+					id: "50BEAC0EE24EDCA0"
+					title: "{prominence.quest.3e19246c4a92}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.2bec898c1b98}"
+			x: 0.595d
+			y: 6.14d
+		}
+		{
+			dependencies: ["6FA7C387B24C963E"]
+			description: [
+				"{prominence.quest.f5d47cb21d91}"
+				""
+				"{prominence.quest.f72c810fb49d}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "485A578DDC6E69BD"
+			rewards: [
+				{
+					id: "2C80B360CC9024E9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1BD810BFE4826974"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.1c0a7d82e833}"
+			x: 0.595d
+			y: 2.74d
+		}
+		{
+			dependencies: ["6FA7C387B24C963E"]
+			description: [
+				"{prominence.quest.fa3437296902}"
+				""
+				"{prominence.quest.cc0cbf1480ef}"
+				""
+				"{prominence.quest.cf2ac196d8cb}"
+			]
+			icon: "farmersdelight:cabbage"
+			id: "5DC3BEEF4C38CA33"
+			rewards: [
+				{
+					id: "1067E429514C5F3C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7803ED1D99E13CE9"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:cabbage"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:tomato"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:onion"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:cabbage_seeds"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:tomato_seeds"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7a8725d1c7fe}"
+			x: 2.765d
+			y: 3.52d
+		}
+		{
+			dependencies: ["5DC3BEEF4C38CA33"]
+			description: [
+				"{prominence.quest.25bd6c5a8138}"
+				""
+				"{prominence.quest.0f10a35ace89}"
+			]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:basket"
+			id: "158837C0169D5F7E"
+			rewards: [
+				{
+					id: "3B6B35B25CE5D5D6"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "49ACBA5A1259F5A6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:basket"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:safety_net"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.77451de8afa9}"
+			x: 3.755d
+			y: 2.33d
+		}
+		{
+			dependencies: ["6FA7C387B24C963E"]
+			description: [
+				"{prominence.quest.3da26dfb2f48}"
+				""
+				"{prominence.quest.bda2a1ddd9fc}"
+				""
+				"{prominence.quest.e00223ebb22f}"
+			]
+			icon: {
+				Count: 1
+				id: "farmersdelight:iron_knife"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "158B509408D81D4B"
+			rewards: [
+				{
+					id: "3E4C5A20854E8C2A"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.b375aa0487c2}"
+			tasks: [
+				{
+					id: "4A548516197C3FFE"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:flint_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:iron_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:golden_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:diamond_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:netherite_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersknives:copper_knife_et"
+								}
+								{
+									Count: 1b
+									id: "farmersknives:emerald_knife"
+								}
+								{
+									Count: 1b
+									id: "farmersknives:amethyst_knife"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.df7b18090d89}"
+			x: 3.975d
+			y: 6.47d
+		}
+		{
+			dependencies: ["158B509408D81D4B"]
+			description: [
+				"{prominence.quest.aaa080422056}"
+				""
+				"{prominence.quest.3da4301237a7}"
+				""
+				"{prominence.quest.447ec2aa0fc4}"
+			]
+			hide_until_deps_visible: true
+			id: "176AEC104D5F3D77"
+			rewards: [
+				{
+					id: "4BC56490CD978EF2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "2E2722D7A76949CE"
+					item: "farmersdelight:tree_bark"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3A12D53742E39CFD"
+					item: "farmersdelight:cutting_board"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.9eb5ab76f710}"
+			x: 5.445d
+			y: 5.96d
+		}
+		{
+			dependencies: ["176AEC104D5F3D77"]
+			description: ["{prominence.quest.99e5b0ca2252}"]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:apple_pie"
+			id: "1DC905911E3937CA"
+			rewards: [
+				{
+					id: "398DC6D90CD5DC33"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "43F8C53F4E1F3191"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:apple_pie"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:chocolate_pie"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:sweet_berry_cheesecake"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.b49b45edcd85}"
+			x: 6.905d
+			y: 5.45d
+		}
+		{
+			dependencies: ["158B509408D81D4B"]
+			description: [
+				"{prominence.quest.5822b7396e59}"
+				""
+				"{prominence.quest.cabb5e2d3f21}"
+			]
+			hide_until_deps_visible: true
+			id: "2B4456662CC5428C"
+			rewards: [
+				{
+					id: "7EE3E81C7771E802"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "431F5D6F896B178A"
+					item: "farmersdelight:straw"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.be181575a120}"
+			x: 5.315d
+			y: 7.26d
+		}
+		{
+			dependencies: [
+				"6FA7C387B24C963E"
+				"2B4456662CC5428C"
+			]
+			description: ["{prominence.quest.8575eee280d4}"]
+			id: "253EC359A3AA6011"
+			rewards: [
+				{
+					id: "28F9FB2540C174B3"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.ee7ba319ff1a}"
+			tasks: [
+				{
+					id: "26ABD98E771E477E"
+					item: "farmersdelight:organic_compost"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.443f2508748d}"
+			x: 1.935d
+			y: 9.27d
+		}
+		{
+			dependencies: ["253EC359A3AA6011"]
+			description: ["{prominence.quest.7fae72a8a6d6}"]
+			hide_until_deps_visible: true
+			id: "67AC9CADFC459C9C"
+			rewards: [
+				{
+					id: "762057386B7D162D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6D0FB14A6172B695"
+					item: "farmersdelight:rich_soil"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2b69d221acc2}"
+			x: 2.545d
+			y: 10.69d
+		}
+		{
+			dependencies: ["67AC9CADFC459C9C"]
+			description: [
+				"{prominence.quest.8cab9e3b7270}"
+				""
+				"{prominence.quest.04b3df4011e0}"
+			]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:red_mushroom_colony"
+			id: "28201D59D3699361"
+			rewards: [
+				{
+					id: "3C7F4B246E75F782"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "703DA35EA0607002"
+					item: "farmersdelight:rich_soil"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "247862D278746839"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:brown_mushroom_colony"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:red_mushroom_colony"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5c05946a5bce}"
+			x: 3.155d
+			y: 12.11d
+		}
+		{
+			dependencies: ["6FA7C387B24C963E"]
+			description: [
+				"{prominence.quest.dfaaafeb1078}"
+				""
+				"{prominence.quest.244cbfd83c82}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "694D38B3BBD5BF80"
+			rewards: [
+				{
+					id: "38D9519AF1132385"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.33eea3aa50a0}"
+			tasks: [
+				{
+					id: "376A5FC1ADD2E445"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.c9a3612dc00f}"
+			x: -2.065d
+			y: 8.25d
+		}
+		{
+			dependencies: ["694D38B3BBD5BF80"]
+			description: [
+				"{prominence.quest.0cc6c4ab5b66}"
+				""
+				"{prominence.quest.864b75f6f8a8}"
+				""
+				"{prominence.quest.208ed87ce570}"
+			]
+			hide_until_deps_visible: true
+			id: "54D18917E7A26EFA"
+			rewards: [
+				{
+					id: "18D2377079510A21"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5C0C4055506C52CF"
+					item: "farmersdelight:stove"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3aaafdbdb8b9}"
+			x: -2.765d
+			y: 9.64d
+		}
+		{
+			dependencies: ["54D18917E7A26EFA"]
+			description: [
+				"{prominence.quest.3768b1bea09e}"
+				""
+				"{prominence.quest.b41f309ed775}"
+			]
+			hide_until_deps_visible: true
+			id: "10FCFD42BA3391B7"
+			rewards: [
+				{
+					id: "21FCBDEE10F721B5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1E2F796DA95B4AF0"
+					item: {
+						Count: 1
+						id: "farmersdelight:skillet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.10fdbf207e11}"
+			x: -3.465d
+			y: 11.02d
+		}
+		{
+			dependencies: ["694D38B3BBD5BF80"]
+			description: [
+				"{prominence.quest.b2d54bc6c279}"
+				""
+				"{prominence.quest.e276a637d517}"
+			]
+			hide_until_deps_visible: true
+			id: "355F3BE43D739FCF"
+			rewards: [
+				{
+					id: "2DC4546FC14EB3AE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7C2B71A8E62F583A"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3e91d5e74b5e}"
+			x: -3.575d
+			y: 8.62d
+		}
+		{
+			dependencies: ["355F3BE43D739FCF"]
+			description: [
+				"{prominence.quest.0a74a570ae8d}"
+				""
+				"{prominence.quest.52bc066b8065}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "40FDF0E506D97FF0"
+			rewards: [
+				{
+					id: "501C40175A022B7A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "49DC4ADCC0683DD9"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.0f0a9d667f83}"
+			x: -4.795d
+			y: 9.58d
+		}
+		{
+			dependencies: ["355F3BE43D739FCF"]
+			description: [
+				"{prominence.quest.eab3f8fed754}"
+				""
+				"{prominence.quest.c72494de30a3}"
+			]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:beef_stew"
+			id: "36891597406B5269"
+			rewards: [
+				{
+					id: "35E38F47515AD58E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3B356423F49AD4C6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:beef_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:chicken_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:vegetable_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fish_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:fried_rice"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pumpkin_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:baked_cod_stew"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:noodle_soup"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:pasta_with_meatballs"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:ratatouille"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:squid_ink_pasta"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:mushroom_rice"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0983c9e5a21e}"
+			x: -5.095d
+			y: 8.32d
+		}
+		{
+			dependencies: ["36891597406B5269"]
+			description: [
+				"{prominence.quest.5312b05f891c}"
+				""
+				"{prominence.quest.60e42f4a7781}"
+			]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:roast_chicken_block"
+			id: "394F12EC107CE221"
+			rewards: [
+				{
+					id: "762AEAFDB37742FC"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "5702998397F056BB"
+					item: "farmersdelight:cooking_pot"
+					type: "item"
+				}
+			]
+			shape: "heart"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3D2613B18E52E443"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:roast_chicken_block"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:stuffed_pumpkin_block"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:honey_glazed_ham_block"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:shepherds_pie_block"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:rice_roll_medley_block"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.881fd5b921d4}"
+			x: -6.605d
+			y: 8.68d
+		}
+		{
+			dependencies: ["36891597406B5269"]
+			description: ["{prominence.quest.384ed5114ee7}"]
+			hide_until_deps_visible: true
+			icon: "farmersdelight:dog_food"
+			id: "5140A1A814FBF936"
+			rewards: [
+				{
+					id: "2AB1118B8A090D29"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "641AA46F0EE9400F"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "farmersdelight:dog_food"
+								}
+								{
+									Count: 1b
+									id: "farmersdelight:horse_feed"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d0145ff388c8}"
+			x: -6.355d
+			y: 7.4d
+		}
+		{
+			dependencies: ["6FA7C387B24C963E"]
+			description: ["{prominence.quest.d2e234937e99}"]
+			icon: "expandeddelight:juicer_item"
+			id: "2766A7FFFB58BB22"
+			rewards: [
+				{
+					id: "1EE8B606DE230975"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.c8ee2bc8bed6}"
+			tasks: [
+				{
+					id: "5C9493915A97A975"
+					item: "expandeddelight:juicer_item"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d1f95961f0a2}"
+			x: -1.975d
+			y: 3.92d
+		}
+		{
+			dependencies: ["2766A7FFFB58BB22"]
+			description: ["{prominence.quest.4c5ebcf10e60}"]
+			hide_until_deps_visible: true
+			icon: "expandeddelight:chili_pepper"
+			id: "488495E52FE5D7CA"
+			rewards: [
+				{
+					id: "5E0EC964B5378731"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5A5A4718C0467EEC"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "expandeddelight:peanut"
+								}
+								{
+									Count: 1b
+									id: "expandeddelight:sweet_potato"
+								}
+								{
+									Count: 1b
+									id: "expandeddelight:chili_pepper"
+								}
+								{
+									Count: 1b
+									id: "expandeddelight:asparagus"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bc8d5d10fcd7}"
+			x: -3.465d
+			y: 3.49d
+		}
+		{
+			dependencies: ["2766A7FFFB58BB22"]
+			description: ["{prominence.quest.2d08fb0dd6d8}"]
+			hide_until_deps_visible: true
+			icon: "expandeddelight:ground_salt"
+			id: "191D0F0CFA513407"
+			rewards: [
+				{
+					id: "2F62318FC8CC1D79"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3E010ECD418FF431"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "expandeddelight:ground_salt"
+								}
+								{
+									Count: 1b
+									id: "expandeddelight:ground_cinnamon"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bfaf1050d876}"
+			x: -2.615d
+			y: 2.51d
+		}
+		{
+			dependencies: ["191D0F0CFA513407"]
+			description: ["{prominence.quest.a12109d6dd6f}"]
+			hide_until_deps_visible: true
+			id: "7519BDEF61BA0B4B"
+			rewards: [
+				{
+					id: "062C37FD0C24F82E"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5DDBF2ADB99D59E5"
+					item: "expandeddelight:cheese_wheel"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.64abba89b61e}"
+			x: -3.265d
+			y: 1.1d
+		}
+		{
+			description: [
+				"{prominence.quest.7c72d496ed27}"
+				""
+				"{prominence.quest.196c34b19696}"
+			]
+			icon: "herbalbrews:tea_kettle"
+			id: "1730A49892E3BA00"
+			rewards: [
+				{
+					id: "0E091E34DB3AD8C2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.47b586b4cd2e}"
+			tasks: [
+				{
+					id: "69C7CC731802FCF8"
+					title: "{prominence.quest.b7648952ed18}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.b8e02b03688e}"
+			x: 0.405d
+			y: 23.02d
+		}
+		{
+			dependencies: ["1730A49892E3BA00"]
+			description: ["{prominence.quest.49aef9cacaae}"]
+			icon: "herbalbrews:green_tea_leaf"
+			id: "1629B7EC2CEDD5A5"
+			rewards: [
+				{
+					id: "4E62DC3070687D47"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.3805fd7fc74c}"
+			tasks: [
+				{
+					id: "60000912C2EAEDD8"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:green_tea_leaf"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:coffee_beans"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:lavender"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:hibiscus"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:tea_blossom"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:wild_coffee_plant"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5c1dae844389}"
+			x: 0.405d
+			y: 19.62d
+		}
+		{
+			dependencies: ["1629B7EC2CEDD5A5"]
+			description: [
+				"{prominence.quest.f9ac3b36f2db}"
+				""
+				"{prominence.quest.56425594fd19}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "10792DBE8A67BA0E"
+			rewards: [
+				{
+					id: "6C3C3810AA20F467"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6BAC30CD1CECB933"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.cef957f414da}"
+			x: -0.245d
+			y: 18.21d
+		}
+		{
+			dependencies: ["1629B7EC2CEDD5A5"]
+			description: [
+				"{prominence.quest.a424cf0cb338}"
+				""
+				"{prominence.quest.a482cf87a3ff}"
+				"{prominence.quest.9575d7624166}"
+			]
+			hide_until_deps_visible: true
+			icon: "herbalbrews:dried_green_tea"
+			id: "7E616BB6031C8777"
+			rewards: [
+				{
+					id: "27C10A75D7100C5F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3B4662EBE45292DE"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:dried_green_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:dried_black_tea"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e02fe784f86c}"
+			x: 1.055d
+			y: 18.21d
+		}
+		{
+			dependencies: ["7E616BB6031C8777"]
+			description: ["{prominence.quest.0a04c18d535f}"]
+			hide_until_deps_visible: true
+			icon: "herbalbrews:dried_oolong_tea"
+			id: "190B0FAD6421F213"
+			rewards: [
+				{
+					id: "4FE90B90F5C694BF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2B55A87AB1B2DE69"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:dried_oolong_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:mixed_tea_leaf_block"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f82d7c78cb75}"
+			x: 1.705d
+			y: 16.81d
+		}
+		{
+			dependencies: ["1730A49892E3BA00"]
+			description: ["{prominence.quest.a58d4905072c}"]
+			id: "14862E22342518B7"
+			rewards: [
+				{
+					id: "34DC6FBDA67220BE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.0346c95be6ae}"
+			tasks: [
+				{
+					id: "3275650D89699FD7"
+					item: "herbalbrews:tea_kettle"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.cc06d93705ae}"
+			x: 3.025d
+			y: 25.19d
+		}
+		{
+			dependencies: ["14862E22342518B7"]
+			description: [
+				"{prominence.quest.6f2e123878af}"
+				""
+				"{prominence.quest.dd37fe46866f}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "21E67FCEBC8B9D7D"
+			rewards: [
+				{
+					id: "65D8CCB16093F372"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "27952B5897F1646A"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.d6e5f5b96e51}"
+			x: 4.555d
+			y: 24.92d
+		}
+		{
+			dependencies: ["14862E22342518B7"]
+			description: ["{prominence.quest.662e52f9d5bc}"]
+			hide_until_deps_visible: true
+			id: "2C1E1E61FDC5260C"
+			rewards: [
+				{
+					id: "4EC6F2352A72DBB8"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "52FFAB2F33C78632"
+					item: "herbalbrews:stove"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3aaafdbdb8b9}"
+			x: 4.225d
+			y: 26.17d
+		}
+		{
+			dependencies: ["14862E22342518B7"]
+			description: ["{prominence.quest.3d384fb3f646}"]
+			hide_until_deps_visible: true
+			icon: "herbalbrews:green_tea"
+			id: "28060D73DCB7B06C"
+			rewards: [
+				{
+					id: "132019A67352E48A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "706F09C0CA52B73E"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:green_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:black_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:oolong_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:hibiscus_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:lavender_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:rooibos_tea"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:yerba_mate_tea"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.eece54585e5d}"
+			x: 3.045d
+			y: 26.74d
+		}
+		{
+			dependencies: ["28060D73DCB7B06C"]
+			description: [
+				"{prominence.quest.08de432ad646}"
+				""
+				"{prominence.quest.86757bc3a92a}"
+			]
+			hide_until_deps_visible: true
+			icon: "herbalbrews:coffee"
+			id: "7291859E733ECDCE"
+			rewards: [
+				{
+					id: "5E20186320AA453E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "56CEE991597C64F1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:coffee"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:milk_coffee"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.35cee287581b}"
+			x: 3.715d
+			y: 28.13d
+		}
+		{
+			dependencies: ["28060D73DCB7B06C"]
+			description: ["{prominence.quest.93c016c04eef}"]
+			hide_until_deps_visible: true
+			id: "4A5CA6AE0F946AE9"
+			rewards: [
+				{
+					id: "62C905285A2F2CDD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "61D3EEE69620249A"
+					item: {
+						Count: 1
+						id: "herbalbrews:jug"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0918007bdc2e}"
+			x: 2.415d
+			y: 28.15d
+		}
+		{
+			dependencies: ["1730A49892E3BA00"]
+			description: ["{prominence.quest.c8d64a6787cb}"]
+			id: "1C72ED903705D31B"
+			rewards: [
+				{
+					id: "2C9F9BB6C7250A2B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.87100ed5be7c}"
+			tasks: [
+				{
+					id: "413097BCF20EC0BD"
+					item: "herbalbrews:flask"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.eb862cf9dd42}"
+			x: -2.815d
+			y: 24.11d
+		}
+		{
+			dependencies: ["1C72ED903705D31B"]
+			description: ["{prominence.quest.8ed6fe17317a}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "587B30FA1B0636C8"
+			rewards: [
+				{
+					id: "7EC155D5434DD617"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "345A608E13B5D944"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5ed880285a97}"
+			x: -3.945d
+			y: 25.17d
+		}
+		{
+			dependencies: ["1C72ED903705D31B"]
+			description: [
+				"{prominence.quest.c6847d5f337c}"
+				""
+				"{prominence.quest.e9ef0647d49c}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "herbalbrews:witch_hat"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4BAE6609728886A6"
+			rewards: [
+				{
+					id: "2E158DA468B61F8A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4861624CEDBDBDF6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "herbalbrews:witch_hat"
+								}
+								{
+									Count: 1b
+									id: "herbalbrews:top_hat"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c8072601a169}"
+			x: -4.355d
+			y: 23.94d
+		}
+		{
+			description: [
+				"{prominence.quest.3fccbaf95ec6}"
+				""
+				"{prominence.quest.95171f8a55ba}"
+			]
+			icon: "brewery:beer_mug"
+			id: "2B8BBD209A35E1A5"
+			rewards: [
+				{
+					id: "00E78D97ACFB6276"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.c515de934022}"
+			tasks: [
+				{
+					id: "56E163E87D13C824"
+					title: "{prominence.quest.9e08729d13d9}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.cdf0742341eb}"
+			x: -1.39d
+			y: 39.25d
+		}
+		{
+			dependencies: ["2B8BBD209A35E1A5"]
+			description: ["{prominence.quest.3da04e6f4d8a}"]
+			icon: "brewery:hops"
+			id: "629C36CF54B75609"
+			rewards: [
+				{
+					id: "23E2ABBD8FD6C0C4"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.c14bce0c55ec}"
+			tasks: [
+				{
+					id: "4D33B0C182E038C7"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "brewery:barley_seeds"
+								}
+								{
+									Count: 1b
+									id: "brewery:hops_seeds"
+								}
+								{
+									Count: 1b
+									id: "brewery:corn_seeds"
+								}
+								{
+									Count: 1b
+									id: "brewery:barley"
+								}
+								{
+									Count: 1b
+									id: "brewery:hops"
+								}
+								{
+									Count: 1b
+									id: "brewery:corn"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.18eed439a0a6}"
+			x: -1.39d
+			y: 35.85d
+		}
+		{
+			dependencies: ["629C36CF54B75609"]
+			description: ["{prominence.quest.7b454399f42f}"]
+			hide_until_deps_visible: true
+			id: "2CC09F07DE61EA29"
+			rewards: [
+				{
+					id: "5D93A658F211E33F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "190A418534BE5C19"
+					item: "brewery:rope"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a04c5e08fa13}"
+			x: -2.57d
+			y: 34.85d
+		}
+		{
+			dependencies: ["629C36CF54B75609"]
+			description: [
+				"{prominence.quest.ec8361abfef5}"
+				""
+				"{prominence.quest.bc38510c7770}"
+				""
+				"{prominence.quest.8535e0032d45}"
+			]
+			hide_until_deps_visible: true
+			id: "6282CF13097E82D1"
+			rewards: [
+				{
+					id: "1474BBC92C835709"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "391CD69BDD23B428"
+					item: "brewery:silo_wood"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2a9b47926ff0}"
+			x: -1.39d
+			y: 34.3d
+		}
+		{
+			dependencies: ["6282CF13097E82D1"]
+			description: ["{prominence.quest.eb584115c43b}"]
+			hide_until_deps_visible: true
+			icon: "brewery:dried_barley"
+			id: "1DE2B652ABCF853A"
+			rewards: [
+				{
+					id: "7F794E042EC84511"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "463729CB4003D346"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "brewery:dried_barley"
+								}
+								{
+									Count: 1b
+									id: "brewery:dried_wheat"
+								}
+								{
+									Count: 1b
+									id: "brewery:dried_corn"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0fba00e47604}"
+			x: -1.39d
+			y: 32.75d
+		}
+		{
+			dependencies: ["629C36CF54B75609"]
+			description: [
+				"{prominence.quest.57764af22115}"
+				""
+				"{prominence.quest.75d8692b2518}"
+				"{prominence.quest.b6b3f630a16a}"
+				"{prominence.quest.aaf1bd5338ff}"
+				"{prominence.quest.19cf7beefa2a}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "566CD2811D5751D3"
+			rewards: [
+				{
+					id: "6862580BDBCF09AC"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "16185C3FDAFF68C8"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.6ab6210023be}"
+			x: -0.21d
+			y: 34.85d
+		}
+		{
+			dependencies: ["2B8BBD209A35E1A5"]
+			description: [
+				"{prominence.quest.afcc349e033b}"
+				""
+				"{prominence.quest.e14c660a07f5}"
+				"{prominence.quest.db0c3251b1e9}"
+				"{prominence.quest.8ac87ee66b4d}"
+				"{prominence.quest.9be03d474ab4}"
+				""
+				"{prominence.quest.0d8ff5f8a649}"
+			]
+			id: "3875132A740029F0"
+			rewards: [
+				{
+					id: "4E9BFF7A926AAC6D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.9aa8977c515a}"
+			tasks: [
+				{
+					id: "754DD8CDE9D5E6F0"
+					item: "brewery:wooden_brewingstation"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c963891d268b}"
+			x: 1.99d
+			y: 39.65d
+		}
+		{
+			dependencies: ["3875132A740029F0"]
+			description: [
+				"{prominence.quest.ca3123bba95d}"
+				""
+				"{prominence.quest.df1c15e8013c}"
+				"{prominence.quest.021ea55cc276}"
+				"{prominence.quest.ff917db86263}"
+				"{prominence.quest.8e5c4fd6a131}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "6069D56552E4FD1A"
+			rewards: [
+				{
+					id: "2FB1379F2092123E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "164BF865F95F2206"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.12bd0537e751}"
+			x: 3.53d
+			y: 39.83d
+		}
+		{
+			dependencies: ["6069D56552E4FD1A"]
+			description: [
+				"{prominence.quest.8c0f5e4e92eb}"
+				""
+				"{prominence.quest.0b586b675e11}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "1486CA536E319740"
+			rewards: [
+				{
+					id: "295BE2E3FC9506E2"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5A66276AE6D812DF"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.571094bb2786}"
+			x: 5.07d
+			y: 40.01d
+		}
+		{
+			dependencies: ["1486CA536E319740"]
+			description: ["{prominence.quest.0bd5f0ad9bd4}"]
+			hide_until_deps_visible: true
+			icon: "brewery:beer_elemental_spawn_egg"
+			id: "4C5A10E3ACD026C9"
+			rewards: [
+				{
+					id: "66338126121A6DE9"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					entity: "brewery:beer_elemental"
+					id: "749B3ECAD8F1CC04"
+					title: "{prominence.quest.b6a00ad6a313}"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "{prominence.quest.0a79089616b1}"
+			x: 6.61d
+			y: 40.19d
+		}
+		{
+			dependencies: [
+				"2B8BBD209A35E1A5"
+				"6069D56552E4FD1A"
+			]
+			description: ["{prominence.quest.c0f5f23e40f5}"]
+			icon: "brewery:beer_barley"
+			id: "2949D0DC61E6A771"
+			rewards: [
+				{
+					id: "528CB9371259A7EB"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 4
+					id: "59A891F8402BBE08"
+					item: "brewery:beer_mug"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.439f5069441e}"
+			tasks: [
+				{
+					id: "2B8A506778EE80B5"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "brewery:beer_wheat"
+								}
+								{
+									Count: 1b
+									id: "brewery:beer_barley"
+								}
+								{
+									Count: 1b
+									id: "brewery:beer_hops"
+								}
+								{
+									Count: 1b
+									id: "brewery:beer_haley"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.ded15a662e43}"
+			x: -2.18d
+			y: 42.56d
+		}
+		{
+			dependencies: ["2949D0DC61E6A771"]
+			description: [
+				"{prominence.quest.8cbff343e303}"
+				""
+				"{prominence.quest.8ea259895f37}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "4DC867D65C85477A"
+			rewards: [
+				{
+					id: "5FEEDEDB25E2DFB9"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6CD85777C22A9896"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.ff49cabc0592}"
+			x: -1.87d
+			y: 44.08d
+		}
+		{
+			dependencies: ["2949D0DC61E6A771"]
+			description: ["{prominence.quest.30961342dc53}"]
+			hide_until_deps_visible: true
+			id: "55978736BD48B9A5"
+			rewards: [
+				{
+					id: "1917D0DF263B155A"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "469B2CE312C1D082"
+					item: "brewery:copper_brewingstation"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f554b781410f}"
+			x: -3.13d
+			y: 43.78d
+		}
+		{
+			dependencies: ["55978736BD48B9A5"]
+			description: ["{prominence.quest.e2e469c70a90}"]
+			hide_until_deps_visible: true
+			icon: "brewery:whiskey_jojannik"
+			id: "159597B82828C5F6"
+			rewards: [
+				{
+					id: "293964A3959F1D91"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6E86374F7EFD5EC6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "brewery:whiskey_jojannik"
+								}
+								{
+									Count: 1b
+									id: "brewery:whiskey_lilitusinglemalt"
+								}
+								{
+									Count: 1b
+									id: "brewery:whiskey_maggoallan"
+								}
+								{
+									Count: 1b
+									id: "brewery:whiskey_cristelwalker"
+								}
+								{
+									Count: 1b
+									id: "brewery:whiskey_carrasconlabel"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e72bea8c77a8}"
+			x: -4.09d
+			y: 45.0d
+		}
+		{
+			dependencies: ["159597B82828C5F6"]
+			description: [
+				"{prominence.quest.517d3c10ae11}"
+				""
+				"{prominence.quest.f5d4ce22bd99}"
+			]
+			hide_until_deps_visible: true
+			id: "68288E6AC141B325"
+			rewards: [
+				{
+					id: "14BE84B5777506E0"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "36C6CA32F4EA8998"
+					item: "brewery:netherite_brewingstation"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bcf46c08c4c8}"
+			x: -5.05d
+			y: 46.21d
+		}
+		{
+			dependencies: ["2B8BBD209A35E1A5"]
+			description: ["{prominence.quest.7c452b568f75}"]
+			icon: "brewery:pretzel"
+			id: "5582A6FAF1E8F899"
+			rewards: [
+				{
+					id: "10418E43FC81E955"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.1699bd456d2c}"
+			tasks: [
+				{
+					id: "73FBCE272BAA9352"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "brewery:pretzel"
+								}
+								{
+									Count: 1b
+									id: "brewery:sausage"
+								}
+								{
+									Count: 1b
+									id: "brewery:pork_knuckle"
+								}
+								{
+									Count: 1b
+									id: "brewery:fried_chicken"
+								}
+								{
+									Count: 1b
+									id: "brewery:half_chicken"
+								}
+								{
+									Count: 1b
+									id: "brewery:dumplings"
+								}
+								{
+									Count: 1b
+									id: "brewery:mashed_potatoes"
+								}
+								{
+									Count: 1b
+									id: "brewery:potato_salad"
+								}
+								{
+									Count: 1b
+									id: "brewery:gingerbread"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.cfab4a79715b}"
+			x: -4.77d
+			y: 38.85d
+		}
+		{
+			dependencies: ["5582A6FAF1E8F899"]
+			description: ["{prominence.quest.961c2d70ea34}"]
+			hide_until_deps_visible: true
+			id: "028007E1E3368581"
+			rewards: [
+				{
+					id: "4204C7079450E494"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6BB5733530E80D52"
+					item: "brewery:bar_counter"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.47dd420d933d}"
+			x: -6.31d
+			y: 38.67d
+		}
+		{
+			description: [
+				"{prominence.quest.68c14e8c5c16}"
+				""
+				"{prominence.quest.c34870a99905}"
+			]
+			icon: "vinery:red_wine"
+			id: "74D4028CF5A4A50E"
+			rewards: [
+				{
+					id: "176343C05EBC772C"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.cc3a471be191}"
+			tasks: [
+				{
+					id: "2334066C1CB27CD3"
+					title: "{prominence.quest.ab1b1c71219c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.a9378a618d03}"
+			x: 1.015d
+			y: 57.41d
+		}
+		{
+			dependencies: ["28D3080C609BDC03"]
+			description: ["{prominence.quest.51ce2a1e6943}"]
+			icon: "vinery:red_grape"
+			id: "3A7CDF806C35A425"
+			rewards: [
+				{
+					id: "5647EEFF24A0F989"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.a47171b9cbd2}"
+			tasks: [
+				{
+					id: "16911FD5FB80A9C3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:red_grape"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_grape"
+								}
+								{
+									Count: 1b
+									id: "vinery:red_grape_seeds"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_grape_seeds"
+								}
+								{
+									Count: 1b
+									id: "vinery:savanna_grapes_red"
+								}
+								{
+									Count: 1b
+									id: "vinery:savanna_grapes_white"
+								}
+								{
+									Count: 1b
+									id: "vinery:taiga_grapes_red"
+								}
+								{
+									Count: 1b
+									id: "vinery:taiga_grapes_white"
+								}
+								{
+									Count: 1b
+									id: "vinery:jungle_grapes_red"
+								}
+								{
+									Count: 1b
+									id: "vinery:jungle_grapes_white"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.957d981d5183}"
+			x: 1.015d
+			y: 54.01d
+		}
+		{
+			dependencies: ["3A7CDF806C35A425"]
+			description: [
+				"{prominence.quest.77d0cda26095}"
+				""
+				"{prominence.quest.8c9ae83381d4}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "24C95832FF1B2780"
+			rewards: [
+				{
+					id: "43CC68E5DC827902"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "618C67695BFF117F"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.8303d125bd41}"
+			x: -0.165d
+			y: 53.01d
+		}
+		{
+			dependencies: ["3A7CDF806C35A425"]
+			description: ["{prominence.quest.b7d17e1efc2c}"]
+			hide_until_deps_visible: true
+			id: "5CEB8E5ECB4F7EF8"
+			rewards: [
+				{
+					id: "76A262FCEC7D2B91"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3FE3DBDF1C66143D"
+					item: "vinery:grapevine_stem"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.008ca5f2db06}"
+			x: 1.015d
+			y: 52.46d
+		}
+		{
+			dependencies: ["5CEB8E5ECB4F7EF8"]
+			description: ["{prominence.quest.e19e72610669}"]
+			hide_until_deps_visible: true
+			icon: "vinery:oak_lattice"
+			id: "71999351EBBDF2A6"
+			rewards: [
+				{
+					id: "61001B3729B3AF85"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1B276AE217900951"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:oak_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:spruce_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:birch_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:jungle_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:dark_oak_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:acacia_lattice"
+								}
+								{
+									Count: 1b
+									id: "vinery:cherry_lattice"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.731415c839c3}"
+			x: 1.015d
+			y: 50.91d
+		}
+		{
+			dependencies: ["3A7CDF806C35A425"]
+			description: [
+				"{prominence.quest.eec147a11f17}"
+				""
+				"{prominence.quest.aead8d461428}"
+			]
+			hide_until_deps_visible: true
+			id: "3A9820652CFFC033"
+			rewards: [
+				{
+					id: "02F49461E9163259"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1D5B0E5F1DA0DE68"
+					item: "vinery:grapevine_pot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e10e7f2ab250}"
+			x: 2.195d
+			y: 53.01d
+		}
+		{
+			dependencies: ["3A9820652CFFC033"]
+			description: ["{prominence.quest.00110afce968}"]
+			hide_until_deps_visible: true
+			icon: "vinery:red_grapejuice"
+			id: "1D3A38D26DD2BB38"
+			rewards: [
+				{
+					id: "51864BDB1169D469"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "46BAE31940728A27"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:red_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:red_savanna_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_savanna_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:red_taiga_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_taiga_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:red_jungle_grapejuice"
+								}
+								{
+									Count: 1b
+									id: "vinery:white_jungle_grapejuice"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.babb646129d2}"
+			x: 3.375d
+			y: 52.0d
+		}
+		{
+			dependencies: ["28D3080C609BDC03"]
+			description: ["{prominence.quest.cb0624b21fd2}"]
+			id: "390628059D9E176F"
+			rewards: [
+				{
+					id: "2DC4A92792FB83CE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.b3b730e65ee6}"
+			tasks: [
+				{
+					id: "51D561C1FFF7419F"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.dd3a418a921a}"
+			x: 3.505d
+			y: 59.73d
+		}
+		{
+			dependencies: ["390628059D9E176F"]
+			description: [
+				"{prominence.quest.9d0618ba702d}"
+				""
+				"{prominence.quest.2d0fc0039470}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "298F927A8A7625D8"
+			rewards: [
+				{
+					id: "6FA13E6D07D99742"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "15053215CA0FEA66"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.b73ac9c66239}"
+			x: 5.045d
+			y: 59.55d
+		}
+		{
+			dependencies: ["390628059D9E176F"]
+			description: ["{prominence.quest.a187ad911c76}"]
+			hide_until_deps_visible: true
+			id: "4936498EDF1B3093"
+			rewards: [
+				{
+					id: "5850EE0E00DBA1A1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "52675C0E68358223"
+					item: "vinery:wine_bottle"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bddd2b79127e}"
+			x: 4.635d
+			y: 60.78d
+		}
+		{
+			dependencies: ["390628059D9E176F"]
+			description: ["{prominence.quest.5dbf5359b00d}"]
+			hide_until_deps_visible: true
+			icon: "vinery:noir_wine"
+			id: "2030547D4768ADEE"
+			rewards: [
+				{
+					id: "74A1A27052658EA8"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "423C063365FF4F1C"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:red_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:noir_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:cherry_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:apple_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:clark_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:bolvar_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:cristel_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:chenet_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:eiswein"
+								}
+								{
+									Count: 1b
+									id: "vinery:solaris_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:mellohi_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:lilitu_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:aegis_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:magnetic_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:glowing_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:jellie_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:chorus_wine"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.b3d39dbcf596}"
+			x: 3.435d
+			y: 61.28d
+		}
+		{
+			dependencies: ["2030547D4768ADEE"]
+			description: [
+				"{prominence.quest.77789343a765}"
+				""
+				"{prominence.quest.e8263774ba06}"
+				""
+				"{prominence.quest.ae0f09f7120e}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "1D2CC1367286E486"
+			rewards: [
+				{
+					id: "73E65493A93379D4"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "16669F472830DA8F"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.1e7288fff68e}"
+			x: 3.365d
+			y: 62.82d
+		}
+		{
+			dependencies: ["1D2CC1367286E486"]
+			description: ["{prominence.quest.4b7fa811fdbc}"]
+			hide_until_deps_visible: true
+			icon: "vinery:oak_wine_rack_big"
+			id: "7391BD4A7DECC026"
+			rewards: [
+				{
+					id: "238C1B6461DC05A2"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5683016921ACE1CF"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:oak_wine_rack_big"
+								}
+								{
+									Count: 1b
+									id: "vinery:oak_wine_rack_mid"
+								}
+								{
+									Count: 1b
+									id: "vinery:oak_wine_rack_small"
+								}
+								{
+									Count: 1b
+									id: "vinery:spruce_wine_rack_big"
+								}
+								{
+									Count: 1b
+									id: "vinery:dark_cherry_wine_rack_big"
+								}
+								{
+									Count: 1b
+									id: "vinery:dark_oak_wine_rack_mid"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.b2c87265314c}"
+			x: 3.295d
+			y: 64.37d
+		}
+		{
+			dependencies: ["28D3080C609BDC03"]
+			description: ["{prominence.quest.d052ada651f0}"]
+			icon: "vinery:cherry"
+			id: "333F4E07FFD361D0"
+			rewards: [
+				{
+					id: "526C4DBD9CF6D19C"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.77423d1a12a3}"
+			tasks: [
+				{
+					id: "6731EA0394791D46"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:cherry"
+								}
+								{
+									Count: 1b
+									id: "vinery:apple_tree_sapling"
+								}
+								{
+									Count: 1b
+									id: "vinery:dark_cherry_sapling"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.817dc013e024}"
+			x: -2.105d
+			y: 58.77d
+		}
+		{
+			dependencies: ["333F4E07FFD361D0"]
+			description: ["{prominence.quest.7b54fc01a0ca}"]
+			hide_until_deps_visible: true
+			id: "2C5FBE93CA723A31"
+			rewards: [
+				{
+					id: "44264B0716BF473A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2F47556D037E225C"
+					item: "vinery:apple_press"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6a793005fcce}"
+			x: -3.525d
+			y: 59.38d
+		}
+		{
+			dependencies: ["2C5FBE93CA723A31"]
+			description: ["{prominence.quest.2c68b303abeb}"]
+			hide_until_deps_visible: true
+			icon: "vinery:apple_cider"
+			id: "3244E173CCEF6FE7"
+			rewards: [
+				{
+					id: "705014502E30A25C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "23CA13F2F1A5C88A"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "vinery:apple_juice"
+								}
+								{
+									Count: 1b
+									id: "vinery:apple_cider"
+								}
+								{
+									Count: 1b
+									id: "vinery:apple_wine"
+								}
+								{
+									Count: 1b
+									id: "vinery:cherry_wine"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a07f6f82fb3f}"
+			x: -4.945d
+			y: 60.0d
+		}
+	]
+	title: "{prominence.quest.dd84cd3a406f}"
+	autofocus_id: "6FA7C387B24C963E"
+}

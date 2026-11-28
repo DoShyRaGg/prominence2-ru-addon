@@ -1,0 +1,11 @@
+{
+ "chatanimation.config._input": "Поле ввода",
+ "chatanimation.config._messages": "Сообщения",
+ "chatanimation.config.enableMessageAnimation": "Анимация сообщений",
+ "chatanimation.config.enableOpacity": "Анимация непрозрачности",
+ "chatanimation.config.enableTextFieldAnimation": "Анимация поля ввода",
+ "chatanimation.config.fadeTimeMessage": "Продолжительность",
+ "chatanimation.config.fadeTimeTextField": "Продолжительность",
+ "chatanimation.config.removeMessageIndicator": "Скрыть индикаторную линию",
+ "chatanimation.config.removeMessageIndicator.tooltip": "Скрыть строку индикатора слева от сообщений."
+}

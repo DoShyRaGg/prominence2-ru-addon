@@ -1,0 +1,8 @@
+name = "Prominence: Tooltips"
+filename = "prominence-tooltips-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.0.0/prominence-tooltips-1.0.0.jar"
+hash-format = "sha512"
+hash = "71e22c089e664fefc2522022682e6f82419dfeeed0d798cc92fb90a7a5c2c752bd72b4c80c0e6f76e05470ddf0bbb4634183710dd972b55435d8390aac773020"

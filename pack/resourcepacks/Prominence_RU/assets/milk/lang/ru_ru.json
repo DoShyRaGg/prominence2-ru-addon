@@ -1,0 +1,9 @@
+{
+ "block.milk.milk_cauldron": "Котёл с молоком",
+ "block.milk.milk_fluid_block": "Молоко",
+ "fluid.milk.flowing_milk": "Молоко",
+ "fluid.milk.still_milk": "Молоко",
+ "item.milk.lingering_milk_bottle": "Туманное зелье молока",
+ "item.milk.milk_bottle": "Зелье молока",
+ "item.milk.splash_milk_bottle": "Взрывное зелье молока"
+}

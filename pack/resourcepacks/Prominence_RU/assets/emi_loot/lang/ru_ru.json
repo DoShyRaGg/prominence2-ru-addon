@@ -1,0 +1,15 @@
+{
+ "emi.category.emi_loot.trial_chamber": "Добыча в Судебной камере",
+ "emi_loot.condition.raining_false": "Капает, когда нет дождя",
+ "emi_loot.condition.raining_true": "Капает, когда идет дождь",
+ "emi_loot.emi_loot_config.directDrops.archaeologyLoot": "Включите прямые поставки археологии",
+ "emi_loot.emi_loot_config.directDrops.archaeologyLoot.desc": "Включают ли таблицы добычи археологии добавленные вручную «прямые капли»",
+ "emi_loot.emi_loot_config.directDrops.blockLoot": "Включить блокировку прямого сброса",
+ "emi_loot.emi_loot_config.directDrops.blockLoot.desc": "Включают ли таблицы добычи блоков добавленные вручную «прямые капли»",
+ "emi_loot.emi_loot_config.directDrops.chestLoot": "Включите прямые капли на грудь",
+ "emi_loot.emi_loot_config.directDrops.chestLoot.desc": "Включают ли таблицы добычи из сундуков добавленные вручную «прямые капли»",
+ "emi_loot.emi_loot_config.directDrops.gameplayLoot": "Включить прямые поставки Gaemplay",
+ "emi_loot.emi_loot_config.directDrops.gameplayLoot.desc": "Включают ли таблицы добычи в игровом процессе добавленные вручную «прямые капли»",
+ "emi_loot.emi_loot_config.splitChestLootByTrial": "Разделите пробную добычу",
+ "emi_loot.emi_loot_config.splitChestLootByTrial.desc": "Если установлено значение true, таблицы добычи сундуков с идентификатором «trial_chamber» будут разделены на отдельную категорию испытательных камер."
+}

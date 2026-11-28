@@ -1,0 +1,13 @@
+{
+ "text.autoconfig.accessories.option.clientData.hoverOptions": "Параметры при наведении",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions": "Наведенные параметры",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.brightenHovered": "Украсить зависший",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.clickbait": "Кликбейт",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.cycleBrightness": "Цикл яркости",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.hoveredOptions.line": "Нарисовать линию",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions": "Ненаведенные параметры",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenUnHovered": "Затемнить",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenedBrightness": "Затемненная яркость",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.darkenedOpacity": "Затемненная непрозрачность",
+ "text.autoconfig.accessories.option.clientData.hoverOptions.unHoveredOptions.renderUnHovered": "Рендеринг без наведения"
+}

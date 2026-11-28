@@ -1,0 +1,7 @@
+{
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg": "Возрожденный дракон роняет яйцо",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.resummonedDragonDropsEgg.@Tooltip": "Выбрасывает ли эндер-Дракон яйцо каждый раз, когда его побеждают?",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform": "Создать ванильную обсидиановую платформу",
+ "text.autoconfig.betterendisland-fabric-1_20.option.general.useVanillaSpawnPlatform.@Tooltip": "Должна ли в Конце появляться ванильно-обсидиановая платформа вместо обновленной платформы?",
+ "text.autoconfig.betterendisland-fabric-1_20.title": "Остров Лучшего конца YUNG"
+}

@@ -1,0 +1,13 @@
+{
+  "_comment": "Files the addon uses but packwiz cannot download: the author excluded them from the CurseForge API (third-party distribution off). Players download them by hand.",
+  "files": [
+    {
+      "name": "[TacZ] Gunpowder Revolution: Great War gunpack",
+      "file": "GunpowderRevolution_gunpack v1.5.4hf1_1.zip",
+      "version": "1.5.4hf1",
+      "folder": "tacz",
+      "url": "https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257",
+      "why": "Пушки Первой мировой для TaCZ; рецепты и лут для них уже в датапаках аддона"
+    }
+  ]
+}

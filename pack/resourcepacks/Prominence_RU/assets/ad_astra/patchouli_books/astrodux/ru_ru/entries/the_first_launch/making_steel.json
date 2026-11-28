@@ -1,0 +1,24 @@
+{
+  "name": "Выплавка стали",
+  "icon": "ad_astra:etrionic_blast_furnace",
+  "sortnum": 2,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Этрионическая доменная печь",
+      "item": "ad_astra:etrionic_blast_furnace",
+      "text": "Этрионическая доменная печь — улучшенная версия доменной печи. У неё два режима: плавка и сплавление. Плавка работает как в доменной печи, но с 4 слотами — вчетверо эффективнее. Сплавление соединяет материалы в сплав."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:etrionic_blast_furnace"
+    },
+    {
+      "type": "patchouli:spotlight",
+      "title": "Сталь",
+      "item": "ad_astra:steel_ingot",
+      "text": "Сталь выплавляют в этрионической доменной печи из железа и угля: один стальной слиток на каждую пару железа и угля. Сталь нужна для большинства рецептов и служит основным материалом вашей первой ракеты."
+    }
+  ]
+}

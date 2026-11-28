@@ -1,0 +1,13 @@
+{
+ "gamerule.impersonate:fakeCapes": "Скопируйте накидки вымышленных игроков",
+ "gamerule.impersonate:logRevealImpersonations": "Выявление продолжающихся подделок в журналах сервера",
+ "gamerule.impersonate:opRevealImpersonations": "Сообщайте операторам о продолжающемся выдаче себя за другое лицо",
+ "impersonate:commands.disguise.clear.success.other": "%s перестал выдавать себя за %s",
+ "impersonate:commands.disguise.clear.success.self": "Перестал выдавать себя за %s",
+ "impersonate:commands.disguise.query.no_one.success.other": "%s не выдает себя за другого",
+ "impersonate:commands.disguise.query.no_one.success.self": "Не выдавая себя за кого-либо",
+ "impersonate:commands.disguise.query.success.other": "%s выдает себя за %s",
+ "impersonate:commands.disguise.query.success.self": "Выдача себя за другое лицо %s",
+ "impersonate:commands.disguise.start.success.other": "%s начал выдавать себя за %s",
+ "impersonate:commands.disguise.start.success.self": "Начал выдавать себя за %s"
+}

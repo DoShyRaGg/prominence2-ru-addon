@@ -1,0 +1,10 @@
+{
+ "key.category.simplyskills": "Просто навыки",
+ "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent": "DAS масштабируется от потраченных очков",
+ "text.autoconfig.simplyskills.option.client.DASScaleWithPointsSpent.@Tooltip": "Если true, DAS масштабируется от потраченных очков. Если false — от общего числа очков (потраченных и непотраченных).",
+ "text.autoconfig.simplyskills.option.misc.promCorruptionMax": "Максимум осквернения",
+ "text.autoconfig.simplyskills.option.misc.promCorruptionMax.@Tooltip": "Максимальный уровень осквернения, от которого получают пользу способности. Осквернение выше этого уровня не даёт способностям дополнительных бонусов.",
+ "text.autoconfig.simplyskills.option.misc.promCorruptionMulti": "Множитель осквернения",
+ "text.autoconfig.simplyskills.option.misc.promCorruptionMulti.@Tooltip": "Уменьшение этого множителя снижает бонусы, которые способности получают от уровня осквернения.",
+ "text.autoconfig.simplyskills.title": "Просто навыки"
+}

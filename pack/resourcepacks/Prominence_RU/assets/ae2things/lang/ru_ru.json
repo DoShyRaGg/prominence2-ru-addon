@@ -1,0 +1,23 @@
+{
+ "block.ae2things.advanced_inscriber": "Улучшенный вырезатель",
+ "block.ae2things.crystal_growth": "Камера роста кристаллов",
+ "command.ae2things.getuuid_fail_notdisk": "Ошибка: это не диск DISK.",
+ "command.ae2things.getuuid_fail_nouuid": "Ошибка: диск DISK пуст или у него нет UUID.",
+ "command.ae2things.getuuid_success": "UUID этого диска DISK: [%s]",
+ "command.ae2things.recover_fail": "Не удалось восстановить диск DISK: UUID [%s] не существует.",
+ "command.ae2things.recover_success": "%s восстанавливает диск DISK с UUID [%s].",
+ "gui.ae2things.advanced_inscriber": "Улучшенный вырезатель",
+ "gui.ae2things.crystal_growth": "Камера роста кристаллов",
+ "gui.ae2things.upgrade.disk": "МЭ-диски DISK",
+ "gui.ae2things.upgrade.portabledisk": "Переносные DISK",
+ "item.ae2things.disk_drive_16k": "16К МЭ-диск DISK",
+ "item.ae2things.disk_drive_1k": "1К МЭ-диск DISK",
+ "item.ae2things.disk_drive_4k": "4К МЭ-диск DISK",
+ "item.ae2things.disk_drive_64k": "64К МЭ-диск DISK",
+ "item.ae2things.disk_housing": "МЭ корпус для диска DISK",
+ "item.ae2things.portable_disk_16k": "16К Переносной DISK",
+ "item.ae2things.portable_disk_1k": "1К Переносной DISK",
+ "item.ae2things.portable_disk_4k": "4К Переносной DISK",
+ "item.ae2things.portable_disk_64k": "64К Переносной DISK",
+ "itemGroup.ae2things.item_group": "AE2 Things"
+}

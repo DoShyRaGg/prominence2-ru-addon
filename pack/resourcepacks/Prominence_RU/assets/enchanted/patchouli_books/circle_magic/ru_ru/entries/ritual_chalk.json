@@ -1,0 +1,16 @@
+{
+ "name": "Ритуальный мел",
+ "icon": "enchanted:ritual_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ритуальный мел — самая простая форма мела для магии кругов; его довольно легко получить, и он подходит и для простых применений, и для сложных обрядов."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:ritual_chalk"
+  }
+ ],
+ "read_by_default": true
+}

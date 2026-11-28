@@ -1,0 +1,4089 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/DistantHorizons.toml"
+hash = "679cac73288e53512c4764c6330c5e8df6337d2cf31ff4aef8feac0f6ae742ce"
+preserve = true
+
+[[files]]
+file = "config/c2me.toml"
+hash = "c7a293279e5a823521ec24f236b67fc89eebb32718dc18296cc57d339c17d109"
+preserve = true
+
+[[files]]
+file = "config/ftbquests/quests/chapters/firearms.snbt"
+hash = "2146d7c4d12a577e1c68d6fe60e1684e579d1898db6338e3c3dfcf047557ffb3"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/odds_and_ends.snbt"
+hash = "720b28e1a96f4b5bacdebbdbb9c0a6742510401c0b3af44060b7b9bf97e015a6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_arcane.snbt"
+hash = "cd7546069669f87529eb6a58949931648aec89058953db4dfc4b70ba78c71e75"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_atlas.snbt"
+hash = "acadac57a54ccb1edbfff7f714f37a5b9226998faeefadb25793cc5da59f6399"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_bestiary.snbt"
+hash = "772d15810ee24d85114b4e73000439a30dcee0175a07342979d291f3e15bfc54"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_create_addons.snbt"
+hash = "a6cbee39f817affd6f351dbb2895e5ec8851adb0884274342fa1769e8a91baf0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_gear.snbt"
+hash = "06954251c75532c91327211501294522020741c2747ea6cff8998815bb7a6e73"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_kitchen.snbt"
+hash = "7777b24af234a7e596cb9125ecc5f4ef8c418dbcf78de1d30aefc6b3947c02df"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_living_world.snbt"
+hash = "3bb22473af8869feb6856d0a1b4a6b2b604dda156700e8535b66179e72f2d126"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_mounts.snbt"
+hash = "f9b2dd50b796d3cbc316a1cdf5e1933b9784a9f5f7fd5cd8fc40f201a2bcd0ba"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/pm_tools.snbt"
+hash = "457e1dd938d4cc9525476e841d24e5d56aa2511fea8d6c11a6b570fb6378cc51"
+
+[[files]]
+file = "config/immersive_aircraft.json"
+hash = "e5c76db5a3bfa601fd4c59d41314010713367bf7b2110bb3e5583309ca00b984"
+preserve = true
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "7557f10119564f4ea5f9a66f3f5589ebd995c6cb2de87bb852b1c8040b14cfa3"
+preserve = true
+
+[[files]]
+file = "config/moreculling.toml"
+hash = "d626556ab43efd8dc10a986deb8bf48490f1c2cf8ecbbe389c1f86e1db3ddc8b"
+preserve = true
+
+[[files]]
+file = "config/particle_core_config.toml"
+hash = "ebc2548be0dc43e0e3577f5f4757c402ac4f65edbde11f1815e2427652d0c681"
+preserve = true
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_RU_advancements.zip"
+hash = "7afada6cd9ed4e5c7020b9d5cd95b2a2211899e7f5e0f96a8154ea9223c23538"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_RU_data.zip"
+hash = "0e3c53b197b5fe9000af1a5eb02a9e235c6503ff75a7b7297474dc5532176811"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_alloy_ores.zip"
+hash = "3535757a5abd55f91914f7a0faeeeba3cdcc878653131a3a50a853ef00919c1b"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_atlas_tags.zip"
+hash = "ba6f85407f3a29db69a36898c984294094b302fb4d59ca1d7174f255202621e9"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_content_compat.zip"
+hash = "eabf2acab7af0cfcaed19e3e83629315a74889303077b881a68db201a36262ed"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_qol_compat.zip"
+hash = "a4f75df7939d2a547042ffce387e7ac4e4688e43c8ecad91a52be23191b159fa"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_qol_recipes.zip"
+hash = "8ee587a92ff0f21771821526101c359365ad30c57c18160604d053bc10d8360c"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_quest_tags.zip"
+hash = "a28953aa2985a6822211d24d7166f70df25001e25333b7b1f70127b102b137d2"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_seasons_compat.zip"
+hash = "0d5a676e14b18b12eb0b577b4d4970c79c6646624d96ba6291af631c8dcad64c"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_tacz_balance.zip"
+hash = "fafe7b9a6ed61a6aa77e4dd75c1e3237734811a3fc4513d0aa8f7cc4a67094c1"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_tacz_loot.zip"
+hash = "f69c2814b53022a6daf8c9e66af4a54f80becf8e9baeb0f05a432c95dca2d50a"
+
+[[files]]
+file = "config/paxi/datapacks/Prominence_tierify_extra.zip"
+hash = "375bc929d6a307b3bf0f2e6ad6e90e5426adc96f7775a932bdd26e145ebb661f"
+
+[[files]]
+file = "config/paxi/datapacks/create-immersive-aircrafts-recipes.pw.toml"
+hash = "46ef15b3185b01193b4c155d2aeb4dff7a14135ef09c07be81bac416d4a8dc4f"
+metafile = true
+
+[[files]]
+file = "config/paxi/resourcepacks/create-immersive-aircrafts.pw.toml"
+hash = "09b7886be8dc16dfe3237b1250e4d8902774729f3b7bda8a624b84296f63cc5d"
+metafile = true
+
+[[files]]
+file = "config/prominence_smooth.json"
+hash = "631c92b9b8573d9534e518858184b1d7f7988f36a3aae72d5df437ae01442271"
+preserve = true
+
+[[files]]
+file = "config/prominence_tacz_gun_balance.json"
+hash = "ba7c2dc3084e01df09c5296784c3c9b120b49b2d9a4853d3426baf4696eb3807"
+preserve = true
+
+[[files]]
+file = "config/puffish_skills/categories/guns_mg/category.json"
+hash = "7b88c10449a37d6440a5933e63bf49c1fa623b94155bb8b69fd676f8d5a864a5"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_mg/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_mg/definitions.json"
+hash = "37a95d29d0286499b5e8ab432e79bf7b396449c2d700bea0421c6d7ef5e3d518"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_mg/experience.json"
+hash = "028fb70da42f22b4923155c7153080567756d2fca7fd0dd5c24989c4e6e33ed7"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_mg/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_pistol/category.json"
+hash = "2be9f91c3af3f86c568ea08e0cc2cff9076cab0a07838781aae116bdc8ebe934"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_pistol/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_pistol/definitions.json"
+hash = "7010b9d05453e7a66fe801c41249bfaf126239a75a865d5be22b19c06391f167"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_pistol/experience.json"
+hash = "dec51e88a4452dfe2f0ed5ea1c2fa26d435e3fb89c429c207ea067e1d9cc4ab0"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_pistol/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rifle/category.json"
+hash = "373a9f7241ef4698941f4b1512fb7715d4e09cd899c1a4739e58fed5eb5def19"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rifle/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rifle/definitions.json"
+hash = "6de72e24a2362e89304974b530c8bea9fd0e1cb19a0b3380e4e31a0d1f5203c8"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rifle/experience.json"
+hash = "f973c1f26621e5a79d9de8a5bbf4e38108c08da3039e7e3899517a34f6e5b7e2"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rifle/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rpg/category.json"
+hash = "33ce5d0ca2ac4650bfdf2415cf14e2f71570c252e8706fac4d7f0c9cca967f7d"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rpg/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rpg/definitions.json"
+hash = "d7842f789ff2c862df5d1e65290b2f5d16574b5cd25988a3c745a857fd492433"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rpg/experience.json"
+hash = "2bedfbfdbb59fa5767264b9428c446d2b6cd32897bd7c29463ad0775cdbb14f1"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_rpg/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_shotgun/category.json"
+hash = "a57322c9a049bed22baf849b31edff37a4a43ef73d17301e84f419f293ea9ce8"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_shotgun/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_shotgun/definitions.json"
+hash = "2ad8159f3ee96bd6276b1065d6762b6bf8963d76b4d4434e43ab233cc686a7c8"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_shotgun/experience.json"
+hash = "493ee9d65f260cc5647e6c0bf1bb3e5b1d69a11aa82767c778b03353aeb87e7f"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_shotgun/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_smg/category.json"
+hash = "c761fd262e8b237ba063ce8ed4fa5412ab7b2a1469382aaa755cde1762bf232c"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_smg/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_smg/definitions.json"
+hash = "fe161feff5d14d8fb245571709f46a88a59b34e81a67e7851319d54dab18d580"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_smg/experience.json"
+hash = "68756ec5641c2cedb0cad8362874971c42d18904327e52f3ca778b9c5bf0c7e1"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_smg/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_sniper/category.json"
+hash = "407e94df71ee3af6e3741ea2b0d228e54eb9dbd5ed8c43dd1fc871e57940b398"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_sniper/connections.json"
+hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_sniper/definitions.json"
+hash = "be70fbfd8e9167d67e785490c8ec1ad55613a776c97962ce813cb1cfd5157239"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_sniper/experience.json"
+hash = "3b3052134dab607041f8502aca594d21b7e5790dcdcf7ea90002c6bc1db80668"
+
+[[files]]
+file = "config/puffish_skills/categories/guns_sniper/skills.json"
+hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
+
+[[files]]
+file = "config/rightclickharvest.json5"
+hash = "119a131327302228bd1a5761982621520eca5d4ad4a0972a15d9ed4defbf56f1"
+preserve = true
+
+[[files]]
+file = "config/sereneseasons/seasons.toml"
+hash = "63d7cfff27355a9dd376e66e72b80499de36dd3dcc15c593a2df3071918b8a6d"
+preserve = true
+
+[[files]]
+file = "config/serilum/oreharvester.json"
+hash = "444d610bb79171f5772a796b99b44aeeb4c142fa148d8db19ec2bde0a264314c"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/sound_rates.properties"
+hash = "a956228a9b2a9aa68e5045dac93efd0681520a507ad3a4540d84f869cc87824d"
+preserve = true
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "845b624ba993f970ed0875fb5fb96c68be27059eadbbace1ab336652ab970338"
+preserve = true
+
+[[files]]
+file = "config/sounds/ui.json"
+hash = "bf1a6786713ab9583a1b95c225e9b140b793ab7e8da22d302ad0912ab6622439"
+preserve = true
+
+[[files]]
+file = "config/spelunkery-common.json"
+hash = "1c567a6a4ccc71d9c6e1e47eb57b4f3dae1b9df3c7a3cda173a5d541d6f8f22f"
+preserve = true
+
+[[files]]
+file = "config/stack-to-nearby-chests/mod-options.json"
+hash = "0caa19e0c27177aeae6c7b968e66ef3a05eb88b17aefea5dffced5f5d3130531"
+preserve = true
+
+[[files]]
+file = "config/subtle_effects/blocks.toml"
+hash = "749e21e1597c78c378e8067796fc86347302af5f57228b685bd717f051e92576"
+preserve = true
+
+[[files]]
+file = "config/subtle_effects/environment.toml"
+hash = "2105dfbb2ea33926bc022639fdf36ece8c165285744bafddae3b7185ab31c180"
+preserve = true
+
+[[files]]
+file = "config/tectonic.json"
+hash = "3bf67fcfff1320c77d393644570f25311e8fde0493f4e4e987bc827c586d7280"
+preserve = true
+
+[[files]]
+file = "config/wakes.json"
+hash = "e18671dc3a7c9119fecd4ee0b5f93ed345bcf2bb704c19dc4db59b1c13727553"
+preserve = true
+
+[[files]]
+file = "config/weatherglass.properties"
+hash = "0546ab7ab2697cca74792cfc63944a8fe6f3e14a00501547f76806e74bd8c753"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftbchunks/client-config.snbt"
+hash = "b170593af4096fcf59a09cfc547045351d3aa65d307983eae0a593a57987c277"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/ftbchunks/ftbchunks-world.snbt"
+hash = "ad28c4895b98bc06f7d0437b0fba0e0a3726540248f106513afc99129122aea3"
+preserve = true
+
+[[files]]
+file = "defaultconfigs/smallships-server.toml"
+hash = "5e36eb1bf0f7172edbbcf40eb0caf3b447d87411d3b7345a610af7a25afb26b2"
+preserve = true
+
+[[files]]
+file = "mods/advanced-backups.pw.toml"
+hash = "f5ec909119a903f0f118ad60a122510c63e562a0e6de3640113fc79ce70058d9"
+metafile = true
+
+[[files]]
+file = "mods/ae2things.pw.toml"
+hash = "ac1bd3ab117fd4f5a732cbce46ff31cca072dc8e5a5c2a5ac5a5cb9d60f54d5f"
+metafile = true
+
+[[files]]
+file = "mods/anvil-repairing.pw.toml"
+hash = "2fb1ec7a8df506e1b8c6fbb6d40e91e7d5267dde43b1998d6efcf56fd2b30f39"
+metafile = true
+
+[[files]]
+file = "mods/arcanus.pw.toml"
+hash = "3f0a315ce66b81163003a2d5c7c145b6d36609827b8cedf790539219a517219c"
+metafile = true
+
+[[files]]
+file = "mods/async-locator.pw.toml"
+hash = "a27f4a18768275558854f81c37588195a1d5648991efd223e11f62343d69975a"
+metafile = true
+
+[[files]]
+file = "mods/biolith.pw.toml"
+hash = "65eb94d9bad28c12bab5315e07b3d6689cb56fbf391af29e247dfd1cfc1cad34"
+metafile = true
+
+[[files]]
+file = "mods/bountiful.pw.toml"
+hash = "88d4b6472c19d1a2afe1b287c052d17559ac96603b8bbbcf82ad7a9068d953e6"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "ade864be9b0be5ed45fe53e621c9bd30778cbf2cfbf702b27aca203abf1d7bf7"
+metafile = true
+
+[[files]]
+file = "mods/cameraoverhaul.pw.toml"
+hash = "28e6c859d8e70bc5d7defa04be194189fdde226f1675dd60441d4024bde2e7a5"
+metafile = true
+
+[[files]]
+file = "mods/cc-tweaked.pw.toml"
+hash = "4a51b96bc53262424ec05b6b39269d25e38f5b162e1355837c02e3c455e82dc8"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "e81c635602878f92af9a9c11b92481b25c7aaf3f68cd015dabf5f67201886401"
+metafile = true
+
+[[files]]
+file = "mods/coolrain.pw.toml"
+hash = "63894ab9f1b3ca74530b178c4e67a62e5a9729b6181e8e2db2dfbd28f41e971e"
+metafile = true
+
+[[files]]
+file = "mods/corgilib.pw.toml"
+hash = "8bf155865c2594f4ee95ed1369a31a4a16a761a7d437204076869b5a2998cf11"
+metafile = true
+
+[[files]]
+file = "mods/crafting-tweaks.pw.toml"
+hash = "d1b1141ab44746f51b2e73a973b56340d768be3fd7637c158d533fb633408ee9"
+metafile = true
+
+[[files]]
+file = "mods/create-big-cannons.pw.toml"
+hash = "52fa0ade62d5067c9c2fdb0cc70b7e0563ae1cce972ff8cfe47a1f7537b799df"
+metafile = true
+
+[[files]]
+file = "mods/create-deco.pw.toml"
+hash = "8967141c407b288dbf1e54d452372013f81a90e77930266dea0a0118fd13bd9f"
+metafile = true
+
+[[files]]
+file = "mods/create-dragons-plus.pw.toml"
+hash = "9182ebf43104c7ad081fbd18a82af0352196c06ab68a988e6717d3c96ef3a8ac"
+metafile = true
+
+[[files]]
+file = "mods/create-enchantment-industry.pw.toml"
+hash = "27d4d0609c21b71c17747b7383be7030b9a1024ef02c0a3a78179e93cd609c2c"
+metafile = true
+
+[[files]]
+file = "mods/create-goggles.pw.toml"
+hash = "b0206b71324a2f757078be8d0171cfc57887bf8940d17fa90b069d7025e22dec"
+metafile = true
+
+[[files]]
+file = "mods/create-man-of-many-planes.pw.toml"
+hash = "05e9862287954ca4ff2f1a4b160f73ee43ea3573d90919de9a4202d54da93adb"
+metafile = true
+
+[[files]]
+file = "mods/create-ore-excavation.pw.toml"
+hash = "a05ad4752f82aa619eeec2267f478602f73aec2e55d508397a061b20073c28a7"
+metafile = true
+
+[[files]]
+file = "mods/crops-xp.pw.toml"
+hash = "8c84775f35bda13c729e70695090054d84a4ba9703dd703e2c272a6bbe39bcca"
+metafile = true
+
+[[files]]
+file = "mods/croptopia-delight.pw.toml"
+hash = "7c581fd79cf7bff95683e7bfbe4ddf5706888077c1a2b5dcb7af75cdd757e795"
+metafile = true
+
+[[files]]
+file = "mods/data-anchor.pw.toml"
+hash = "29a1c5df5c233e987575afa82356804b85c3b3ab516cf5199e1a3ec333f3b7a8"
+metafile = true
+
+[[files]]
+file = "mods/deeperdarker.pw.toml"
+hash = "039ccb2940a85c1171e7eb222a7da5a9531f3539a95c4cb6e77acc9b64a5e897"
+metafile = true
+
+[[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "9a8c75daa18fa94110dd7be9d63b449a93f97a1e7b0dad37536409c9af987ea8"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "0bcc0df994ebbe98efc2f87c653cd0ae0a81bb0ca47b5adacba0974c5c6406c5"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-villages-deeper-and-darker.pw.toml"
+hash = "ad9eef6e3b8974f8b3bab3c9d27c809c0b91fa17e2c008d32c925e7da1a92c04"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "1cce22b9d322f625a5bbe720e500afc3270e37d487691313079d3213905ef1cb"
+metafile = true
+
+[[files]]
+file = "mods/ebe.pw.toml"
+hash = "c9102ad224c1496927d326707ee2cd2a2cfd6f278f05e23a19aa45395306daf6"
+metafile = true
+
+[[files]]
+file = "mods/elite-x-quality-guns.pw.toml"
+hash = "914779e85f670c778b48d5cd399f6e296e566a3068bccd5040233ce39f2ce06f"
+metafile = true
+
+[[files]]
+file = "mods/enderman-overhaul.pw.toml"
+hash = "fab5d7420de7216e160ad3c2ce7b3c06ae3008ddb432b564579d43a7f9130075"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-core.pw.toml"
+hash = "68f76aee590df09471d4482340ca198258bfcba69c6833718749a67618798501"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-default-lunar-events.pw.toml"
+hash = "6495218f7d3bccd4aadc7d6ee822e0fb756b8022c6eadbc02568cc68657f4c5f"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-shader-support.pw.toml"
+hash = "0bf3de1a016e785ca42d26405fed30130e116baad396cf0f3f1725ca3a566fc6"
+metafile = true
+
+[[files]]
+file = "mods/fastquit.pw.toml"
+hash = "c9c33bb929d2133e53cd332660d964d2d417396039affddbaf057fb7a9d5b36d"
+metafile = true
+
+[[files]]
+file = "mods/ftb-chunks-fabric.pw.toml"
+hash = "d93a794cc3b114b049f4fb2616a76a5c3e0e6da668bd4a8f367637dc69f40ddb"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library-fabric.pw.toml"
+hash = "c7a7385b0e5276a080ac0a005ddb7d8ca030db0995c512a1f2c0a61f8150c9ac"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests-fabric.pw.toml"
+hash = "091221c6453cf4cb8ad0bb84d48544290ebe05800a92bc4453345ddc295b92c5"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams-fabric.pw.toml"
+hash = "8c2e6738d318980533ea582b51249f2bd3313eff1f5d1ca06766dc7bda1f89fe"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "ee976759d1fe85a69a448bffcb391aa91354edc6ba969e0b1bb5b369691abf53"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "a2aea7797aef7ccd124a6674f2e755dd1fa63fe33717813c3bd1ba4d1e2dbb34"
+metafile = true
+
+[[files]]
+file = "mods/ggtu.pw.toml"
+hash = "e19598a4d802845d1e432a5ed48f596842fbd5f6c5cf0c5430d60a8e4bf1a6c2"
+metafile = true
+
+[[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "493ed95320ee3cc9c2def86b9d0971c2ca4bb4215921c2a11208bee77d5dbfb5"
+metafile = true
+
+[[files]]
+file = "mods/hex-casting.pw.toml"
+hash = "7d8bbebc701fc5ae2bf834b98ffd5709c773c27a06400c114a91ce5c4313ed69"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-api.pw.toml"
+hash = "c2b4a03cc910abf936fdebfe9b584f5b91f27629d1817c34947eb1d1a05043b4"
+metafile = true
+
+[[files]]
+file = "mods/hybrid-aquatic.pw.toml"
+hash = "5edf0833117f019bf93196f31bdeaa3a4be2949f3f1dc063b0a911cd7a5db5ba"
+metafile = true
+
+[[files]]
+file = "mods/illager-invasion.pw.toml"
+hash = "59e693fdad9c69fab13a5770e20e0bcbdf9831053361c04c786932c75a67f312"
+metafile = true
+
+[[files]]
+file = "mods/immersive-aircraft.pw.toml"
+hash = "919969b15fd2afe506cdccc1d3007a4a33b762bfe09dc3f2144cc4184f3e918e"
+metafile = true
+
+[[files]]
+file = "mods/immersive-armors.pw.toml"
+hash = "c37c7a11d6d0303cc81b76393de76a13e933f356eea13f55837bb3a2a30c6330"
+metafile = true
+
+[[files]]
+file = "mods/inline.pw.toml"
+hash = "77705ea58913cad0baa1964f8ba1a37b2fdf640b955a70f4bc1ad985cdd14a5f"
+metafile = true
+
+[[files]]
+file = "mods/interiors.pw.toml"
+hash = "e01aa3b603de9bdfbaf3a22b30494ee628a377a2326ff0dabcb7f7787ca63104"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "ce1e5e716166d72f41fc45950db9346934201c3522f333e08de13412d0588141"
+metafile = true
+
+[[files]]
+file = "mods/itemphysic-lite.pw.toml"
+hash = "47b9a11af26106b0c0a4030a3bcab91cfa907d4e470e024d65210972d6315a23"
+metafile = true
+
+[[files]]
+file = "mods/kambrik.pw.toml"
+hash = "a06e2f058ccc09999d2437517969b248bc7008ea9e990996b11d7458253784f7"
+metafile = true
+
+[[files]]
+file = "mods/keep-xp-on-death-fabric.pw.toml"
+hash = "ac495f8a66e0222b07c08f9c4a7a512e52e5e6d359f6220085700b646b031528"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "cc298019c2d3a47a97e72363b942fe408e5ecb7ff476fe08155793f2f1578317"
+metafile = true
+
+[[files]]
+file = "mods/man-of-many-planes.pw.toml"
+hash = "3da0fd99134f7f2571964b9a6ab8f2a65e685f01de95a9cdb9eb8b1d5ae16fe7"
+metafile = true
+
+[[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "70ea969828e4941146e6a43c91f266604b688ec6d8aa32b237aea1c8c29701af"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "c48a49756bb02d601878be749bce3279ce71522ecb9d7a6c3e1eca9649045142"
+metafile = true
+
+[[files]]
+file = "mods/mru.pw.toml"
+hash = "7cd0826699de5870fb065f80135a6663d599894e6a77feef570caacd389976c5"
+metafile = true
+
+[[files]]
+file = "mods/noisium.pw.toml"
+hash = "f4b9d7acc345b8df6dd13e19b36658cbca476abdee703ee6f38c66d33e8fa763"
+metafile = true
+
+[[files]]
+file = "mods/ore-harvester.pw.toml"
+hash = "14931b80fb69618b03f3fbaab3e800ac67a9b38e51433b0df76d48054d6ffee2"
+metafile = true
+
+[[files]]
+file = "mods/particle-core.pw.toml"
+hash = "6145f87dcf4ed503396679ad80bfda836192c7493aa3f5a2a7ffe85c84ecd21a"
+metafile = true
+
+[[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "3509ad438fd0442931466eef4d58007191df44416efebf508cb89d932df753fc"
+metafile = true
+
+[[files]]
+file = "mods/paucal.pw.toml"
+hash = "49ef3ff0a74c6338f2160c4ee683ae34f745a38c0c87f2d7527e4f88406113fe"
+metafile = true
+
+[[files]]
+file = "mods/platform.pw.toml"
+hash = "3278799f77f28495afb7ca3379e7d78c4d276248cc781bc3ec507b92d09d5711"
+metafile = true
+
+[[files]]
+file = "mods/prominence-anvil.pw.toml"
+hash = "44ec287e2952a3b542199e4bbba5de94c445a63380e4c800d6679bf7b8d2c862"
+metafile = true
+
+[[files]]
+file = "mods/prominence-iris-dh-fix.pw.toml"
+hash = "673fcf92856f2fdf92291379b430c836912324e0b222093429b5e0e9a8482d2a"
+metafile = true
+
+[[files]]
+file = "mods/prominence-perf-fixes.pw.toml"
+hash = "9510ce565f505650eb31ebd0481d7b71bb5ecfcf3d74127718f3f2fc755a9e9f"
+metafile = true
+
+[[files]]
+file = "mods/prominence-seasonal-unlock.pw.toml"
+hash = "9d3f0f05599670630cbfed503062390ecd5659496bb25af9450615cd12ef8a18"
+metafile = true
+
+[[files]]
+file = "mods/prominence-smooth.pw.toml"
+hash = "d90bc9e68671fdc409175c39cbaf84cd7e1480acf5d23c856a7e11155d63c35d"
+metafile = true
+
+[[files]]
+file = "mods/prominence-tacz-scaling.pw.toml"
+hash = "bb3ce8c04652f80fb97947bf3fd3771e983cacd9c7f62c70319f0b8c5ad7f95b"
+metafile = true
+
+[[files]]
+file = "mods/prominence-tooltips.pw.toml"
+hash = "b2c7670fd9b2e4ccf6892d843af251816ed3e3a79c0dda6f1e6a66a2e41078d2"
+metafile = true
+
+[[files]]
+file = "mods/prominence-trims.pw.toml"
+hash = "106606fd1a6cc815ed7dacfbb463867af7ea4adc7b06d580b2ba2516d203aa33"
+metafile = true
+
+[[files]]
+file = "mods/revelationary.pw.toml"
+hash = "95dc1c49d6f94a6484e3c3688fa062fed91b323aa4cc088cc2748ca0dd43a7da"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "bef652d14332b25158609febbbe77c98f4ae45963b364f776c4bbd7ce766e324"
+metafile = true
+
+[[files]]
+file = "mods/rottencreatures.pw.toml"
+hash = "86dd30664de6dd1d53e9ecec18ea7c3feb0b8b1e4862616af6fa5207a528c694"
+metafile = true
+
+[[files]]
+file = "mods/rpl.pw.toml"
+hash = "8283001de6699f5d588e4f0105e4e0e38b26ecde6cccf372372c1f0e698275c2"
+metafile = true
+
+[[files]]
+file = "mods/serene-seasons.pw.toml"
+hash = "c42d307747d88a2088ff06aaaa1a059becb851f92f3875e20191014a79a29d31"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip.pw.toml"
+hash = "2e6fb1842744392bac79f92c25c04613af1b82a904a29f7afd0df4f61a4c757e"
+metafile = true
+
+[[files]]
+file = "mods/slice-and-dice.pw.toml"
+hash = "6d9a8dac0aeb4cd4776d64a7ef3cca3842073cfcab8e6ea431653b98954f5a4d"
+metafile = true
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "c83e758ebd2eef65bc0699da02b70ab1a918608c5253b0e0babec8332e7cfe69"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "5cd3420078c7c24bf7414c7243a69b2d2a21c3c5e29150444697b11a001c44d8"
+metafile = true
+
+[[files]]
+file = "mods/sound.pw.toml"
+hash = "e53888490a33ad3127b09dd98ce001e579cb6c205a99a1e6e0424ab9f5b862c2"
+metafile = true
+
+[[files]]
+file = "mods/sparkweave.pw.toml"
+hash = "8408c021cf9fc2fed7b6322cdd17d8654a9703855fd3e35487e516a4b30eb30c"
+metafile = true
+
+[[files]]
+file = "mods/spawn-animations-compats.pw.toml"
+hash = "2136f6e6edb0d6df44e9f9630ac722a0af55340b79e209265376b63c3184312d"
+metafile = true
+
+[[files]]
+file = "mods/spawn-animations.pw.toml"
+hash = "5e91e5aea16a60450da6df9c5cdb056ae5f2d25967fcc8b16c7ccb3a7403b7c9"
+metafile = true
+
+[[files]]
+file = "mods/species.pw.toml"
+hash = "79aba0b0959ee91717f230e040ff2d987f7a217c561f36911b0d2de98bb0a50f"
+metafile = true
+
+[[files]]
+file = "mods/spectrum.pw.toml"
+hash = "95889e7f9e91012c024821e9908d7c94925649ef74cccad25ea573151650f2ab"
+metafile = true
+
+[[files]]
+file = "mods/spelunkery.pw.toml"
+hash = "5a955b4e4c847837490e430e4a586e6aa9692c32acad9321391881d2107058b4"
+metafile = true
+
+[[files]]
+file = "mods/stack-to-nearby-chests.pw.toml"
+hash = "442bebdd4dfe4b845ee7c0beece28f65f5ac249b18431dbf881fa91b32acba4f"
+metafile = true
+
+[[files]]
+file = "mods/statuseffecttimer.pw.toml"
+hash = "bc63eb786fb5d2fcb93d68966e41df12a8ad403232bba608d78b2c5ec19e8158"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "fb908c44a070fba5c7c95c8a21523a719c5bb7f06c8f2f93fda4c979b3dfbf69"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "2957b4cc7c3e08fa5c76dba1346759969b3f9a9a1be4675542c232ad019171be"
+metafile = true
+
+[[files]]
+file = "mods/subtle-effects.pw.toml"
+hash = "eb328d1334650dd7cff8c04a0a174f95926482fa9347795466d105a889d3f808"
+metafile = true
+
+[[files]]
+file = "mods/tacz-refabricated.pw.toml"
+hash = "1a2a365a425ed7d623a54a6c08ec892f0bf8c046008d1b0f47906d2fdb82577d"
+metafile = true
+
+[[files]]
+file = "mods/tacz-tweaks.pw.toml"
+hash = "ee7543a0d93a357bfea1a90fd8a61a8d007c75a927422a14a8f5d0449fa2b04e"
+metafile = true
+
+[[files]]
+file = "mods/tectonic.pw.toml"
+hash = "ce8868bbecfc78d470fe88663e4128751a4282968adaa5e5676544ecabab6355"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone-fabric.pw.toml"
+hash = "5337287eb0fbb906d9daa9c136d593e18dbae126eed2aaf66d6df5af53840383"
+metafile = true
+
+[[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "df71b5d7427e9a508e9f298b5cdec84aa8c4fcb584beb0d16d86efb9d47b3bcd"
+metafile = true
+
+[[files]]
+file = "mods/trashslot.pw.toml"
+hash = "eab70bb725948018f5d43ea80624dd2dd747b24cd934a2b29eba77931804c52e"
+metafile = true
+
+[[files]]
+file = "mods/travelers-titles.pw.toml"
+hash = "7c97460454f6938e7aeac8eee134f4a5f4703fdb01a22bf0b13a489cfafaa079"
+metafile = true
+
+[[files]]
+file = "mods/visual-workbench.pw.toml"
+hash = "a9b241cbbff036293ceb73c9fac0f58c2b1d60cefb2aed0212fc936556a16df8"
+metafile = true
+
+[[files]]
+file = "mods/wakes.pw.toml"
+hash = "24cfa457173f8fd0aec773a4437c86dc22a9ef41c73514a2237160b514ff837d"
+metafile = true
+
+[[files]]
+file = "mods/weather-glass.pw.toml"
+hash = "b6decf602981f27fcab2bce57ee67074d31f2d81f6f7b883fa292ffeff53a995"
+metafile = true
+
+[[files]]
+file = "mods/windy.pw.toml"
+hash = "dcf90975dc5b29f3dbbd1f17892133aed422cd8a7f7c61cc3d414ce82faa6b58"
+metafile = true
+
+[[files]]
+file = "prominence-addon/addon-core.pw.toml"
+hash = "0647449074e916963ce23f40729f1d22b0a5f3cb961c6f75b84fa65331ae401b"
+metafile = true
+
+[[files]]
+file = "prominence-addon/art.json"
+hash = "6d235c2bf436349d4b214a4ba7dc56eb1821e88251c3b0756e63910727032c91"
+
+[[files]]
+file = "prominence-addon/data_i18n.json"
+hash = "3bb4e8e258876652301bd02944f5b1cfd16c8d944f8a2a6fde7f94d2bec01fa7"
+
+[[files]]
+file = "prominence-addon/patches.json"
+hash = "2013545f16cdf538fca32e4f68c167994d97c2f6d4fff03887716ecf1fdb5af7"
+
+[[files]]
+file = "prominence-addon/remove-list.json"
+hash = "f632fd7435b6271ec689d2548d8cf48e81888c4a14f4bc3b888f9e974979a7a1"
+
+[[files]]
+file = "prominence-addon/tacz_balance.json"
+hash = "a0235785558e94ddef10a42e9add08d5e1164b3cf29e5b81616896693f2a7997"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/a_overrides/lang/ru_ru.json"
+hash = "f51029fd6e411739257b11a42ca681e1acb6f2d6f3a3333f0664ee0c76d90948"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/accessories/lang/ru_ru.json"
+hash = "0596c0933b7948eb986e2af6e103623d8b3e8c7bd66c009ec515c58569b5790b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/lang/ru_ru.json"
+hash = "468b8ad30d9d3b5d093dbe3b53f82230a56a98c597fb5dcc664f5425f114f533"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/surviving_mars/detection.json"
+hash = "95c00929e997b82b07604a0b6f1792ee3ede466c05554fccc870c0ea13af00b6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/surviving_mars/flags.json"
+hash = "96eb8b952adae2730bd90aa9291d231986cfb5e471b9d811abb6ed742ae153be"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/surviving_mars/industrial_lamps.json"
+hash = "eae9c662909c4fba9a7166a04571295abb7908bf0ab03bd2d9bbb70053a5d805"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/surviving_mars/sliding_doors.json"
+hash = "fcebd993de867788b0fba3306685c0f4fbf27a2cfe8692a0ad8a9cfdd4c7bb13"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_first_launch/creating_plates.json"
+hash = "4779707df587651333893f219a6da57c01faf54ccfe7f4887351aa465d2bf8a6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_first_launch/generating_energy.json"
+hash = "0e603123830afb83114dcecde6b1dbeadb9a930ea533bb5b2c1c67b3d35f2ca0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_first_launch/making_steel.json"
+hash = "d4628fd59dafb1de75e23a4537fdbffac4029bc53adc8c66b77bc7725b073a44"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_first_launch/portable_resources.json"
+hash = "cc802de95ebc79c2c5c4161d0c896c12c8b5309f2c9f433a51f108749fefa35e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_first_launch/radio.json"
+hash = "301f3fb0626746e11aa532a9eb9821579206a258b4852bb8bb61f8a0e7efb42d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_moon/gravity_normalizer.json"
+hash = "afb8fd0ff39ecdeed866fc297624cdf7d5e1f244b3c8f14d25eb9ad767f99e16"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra/patchouli_books/astrodux/ru_ru/entries/the_moon/ti_69.json"
+hash = "cccaae871080821d50147d404545cf355809f5fcf53b6121592e92ff3aa24277"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ad_astra_giselle_addon/lang/ru_ru.json"
+hash = "155f215580a122fda5a6d3e99b71283c2c0a771af9f70026d4fd8bc943782d61"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/additionalentityattributes/lang/ru_ru.json"
+hash = "7180d2d25225d4cd212b0815f29902d54329963be4344f53c8078526ac6e70ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/advancedbackups/lang/ru_ru.json"
+hash = "6310182901e1b9bb1f6368ce50e480775c17560c8ef240817dffb1280d07981a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/advancednetherite/lang/ru_ru.json"
+hash = "629869c524a9fa586938cf6b28ca54d7f96996bd6cb4d9b25551e50ac7c9bfb6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/lang/ru_ru.json"
+hash = "3301f58c62523cefe9f95f3ec8d534f6646a47f5bb9efa05e4d2f03f1de4cad7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/categories/block_category.json"
+hash = "340f170b670999a0b640daa3dd2148b71eaaf9365b576b10afe4b5ea4ff7b941"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/categories/info_category.json"
+hash = "823c9a856707e096258c6c63c3dfd25a161bf523397e3bb4858c5d8a200bdbbb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/categories/item_category.json"
+hash = "0ea41c85da7e774c697e31a7d8dd940a1482a0582cfcb8a8add189bea5c5c648"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/categories/mob_category.json"
+hash = "e4e043a22aca28f0a9226cac28fd9357401691776ef4107470dbcfede156f168"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/blocks/blackstone_altar.json"
+hash = "a3b924d5d67d0e0b68f22e227c609b5fb1fd97e6613ff3e9b4b3daa9b5dc1b45"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/blocks/chiseled_polished_blackstone_holder.json"
+hash = "06c429ba64fd78d0c9e86c68d22364c28c01348f16ba28417f1b256782638ed5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/blocks/piglin_flag.json"
+hash = "36e53923a5f428a82509dac961932c1c2048be86499db4c50b7851cf3484a631"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/blocks/the_eye_shrine.json"
+hash = "aa7015054a109f544ee3e34b8f6f101a2bc461c437abdd681da0888bf744b6b5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/info/notrelatedtothemod.json"
+hash = "ca7bc974c06fced39c56951728d682040fe727541af3714603105e1eb0487408"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/blackstone_golem_arm.json"
+hash = "f40389f2e942c89b9102543c3aedb5e673a91e2c13eebe356ec25366208e863b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/blackstone_golem_heart.json"
+hash = "63d1997434c461d931c91da9042816cd60a26efe9133b1254ec1071e0f07e024"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/dragon_saddle.json"
+hash = "6393d90d8ce98bebb526b4950df5fcd4125034d52371fc805431494e058f0b7f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/gilded_blackstone_shard.json"
+hash = "afb532c8188e2a1d3458de082dd82044ba9fb11f3b265609793ef16fb2d7c90b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/gilded_netherite_armor.json"
+hash = "f02a41d626c730636b11e6d141feb7213274eb168dd5df5511736e64b676d491"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/prime_eye.json"
+hash = "81d571546574f15152335ebf52bdd3740364a6274642e524fe3b836524e66047"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/items/source_stone.json"
+hash = "cc9f617809d396dd99d41a36bf98b07e64dc0149fae1fb2930820ff3f7c1fd4f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/amethyst_golem.json"
+hash = "1c1b0e3a79ef6c61f498a5b392bc188ceac4c4672ba52793047360ddcc0c5beb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/blackstone_golem.json"
+hash = "bfd41881669539c361b16068bcb1b90e212972eda54300c2d7e9784a2108f80c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/blaze_guardian.json"
+hash = "1222017997686899bebbd4e594946e95802e9365ff3eb7c66bb84e098b3b8ca1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/deer.json"
+hash = "4ac79da42348c67f63f1c8ca427978fc2d4ef6cf1c6fda4b47effc2caf5034cc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/desert_rhino.json"
+hash = "ba69520a96ab83fda9ed6413426bfcccdbebcaa190a1264b18e8c5a15c5a276b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/dragon.json"
+hash = "691191881a7ee74894741244d3390daffb419b7c1367c3f108c9f170962965c5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/ender_whale.json"
+hash = "3b0208b0ee8fc6071561bf442f406b233b4ebc742aa7fd077a29b222f9b26b0e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/enderwarthog.json"
+hash = "f4905b1d93e31eb38b610dc98a9a0ff92a9bb7f1148da66d1fdabee45391e01a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/fungus.json"
+hash = "54555f85b68256e0b040279de795140adf32f5fd1a0ec474176ba2325bb4454c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/iguana.json"
+hash = "aa9a4e59dd4f669fb2dfaf2357d99383ce4211eeaf1ae2746c01557899e69cf6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/mammoth.json"
+hash = "a360851bfe3e25fbbe0e345fe85a33ce076ccea9bbffa367161badcc9268663f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/necromancer.json"
+hash = "958289a8614e3ed3cff63cd67f714a881628da462865386418c16784230a0502"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/nightmare.json"
+hash = "f3abe88c93e789d79b99f485abbcd0b0702a8d2a57c2806cb2dc8b2278ba8c60"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/orc.json"
+hash = "91b07fd69fd23aa815d7d7dc6762b685ff8f3413f162a98a4fbedba1c9759b49"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/piglin_beast.json"
+hash = "d62af78ee82465ed156dab595018adf9cc8363bba749a2726ef4dc445f7f5196"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/shaman.json"
+hash = "90ca05afcfb3a887ef206b549fba33a06c43e775b75c8411a41c120aacf0994e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/soul_reaper.json"
+hash = "a4bddb62866a4cc1d5f8f374244c22bc02496b768eaf1f89dc832fa98b17915f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/summoner.json"
+hash = "8fa7a7f9149a1e6985f644d43670250547c30129ea4693cbbacad5b217945d4e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/the_eye.json"
+hash = "9ce5eba1486568c8c628efb033d315c4b1262084dd8a7a83eeec0a99e676969b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/adventurez/patchouli_books/adventurez/ru_ru/entries/mobs/void_shadow.json"
+hash = "66f896456c879d2a305ad94b2fc3704ab5fa1a594f53c38f3d2bb0ed6c9a05c7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2-emi-crafting/lang/ru_ru.json"
+hash = "30f2d9345bf6c20ea695c0db0b58166771467ec01ee307cdd69b1d3bf8f2204b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/ae2-mechanics-index.md"
+hash = "bdcbbe76d68c34412798abcd2987448728b97431d7ccd0b59ff0e736c6c895a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/autocrafting.md"
+hash = "07be692bc426034fc42ab42c175a13eeddf2e4ca5d515e15b0047d8908c0981c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/bytes-and-types.md"
+hash = "6ef51a4605e7219217c48e0995b26045c45a28efb246dc5acf91d2120ec60d58"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/cable-subparts.md"
+hash = "a343b877b4a2f3618f7bd3b9b2ca1589e2601d0a16442bff36ff77e07c85c7a4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/certus-growth.md"
+hash = "cabdd1658268070143d99f335af57cdacae633d0fe108d1379a6ee50b4174456"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/channels.md"
+hash = "1cad1578e6029834c2e5fad047b59e34a1e80d5b99a3779ecdeb6607ed49e663"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/devices.md"
+hash = "d48ea3caab93c0ff26e57d0c2a47b3fdf30af5e566b7b3cf5d404a2e52f1e1c5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/energy.md"
+hash = "4488d5a9f37bbb36298700e8929ce846af0908df16af46b68bc7ea890f4253e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/import-export-storage.md"
+hash = "faf0ea3a4db435b014873487caf5d1cadf6ae18eb9951ed241a07cf3acef73e0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/me-network-connections.md"
+hash = "99c3c34ba218edf5dfc14459496bac3157b0cde66275455aaddcd7aa19e1b2c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/meteorites.md"
+hash = "6e172b8c822f3bf343fc88ac4645bd4d8d9807dd320c2cd788a1d7eafa39e02e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/p2p-tunnels.md"
+hash = "d6d3139b0a28a2011489124e89b730fa8e4a32fe81339550c39e642b91f1da3b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/quantum-bridge.md"
+hash = "251f973d8457e81ed481252de74504998a0a0726ee40dd5b99c17b21bfacc799"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/spatial-io.md"
+hash = "6c1ad012bd164979babfa39d80b79ff9d9201ee346e38722d03aec6dce4befba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/subnetworks.md"
+hash = "2b1d2613a996b3b192d93e23bed78575c3b3c8d9c3c5c611c72c7a060ac51357"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/advanced-certus-farm.md"
+hash = "75598094fd1410d9b7d54ae3b3c3c5b88d91ecc9d2d00dc9b4f458e8e39a39d6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/amethyst-farm.md"
+hash = "47513787126e2d37647b0d5c8dedf3e9c1bd45b66691562830d10fc57234617b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/cell-dumper-filler.md"
+hash = "d3ed9a4e4b860fda17e2c1ec28755fd3aa6731a052f4bbdefbf2414cedf5f954"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/charger-automation.md"
+hash = "11abbeb1a98668cddbebe328180d41a3043f944289f6cdae6541bf83a193a92f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/example-setups-index.md"
+hash = "091f71ed733b8b3c5bd76aed80047e6cbd577e58743b0559ce49b1e4638d271f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/furnace-automation.md"
+hash = "deb505b16ef959a0df142777dd073fd0a6bc86cb5463f047404191413263e4b9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/interface-autostocking.md"
+hash = "a3de740bf3e2ca084063d63d91a6393f820bfd6b0031757058cf9b6d63c0ce68"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/level-emitter-autostocking.md"
+hash = "cacb28c0f349c110e8ad7009fdd8e3627075493e8ee40321cd046f065d0de962"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/main-network.md"
+hash = "05c1ec0d444710b4d799096200633cb696e005bd7aca94529e9c8b7dbc9db796"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/ore-fortuner.md"
+hash = "992d12eeea57268eedd7fbd3006f85c8b550b04e90cff049208cac945075e2cb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/pipe-subnet.md"
+hash = "e9f0fe0e5cdce23957b5289c4e3816f33873e9b5eb189d9883a6b3f4bbc26383"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/processor-automation.md"
+hash = "66e78d72e60f520c162eac9481fc460b964ab52bcca5cf862cfc57731ac278fb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/regulated-cobble-gen.md"
+hash = "d5ea2e21800439d3bde4c85049f434e0b6166faa1028e5dcee47c3aa61037ca6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/semiauto-certus-farm.md"
+hash = "ee80faa7806ad2e4026aa76a28d1b8729d3c1575f8ae9c33d3f884ec5bc6bdd3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/simple-certus-farm.md"
+hash = "a2a656623330074b6032a8ab009561edce31a9f232e0b9b1dbe1ee6477625018"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/specialized-local-storage.md"
+hash = "77e53b41d7620c9a9f8d42f73bd98dd9514ec21fed44f260473392a2703994b2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/throw-in-water-automation.md"
+hash = "887c48ac0dfa3e5945b575fa6081d8174d63785a24c2f1d98497cb8f7d6cc957"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/getting-started.md"
+hash = "96c82593d011091fac47fdee5b90a5e2cce924a421cb8d279d3f9b9d79d1b5e0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/index.md"
+hash = "4ea90d468a5c5d4188c2eb1749634159f0f94c86dfd42754c8894e6b1381a7d9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/annihilation_plane.md"
+hash = "6acee7ca36e673ef0eff63d9cafe9c7348402bdcb6b374cea1e83d2d9560bd4d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/budding_certus.md"
+hash = "4f7dab665c2276466a77c24eb63c870554dd74b21f1c40e9d5d679befa6b65a0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cable_anchor.md"
+hash = "a75367f659ed780ed7bbca0255388742953ca1e3dcce23a64157c7e49416e750"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cables.md"
+hash = "75cfb2dc7af1dba70a7839f628c7d491a5238c532a3d588c9c9c78caf8a9bf61"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cell_workbench.md"
+hash = "36754167759602f2a6c0f45cc07eb6e57b20a74d7d017a46bc62fdf31ded1b00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal.md"
+hash = "0db23168e5f6ab1500ebe85d7cb1ac91bca14d2092c9445afc74a5d6c8932bd8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal_charged.md"
+hash = "cd326040b54a44f92823f80f7ff6b31510448dc23ebc01b10ad80122b63bb499"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_dust.md"
+hash = "b1b35658e52cb0379640345a023dc1dadd18ee850e838091354e4c85f16e1da7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/charged_staff.md"
+hash = "285b598ac36623c63ae27a6a07121bd6fe55823d4e75bf9bf9b0496bbd330dc9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/charger.md"
+hash = "12182afd93db4c8e5c6434c9116dd2d4c8c2a61d3c2388b6189933ee79f9f53b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/chest.md"
+hash = "5c0487e9f16a086f8083b430051c0f70b4b057641b2852bf6bb84adbed726551"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/color_applicator.md"
+hash = "7d33b34f6833aa68f7fa0d061d123dc22a0cffa65127a3b39671f08c92c43da0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/condenser.md"
+hash = "69dbed645195c531a88bc1f129f791c29fa3ac0e78d0b3434740292958f49aa3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/controller.md"
+hash = "ac99a2cb3ed985546fb64047caaa265098839fee7521dedc0775fe12ed1cc343"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crafting_cpu_multiblock.md"
+hash = "1ab56cdf1c0e65fb84089d57d83166db93166fd3ba6654508f7d670fb8d8e1f4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crank.md"
+hash = "4c2c659f87a296a5571a67be45024c6b4650f9b7e416109fe0bf9ad3e12fbb80"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crystal_resonance_generator.md"
+hash = "daf645129de0eab039cbe46ab0913297798871d1776a00fa388a3eb2b84c3ca9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cutting_knives.md"
+hash = "ac595f399c3f55f2162f83219cfc2e7d35b22dcb92f5c648e4760014c4d759db"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_certus.md"
+hash = "af7825d7a2a52e953f7d2750f5a66a8d6fabd9adabfef801e644917b720ce4a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_fluix.md"
+hash = "9fff841c293ffe70d308ed4df6797ab6c3a4cd37cbb22d6e0c420077890ca823"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_sky_stone.md"
+hash = "87afaf8d23d641aa83cde88e5e7f08cf41a1d4e6fb8bdc17b39fa7e80be75128"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/drive.md"
+hash = "5de8363ac14fa107fb5bca60b78324cd0c4c08caa0b8a9a2fb290d6f7391d91f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/ender_dust.md"
+hash = "1ebf9e4ff44fbdb02c7761aad7460b104300cd6d033a422d0d050c1f7312e968"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/energy_acceptor.md"
+hash = "57ecb488b916c501d7f92c611f6679a83bceb890e23c6ff9484df37539bbc8d1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/energy_cells.md"
+hash = "46a718328a63c1ce55484082a316cf12851dcc4d23671a85c220690a667d05b6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/entropy_manipulator.md"
+hash = "590e0bbe12ce3e331a2ab5da9f13e423ac31ad536f0d51d88f789ff54b7a1c75"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/export_bus.md"
+hash = "5f9107252fb7682ecab7700a38ea08f919016a4cec9773e2f7911428df8efbc8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/facades.md"
+hash = "aec48963fff8130cf26eaf25bec2a808f09c47fe39d3c46220733d9c3764b358"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_block.md"
+hash = "00641f2b40afd453ad6f4729c93383602f45e7104707e44339bc3106a1796df5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_crystal.md"
+hash = "4c470dd80a21e6d70f9c1938ff410715a5e93b28f1ed7b4e8f0320ed521a21e5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_dust.md"
+hash = "532a64165aa1959488a90d08665bb69ae989f3e354f34f2546e9252b771f89a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_pearl.md"
+hash = "4c59df9062c2213c3014382a981249a427f74daea6ec1929dee7ad315ddd4fb4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md"
+hash = "d288c4db549165d10f650567f70d832103e41685e34db97706003ddd4edf3a47"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_upgrade_smithing_template.md"
+hash = "489a9c99f774c002d5022181a45e2107457439e2234f3674383338c6f5161eb9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/formation_annihilation_core.md"
+hash = "b3623a942078009cfbbc103113f5d655ae3afc03a4d6ed2af0a2634ef8b73cda"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/formation_plane.md"
+hash = "71d21672c4aac06039be0373c52568174a7004a51813e35816dbc155801ac40e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/growth_accelerator.md"
+hash = "f57ccc962ab301db8056f1e70c95b8aa92c3aad83ef407c5af87d05a0566a9ee"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/guide.md"
+hash = "31bac9aa75949cb999ae7903d9fd717ed2a4d9190fe321e14dfe4ce023532448"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/illuminated_panels.md"
+hash = "6e6cf2dfc05823ab58003bf32792324b43b953b88bc8b71719ee643a9b0ccf85"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/import_bus.md"
+hash = "1e4d9872f1aa8a80f8a03517ff020cf04da9eac92255438214bf9793c35226fd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/inscriber.md"
+hash = "b51ea9b3349b856e5f8b649c6029348f9e0e259f8793cd262dbe18c086fdd070"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/interface.md"
+hash = "d5ed80a78b6b2ce3cb41d8efa5def409d9644858f9f0ebe975a202925715f35b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/io_port.md"
+hash = "f4a10556b3e0b787e0b874fd97858690e7db2b6c21f84b6e920ea8b812e259c9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/items-blocks-machines-index.md"
+hash = "7dfb0dc168b1f1685da75d5378dea8967d8e888e24bdd6b7c30993de823b211e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/level_emitter.md"
+hash = "cad0c9530574e09f34d53832db1f1cbbc3cb6164f1552d52b49fbd927262903b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/matter_ball.md"
+hash = "67903a0e988d8eecc5eb0a074f718a4eb1c1e5314ebc9074e394d37e9c4a3599"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md"
+hash = "40171e75384d8addfd920944c2ec55a1bb138a662f4f6e2605aa24b62637b951"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/memory_card.md"
+hash = "72d39df74a7ca27d4442d9435dc1014d78d0b9ad507cc0daa198b996ad0666b3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/meteorite_compass.md"
+hash = "059e1ce5e01cfeefb94be6c4fff2deae17c9076525a77230cde8ca4bd3a119b3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/molecular_assembler.md"
+hash = "8698cb2aefa53d25deb4b0201315057eecb043c83786b46557aaae821aa6ad4a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/monitors.md"
+hash = "09248d6bcee920ea32229fcac0bc490d6a756a9fc7f6589a397dee875af9d53b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/mysterious_cube.md"
+hash = "19baf599c58b610de2af0adcb1f9e02c54d411e0fe9bb820e9cc3e5718af2f7c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/network_tool.md"
+hash = "0492c7f8d01c54fceabe61a2615e0f3fc061d3136bde48ef50dedc4f60246081"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/p2p_tunnels.md"
+hash = "21950572039f50d72da99dbc5ce727af21edf8bf3bde8bb88143baa575e921d0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/paintballs.md"
+hash = "d1593d67c15c1edf4975de3ba17972f2039909a08b82d1d68f681ecd10f04e6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/pattern_provider.md"
+hash = "dc66cab9d0568272014aeb4cde57beb86a7560636bf5f349b40c2ccab7b443f1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/patterns.md"
+hash = "29ab7d1a3ba8cac0e6d30a8ea9e69ab17f3b37d7ad952d1e9e652f43bd972a72"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/presses.md"
+hash = "5c76fa6ef38e14fba757c0084398d930e5965feb2f57a14bdcae843197ae22e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/processors.md"
+hash = "c6e849bd9ea27cc4fd2dd944c6a2658cf00d259690ac78a81d74a011d5c22b71"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quantum_bridge.md"
+hash = "abc5bf7ad45be8e6137a08108bdeb036c5363f11dcf0b47f27beae72f2fa586d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_block.md"
+hash = "48de8dbc508e9c66f6f32d314862fff2995aef366b7d4a28224a72d99e2f1d17"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_fiber.md"
+hash = "c9d76e61d75efd53bf659e33fed051c434560ebc8779fdf640bb06611d843dd1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_fixture.md"
+hash = "01e9cdcb01aca1ff63de0bf6dc9f3d120480941de7094909b10e8c5de7d04688"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_glass.md"
+hash = "3f09fd9726f4a7cd187e94f156581be3e299deec462c31107b13472eb36353b4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_tools.md"
+hash = "c1141eb1d295c9bef30bdab54bfeca6a32e3c45a71634bfa6ba5afd89fd8b7fc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/singularities.md"
+hash = "c10c0eb73c180ed6f7143f8220fb66bf36b45f2b0a2e2e4a134eeb464c7e1418"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_dust.md"
+hash = "d1fa50fc6649f7688e0287587d312da9b52782fbe9885f758355c8242a216c3b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_stone.md"
+hash = "9e17b540492b1ea7e0de1afce8f8816b1c76ae5a1fa419435a6709fd6596f69c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_stone_tank.md"
+hash = "5a113afcec42d1971c625b68c85f286f41e51bb66982f2a9d99fc7a63e01b4da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_anchor.md"
+hash = "03b6bda6a103f466d88b629cd43479f3a350ab809fe0306c57158bd1973d843e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md"
+hash = "5cd1d8f30064e06d24dfe7f0c537a31893ba9d1cddcf376018f77dc18804252f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_io_port.md"
+hash = "035cf9af608abac6e9d443794c3f8f21df662cd33ebda75392a4f1f9553802f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_pylon.md"
+hash = "c4e37de018cf9ced1992f20705744575c40f1729592cb812014a2aceeace58ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/storage_bus.md"
+hash = "bec862236d4821ebd25c61651ccd688730353949d69e80bf36224f8ac1ab9129"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/storage_cells.md"
+hash = "c0aea6708a03071d97b45f6fb1b07dfae52f5206adeecd3204d9adbeece12c6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/terminals.md"
+hash = "a0a909fe3b1e3e424bc80ff08162746bfa6c09dce41b2b2c15260dd2f7e90ea6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/tiny_tnt.md"
+hash = "c3207fe0e395a64c2e9c30f65b7d054890977a4bd30e8bbca4c590ff217f4149"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/toggle_bus.md"
+hash = "020b311467a3342920e8e86eecaac0f2c9edea649235fa98b6e3d09bd7ca86a1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/upgrade_cards.md"
+hash = "8bc4df14fdadbd2cdd0c2ccbcb90efc50ecc6b41876f45019173bd22069d9e27"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/vibration_chamber.md"
+hash = "78a43bd6b4d8e776f18e10ddfe9c482cb4c578307c764f8cfa859f2f1228993a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/view_cell.md"
+hash = "ebd14b30057ea1767e4e888f5341e13eeebf14b48fe2797c0f237422a53c9b62"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_access_point.md"
+hash = "a475e67cbaac1cfc99b3d1a7fe98f8af8ba31fe437f53a7e7c0e245508bae420"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_receiver.md"
+hash = "89144e37cc24ad0ff95e515fcc2c440f1a493e95b14f86157950e9336760945e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_terminals.md"
+hash = "960a5bbec96a3361293af6edc72775f0b19fd0076502087e4854264ec45652a2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wrench.md"
+hash = "96cd41febe01e92ff1f15de06a4ca78bd55e252901d5a7bd7274fd1dcda8c8e2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/tips-and-tricks.md"
+hash = "35c717a131416dc148facc2b14ec34ec255185063e73f0f8036719954912ea5c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2/lang/ru_ru.json"
+hash = "71ae7dda41ff0e72de5e0a77109ad43f10a0f99791eef8160e6af64516cd44c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2things/ae2guide/disk.md"
+hash = "8d34edfd99561bf9b184cd0bf989d69abd8e5db95ad0c2db66faaf4edd2da5f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2things/ae2guide/machines.md"
+hash = "fcb7f7bd688f41570e17b1c5b10e35568d9a7d3ab804b16d9a4da8989bf8130c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2things/lang/ru_ru.json"
+hash = "845a0fcda07c4261c14b4e8d8acfb421a05040f2152270f72cb152d34f733f1a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ae2wtlib/lang/ru_ru.json"
+hash = "4b70071897e5b96019084126fb07d57276a249a4681167bfb5874b5d0f0cd91a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/alloy_forgery/lang/ru_ru.json"
+hash = "ce8a35ae633a610c355fad34d7ce3c6dcdf3b18b32f1a07eb711c8c35e9f61df"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/allthetrims/lang/ru_ru.json"
+hash = "3df8669f60cd9c0ae1f58f2a48356ebdca91d2ad13009c77398c1de0967b310f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/amecs/lang/ru_ru.json"
+hash = "3a409f91d20dbca9abfdfe8cdec055f5b8600c63b8d7a59c61ae67c5894ccf09"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/amecs_key_modifiers/lang/ru_ru.json"
+hash = "53dbec76fb81e20982c40b5f65b169fe8de63c0c24f6c7d456c312745bac24be"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/amendments/lang/ru_ru.json"
+hash = "819f1f9b290ab1f9c7efaef9d0bc2301fd30dc599a8c1e2757cc8af3bd738023"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/antiques/lang/ru_ru.json"
+hash = "97385e70f2b6abec3c13aca44d2fd9cb5d37fe5966b4b6dad689f42b5bfc1d6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/appbot/lang/ru_ru.json"
+hash = "547fe68156cba7f6de2113dcf91828acc145ef9673d6ff701fbba4b151d391eb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/appleskin/lang/ru_ru.json"
+hash = "62d62de1757058e7e126f11a80cabc2367c96f8d882ff15f7ba9cf502d5b905a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/aquamirae/lang/ru_ru.json"
+hash = "04907ac3b623fb516f3b29233ed0a43b11b28a826b02ad7fbd14d3cf15dce17c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arcanuscontinuum/lang/ru_ru.json"
+hash = "1f49b10769f0ff443a12e4ade251d8840f41e9cb4f46d7fdd530b0f45c75e7e9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/archers/lang/ru_ru.json"
+hash = "a4a8ae99f6dfd650a5e26fd606b726f9278075ce2be31ed501a5f132709f1113"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/archers_expansion/lang/ru_ru.json"
+hash = "b5e19d4bb3327de3c97dc9e0b50542468fcaac6241d0149f1f49863f8f9c12ad"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/archon/lang/ru_ru.json"
+hash = "30e35806125ccf2aa245b4c72d1b58d45bed775bafc4b6894ad7e0cea04eaa78"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/archon/patchouli_books/grimoire/ru_ru/entries/effects_enchants/reaping.json"
+hash = "12010c8aff71dc1d9f7f0235fc5d11375826828b62ce87f8e92b09e5de41186e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/arrp/lang/ru_ru.json"
+hash = "a12c8c54e4f8a9488e233a8cfc3b903eb2ed92730aa0878deb3e0908a85c603c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/balm/lang/ru_ru.json"
+hash = "60ff39e529e43ab5fe6cad411698453d3f5555766addca4a870516b8703e0bf1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bards_rpg/lang/ru_ru.json"
+hash = "b5aabdd9923bbcffe8eac5132984718d7ed835ba770adf82434020f37cacb596"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/barteringstation/lang/ru_ru.json"
+hash = "ae3a2025846dcb32b0c987bd297612e0c4d9bdaf343f194e5dd96193fce49476"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bclib/lang/ru_ru.json"
+hash = "928fe104e6e25ae7f946c8f26b97d2671fa86eac94e0fac19fe251f43a35b158"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/better-trim-tooltips/lang/ru_ru.json"
+hash = "1ae20af5d768546180fc63ed337302d0212aa19552751e14270c57302023ff39"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betteradvancements/lang/ru_ru.json"
+hash = "8f5d1d8562d72d9534b8b55de9505e7f0c85e0cfe4fb7e41c946e67a80c704e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterarcheology/lang/ru_ru.json"
+hash = "10b0991e1cc8609df05a2874d03352c8dfb0dba41d8c2895010fb14957492fec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bettercombat/lang/ru_ru.json"
+hash = "effa0f716e96e2ce2e49fd97de79a456d227bcafec4c7968f66bacaef2511a0d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterdungeons/lang/ru_ru.json"
+hash = "c19d4de50de1784c0a03f861e4a086d558e712be42dc627fae9c99d043cc22da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/lang/ru_ru.json"
+hash = "7e870a766d18457c7c3a313bc84956e7bd297a1745b937baac562c72dbe7c6b7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/categories/biomes.json"
+hash = "90e46efd167bcffa8a83068bc4d9dad594843d4420c0ea42084685ada604d267"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/categories/crafting.json"
+hash = "c803ecc336c623e8841007a07a2d5e474cad59fbf40274c1d2ba520d64f5ba65"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/categories/end_veil.json"
+hash = "0f3381beec9ac060d86f3996f5b5f64e47f40f0deeb42dfbf716adf79e33500b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/categories/rituals.json"
+hash = "86cb680636265a459ee9c6c0b1a54c0b05a290b66dafc66aef2aea17eff0e637"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/entries/rituals/eternal_ritual.json"
+hash = "82ee4116ef9525283402970eb324c74d745da9f307fc36bf7a7dbaec0f06c8a4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterend/patchouli_books/guidebook/ru_ru/entries/rituals/infusion_ritual.json"
+hash = "f40e0350f7835fe7657807785781290c6f987fdd458fdede693d92ee198f61fc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betterendisland/lang/ru_ru.json"
+hash = "176c4f3a776fb85f6273521f20580e7bd62c5915140a9954755e3926bc42d2ba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/betternether/lang/ru_ru.json"
+hash = "c88b14f11a32e42ae3c28061457ed2a907c39a4491f9e8e427f57ad67f7e600b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bettertrims/lang/ru_ru.json"
+hash = "2c0a724872db460147dd172aa59fe199331a0dfec9f8ee23178dc228d17a6048"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bewitchment/lang/ru_ru.json"
+hash = "b2c07eedb35e53f78664b2c553b538188e267cb1aab7538774abd178a96de803"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bhmenu/lang/ru_ru.json"
+hash = "325a2c7045bd188d91536887be885473991bebb25a2d9357e127cae3d03185d6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/blur/lang/ru_ru.json"
+hash = "e59d4311e1f3bc9dcfffe433bbc597c0744cf84bfe5a2dd1fde999afe764218f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/boatiview/lang/ru_ru.json"
+hash = "4ba5c447ba1752cd09da7c9d4c245d6da016ad66078c41e0d4ed6d7a82bb3a9a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bobby/lang/ru_ru.json"
+hash = "537342613afe7a13379990d5c6d91e9db9fd8b74614bc9f22bb4252d7a6c184f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bookshelf/lang/ru_ru.json"
+hash = "435157265ad164326605134ccf71c22b711ef1b84f4a521bcb55922fd9ee392e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bosses_of_mass_destruction/lang/ru_ru.json"
+hash = "ceab83cc994fe3308a13ecb2a4a12d589ab628ecef21530dc7e97f5533fbaa77"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/botania/lang/ru_ru.json"
+hash = "b4cc510abd58e0c7c3cc921c466d51c00f566f411a9bc9d60403481c6b5bcd01"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bountiful/lang/ru_ru.json"
+hash = "b5da213b874d45efe1c0a1fa63c5ddd9457410c99121d55d6034bf8a925eea68"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/brewery/lang/ru_ru.json"
+hash = "7af6cab3457d78a1ec52372aa458d89dcbd3ef425fe438c5d5c1ac811820cd1e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/buildguide/lang/ru_ru.json"
+hash = "3176db155b24277a232d82c39da01e5520b4d67e1b382bca73c5b1e42b75ab45"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/bwncr/lang/ru_ru.json"
+hash = "e51616c6cb474916478f0c3d228726a5a0fc2375efcefd32eccffe70e2523416"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/cameraoverhaul/lang/ru_ru.json"
+hash = "438f4bdd25951cb9a78df11ab06d382cb127fdcea3fd73b88cf3293cb4c195fa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/carryon/lang/ru_ru.json"
+hash = "6f1fecb33f5ac7f81efe31dd8671b76d15e104e632e2487a0bbfe2df649613bc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/chat_heads/lang/ru_ru.json"
+hash = "5b7a3355a78a3ab05849f8b75033c17b27800f5a77576270430a540263ecc487"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/chatanimation/lang/ru_ru.json"
+hash = "04d86c601c51d6267df5e938adc3e08e44b3fc305a7ac060c86d39576da3e392"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/chefsdelight/lang/ru_ru.json"
+hash = "e579b02cb56cd6136cff6e8ab050b0f04ddf9a7956c22eec15079e48ea83c66d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/chipped/lang/ru_ru.json"
+hash = "a9cd02407ea6cb938d9a5f5213d44addab8b91c828a87bf867d0d746fbae6d36"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/class_nametags/lang/ru_ru.json"
+hash = "bf4ff0ffbd3652a39595141eca03698e457dfe5bff930a20ed5e7378998a172b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/cloth-config2/lang/ru_ru.json"
+hash = "669e04d8dbb67b980a2a23c7fca9500a1891bd1d302477ce4c67a81eafb69ee2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/collective/lang/ru_ru.json"
+hash = "5072740dd736c55e1f9791df7695e0c2746663bac656a8cf7c48587a368db677"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/colorwheel/lang/ru_ru.json"
+hash = "eb32a072ef514d1f7617352e6971b00375fb98b63b2d6b0259716cfd1366d961"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/combatroll/lang/ru_ru.json"
+hash = "1916d23e6b82f7421f98bb60e174abc39ebe125a535202110ac955316278a7f4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/comforts/lang/ru_ru.json"
+hash = "6315c5ad2e232510a444409c3415474045177a5f5e6f07fbafe3496a6e357b3a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/computercraft/lang/ru_ru.json"
+hash = "c7538680429f8b0983306f1412930a3affd5e0ab47c39fad369ba14c0ab303d5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/concrete_lib/lang/ru_ru.json"
+hash = "50043736133f907be71c9d32921a5c38a84b582ab0501108fa9b34c419959664"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/configuration/lang/ru_ru.json"
+hash = "00a6abd2f1e6225ce4665dc337768af0b85ce82f184259500449e481417f66d4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/connectiblechains/lang/ru_ru.json"
+hash = "00b798e87f014f4e4ec59cf0b7a8b082975cc37205824f3853770d0047ba3247"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/convenientdecor/lang/ru_ru.json"
+hash = "0e94769f1c5dc749db7ce8fb42c85d0e7af3d88b9f5ce28e12e15d080d946e0f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/coolrain/lang/ru_ru.json"
+hash = "e12903acb8ef3d0c0ca97762b7e8b72d0b07fe38cf3d9f755158b7c40533cb45"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/craftingtweaks/lang/ru_ru.json"
+hash = "d794adac47be9f875fa9a6909a6291103fec1099b41b91f4d1fe636baf25146d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/create/lang/ru_ru.json"
+hash = "cb8ae46b2c2654a5872a73a8907035c341b83e687d908fc98e1530ae3d057d60"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/create_dragons_plus/lang/ru_ru.json"
+hash = "f60748eeb5b966f190f12264ac82b5c35d63162ba4670e7ed534c6ebc9fbf0e6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/create_enchantment_industry/lang/ru_ru.json"
+hash = "bf9796b890ac4ebc6570f070b0595989d506290f933dbe6dae627f68108e695f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/create_new_age/lang/ru_ru.json"
+hash = "2c9c9ffce6f8acdc20a876323d18ecb536067822b2fc811aebd01e7000078308"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/create_questing/lang/ru_ru.json"
+hash = "c53ab2d9f37961d820d40fc44424de6549baadb8d8614e1f03f002310780e2d0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/createaddition/lang/ru_ru.json"
+hash = "50a705807d802a8e2eda48ddaffa807e6b5f2dcf6a044505a10140bd8a895f9c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/createbigcannons/lang/ru_ru.json"
+hash = "e09ca2fd8dc9ad694cc4b000c569a1e40bda0c9af067094ebbf53dbc99169f74"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/createdeco/lang/ru_ru.json"
+hash = "428704f27344adce9882610882a24f45d6ef130cc8f706ce7af7edd52064bc6b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/createestrogen/lang/ru_ru.json"
+hash = "964169f9057e76184fd1814af0e944121c0f771a8d6e786037c13c1cb4fd056f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/creategoggles/lang/ru_ru.json"
+hash = "c666b87cfcad1c1d13c2e93b7ee7a1862fe667ed6cd2c654ec3bf136c4701f0d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/creativecore/lang/ru_ru.json"
+hash = "4fdd245b0f75380e1a7ca6be24ffa0284e5f9d4062bf0594f651f140d262fa4b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/cristellib/lang/ru_ru.json"
+hash = "6bdebf2f123328a63da8bceb42c0cb7169d0f8a5319107daa91a496849af531e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/croptopia/lang/ru_ru.json"
+hash = "4a92af3c93b375d359f712c2ea6a89d11a29db8dd0b709bca53c9bd426683f02"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ctov/lang/ru_ru.json"
+hash = "d79c40526c8c95733211fae60688bd4c5ceed8f4b6fbc646c98cc523e61577d1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/custom-tooltip-api/lang/ru_ru.json"
+hash = "1e0a23f1ec30d5337baacc04cce2cfdc6aad28eac516e9098f3c1b65ec78af0e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/cynosure/lang/ru_ru.json"
+hash = "e1f2a0a3b318a287bfc91f1d977c2ba2ab093a5362c8467de9663a03d8a37722"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/darkpaintings/lang/ru_ru.json"
+hash = "7c67533eaa95040e605e4e55b0abc42f834115f357a82f3e04540410444ddbfb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/darkutils/lang/ru_ru.json"
+hash = "1a8ed856ca25171503697ba08220ac7b11d8a54ff0614c7d7dcf8841eed409c8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dawn/lang/ru_ru.json"
+hash = "373f407c8523200fa3583bb2fbab5728bdb0e64fb0df2c285b0cde6b9cb7f9d9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/death_knights/lang/ru_ru.json"
+hash = "7bd5c83cde5000da27a7fbf14edc7e9739452e7aabbfb7f2de93a019d07ec1a9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/debugify/lang/ru_ru.json"
+hash = "9cee68e6b752d141727c6b4f560e896315ba8ab2bb92241d4d74b65b9ce978a8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/decorative_blocks/lang/ru_ru.json"
+hash = "3feab12b8c90db74705fca8351987903581ccb511fa04af0203e6797d4b47cae"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/deeperdarker/lang/ru_ru.json"
+hash = "dfe52a3e3ed5f82e8b911926beac406c6a1f5e92031b06a8416a98ca00580d78"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/derelict/lang/ru_ru.json"
+hash = "793f5639d2e3091ca05f81ff737dc15ce646b46e8fea2f4e7cd1a7e93b8ed533"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/despawntweaks/lang/ru_ru.json"
+hash = "1fa0c0bade0f530148f1a348c0513368d3207d3042357db3c35ba23512f5cdc6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/distanthorizons/lang/ru_ru.json"
+hash = "0ce059a8c6651cbf22445f011a349c51ca72c3271bdebe31301a8e2ece211b2c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/distraction_free_recipes/lang/ru_ru.json"
+hash = "d0faa23b55e5b9755cf53a2e5d2dd75294e8fd00d5c979fb6c81ac9ce96f61fb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/do_a_barrel_roll/lang/ru_ru.json"
+hash = "538d207f825986d87f55273de1e809b04f45ca91d7cd0747a0b397903b1c310d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/doapi/lang/ru_ru.json"
+hash = "bbebcacad38c4e29967cb671dc6052c6cb557df4b2d3c37b17b02ca9a03a111b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dragonfight/lang/ru_ru.json"
+hash = "43f5a5226fd26fda0495fc55fe22340a6a9f834737be67425eb3014705778af2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/drippyloadingscreen/lang/ru_ru.json"
+hash = "f02c8e69cc3d29ae3e50d95723603e0431af3da747f62f4492e2ba52e30ee0b4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dummmmmmy/lang/ru_ru.json"
+hash = "8ca4585c9f7a5c2c9f1750bcbcceecdb5a9685707291243fa6e0d0f63eb35bd1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dungeons_arise/lang/ru_ru.json"
+hash = "6e3ba666469dd625ec9c95956519971db91b054bde1c0b96ceb96ffe733c0aed"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dynamic_fps/lang/ru_ru.json"
+hash = "20faa6f1a1a6c149d44078c5a9752e3d6ccad3da52282c6f2a6dd1b4052fec55"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/dynamic_resource_bars/lang/ru_ru.json"
+hash = "440d352dc9292de803b9a11faa877166ce5928ab678de6a67a23e2939a0496f1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/eldritch_end/lang/ru_ru.json"
+hash = "6d4f26f8f8026896ff02db2fa9b20ac3f271ae0493c2b2b735d9ec964c40c093"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/elitex/lang/ru_ru.json"
+hash = "4493197da768fa257180b8569c5252a32964a8b814f7c474949fb4d2831c3840"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/emi/lang/ru_ru.json"
+hash = "62d16a4803a8e51229cf732494c86e6b7a947026d6f85fb76fe2d43154fb24d3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/emi_letsdo_compat/lang/ru_ru.json"
+hash = "33a203702ba1335fb185c4e6b21a006cd356b04c62d13a9d92c4a514d0e4163a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/emi_loot/lang/ru_ru.json"
+hash = "fa8a5ef32ed0b0b38f158561bc442054afe5dd0ce2bd89c94611a9bc91406025"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/emi_ores/lang/ru_ru.json"
+hash = "b00b975250cff60128da4a36d78cb1935c1fb7f67761cd70337cb787acccd8eb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/emicompat/lang/ru_ru.json"
+hash = "43928d2c7059fc562f8446011078b15c38fb4bc484534c3443cbdc273b98fcd9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/lang/ru_ru.json"
+hash = "0f17ea458566d21c84e40c7eec075a56625007e44bf0667c9907f4fa9bf10318"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/categories/cauldron.json"
+hash = "79bcfc88350126f21a6119d780a0b617e2e4f49a0051d431643c8c75d9217fea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/categories/kettle.json"
+hash = "969a4ee0bddfbbac40e68eb803414d7459be1fcec6564996b071c0b8eb5c3ef6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/brew_of_love.json"
+hash = "a4772da142052c7fc641646d49979a588d942ca8c88a607c83559f22934967e1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/brew_of_sprouting.json"
+hash = "8b802ae0eec8ec82329cae62693c6266403f9acb09b9d8f45028d6a8cabfa089"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/brew_of_the_depths.json"
+hash = "72dd18ae37fc97f2795b6ab773a9df643e6466d1a21e0add427ddbfdf37aba7b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/brew_of_the_grotesque.json"
+hash = "e67c5f71144ad8ea66f00c8b45a9cf941066c26d289e8a08840f4551539805e1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/cauldron_food.json"
+hash = "0898510a289ad6973826dae0bae04e35f129b0e350b63deaa425d5d00b861ed5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/drop_of_luck.json"
+hash = "bf02e2e4e489f7cdf48d8a2ee36187cb27a697bc1d1d9d5e0c43ae606053924e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/flying_ointment.json"
+hash = "08345367f21955675a1e6e4ff7f44a9ab3cbd03d725e59d382a8bf20bac6ad86"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/golden_chalk.json"
+hash = "187e58d1ab7bf8ead7df1e1fcbd47abebf25758cd861681c3c5ee11efbf384d5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/happenstance_oil.json"
+hash = "b5c624e7f1404efcb695615d12e82f20992e374bd75934cb52e3f281d747861b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/kettle.json"
+hash = "43fb99a63a07df0dc8d78e88cd7e9893a56c95477125784288ed0d1e453b398e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/mutandis.json"
+hash = "890d79397b7c1a03abc9364555b1823744a0e46d042128e58a768ac6a0e3290b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/mutandis_extremis.json"
+hash = "49b78b24cde5285f4dbedff77c456d192817f6377ef209a78f63abfc9f88c32f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/mystic_unguent.json"
+hash = "518570ff0bee5494dbb36fa1c7a3eaa31baf083c9e7b8237c799319ecf13f3ef"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/nether_chalk.json"
+hash = "910d103c9ec67a833ab5c0cb0a07c579d4f6b584b324f6ad082c88c83470ecbf"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/nether_wart.json"
+hash = "eaaa09c3b725edb4e824b5d1e70133ecd99e6907e9448b1e9ea9dfdc54e2e260"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/otherwhere_chalk.json"
+hash = "25a51f020e4a35d5fc1ffc6fe3f90cd9dc4752176b2b8b50dbdb59fddece59c0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/redstone_soup.json"
+hash = "39e5af4641e0866ad1b955c6a004b0adb4593f1c9221808af0c880e42131dd44"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/soul_of_the_world.json"
+hash = "f8de4b65b42598eef5c889c9667f3f4d959d1ae9285cccef528f1945db4d0ad5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/spirit_of_otherwhere.json"
+hash = "7b7c306c138530f47aec78a1b103942a4ac6af00bcf1740be3777bd12732321a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/entries/witch_cauldron.json"
+hash = "f8e934d8255813bf9fdf081e11bc17cbb5bd7ba81036c56257dced4848eb7985"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/templates/cauldron_recipe.json"
+hash = "856100061a7cef645db0e946477962578d1d4a631a1beec9e6bbc7c64416aa00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/brewing/ru_ru/templates/kettle_recipe.json"
+hash = "edb5396623fc299d4d140945e4cb333126042559a2fb7914ccf920eb461ad990"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/binding.json"
+hash = "77f56071c058c7914f2a5eabb6c697e59d720e7efa3d608c2b90458273f19464"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/charging.json"
+hash = "070e54f1323c6c7fd3fb39be294246971415a1a9e77a9736d68cae38bdbf0894"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/creature.json"
+hash = "ba93751895bd93fe97c85e02ac062a0b4585fb7da2731cacfec318f82c758d23"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/curses.json"
+hash = "7ad3df321e9f1855ec7f084c9585cc64992d513c61819c2ef046d7cc32bda428"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/infusion.json"
+hash = "e8925ee765feb7c9e28db89235ec638a916290667a39d95a867beb0e907ecb6a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/performing_rites.json"
+hash = "1b62d5cd5f8530856fe2d2fd84382e3c307d45bbacdd9213dcbc6cf8ab16ed85"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/transposition.json"
+hash = "a80b4356910ba837c37adaaf14ef346d15b5e8629cd77bd8c5e9b3003f790af5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/categories/world.json"
+hash = "103d34bb2678aa5530438b580221452b77a53e9acb40c0d1920988f3eacd314c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/binding_familiar.json"
+hash = "001018240890e80dd49e0f9b1d2c3d8bee94b5966a90f79e9873554f2bc4cd18"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/binding_talisman.json"
+hash = "eb73ddfbf9bf8e98eec9d14ac28d566de794730c7842b5765eabcab09b8ea66c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/binding_waystone.json"
+hash = "94252a5c68566415526fa2015579074e13bb1c3eec645862bf1e77a68a802299"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/broiling.json"
+hash = "f8f1f2250de2f780d5e7a17c165dfb4499951a3592ec573a75d86d6c8b249da2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/casting_curses.json"
+hash = "3c7a2ec4d869f243a5b2fa9b71374f47a87325f5db05b7d08aff5e6accba5901"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/chalk_circles.json"
+hash = "46c4ecd44450e612ea6cdade4adf242798a4143eafc5fd501e5d9d54ba1b023e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/charging_stone.json"
+hash = "804745a6ca652426f8c4f2e6534deed028dd6002fb1231438f6d4f9903f04597"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/curse_of_blight.json"
+hash = "b8408c312af15288da380574b5c0bb016d15b7197cca09a580d4ad79e52b7cbd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/curse_of_misfortune.json"
+hash = "9c416830846e21f2bc973dbb9b5bd71e0bdc26e0412f5520e9537baa6b9061ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/curse_of_overheating.json"
+hash = "54a94f40d4a99c613251b6f83f35ef5e6ce6b7f85faf2750c094c33c97f5abb0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/curse_of_sinking.json"
+hash = "ba263eaa497e4e71eaf104b3b383841ffd626b0baac6d1eb4dda5c4f224bb440"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/fertility.json"
+hash = "a2d8477500d5381caeb1b4ecad7240be98bb233dbd499301d2ddffe06365fc11"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/forest.json"
+hash = "58dc8096727bc2ea3f481ac23cdb895794e1905290b0c4f7f835d247d569cb8e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/golden_chalk.json"
+hash = "576748bfbf31aa34c7cd00fc19000444efe3507bc2d2fb252a9d1e08b6b46271"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/imprisonment.json"
+hash = "573659bfaffacba5b8ce4115133d554e399a066a8a9a56d4335d460aece58b7c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/infusion_broomstick.json"
+hash = "668063e5e0d91382d9c68d908a8bb4e74b87dfc53ba2484184b5f1f911048638"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/nether_chalk.json"
+hash = "1b0b53af548edceb5065dbc77f40c22834f6dfb6571050968ecc6a520f42cace"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/otherwhere_chalk.json"
+hash = "bb7a03633eb51eeecf14eef98797b78bcf572e9d4dba0796438a03514c7b2374"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/protection.json"
+hash = "5dd4fecd6cb9a1ae503c25f3771e45eeee79cb99b67137198fa80bf350e0ecdc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/remove_misfortune.json"
+hash = "8531afa462ad017b5b24ae4aa866cb7fb0a73eded863ffd3973d1045fe06cf5a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/remove_overheating.json"
+hash = "02fdc811447b45937dd33b576a195b80b681756ebf29db3d193d11fbc5e8ed87"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/remove_sinking.json"
+hash = "f4d74413ae7ae6d04c03b0072f75e128ff9ac1a800929c22aa6775ac615c91dd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/ritual_chalk.json"
+hash = "7af88e7591b45a46dbac862dcff45430e94888aa0d8ce973ffb39d99e09d8550"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/sanctity.json"
+hash = "3021c7e46680ce3be09165135b69a86a821434f93ca1fa59640d36ab56c72fdb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/sky_wrath.json"
+hash = "0a8d73fd129af0353d0addf48577e537228cb6347cb4d8cd9e3c9f22af6ef475"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/summon_entity.json"
+hash = "79a1cae724dcf542990b2b5627c1df141f7c5b5c8e2ab64fb434154853a001e6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/summon_familiar.json"
+hash = "da1d32cc846d187c92facf88e6582dc457f5df29a1a9e5659bb673cef7767123"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/total_eclipse.json"
+hash = "14dd5627a77895f74c1c3362316af378fe655a2717f6bed49ea777628e63802d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/transposition_iron.json"
+hash = "7f3a47fbd7be45fc37407face2e51859537fa9cf796ffff612ea717f31446c1b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/entries/transposition_player.json"
+hash = "4c7f240ab8b3d6d0546ffd81a2ff7fcb41fef4d26509bad691da38d8def60f67"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/templates/cauldron_recipe.json"
+hash = "856100061a7cef645db0e946477962578d1d4a631a1beec9e6bbc7c64416aa00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/templates/rite_description.json"
+hash = "1257facd8a01d6f127559125717faba8762e8cd559cb94e8ad5d9904119ee18e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/circle_magic/ru_ru/templates/rite_requirements.json"
+hash = "07853615ac861c7cd075763d66b779adc818dca56877f8d3917dad2c0612e1d6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/categories/collecting_fumes.json"
+hash = "7a5b75138ff2026b10967250815e5a774248d0491bbcabd07df49c3d981a337c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/categories/distillation.json"
+hash = "b4a353fdfb76d0802a54d5d3f3f3ddde579a841a7edc547da05097d65190bb79"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/breath_of_the_goddess.json"
+hash = "4147674f684f2a3153eef6a2f2f67e2cc42da37173eb0667a9a57b9b52195434"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/demonic_blood.json"
+hash = "187bd914edc7b83e68f445ba143c5cff122ecc81de5d466b8565ee3ada030d68"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/diamond_vapour.json"
+hash = "c6c9564e522f3398442f0029b741f5dd2c1d073380dd63d6d211d947500e1125"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/distillery.json"
+hash = "75c859d612c916d906453d87454505cdc00c36c2cb5478106e319a9aa84ddabe"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/ender_dew.json"
+hash = "1b51d0556055e0cf87cafbea352af00d743eeaeb8a740d2f3b16040f43192067"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/exhale_of_the_horned_one.json"
+hash = "9caa8a3a9d979e7dc12077983415f5417f36a54f89ac002f12d7c7e1a9bf9d54"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/foul_fume.json"
+hash = "d0d2735bc6194090d9b08fca67dff37a0316d07b3a6693fd17dc56465cb2144a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/foul_fume_distillery.json"
+hash = "03901892eb2af070ad5b48af4ada313db729ebcf11b6ae722b55ad48119e2187"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/glowstone_dust.json"
+hash = "9f6d1d0db59a1a79ee536f960eac00fd54b937821bfe84a6023789da190ff4dd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/gypsum.json"
+hash = "ae973e5c56526286d2f0c2e8bd5e2702ac7f88942ab9c6b33243dcf4ac196671"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/hint_of_rebirth.json"
+hash = "cc8b681f3eb2eafe9b6ec056f4c7d4adf1d3d1160c6e8858979a541e2b284652"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/odour_of_purity.json"
+hash = "3234c544b742a39f34b63ee5df1ae6dc22250c2be3e7650c46dec906fef43798"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/odour_of_purity_distillery.json"
+hash = "1ff768113969ae7b4b76b652ef72adc3bc2c28df626ab248da4e5b12e44dcb09"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/oil_of_vitriol.json"
+hash = "5318546941599f0ecaa6c8ef24a0442f8f4c56f90972445cda28e80d7803a766"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/reek_of_misfortune.json"
+hash = "657110a36125e89df7a9e740875a89f9a168569e8e5b8b6b1d4e1644622c3610"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/reek_of_misfortune_distillery.json"
+hash = "e80331f93bb9fdb637879c7b0d5b94c0cec6daf63130adbb46fb7d76ab95007b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/refined_evil.json"
+hash = "0367daa44c77cde2980db5d454d80c2c0551414b96709de85916b66c80e1c2cb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/slime_ball.json"
+hash = "a79c2f4b02407e04ea0a0978a0e1eb855f21a07603ff7cab60036b85c9532ba3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/tear_of_the_goddess.json"
+hash = "40240c39c1416c7ec78026fc3da8ef85f8dd2c6cef518644b030fb071d9167c0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/whiff_of_magic.json"
+hash = "ee619a839cd904c0f73b3447e676c2d2c08d0f1e10958557192a0d8a8c6bfb27"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/whiff_of_magic_distillery.json"
+hash = "99ce2e420f215839e5a9e7c82d59e0279e3d3682c95fd50e7f4d342e611215c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/entries/witch_oven.json"
+hash = "e10f074d7cac432bacff9b47d12e1d06c3756e8188af118281b529c43b20eae1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/templates/distillery_recipe.json"
+hash = "239be3b87ce31727396afb7dbaafed198737c7c0f2a4273e0ab2815c7dbfd838"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/templates/witch_oven_recipe.json"
+hash = "9456e454a9925c5543bec18deff80bd8d7b8245272f5bb59d583b8fb0346ec7e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/templates/witch_oven_recipe_duo.json"
+hash = "b706587bb34084bf253871c00c3aab8e25fc65c6e338cadd9dc64c1117b9812f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/extraction/ru_ru/templates/witch_oven_recipe_single.json"
+hash = "6addcbfc23323061a13416dfb4bb6ac35ad1937a1c8105cafd490a8e3cfc99fd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/categories/additional_resources.json"
+hash = "6f5ebbdbe4d8080d88cd5b5137d1c99957345f4dac57a8acec323adc159baab6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/categories/altars.json"
+hash = "cc3dbabd6ed5d108784be3295da1386b10a9f78041309d8ad9a85ac2c8fe3f86"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/categories/crafting_materials.json"
+hash = "3f96aa783f3c260e1865fd64b881cf3131b6b2492d01f2e0de53e41cce03249a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/categories/familiars.json"
+hash = "25079a007315266bee8368a9b54a191f6ba96b01806156a4492b57ee13d21dab"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/categories/tools.json"
+hash = "2731e17df90642658c79ea54570b52e30b85fd75bc19eef6e46a11bee140892b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/altar.json"
+hash = "cd40d8d5b29af556723982ebfa1c07bd67e0985b16a1b20da874c2899fdf0126"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/arthana.json"
+hash = "352584812ee9b857f9e722d471eb5029ff3428671501d468c184ed2b857797af"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/attuned_stone.json"
+hash = "f648f35ac642abcb801ca8aa449b3e4e69af4f79d1208c6141d264918c984ed2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/bone_needle.json"
+hash = "da19d613e9fbf8e3207e0982a28b850538e599a5bdb6446453f87d8a86f54be9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/book_brewing.json"
+hash = "ee2965009c780fc18743f8954a578a99741e876d6b0d16b9045b31834c2bad13"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/book_circle_magic.json"
+hash = "0175b68fd0f186caf7bca6a9f7905581e563cd4407e2c9e674c5d3163fb3a579"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/book_extraction.json"
+hash = "21199a5b4c8778c7d8227f37c716b4808780233d4d159bca3c8323e1f7bcdfc8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/book_herbology.json"
+hash = "00cd226e472faf65233464078cd03bbcff5db1ec8b3b7e2ee94b0c1aee629017"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/book_poppetry.json"
+hash = "45568cfe300fe8616ce68c074daa00568401045039dab55a8c1da4a6d8fa1f56"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/broom.json"
+hash = "3675845911a8ff041f65f36896d8117b026f58c477cd5323422db81e9ddd5dc2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/cat_familiar.json"
+hash = "abd847dc88e61e8ebd4ffe7e88fe4bf4528098036bafec12a030d915d32fa933"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/chalice.json"
+hash = "9fa4c88514cfff6c9aa717adc82eeb6d9e5be34661745b69696407b95f7902c0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/earmuffs.json"
+hash = "8dc276403a5651c75a93cd1717673fd1cb839178ecc4b9a4c24012f1778dcced"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/skulls.json"
+hash = "720b1b43a0efdc3d31f805c0ab2690f752becc6c42a07ebb23234a13506e4d50"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/taglock.json"
+hash = "7756f6c79292bf7c4658ac3c38e2d77c89fb228f9c770415710272be6cdf1e8f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/torch.json"
+hash = "c8ca3f797fc8ad630a4c35680acd881cc2c9400951b198558c7d4dd4f3c04e7e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/entries/wicker_bundle.json"
+hash = "355a88a164380641094d403f3de77ed62070b30d6b36e68e76dc18409f8c8f10"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/getting_started/ru_ru/templates/header_text.json"
+hash = "f5e30bdec825a8b2408f1eba4b02cb7887ac09e5577aad3835e45ddad613ca68"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/categories/common_plants.json"
+hash = "43daad6b3517e84fdaea3d2a2d726d82ebc2cc3647f0b6209a5c247c01d06072"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/categories/mutated_plants.json"
+hash = "f16f0dfd8b2309764efd7bcfd6e92ee6bedc4941f96268a7c85996e6475bd009"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/alder.json"
+hash = "cf94fd61cacbf6e3f8d03a2bdb82053532543f46f999da4f6eb9b5f54001825a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/belladonna.json"
+hash = "e95f60e0ba589692b3d9b9d50a9c2773fa3e5b3390a9f291f7467e0b1878de1a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/ember_moss.json"
+hash = "3864c6fecccbba03a488c64fba8a974438092fe787436628f3f4e1ccb756ced9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/garlic.json"
+hash = "10bf76dff3b4792e294d2db27aa6e35d7c5e97774a4136ece90f06e34992b5cc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/glint_weed.json"
+hash = "08964d28b438e172093db16a7de28a6d75e01bff890ab1c127c98446068a3f8c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/hawthorn.json"
+hash = "afde4895a23c43de2ee06bf782ce2dfdd3f40ae4adacf6dba9f6c481b6014519"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/mandrake.json"
+hash = "a4acce2e3e540a5656d23ba59db957b3d71bb3919056cd38bf8fa59849c1ef35"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/mutandis.json"
+hash = "f08356355d17c6a6db61856f6ce6e724367d15aff4366ba77c64bb19c3e27615"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/mutandis_extremis.json"
+hash = "6373f65d7de6c007e96106de35bf1f130938dc0652e78b33b273c8109d2e0daa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/rowan.json"
+hash = "562254964343d2494aba4f06842024c44010c38c52a847c9d3ef7c6937f13318"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/snowbell.json"
+hash = "6a443c294706b73d3a46d0a87f121c1208094c4467f34e792f8dbd77c9c1ac3a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/spanish_moss.json"
+hash = "b5b38ff2d5b04b52e5d18e17c8d80afeefe81be4ff1830198d2f7878fe052c1c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/water_artichoke.json"
+hash = "ffc57f722cf62cf0f72f9d8129e14c21435b0c6d610490954740bccae4aa2730"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/entries/wolfsbane.json"
+hash = "5d9df2c41b86139a89cc4a5d647ade389c398147b4e544b2a082e1002cfcb757"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/herbology/ru_ru/templates/cauldron_recipe.json"
+hash = "856100061a7cef645db0e946477962578d1d4a631a1beec9e6bbc7c64416aa00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/categories/creating_poppets.json"
+hash = "7901347fd41d9b7d59948a74ae469fd64fbe1b56198cce08fb9981275d3cad34"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/categories/infusing_poppets.json"
+hash = "d26bd45f5bd85d62d6c9addd65b4770a8bbf57d80b6f043ec4b575dd4350ed95"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/armour.json"
+hash = "7ea83fd0f6a12b83be38e066c6953d4469df30f2036f8ff539decf4fe81f2b2d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/earth.json"
+hash = "3bc86cfc8015cd803017f2ef424923ef6b63d26b4efa1d38d84faca8c6ba5947"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/fire.json"
+hash = "e041ef34f9400cd4d6a82d3971f993aa0e23e0aad87dbc4b61bdeadc9d677eba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/hunger.json"
+hash = "e50f264bc36c79967978afd5624a397720944b1b577cd247a011239cb8fcf9ba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/infused_poppet.json"
+hash = "ae5fe9d2b65b022173395d603b6d9a4eb86ca9321c9ef0034ad70da915f2ff09"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/magic.json"
+hash = "ee91c38a5b2ec0bdb1da0a345671ae97ceaea3d5f5cfe80b4f009238644fda72"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/poppet.json"
+hash = "bbfe48a7c8236f7e4a56ad606b314e6be9e2b6db60e4d5a4afd7c88d783387ea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/poppet_shelf.json"
+hash = "7476fc5c1281ca372b94d4cee1bde28d382c6a27790946af343323217379552c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/spinning_wheel.json"
+hash = "2c0b8d666ad9d55e0fcb63def2c9ac4e6c0c7d4b530a424c2f59d299ecf38cbc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/sturdy_poppet.json"
+hash = "da50df2c66a3cc1adf055abdf9e4ab5467de8171f5e41fcd220f69f0d8e41c38"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/tool.json"
+hash = "46d8d0165da7706f5b84ef9835d4b0acac65bb7fa5b6d40416790488dfc0663c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/void.json"
+hash = "070b70e5f86904e8bc659d6363582bdf5d5aefc8593d5376fc742ab76b7f67f2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/voodoo.json"
+hash = "542282cfd486bd989d3eed1a1beaa52f2a36133911705430e8e95d795d8d2bca"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/voodoo_protection.json"
+hash = "de85dda2486cba8c5107d82e0a5c8940500edc61b32614634a7cbb772dca42bf"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/entries/water.json"
+hash = "84b1fc2972638c037d7acbd5250ae2b844be045ee7f0a661c15fa9a39f088dc4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru_ru/templates/spinning_wheel_recipe.json"
+hash = "a9d86f6fbdd541708a2487c3329caa5ac13982028c785d50d34e9f9e9fce5db1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/endermanoverhaul/lang/ru_ru.json"
+hash = "3de89584db78066dd3301e39982e897be434884e78011bb32c3794e3e61f41c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/endrem/lang/ru_ru.json"
+hash = "c7734967f2790214662fd3061ecbcdae4d1beafa298d733aa34a49b613bb68fe"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enhancedblockentities/lang/ru_ru.json"
+hash = "a2b2a8e6299f2cfca7a38bd355cb1e19f117df894be9284263efca405989124d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/enhancedcelestials2core/lang/ru_ru.json"
+hash = "8093a89622e98b47923e9d39b032b9865d87fcbfdf62664dfd15111536efa9a0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/entity_model_features/lang/ru_ru.json"
+hash = "d7c9e8daa2203dd75a35b3e7aa07672d9fc9b0d1c20ccb3ac33fd892fc8f8ce7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/entity_texture_features/lang/ru_ru.json"
+hash = "c77efe995bd8cc268fca927a947b728d5a998c13b250261e29ee68b4e7c702c6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/entityculling/lang/ru_ru.json"
+hash = "6c34f7343d7ef45fd0112228d351e8a541e2ff1b70687c191b9e22e5359673f8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/estrogen/lang/ru_ru.json"
+hash = "2490459d092683913e2315c667f7ee8f326ee002770ed2b0f17081cb2e933c00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/eternal_attributes/lang/ru_ru.json"
+hash = "749933518b786c8c202f3bb62983f87b03c9a6af9bf999ed7406da1ec08d59e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/euphoria_patcher/lang/ru_ru.json"
+hash = "13a8a56477269bfee4d57f03f2d47aee0f2529c5e64c55f1cd35ac3a5e53c1d1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/example_mod/lang/ru_ru.json"
+hash = "80a942798333df4ee2e7980b59eeb533ba0357e012eeba7c3a888205bbffba18"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/explorerscompass/lang/ru_ru.json"
+hash = "f340dc9aa212bcd22ec272882cab33496d915b8add62812c60d75c27e8666e1e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/active_formation_plane.md"
+hash = "e3f8284634e5d03c0a98822eb8400c00975418687e14f0a8a5eb788f9adb1c47"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/caner.md"
+hash = "a428d9d7b60b7df03506dd4d2e1261b779c882a1161a9de12321f8d9b6e027ad"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/crystal_fixer.md"
+hash = "71f4986f9eaaff094588f5bd94a1ec227c9ea6d891e34c3351e8f5c003a809d8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/epp_intro-index.md"
+hash = "c5ef826de9257151aa40ff4246764a531dffe86aa09bb967f26d24dc975ea3df"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_charger.md"
+hash = "33db0807dcdeae6cf11ff84be4e5c37d33d3c00403df3c3da059e4164c3c7bf5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_drive.md"
+hash = "f4449b17b99bf3cfe346b4c6f631ef3e267ed82c2743df2bb627cfc900a8846f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_inscriber.md"
+hash = "de1cc7ce2f38a6498646cdbbf435e9da2932b25244b5445b3971199db3599962"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_interface.md"
+hash = "cffbcd56b713fb2ab58fa4bd99989f77ca186e61aba9997b2339eb30a9b03480"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_io_bus.md"
+hash = "28977817fbe31707d3599988601914a1f73865c81963b21b61e4ac32e6fdcc92"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_io_port.md"
+hash = "2df11eb3185dd6be64d9fdbaa183dc965e5bc2bf18b2c7d024372196cda45a42"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_modecular_assembler.md"
+hash = "5e67463e04f4af3f21ae41e4a0dc3dd6c0fb6e961a55cb4454635de2fa35ba3c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_pattern_provider.md"
+hash = "f95fba7efef287fb364aab40a687bbee2ed30f797ed56183e4da502c4c533f79"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_pattern_terminal.md"
+hash = "4e470f0e8318c2ac3fd4f99210379110f4e9641dcbbba6acad501186e6d4a36a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/infinity_cell.md"
+hash = "87b88051d328f24f82955a2928af5560a54ec276836437e747247f068e8590c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/ingredient_buffer.md"
+hash = "a0b4f8142cd31e017624123f05b205f2c7b8b531e58a9f4c4f8447553188073c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/mod_export_bus.md"
+hash = "12ef2eac8791ad6d999633a2325b9043e1af485d1d65bbe97be94cc36a46f8fb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/mod_storage_bus.md"
+hash = "46e8062fc5acbfb01096c8f28b074185aac543b51ccfc3483b5c3f614bee58d3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/packing_tape.md"
+hash = "4ebbb9818c400d5ebc2198d22fa281cc14fdb5703322a09ad1c134995f571c40"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/pattern_modifier.md"
+hash = "661187bc8302617b5bbc643006fc3eb64813857bf1d8d673a41ea55fbc919a1b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/precise_export_bus.md"
+hash = "131da2500259e9f1bcac9204265e1baea8123d12e6e875a0a174a150230cbb74"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/precise_storage_bus.md"
+hash = "e4a90ade6d0b85e0dfdde48b35e4820d03c3d219abe9773914927af785c4870c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/tag_export_bus.md"
+hash = "64a09809856ea7f1d37759b4145f631c4668b577435405e52f8d425a88b243b9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/tag_storage_bus.md"
+hash = "2b912a83a7efe3dcab9965210097b5f8ce4cb61a395ef0c7703d1a3d1c6ea856"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/threshold_export_bus.md"
+hash = "f1aaeea7c1770ad3ed18e064558ccca8f2526765e9ebb39bad25728e082c1996"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/threshold_level_emitter.md"
+hash = "972ce3fb2ff18a6c6b8330ab5d8816aad626136c2d6e1bc5ab192fbb2b92ea26"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/upgrade_items.md"
+hash = "f83925506399310514acd2b883cfb9ed5d9136caaff5c6a4eccc051362cdbd6b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/wireless_connector.md"
+hash = "b10ade8042ef499b6bae4fdb2054f6e81049d3dfa47491514082a444186922ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extendedae/lang/ru_ru.json"
+hash = "1e4fe328c4cdffa8024c32499842add8c1f88dfcf354b24fb9dfda0bcbdc250e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extra-mod-integrations/lang/ru_ru.json"
+hash = "9ab9a247ebd2f748727da130756448519f4195270485f02f5a83625534179930"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extraspellattributes/lang/ru_ru.json"
+hash = "a7afbf0c836df12b3b1f60087721c47d03d4a20028644495b54d5ca7c6102ffc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/extremesoundmuffler/lang/ru_ru.json"
+hash = "571648e15218297a50177e83fce9deefee96744786d56a026dc76f85035f722a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fabric-registry-sync-v0/lang/ru_ru.json"
+hash = "ecaa529a3eda2d6ebf3f53342a503c78e35e8becdb5d24389f1767607af11dea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fabric-resource-loader-v0/lang/ru_ru.json"
+hash = "d34f419b353e3f77be691d9cbb6c77c66c98706f487e4b1ba96055f5a76196fe"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fabric/lang/ru_ru.json"
+hash = "e7171071b100a473a226de861aa09446e2cd8b8113d86b8c55b7f1c4e044326b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fakerlib/lang/ru_ru.json"
+hash = "56d1e43d128113d280313751a3a0c11e073f8198807709353c5bcbc9a3da13bc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fallingleaves/lang/ru_ru.json"
+hash = "bb949054477844b6f8a29790e40abf43115cca895ce5b90a12b73224be2aa55e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fancymenu/lang/ru_ru.json"
+hash = "73211aa28a31fce5831a71ace5efbc403696cde94e5c9a9e4ca0b88ca148063f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/farmersdelight/lang/ru_ru.json"
+hash = "09cf725bf9e69e47f9bd76d35681354402d27b6d15d80d16ffe05a6dfdfe313a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/farmersknives/lang/ru_ru.json"
+hash = "2925de59680b7d5ded3cdd60365327f5ce67590d6952748137d517be7c0c03d6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fastpaintings/lang/ru_ru.json"
+hash = "6ed34756d816718825f125636fb417fcd09e0b508cf0112263ec1fb55b26429d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fastquit/lang/ru_ru.json"
+hash = "e5007cfd9191b6efea8f00d703603029cc80d5e0dc4a7adc8a498a49ef43bf28"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/flywheel/lang/ru_ru.json"
+hash = "59ab2df8883712f2922ad8bcbd9699384455ab364f7a79e16ab940010cd4d79b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/forcemaster_rpg/lang/ru_ru.json"
+hash = "641a5c6040e8807232d9bca1b88b792c26cbfa09529cf86fa6bf0f80cb0897e7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/forge_tags/lang/ru_ru.json"
+hash = "b4be8bfd8e148d7c568dd4805a79f3fe69c45f5b595d79a9487a55ffee9d31f0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/forgeconfigapiport/lang/ru_ru.json"
+hash = "58b3c19016c9a8ea7ea36a1c5fa7121d57e8000741a1cc0a94d1037b6d461b1d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/forgeconfigscreens/lang/ru_ru.json"
+hash = "cd1f0215ad91151ad7392eb5eeb44d93fc8840dd5628688a60e221c9f34cef6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fractal/lang/ru_ru.json"
+hash = "5a5b3d9383b51929031e135922d678f451275edd7f8299f55a711d2ea948e6f8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fragmentum/lang/ru_ru.json"
+hash = "46d153624e2f4b7952f82efbdb732b6ca197221ae91ad9bfaba7bcd57be31682"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ftbchunks/lang/ru_ru.json"
+hash = "809d6987021736fd926c65fcbcb4ba72018369610385fe6e951a64f16d313821"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ftblibrary/lang/ru_ru.json"
+hash = "ec71d87a912c7c1a5e6dc824b822efafe28059b701f3ac30c9ca017b930cd8de"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ftbquests/lang/ru_ru.json"
+hash = "955c558d6d400bdba8e4b8e7baa292488241945f928ce188fa1d7b7d59836161"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ftbteams/lang/ru_ru.json"
+hash = "fe400de53bdbf4e13a6b4526f5ca5e57b838b4e60343b612d10ad1b7626ea8ba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fwaystones/lang/ru_ru.json"
+hash = "b3ca89f8aa8c81d2977887f64d510cf11ab42a73d1d831c41541e39f0e8f3791"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/fzzy_config/lang/ru_ru.json"
+hash = "c2ad3692cf685f7d4138e801f9805d77cac4901843c2cfca8977cbb2aab6b99f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/geckolib/lang/ru_ru.json"
+hash = "2abb1faa5fd188d2d2190b418a708e6bd83377592fb2a68acab38a4ce211846d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/gimm1q/lang/ru_ru.json"
+hash = "ec85da6c79e3ac33c907a42c882be7c4be2b37627bcb1c64d803ba2e3aef0abb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/grassoverhaul/lang/ru_ru.json"
+hash = "bbb49e4c275154b258f36147514cb25c318986e5a6945b4b25e5a4c6e5d96fbf"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/graveyard/lang/ru_ru.json"
+hash = "b2a86cee4a4a280a82a92dd7f7e94a592839a52bb678c684691048d3ed10e5e3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/hamster/lang/ru_ru.json"
+hash = "93941917a0977602d2412c54bcfed9b3ad012cbb3acc8b574c5d74eb235743a6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/handcrafted/lang/ru_ru.json"
+hash = "2d907e806d85649b30d2a4f1b930471bfa373026be1c99b4ae4fd616ccb1e617"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/hapi/lang/ru_ru.json"
+hash = "95a4ff43ad35192351d93e17ba90a5062a89d997304540d9bbcfe9f65566b909"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/herbalbrews/lang/ru_ru.json"
+hash = "ab16db3b29d9fe0080c232e620e5b0b697fab9e9ec20db06ddc33d53ccfba3a6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/hexcasting/lang/ru_ru.json"
+hash = "daa92c56bab655426fe82f80b0ed252b0637fda2c390aa2bdf124b030dc62eb9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/hybrid_aquatic/lang/ru_ru.json"
+hash = "9d76977848111881ff65fcea353ae36b42eac8bfe397c55510bdeed47402dc00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/idwtialsimmoedm/lang/ru_ru.json"
+hash = "dcf6e99f2b71eff4a3ffe13e500a55532fdc88f92f914eb99748323cd9f626cb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/immersive_aircraft/lang/ru_ru.json"
+hash = "75e17f97af30aff7c7e84c29603fe0ca22cf56fe28dc889a62a6c46e2e694ff9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/immersivelanterns/lang/ru_ru.json"
+hash = "bd95821d1205fad068ee5be314e83d794cbee758e1c4b63820b47a94e0f4d997"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/impersonate/lang/ru_ru.json"
+hash = "44cb1154a94aa862d9b482729b4b2323cf029dcc2e87f71f6e59e9ed921a067a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/inline/lang/ru_ru.json"
+hash = "3913ea6c58c9820746aed69e72dce3c1fba1f395c3740592a4cc8e7ccf80e54c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/integrated_stronghold/lang/ru_ru.json"
+hash = "398d9149bdcb61b65241ccaaf6aa4f52f8979b5f278b08ca16af5bc61c8ba5af"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/inventoryprofilesnext/lang/ru_ru.json"
+hash = "3185bad7111aeb0dcd30132b553eb250c367d06e205b72bbfafffb694e9c6618"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/invoke/lang/ru_ru.json"
+hash = "49e2cb55bacbea375329ad54dbbbe40ecc8f61ea70c50a86a6c66da072453639"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/iris/lang/ru_ru.json"
+hash = "d83f60ccd22a08b985948f2705b2422c5f171628760417e5e7fc1c1d5f2583fc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ironchests/lang/ru_ru.json"
+hash = "62ebccfce7d4e770723e0b49808696e2851d5cf285f3b55bd6bb14a9d59f2554"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/irons_spellbooks/lang/ru_ru.json"
+hash = "a801ace8a54d830afa02f8edfb59c4820177e45d784a0893d67ce255a508aeb0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/item_obliterator/lang/ru_ru.json"
+hash = "a8b777a225dcdeeef6045e2ac5ca1a9d140f33a7dd311dc769024ce7c7995e02"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/itemfilters/lang/ru_ru.json"
+hash = "435a09332fac8fe53f621bbdc01303eaf8ab197ee4f386b8ab6d7a77bc78a728"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/jade/lang/ru_ru.json"
+hash = "45d27162046ac134281a3f53504eb88e1d4199d39e3eee6744f8a1ca7ddc1f7f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/jadeaddons/lang/ru_ru.json"
+hash = "7d0f352c0df03c09f41d9e6ef7ccb301e31f2126524926c9328d7086f5c46ae4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/jamlib/lang/ru_ru.json"
+hash = "f60b4f70e1b94f9d02e37ad0aeb79bbc330f54595ae6cec5b7b8994a47e14f88"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/justenoughstructures/lang/ru_ru.json"
+hash = "e41477e9e8a5e143595101771f9218ecb624d00283fdbfd668c70464026a2956"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/justhammers/lang/ru_ru.json"
+hash = "e3c92a75882b0b8e55f6bab1d5b6d8d4425a9c4ccf0c75095423983d6ed04c35"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/kibe/lang/ru_ru.json"
+hash = "920f170d4f4cdbb9f67bdd4c4ed7392189b5ae8d63a6c7fc0350120fd74955fd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/kittyconfig/lang/ru_ru.json"
+hash = "c48fc681fea7deed08e3ea65748c0bc30d4d8326c07a47551b1eb6ec8ab92f85"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/kleeslabs/lang/ru_ru.json"
+hash = "4a80700e81bf26e565138e41c0de905d80001612e231b6d06584218aee686033"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/lambdynlights/lang/ru_ru.json"
+hash = "e991400be5e910efd306b49ea693d88e0d156c0195335e40a6492367bc68065a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/lavender/lang/ru_ru.json"
+hash = "643a5473cbc848bcb7d522a46d3f6b1558cd12cb67ae7515cb62c990433d91b0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/libgui/lang/ru_ru.json"
+hash = "bcae34934aa0474eb7fdfed492dc0c7f27ba6858b7536bd20393bbcd5339578e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/libipn/lang/ru_ru.json"
+hash = "912eecc969813c17d7e178f99538b7489cfd3ffd6057e105d1a5748f8271581d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/libz/lang/ru_ru.json"
+hash = "6b072b3caa304b1b911cb8d06b1cd76ec2eafe3d79c0bbc425005fdf7609eb6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/lootr/lang/ru_ru.json"
+hash = "08755f5e1bca09baab5a0659a83104ebefc2cfd0b296c5bd3659fb04393ea4ea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/magic_resistance/lang/ru_ru.json"
+hash = "ee541fb8a770b2c3c4f45a915464075add1d921ef6b4c2ca1c913aa19b0ef7b6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/magna/lang/ru_ru.json"
+hash = "3ebfb7900642fd22e8925c515fa57d0a5849479caf72b94ff07572a658e74b7d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/magnumtorch/lang/ru_ru.json"
+hash = "20ed5900c8a3c1475f67ea5a1dc3fbb9765af8dd2a55db48feb6c9f7adf182c7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mcda/lang/ru_ru.json"
+hash = "455f03363dcf456515f053eebb5913ba53679b3f222dae37cec64f34ce3c22e8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mcdw/lang/ru_ru.json"
+hash = "f976b795283aef62427f2a8dff7a90f423c0075818c889c3552f6bb9182bacae"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mcwholidays/lang/ru_ru.json"
+hash = "6fd2b0689ea0b46d2471166dc19a626e12090b3e3ddbfb17b738fea7ca80d1e8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/megacells/lang/ru_ru.json"
+hash = "27da700d626428b055f2653c1adb93ae3c02cfefa32c9f7e702db614311f5b42"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/memorysettings/lang/ru_ru.json"
+hash = "605691831b139fdb3b472cc3a5f4b48045627e48148a4aada9c103bc61b5f14f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/merequester/lang/ru_ru.json"
+hash = "7531c010aacf40b5e1963f23302077602b032afb7bd945e256a9bd1ff3adb8fa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mes/lang/ru_ru.json"
+hash = "b5e7ce3d30c0393d0b5ec65dfb53fee25174491054dbc9a5d8550b7d762f845f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/midnightlib/lang/ru_ru.json"
+hash = "7d489ee4854a6e761f2ab85b289547c0f84df62e1c55aabef63d6affd61227d0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/milk/lang/ru_ru.json"
+hash = "fca4d22875b29332b20af523824b2d961fd27c4803fe5220514445e1d4ea4789"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mindfuldarkness/lang/ru_ru.json"
+hash = "74635dadeed3dd2d7f9eb2b9b671efd57aa8b7a6910cddcd71bfb13a11d13556"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/minecells/lang/ru_ru.json"
+hash = "a1f7afcdd52d01d2c182eccfd7bb573fcc402940bb7822b64c96c6cebda35bc9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/minecraft/lang/ru_ru.json"
+hash = "7efe0e2d48df32e392a0d1905b1c1157834b0d96159969f3638dff9746663499"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mmmindicators/lang/ru_ru.json"
+hash = "4e3b9e5eb84d2e238615dd1eb1e5461820391fde21cab4b3bb13d63249251fd3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mobhealthbar/lang/ru_ru.json"
+hash = "180e2dc42b813ee50592cfb8a43c709b2f98307751112206d9fd4a534cc0e625"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mobs_of_mythology/lang/ru_ru.json"
+hash = "1a993097f84af41b3e3cbe26de2c1a5b94402fe96b301d70365ed98f13362ae7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/lang/ru_ru.json"
+hash = "77a4cf93a3bbce38ceee29d948779d95c7c5d7ee47c4990ee13a4da7841079bb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/categories/endgame.json"
+hash = "92d1cdc53e32a3311588c09cd5a784bad89923469502743aceab0b481b6e16d3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/categories/introduction.json"
+hash = "e326ea2f59b6de611c6baa857628163bcb6cec7124129a5898270e856d974660"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/electric_age/config_card.json"
+hash = "7d96c510957b8a02e1e631745cb13f11d84c80aad2d27621181b9e50d9789a0a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/electric_age/portable_storage_unit.json"
+hash = "b15733e06e3759cf9fccb56d45f2fac58c861fa52f79c3edb63fbaf806624ee2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/introduction/introduction.json"
+hash = "bd5302559ab8bacbf3382e3e83b06699f754b98b8414a6ccfd60bbb3ef76fb92"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/lategame/fusion_reactor.json"
+hash = "e1293a63623d4045a32d1a1eeab8c5e3f34137c35c247d93d22f831820116e25"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/lategame/gravichestplate.json"
+hash = "05e827fafb88cd821683b6870d11f4ab4fbef75ff7103de04081375ffd1916df"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/lategame/quantum_tier.json"
+hash = "79ecf45eea3be0ee0ed0fa3b8e56b5d540700748cc27613565a8ef4ff62bfeea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modern_industrialization/patchouli_books/book/ru_ru/entries/lategame/replicator.json"
+hash = "da8c90558ed1166401b87dcc0278bfa15f23ac8ff6179c90913383b4e3745a2f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modernfix/lang/ru_ru.json"
+hash = "e6983e157e71bf718594ff50ffe18591b3c044c1e79faefdee1dca276f7fc049"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modmenu/lang/ru_ru.json"
+hash = "91ec9373fc6d686e755cb0270b7b145dbc08dab4cc302359e7e78d13dffe95f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modonomicon/lang/ru_ru.json"
+hash = "8868ef6817a40429994eec5b014f98a8588ffd1d5b45d9e9c85fdd1b5065c055"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/modpack-update-checker/lang/ru_ru.json"
+hash = "54d7a208165f87cedbffe7940705776717584f1d2895ce3032b24351c1aa5697"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/moogs_structures/lang/ru_ru.json"
+hash = "d4ec9f58da34f61ce527cd5fdc687e90c404bcb2aeb929a5f494bd69bd232d05"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/moonlight/lang/ru_ru.json"
+hash = "6ce641cb21915aa49e89205aff30439ad00893990a96dec88de34b33613c1f47"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/more_armor_trims/lang/ru_ru.json"
+hash = "1a058e95e0aa9bc09901d8fd7ba629709cd60187f1e43f6d8fb56e49e7e23abe"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/more_rpg_classes/lang/ru_ru.json"
+hash = "2a0b5a5d4f3f7939739bab6b0f49629f92bdcfa68d71fb17946c6a4d66b69701"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/moreculling/lang/ru_ru.json"
+hash = "6f69619393de99f83e9a04c7a3d83e4a44c1aa8db422401e0a69e58459c294da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mutant-skeleton-armor-tweaks/lang/ru_ru.json"
+hash = "1e9ae046a1d5c9575ff56c1184d49536d46a3f96b811227ec9a817a38f7e4bdd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mutantmonsters/lang/ru_ru.json"
+hash = "2cfb8d7b5185eb62d4c08b2a3290f0c0140614616495f31487c98908ace88bdc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mvs/lang/ru_ru.json"
+hash = "b4dfce28900fe2542a905dc329775debb31dbb0e5148353e20f973096388884e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/lang/ru_ru.json"
+hash = "2d5e7551559889fe84dacfc187864bd4681c9213795a833b041d27125e18a9dd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/categories/about.json"
+hash = "e87fd385661315fef111e288bba8f1c046fa0fe21fc7c2752a815ba6ffa3c965"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/categories/care.json"
+hash = "eeb94f475c648ddf2508cf2f27518fcb32baba2bcc0e0088a9665c042503c9b5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/categories/creatures.json"
+hash = "9c5b761f0cba685bdec966dd9564078c1736c304f053c145325759fb7a2c6b34"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/categories/gear.json"
+hash = "723ec3acc5b799875866860e8ec074b6ae23355a5b8788f3823c499561ee49bb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/about/about.json"
+hash = "90e03c11988fb877e54382f02242decd864c4208e3a17694d9be40c2c9bc75df"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/breeding.json"
+hash = "8999be63f46543d4445d4f9ea68ce3a4a66ce361b336cda4df6d6887dc4b7bc3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/healing.json"
+hash = "2aa0459b8ecd10272e3776b7026d220b3b4d46445458e5bf2c03d4644510d23d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/mount_commands.json"
+hash = "ec0378f62e3a34fc69aa1f16945f82b18990c755fb8f690c151bebecca12a0c3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/riding_techniques.json"
+hash = "ee7d21e4bf9e42e2a958762ae7224e8404f89612d45f7b910222deee79d013f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/stabling.json"
+hash = "62aee9bcc5298f4b56b96ba2b47b7bdd357b018293d18e230748cc5b70e764f4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/care/taming.json"
+hash = "ac475f7f3fe35239a6f3bab9bc138f3d63b6efc7fe7bb658b34fcdbbff2c0701"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/acencia.json"
+hash = "550321204c0782031071cddcaec64133245520fdac3a83c6d7dbc458dd2f85c9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/archelon.json"
+hash = "0c4bb207b91cab2c8f42a8314380d2b83cbdb85541f2823071e73387695de6f5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/colelytra.json"
+hash = "6d40d56e2ad84ca6305be8ac4c04ca3325e83b0dcdbe205466645e3723eabbdd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/courier_bird.json"
+hash = "9fbe7ce0224829d2b2197101c2a10b239bff9cc0ad6ca6e7aca9b3cd836b87a4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/dire_wolf.json"
+hash = "9d4652d5e9af5a5d318679d1496860378592baf6959524b6158338d72d9b0335"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/dragon.json"
+hash = "93237223cc30b9a61e8e3732f31e1a5d4df020abf9244b2fe5e90e8c678d61ee"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/geckotoa.json"
+hash = "d65b83782af0bbfa8e98396ed5689ebe8ac8f314ac718debcc585285477cfb3d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/griffon.json"
+hash = "d07096f0b3cb51b29bd095f5ef98fecbfb56bb32ccd9714189e0f5aae3432f30"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/moth.json"
+hash = "8506e63e77e5c26be867f369e795bf96f363670be11339e23bd7473781deef79"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/nether_bat.json"
+hash = "39115388b90aefc754c1844d0ec766cb7c056f3deff7bc8903cadf17819978fd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/nightmare.json"
+hash = "b8d6c3e72d75f8a15a06a23c7c32b8166621ef974e3d61218924b50e3ac98def"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/nudibranch.json"
+hash = "2569b1bd9802467b5e5b9709cc1516af6512ca0b26739e37eda6a6d4b424ba05"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/riding_lizard.json"
+hash = "cf623a2ec0da07949c7ff13b487e892a1757aa5d237c3bc2b73cc2ca55eda56d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/creatures/zar_ptak.json"
+hash = "03d9584cd2ef89a1ca3979d9c7ba9f2a08243047f9729f15941a2b09d359f430"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/gear/armor.json"
+hash = "88bfd1fd8fb331ec78b914a69534e7891d7588bfbaf436bfcb33a2a3d62fe021"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/gear/inventory.json"
+hash = "ebbd70bc1566d2ca681c5e9e052541aacf7741f614237556b87e2af2d9acccec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/gear/riding_gear.json"
+hash = "e35531902e787298d1e6ce916faea5ee2640b9c305de666128b0d26d7f602ce6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/entries/gear/summoning_staff.json"
+hash = "8b130839b93bc10f4e96fbcc9cc522ef8a0a071ed6b3b4d9eff149987564cf73"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicmounts/patchouli_books/mythical_mounts/ru_ru/templates/server_page.json"
+hash = "81aefc4d544fd79b605ab2cb4841df429d83bd724bb7407fa80326adb9973ccd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/mythicupgrades/lang/ru_ru.json"
+hash = "9d00b3b79101e73eafc3f96943b618ce588a14087d909ef09285ebed829665c9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/naturalist/lang/ru_ru.json"
+hash = "2593aabdc950dd2d078e152a2eedb1760f99593d3d3fa936a81cedf68ed6929f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/naturescompass/lang/ru_ru.json"
+hash = "f257aa05a65a2bc48defe46f3ea6597762efbba0d6ee79355b8cc26c399b5a1c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/neruina/lang/ru_ru.json"
+hash = "566bfe70a37ce1e7ca062bf9c03240ca263a90bb05b8ee63e0040653a9748598"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/newblahaj/lang/ru_ru.json"
+hash = "ddcf2f795ca678ac3dc76f0d4bfdd86c8df8ac9ba70100df7cfaad6edcaa8194"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/notenoughanimations/lang/ru_ru.json"
+hash = "5e12477f5489ba3a8d02a905b178af350f42d2a8826a0190c048540e96a49f89"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/numismatic-overhaul/lang/ru_ru.json"
+hash = "49f871a0f86a2fd14b8810da54698be85d2f17304df2a8a58d48469b1b017506"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/obscure_api/lang/ru_ru.json"
+hash = "b7ef726e4d03d181b825fdf295390c331b37ca2ec102cd39588a81cd0b72ac25"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/onlyexcavators/lang/ru_ru.json"
+hash = "93d5cdcecc95a695c0c747a473202ecca707d92047dc20fa43fd84143b5b03a5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/opacpvp/lang/ru_ru.json"
+hash = "0698af812d6f1d30ac53dedb7145c8fc0ffe859c9eff663cc56a8d5759cfe5e5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/opacui/lang/ru_ru.json"
+hash = "c559d84d3f91e063d26027b93e61156af69f1ea8c7b664c2e4524c66533ac523"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/openblocks/lang/ru_ru.json"
+hash = "12727e3668ad265e0da975ec1c115d790c301741a2204fe244a1291c16bea092"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/openpartiesandclaims/lang/ru_ru.json"
+hash = "e2271751c1f06fc183de73486bfa5058b7a31e2d20e7bf71dfa792add17a95a9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/owo/lang/ru_ru.json"
+hash = "feb23de9a1ce6436e079d5be6191b424c8fb1c3232c00ac49ed9c3886a75d815"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/oxidized/lang/ru_ru.json"
+hash = "657a07a2f0807218a43a0bcafaabe91d019419c6e10a1ee410011f6c310121ee"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/paladins/lang/ru_ru.json"
+hash = "fa7e0038bca3949f419ab3c3da6433b85acc79fc08a332a7cf8f3cf65e65fe1f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/particle_core/lang/ru_ru.json"
+hash = "7f4485f30f91f2309ddb577c2acec9853f537db95297b6882157260511579b97"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/particlerain/lang/ru_ru.json"
+hash = "ab8880a44dc9b5386b97bc5fc73882e00e2d051c2808229cfb800ec5827d7e07"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/patchouli/lang/ru_ru.json"
+hash = "3efd130e5be851dc736ac40fe1df85439752718a1a1c5460925596db9e8133a2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/pehkui/lang/ru_ru.json"
+hash = "c4dcad6b45750529f1d9c27f76009ab19015fafbf6c543212d87a54e046bc91a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/philipsruins/lang/ru_ru.json"
+hash = "406ce1b6a09a1645a6e92adef555a811a41bd81b3b4f59449931349a2a6fe46e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/pingwheel/lang/ru_ru.json"
+hash = "7fcf244e5f76443153378fee402d5bd0b9801ac87e2d0639e7da9d3052604431"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ponder/lang/ru_ru.json"
+hash = "e9fc8d0046302afe11097bfadcb80e60612658bb1f6febed2dc150cadc93f5a5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/porting_lib/lang/ru_ru.json"
+hash = "d189af4e3095deeabe49ca9e186b0395ddaefc734d79fa8c7e6b4947fbe114ff"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/porting_lib_gametest/lang/ru_ru.json"
+hash = "9488e689972de5a798229733c26092fec37735a5deb3fe4900b135e2224e37f7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/porting_lib_tags/lang/ru_ru.json"
+hash = "b4be8bfd8e148d7c568dd4805a79f3fe69c45f5b595d79a9487a55ffee9d31f0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/powah/lang/ru_ru.json"
+hash = "f6793c8762e7818b648bc19b9b363fdf5c67ae5f5626654f7cb914d25914710c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/presencefootsteps/lang/ru_ru.json"
+hash = "6928ae655bf98ef85917fa9c6aef0f498ccbccace6a9113c57194223cfcd2302"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/progressivevelocity/lang/ru_ru.json"
+hash = "9d06160936ad3bb44f0f36fcecf4f9dce1e94b94ad9e691ea8e6284c4bdeb5bc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/promenade/lang/ru_ru.json"
+hash = "f52a15c83b703d14fcf62f8a9c7c683c5dda047f5a3b48c554f2a249a88505ae"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json"
+hash = "1172e0e3d885de547f4d8c6537ff9144806434358b24e1998f028e96aa177548"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
+hash = "2a4d9cda1edd89738bc87964b03f5b1fd9bc6cba2e3fe34f4a59da1ecd69d793"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
+hash = "c13075b50dfa1abc67cebf3541f5e3b95429756f27e2f133880c72d505fbacc9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
+hash = "e54ab6c09359ec463e448d811ab8c778e0908c734a63f4676f8eb8d532be657c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominent_ost/lang/ru_ru.json"
+hash = "76e7050ce8364709443db38b09c1496af75b8c39731d3c08d5807c81a895d802"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominent_settings/lang/ru_ru.json"
+hash = "8f988ad41493a8c47aa8313e7b5854b872a9e91ef8b3377aba5a213a597aef62"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/prominent_talents/lang/ru_ru.json"
+hash = "86f628b1541138ad04e5f45caa2c40cb5e42518ef226a7fc14b42a05ab2bf455"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/puffish_attributes/lang/ru_ru.json"
+hash = "630ac71ee51ccc12617dc087855d3ae31efde952267b73ac5aceb85c106b0d82"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/quartzelv/lang/ru_ru.json"
+hash = "b546b94620df9907140d5f8f7c9251f3ca1b9303137f2c1f7289d3c2f1d56828"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/railways/lang/ru_ru.json"
+hash = "fadd6d8bfb0c1adf74e5c59250d405aa267a5b1345c43140b84f64e96d72aa3b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/ranged_weapon/lang/ru_ru.json"
+hash = "86fcc7823ce84763ba21f1e71c32aea98745ca53ce58abae3b339fa1054ba752"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/reach-entity-attributes/lang/ru_ru.json"
+hash = "446baa2f47c781bfbae41d97a2cdaff6592493bc8970565e1122b7098e1e594c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/reacharound/lang/ru_ru.json"
+hash = "c867f7f5b6dbe2622e637753848bd228898bca09f6ee7d2f62d26478360e7303"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/reactivemusic/lang/ru_ru.json"
+hash = "98ede52be6c0330ff900a630503ca2f6db21394861b7877eeb7b0e50089a8ad2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/regions_unexplored/lang/ru_ru.json"
+hash = "efd9294e8cc4dbc0d38b4650ed4bd730c0467dc6dd1a9c887aa98ed687d28a8d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/resolutionscaler/lang/ru_ru.json"
+hash = "9cbee977a22cff9d1b553331039c649d643867db428c8a9ef6b3567af1d24174"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/resourcepackoverrides/lang/ru_ru.json"
+hash = "a859309e9e919417bf759c26e209c477b1a909b6649f6d167ab73634306ba5d9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/revelationary/lang/ru_ru.json"
+hash = "303e92693ac014051bd45cd12e8dd1629d0bd007272ad40c79ec1728b05ef289"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/rightclickharvest/lang/ru_ru.json"
+hash = "58dfc0446cdb3376d0bfb7b62f837678bfc66a943dc5456deb581c949fde02e5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/riverredux/lang/ru_ru.json"
+hash = "bc7bae921b61b3dba2c5659f58e71e0c57a0a9df110a4c75295f73f2754a73a1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/rogues/lang/ru_ru.json"
+hash = "4bc0c7a1d3e2afd0e8a88ba303c2b85f6f7ac6adf6aec09c1633f48ac94d5490"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/rpg-minibosses/lang/ru_ru.json"
+hash = "fa42bcea050418af48e8734d0a6640d53257ebe515a5e1d998c2f2584976bb92"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/runes/lang/ru_ru.json"
+hash = "a407dddaf7f732183c932ab59b2fe586d563bd2c6a7223dd2c21674757eb9cb8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/satisfying_buttons/lang/ru_ru.json"
+hash = "fa28189771245b44f3909079e82f55bf8523f77c07e0b3012aa4591a4e4a85dc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sbprom/lang/ru_ru.json"
+hash = "1aa17e229e78966e49823909229326dd33469fa19a16566c90e0c4c5c77cc563"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sdrp/lang/ru_ru.json"
+hash = "38ffe3ae582ea41935b7db0354f87d8af099b0704129bb42c4fe1c5f0c33e009"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sdrp_expansion/lang/ru_ru.json"
+hash = "8417190827194fff86e1425ad7755b2075667cd5f59f885cf00869067d2a1aeb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/serverbrowser/lang/ru_ru.json"
+hash = "9bc1c0c9064cecdbd3d60995e9e689f0669ed7efe95574fc2fd3f3b01750b644"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/shield_overhaul/lang/ru_ru.json"
+hash = "5efc9aba98b985912e23781246668c00b58e03ef911b71fda91085c84fd33715"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/shulkerboxtooltip/lang/ru_ru.json"
+hash = "db7c45f5870b356189b2ac951119ece8b65a5bf06ef8048f6241a905b3f2b6da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/simply_skills_tweaks/lang/ru_ru.json"
+hash = "4b9feb37a652988e0a34ed874483549c05117c6ca63a45e58dc2ecb8ba751fef"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/simply_swords_tweaks/lang/ru_ru.json"
+hash = "f086e005df20c84d641edaa9f7781efa972c188ff0aee79ef4cc9001cc52ba04"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/simplyskills/lang/ru_ru.json"
+hash = "1addcaa16a02eb85a1187a7501fbb1a6b4b57238f267c6dc250f9301bb001891"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/simplyswords/lang/ru_ru.json"
+hash = "b8654f2584bde8232c806a95aa80f1024808eb9c69ddeb22930e0bf0e478c8f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/simplytooltips/lang/ru_ru.json"
+hash = "71ca6c5942d8d2f3929412bff51a8d89a52cc7c6923c3f8c7549b3e2163dcfde"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/smallships/lang/ru_ru.json"
+hash = "4f6f38741b8fb4ed8a14e475e4d91a545cc8ad7062b30691d1361c8bb5c2b76b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/smart-tooltip-scroll/lang/ru_ru.json"
+hash = "770c68e3edc4ed9aac13bddbff461a02147c3c6468b6768a70fb69852f64444d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/smwyg/lang/ru_ru.json"
+hash = "8bcf88e5002b497879fac3e6b6e70fc3bc3e549610fd29d5e8670e1b953dc14f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sodium-extra/lang/ru_ru.json"
+hash = "53cab4268b962f33df3172b0e0ce23a42a66f33726b95120e89492e436e05a93"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sodium/lang/ru_ru.json"
+hash = "530b3c6a3a52f7f740277114cefe832a477be3545d9534acbb2873614a834e39"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sodiumextras/lang/ru_ru.json"
+hash = "0b08decf1a94f5a0a5c5c68ebf6c2f7a890c405dc1b9fb3720de3014e1bc59dc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sollib/lang/ru_ru.json"
+hash = "daa12c382f18287ef624ddfb1d0b87b83ef44c211de1bba9616723c639f99bba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sortilege/lang/ru_ru.json"
+hash = "f44c1d55c46484ab06390eb140d67859902f27f3cdb0a0d188d3dd7ea99e8eec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/soulbinding/lang/ru_ru.json"
+hash = "30e1a10e5506d504a594d8aba22c795005b91986e9c721675c6a5acc81e231c3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/soulmaster/lang/ru_ru.json"
+hash = "db03913b1b625f4a6ecb331f0a761e57b956f25572518d365a5916a27b12a4b2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/soulsweapons/lang/ru_ru.json"
+hash = "e7618d8e909b32e0c63ef162363c526629c049f570afa9c6759ad208b6740f3d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sound_physics_remastered/lang/ru_ru.json"
+hash = "dbbf8b6bb16733ff7344c8f103612ac9b85de66010b1fcefa936b46bd34fc812"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sounds/lang/ru_ru.json"
+hash = "e6a84f77aacd3cbde9ae06c85f0af4b87e80997c072e3d5584a15bc7b2591a80"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sparkweave/lang/ru_ru.json"
+hash = "512393e29da3bf948d38e99e068b4ca9e28e3bc673bd4420ce1a6bf8677dc4bb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spawnanimations/lang/ru_ru.json"
+hash = "1eab4ebd03487bb96f75c7e79a84d7accda380c9af7f0ab78e80525f86d5960f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/species/lang/ru_ru.json"
+hash = "25d87f500c94bbaffe61488c9e00343df2ff7ddf839242606eab7b3dfac80d9a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spectrum/lang/ru_ru.json"
+hash = "a7674fef2a9d2d57c3b6aedeb06ab5a56ea8f6633ea3b4a4c2e2247c6677c0d8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spell_engine/lang/ru_ru.json"
+hash = "aa8c347e26548a715b7f65b286fffd6a4e0c0ed7dda8fa98809ed46ad8c22f18"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spell_power/lang/ru_ru.json"
+hash = "8e2e830b4fd28d7e5fd5038a3fac2d40b66b99d450904999ced915ac5eb82711"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spellbladenext/lang/ru_ru.json"
+hash = "1847f9818770f1dbc6d8acebe41e4506e90ac87caa3fd438102fb3707a4d5bb9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spelunkery/lang/ru_ru.json"
+hash = "9bc9861f3cd9067abbe37943e5e33bb63ef190fa0015ecbcd0183e9d9b02481b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/stepheightentityattribute/lang/ru_ru.json"
+hash = "bd942b962b28f0d72672feae7bcb73e7b1476f4ae7a28f53c63512ffd35063d5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/stoneworks/lang/ru_ru.json"
+hash = "c0bde9016747ef08f34ba502e2c57bdab1c09045d60264492a55dc87486222a3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/storagedrawers/lang/ru_ru.json"
+hash = "e30db2221a1bee2d0ae30a97bc3de4427c7aa89cdc37a8a3a02172f5112a8c99"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/structure_layout_optimizer/lang/ru_ru.json"
+hash = "ca43c5538b42b493dfe52640aa5d9f2368404d2e46b8d9ae3947a095331d8ce1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/subtle_effects/lang/ru_ru.json"
+hash = "95ce6bc643eb38845474b40420789682d2dfdd3f897075c928ca9905983fb6a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/supplementaries/lang/ru_ru.json"
+hash = "a90e4073aeea1fd860c9fcec91dbdc57779ed1a209467a6eaf7caebc0c4b2241"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/swampier_swamps/lang/ru_ru.json"
+hash = "8742434640b08ddda23e470a47f2d3d5377b11527047a93cf5bff81c07e85194"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/tacz/lang/ru_ru.json"
+hash = "3fd83d8229c4e3ca001230f80129a79dbb4b7898a423e29cf0e6fb93aa5e1f0f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/tacztweaks/lang/ru_ru.json"
+hash = "734a78f6766074fa2f16f355e2e766670f542c60e38782fe848579f8272c093e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/techreborn/lang/ru_ru.json"
+hash = "7bf883e5fb76b61f9f1451954a2adecb30f9c8e00434c140001dd73f414bc77a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/tectonic/lang/ru_ru.json"
+hash = "c6bed3c3ddfd96195169daa27a10fda80bb3eab70953256bffa11eaf905d75c5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/terraform/lang/ru_ru.json"
+hash = "9e05a61bdab2c0cf885bd1fcb2d1f184a58dce13b39881c180556f8273552e86"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/testosterone/lang/ru_ru.json"
+hash = "147d9fa7fb771ad2e48b93a7446036fc0b49663202fb6cae51cb350f8995a5e8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/thaumon/lang/ru_ru.json"
+hash = "b349a649146dd22aaca19831cc148a6d4054087c566066023e2b644a56e9bcb8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/the_bumblezone/lang/ru_ru.json"
+hash = "b5ad6d9f67f16c52850e14b48a6d85a03471c236489f768d3f1ae220ce14b506"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lang/ru_ru.json"
+hash = "c1d9179476327af2b7c68971d2bb9dc1b2a94a97fe1032b596ad46b3f696b7ad"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/categories/almanac/ru_ru/items.md"
+hash = "d4a32d87223d5af59a1b86c8d42e260cdc548ac5c12253ec928c09209059eb00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/categories/almanac/ru_ru/trinkets.md"
+hash = "870c25dd769837464725735114bca2d9cbbdf9fb3353e1dcaefd9d73cd30a401"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/diamond_pressure_plate.md"
+hash = "2e4ce61770e6c126290dd81eeb88957bc87e1abd0ddc788462afe72694cfbf17"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/gleaming_materials.md"
+hash = "2b47ed6b1968c17bbd65c3885837823562307ae994ad129649b3cb94035bc464"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/gleaming_ore.md"
+hash = "b664cdaa3ee8250a3c577cd344f07cc37a804d0996d1baea3e2b92d84a876cd2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/glowstone_fixtures.md"
+hash = "84a0b3f0ed1fcccb1a547d47e8306ccacbcc56ac56229ca069ab547aa5c72acc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/apples.md"
+hash = "90e77800cd4d532f7283dc85b1f6a4c9111feea80b4fbb858ff18f29beba74b7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/bater_wucket.md"
+hash = "8ca9ad082ec76ce49b1ed3b1b5b6bd8d0f0f2dec18ab9bc965feebb7c9404e86"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/container_key.md"
+hash = "03c9a0f7d608a87cec987314fd9968dcd99798518296aa05328ff3635fd02593"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/displacement_tome.md"
+hash = "18a117931e947b40b1233e93d51016ba7103843087e5b32b926456faf7a6984d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/hardening_catalyst.md"
+hash = "9b6836205cc1377cef20f23a740484b2a1fb7b7d4d920fe1b740de5ba62caa54"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/infernal_scepter.md"
+hash = "dee5b5766d53addba872f2f7ef159bad328bb4a2088405bd43c05e0fd085949e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/item_magnet.md"
+hash = "b864f0af49bf1fdaad0c59c9dbc7814374c9bbe20872be66cc9a5c59c0c02116"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/items/recall_potion.md"
+hash = "8c6b1dcaed992c0a391686a30dd3e8c97848ba26e6b9062a8fa4977e018c7728"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/landing_page.md"
+hash = "d60f8a654e62f95ca5c733c5de8d5c1bfe28640cd12cc9e44da28632e895347f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/retribution.md"
+hash = "dad19588e3da5ee7d8668a2d0abfc2e34dfbd557951f1a6fced7075b0b881aa3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/agglomeration.md"
+hash = "66c2ccb56bf1770fdaec3fa2da4f4deb305f838a899e9d816c576de2379b53dc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/arm_extender.md"
+hash = "40881de5cfd87df9ef57a9304938c09536266d334c9e0b6ac5f675e33dac399d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/broken_watch.md"
+hash = "9eb60af8059dfb6cb28d36d7a01bacab49de73b529dade5c61dd67db17fec4a8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/ender_pouch.md"
+hash = "70fb13dd1da8632cfde178a846e4f7da5c67c438da2c50c56e83d8e4b7761572"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/hades_crystal.md"
+hash = "d3b507be044e3dbe92636f9849e25e89b8209b32a2b5d9557002d0ddc8a30490"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/luck_of_the_irish.md"
+hash = "4ac1e1442c8b7c178ebb3a34d0eae673eec2d500c9c617a1b63ea31175ccb8d3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/mining_glove.md"
+hash = "b730a09f80799d1e1d7bcf1f029fb46e67ee3990153a0fe98213aa4590441faa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/monocle.md"
+hash = "e2d84aabd34ffb0a93897f469874423ea05c6577e7f67875643683530b2fa396"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/mossy_necklace.md"
+hash = "56f93a368edd30f45b19dfd60926876a7127f0b0c03c174adadfaf4face43437"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/placebo.md"
+hash = "eeb0d8bb8b76aab9d51926020f434ad03728e9213c09d2eb7c25d46b1bb410eb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/rabbit_foot_charm.md"
+hash = "c9c28b4e0f6ed217ac40fd0874e8a30852a6fba580f4e0c23d07050c879aaf7f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/riot_gauntlet.md"
+hash = "0e69d73356a864baddcc899561bb77ae00ff6a57aa1d750e3fba3993f7d035f2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/shock_absorber.md"
+hash = "b2e2dd95fe75b54acb7c413dfa9d79922d59919fe5ef8605f06a82b305666e67"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/socks.md"
+hash = "ecbb389da4acab47b01953bf6a3bb276cd0303f517b7b15f9ff3e31b7f67a162"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/things/lavender/entries/almanac/ru_ru/trinkets/wax_gland.md"
+hash = "ac8f14b24cb70487280449892ee1f51e39ad2e6eeab4024bc172d2f68c7c5fbc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/tiered/lang/ru_ru.json"
+hash = "272f19e1ba6e903b23653590bdb56b9b8377e08ad529d2e0cb4b90f70fb0138d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/transmog/lang/ru_ru.json"
+hash = "e2ca089454fd55405eca63b5a08a4240569dc1fee3acc48843bb27f8385cb509"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/trashslot/lang/ru_ru.json"
+hash = "620a6fe79fafb043f0f514e21cbc9f24f83697f46717141259911be3965d8185"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/travelersbackpack/lang/ru_ru.json"
+hash = "a933c44efdabb8237e77815e8a6e5f2d9571bfba6e516855305d14a4a7d5a989"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/travelerstitles/lang/ru_ru.json"
+hash = "d4b46fc33d4a69a4bfb58e8207e7ed79a936daa188d48325feca56ae21589eb8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/treechop/lang/ru_ru.json"
+hash = "410dbf0479c4bfa8d8afd56a15308bd93464b217367737ab2e9595abd60fff79"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/trender/lang/ru_ru.json"
+hash = "962e6d04d3e6d4cc4f7511e4b7605c5585280747e5f8e0be2177cc4b95810324"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/twigs/lang/ru_ru.json"
+hash = "2f072b2fb19f44093b5eaa8ba8582a2bf5449a62a9dd7634436957fafdbb0527"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/unrestrictedench/lang/ru_ru.json"
+hash = "fb8fe9f6c29476e2b9c3f25350012f434125c886d5f04818b795198cfdb38627"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/veinmining/lang/ru_ru.json"
+hash = "34aa5ca6973053712eb0d968d1ab4f48f67f3ea3993fadf129e26a68752819be"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/villagertradingplus/lang/ru_ru.json"
+hash = "2120b2ba94492a6f96073d7ee0f453670fb99780ade0660ae90b82f8b50945ed"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/vinery/lang/ru_ru.json"
+hash = "5d1fae40431ff5dbf124c1b263a79877db60f7cc3553ee8a147bc59c15e4e0ae"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/wakes/lang/ru_ru.json"
+hash = "868ab26f341fff96b8d2f4d7bb22a1d397da9ee926eaaab475f3ac1f6d183bbb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/wands/lang/ru_ru.json"
+hash = "7d455c56f11a2068f572e86939ad8e90cfb6a3d4e02f641007041a6cc9b547c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/weatherglass/lang/ru_ru.json"
+hash = "cacc4d5c2db20fbb16f5fc8fa74d755fbc6a2e1fbaaea69ac2d12f1e533e8ac8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/windy/lang/ru_ru.json"
+hash = "55985e86db48fda30c1522ac06eba3e520254058c5775f68324880adbe360ffa"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/winterly/lang/ru_ru.json"
+hash = "921b40dbe7aef580f9b6696a7376f2afd5ccd6cbafe186eb88fb3bd8c143508a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/witherstormmod/lang/ru_ru.json"
+hash = "0c789a9ca45ab12d60e4b73e638a195c1d8335f0b12445561d7d1f5e4430d538"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/wizards/lang/ru_ru.json"
+hash = "f25fce043f960247e9235005fa9c922081cdec3119da292903dbceb31c2d6f61"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/xaerobetterpvp/lang/ru_ru.json"
+hash = "962832895f28862d25d1ccf894fa22cd2dc8fe5ae9aad9457a71a5567c2ee990"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/xaerolib/lang/ru_ru.json"
+hash = "e7362e3dc6d23c8ccfae69ce9dcd31fcf984ef0d39e5cefad32b6d8d139c4512"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/xaerominimap/lang/ru_ru.json"
+hash = "a320f86904f25fa1d93fe6c0c6823c0fbba2a179325f3f04905a84d961656702"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/xaeroworldmap/lang/ru_ru.json"
+hash = "3f55ed011d32326ce87e6cec30ed4136ef7edcb3d7b5ba81917c82c72b1234d5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/yigd/lang/ru_ru.json"
+hash = "c6dd5705acef0448b3fe951a9ce031f6c2c18ca672358aae684baaa5a7666ef6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith/lang/ru_ru.json"
+hash = "e983d7fe3e78b08fcb2e57866563de64804069388fd0a5d647f3c749399bab02"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith/patchouli_books/chronicle/ru_ru/entries/adventure/affix_loot/augmenting.json"
+hash = "7f8871e6ebbbc2bf7a0bf13cad48147310b242a31aeefa49987c6e633ba6e28b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith/patchouli_books/chronicle/ru_ru/entries/enchanting/changes/experience_costs.json"
+hash = "20462f71ae90c9646cde0a2da095ea1b8fc3c8c5762227ad9d49b4f2940e4b3a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith/patchouli_books/chronicle/ru_ru/entries/enchanting/utility/filtering.json"
+hash = "a6c66ecfeaf5fd10dc6f72d121fcbd9b70baf538f96339e08e9e062daf5d8f80"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith/patchouli_books/chronicle/ru_ru/entries/enchanting/utility/treasure.json"
+hash = "ef14fe7e0e32d006aa78ccd76d0d98c674e6f3c9098ad09a68c2cf60d0ee38da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zenith_attributes/lang/ru_ru.json"
+hash = "c3d3434e6be476a8fac0c4d65bc02960830ec43501c44305b89d59ae3e9c2dcd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/zeta/lang/ru_ru.json"
+hash = "11f782a8943f5d2e83af2bc416d0d00ce7f34caeffd50f8492990f4f263c7c20"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/pack.mcmeta"
+hash = "1c63edb33bc9a6e528f337aeb0c440ed3df842336fc1fc41e2cdc8710c09d9cc"
+
+[[files]]
+file = "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"
+hash = "6dc35727166c10061342bff3983f19ab77d897b6436d294cd0998e2a562543fd"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.9.3 + EuphoriaPatches_1.10.5.txt"
+hash = "5a20eae187a7b16922ffb425dafab422a567e347e2a3dd232bad38b4dae9d46c"
+preserve = true
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.9.3.zip.txt"
+hash = "8ac6114a1e031cbb163cb2bf9c7a3438bdb0f83e9c9e3f51c3809a23a8c74258"
+preserve = true
+
+[[files]]
+file = "shaderpacks/Solas Shader V3.9.zip.txt"
+hash = "1dedccd62086433db3b99d1fd21ad3b7256a870981583952a583078ed06dc5e3"
+preserve = true
+
+[[files]]
+file = "shaderpacks/bliss-shader.pw.toml"
+hash = "f25a34e083b05071711bb97464a0bd6c2f5fc6e4c0bc650ee2d133508c21a868"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon-shader.pw.toml"
+hash = "3dd66fbe29d1f5e00305e2851666de8b359584fa48c787736e233fe56ccb6992"
+metafile = true
+
+[[files]]
+file = "shaderpacks/photon_v1.4.zip.txt"
+hash = "6ff8473e2637035aa7eba113b5e4c7fe401096e66c4be476c943703151bae859"
+preserve = true
+
+[[files]]
+file = "shaderpacks/solas-shader.pw.toml"
+hash = "14f3669e6963af415d0af0915c3581c9c687bc87439ba9ab526b3353bef968ab"
+metafile = true
+
+[[files]]
+file = "tacz/relics-antiques.pw.toml"
+hash = "823ccf14e92ba5b0c69830eaba4b089845c4acb31f4d8006d3edcdba9cc73094"
+metafile = true
+
+[[files]]
+file = "tacz/tacz-helldivers-escalation-of-freedom.pw.toml"
+hash = "96816d47cdf7eb270fa6a1f3d969adae80c17c935299783a8bb3968df7215060"
+metafile = true

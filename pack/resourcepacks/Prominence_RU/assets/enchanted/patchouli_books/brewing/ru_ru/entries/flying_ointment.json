@@ -1,0 +1,16 @@
+{
+ "name": "Летательная мазь",
+ "icon": "enchanted:flying_ointment",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Летательная мазь — жидкость, словно бросающая вызов гравитации. Всё, что ею пропитано, обретает способность летать, включая выпивших её игроков.$(br2)Используется для наполнения мётел."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/flying_ointment"
+  }
+ ],
+ "read_by_default": true
+}

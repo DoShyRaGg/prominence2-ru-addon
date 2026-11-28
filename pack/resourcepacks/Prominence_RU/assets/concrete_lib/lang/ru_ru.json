@@ -1,0 +1,4 @@
+{
+ "gamerule.doConcreteSetup": "Подготовка мира Concrete",
+ "gamerule.doConcreteSetup.description": "false — отключить появление мобов, зафиксировать полдень и убрать непогоду."
+}

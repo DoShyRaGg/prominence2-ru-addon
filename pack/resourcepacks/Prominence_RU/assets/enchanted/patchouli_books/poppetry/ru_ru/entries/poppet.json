@@ -1,0 +1,18 @@
+{
+ "name": "Куколки",
+ "icon": "enchanted:poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколка — кукла, изображающая другого человека. Её можно сплести с магическими предметами, чтобы получить эффект, а затем привязать к игроку, использовав куколку с набором меток во второй руке.$(br2)$(bold)Простые куколки с шансом 30% не срабатывают.$()"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false,
+ "sortnum": -1
+}

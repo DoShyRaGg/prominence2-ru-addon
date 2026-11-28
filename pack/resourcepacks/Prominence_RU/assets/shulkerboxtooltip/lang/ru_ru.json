@@ -1,0 +1,12 @@
+{
+ "shulkerboxtooltip.colors.shulkerboxtooltip.default": "Разное",
+ "shulkerboxtooltip.colors.shulkerboxtooltip.default.default": "По умолчанию",
+ "shulkerboxtooltip.colors.shulkerboxtooltip.shulker_boxes": "Шалкеры",
+ "shulkerboxtooltip.hint.lock": "закрепить подсказку",
+ "shulkerboxtooltip.theme.shulkerboxtooltip": "ShulkerBoxTooltip",
+ "shulkerboxtooltip.theme.vanilla": "Как в игре",
+ "shulkerboxtooltip.tooltipType.vanilla": "Как в игре",
+ "text.autoconfig.shulkerboxtooltip.category.colors": "Цвета",
+ "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey": "Закрепить подсказку",
+ "text.autoconfig.shulkerboxtooltip.option.controls.lockTooltipKey.tooltip": "Удерживайте эту клавишу при просмотре стака, чтобы закрепить подсказку."
+}

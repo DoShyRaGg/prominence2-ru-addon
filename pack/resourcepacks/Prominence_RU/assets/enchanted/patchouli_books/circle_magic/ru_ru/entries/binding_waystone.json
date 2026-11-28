@@ -1,0 +1,62 @@
+{
+ "name": "Путевой камень",
+ "icon": "enchanted:bound_waystone",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Проведите этот обряд, чтобы привязать место круга к путевому камню для других обрядов, связанных с местом."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone",
+   "text": "Проведите этот обряд, чтобы привязать место круга к путевому камню для других обрядов, связанных с местом."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone Duplication",
+   "text": "Перенесите привязанное место одного путевого камня на другой, чтобы получить два одинаковых камня."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Waystone Duplication",
+   "text": "Перенесите привязанное место одного путевого камня на другой, чтобы получить два одинаковых камня."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:duplicate_waystone_charged"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Blooded Waystone",
+   "text": "Этот обряд привязывает путевой камень к местоположению игрока, которое меняется вместе с ним."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Blooded Waystone",
+   "text": "Этот обряд привязывает путевой камень к местоположению игрока, которое меняется вместе с ним."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:waystone_blooded_charged"
+  }
+ ],
+ "read_by_default": true
+}

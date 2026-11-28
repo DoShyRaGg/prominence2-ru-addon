@@ -1,0 +1,16 @@
+{
+ "name": "Масло случайности",
+ "icon": "enchanted:happenstance_oil",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Говорят, масло случайности позволяет ведьмам заглядывать в будущее, поэтому им наполняют хрустальные шары.$(br2)Если выпить, ненадолго даёт ночное зрение."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/happenstance_oil"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,13 @@
+name = "Small Ships"
+filename = "smallships-2.0.2-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rGWEHQrP/versions/EVC4lV4p/smallships-2.0.2-fabric-1.20.1.jar"
+hash-format = "sha512"
+hash = "d23753dee182bbf191c6267cff8b96d5136839d2a40dcd2903bf7ddfd0b4c98edd8c123fa56810681e3c8b49c868ce1f1ce21185d27376605a452cc27a81cfbf"
+
+[update]
+[update.modrinth]
+mod-id = "rGWEHQrP"
+version = "EVC4lV4p"

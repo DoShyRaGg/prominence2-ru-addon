@@ -1,0 +1,13 @@
+name = "Ore Harvester"
+filename = "oreharvester-1.20.1-2.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Xiv4r347/versions/UdBcqpyC/oreharvester-1.20.1-2.2.jar"
+hash-format = "sha512"
+hash = "09cc5db5d990b018da9073214d58f70c85c531d9cc686381f81c3cdcd273369802f0495e1581c0cdc4088b5d96c7eba8a539290e09ee55a6861c9fa969183102"
+
+[update]
+[update.modrinth]
+mod-id = "Xiv4r347"
+version = "UdBcqpyC"

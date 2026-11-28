@@ -1,0 +1,17 @@
+{
+ "name": "Колдовство: Куклотворство",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куклотворство — искусство создания куколок, заменяющих цель при колдовстве; эти знания описаны в книге «Колдовство: Куклотворство»."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_poppetry"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

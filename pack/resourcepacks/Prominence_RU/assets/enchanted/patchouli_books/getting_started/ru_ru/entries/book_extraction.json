@@ -1,0 +1,17 @@
+{
+ "name": "Колдовство: Извлечение",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чтобы преуспеть в искусстве колдовства, нужно уметь извлекать магические вещества и свойства из других материалов."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_extraction"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 1
+}

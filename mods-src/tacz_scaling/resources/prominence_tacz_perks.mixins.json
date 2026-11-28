@@ -1,0 +1,11 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "prominence.taczscaling.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["AttachmentManagerMixin", "AmmoSaveMixin", "SkillsDasMixin"],
+  "client": ["client.CameraRecoilMixin"],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

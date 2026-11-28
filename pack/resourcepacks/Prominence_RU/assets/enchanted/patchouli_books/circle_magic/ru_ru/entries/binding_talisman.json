@@ -1,0 +1,26 @@
+{
+ "name": "Талисман",
+ "icon": "enchanted:circle_talisman",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Talisman",
+   "text": "Этот обряд связывания привязывает меловые круги нужной конфигурации к талисману круга. С помощью талисмана такие круги можно перенести в другое место — привязанный круг высвобождается в мир."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_talisman"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Talisman",
+   "text": "Этот обряд связывания привязывает меловые круги нужной конфигурации к талисману круга. С помощью талисмана такие круги можно перенести в другое место — привязанный круг высвобождается в мир."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_talisman_charged"
+  }
+ ],
+ "read_by_default": true
+}

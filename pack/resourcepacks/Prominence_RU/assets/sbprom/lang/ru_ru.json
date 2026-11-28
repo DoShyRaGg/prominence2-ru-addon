@@ -1,0 +1,8 @@
+{
+ "entity.sbprom.hasturmagus": "Гу'мас, Падший верховный маг",
+ "entity.sbprom.scarecrow": "Сэр Ворон-со-шрамом",
+ "entity.sbprom.scarecrow_mythic": "Сэр Ворон-со-шрамом (мифический)",
+ "item.sbprom.gu_mas_spawn_egg": "Яйцо призыва Гу'маса",
+ "item.sbprom.scarecrow_mythic_spawn_egg": "Яйцо призыва мифического сэра Ворона-со-шрамом",
+ "item.sbprom.scarecrow_spawn_egg": "Яйцо призыва сэра Ворона-со-шрамом"
+}

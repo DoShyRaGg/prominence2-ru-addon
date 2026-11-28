@@ -1,0 +1,38 @@
+{
+  "name": "Квантовый уровень",
+  "category": "modern_industrialization:endgame",
+  "icon": "modern_industrialization:quantum_upgrade",
+  "pages": [
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:singularity",
+      "text": "Что будет, если учёные попробуют создать в лаборатории миниатюрную чёрную дыру?$(br2)Ответ — сингулярность: этот невероятно мощный сгусток материи с подходящими стабилизирующими материалами находит очень полезное применение в квантовой физике."
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_upgrade",
+      "text": "Квантовая модернизация — самое мощное улучшение машин. Убедитесь сами."
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_sword",
+      "text": "Квантовый меч использует чистую мощь уравнения Шрёдингера, чтобы мгновенно испарять любого врага (или друга!), которого вы им ударите."
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_chestplate",
+      "text": "Благодаря гравитационному эффекту принципа неопределённости Гейзенберга полный комплект квантовой брони делает вас неуязвимым к любому урону и даёт творческий полёт. Каждая часть брони на 25% повышает шанс полностью поглотить полученный урон. "
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_barrel",
+      "text": "Квантовая бочка — высший уровень бочек: она вмещает 2 147 483 647 стаков одного предмета!"
+    },
+    {
+      "type": "spotlight",
+      "item": "modern_industrialization:quantum_tank",
+      "text": "Квантовый бак — самый мощный уровень баков: он вмещает 2 147 483 647 вёдер одной жидкости!"
+    }
+  ],
+  "sortnum": 301
+}

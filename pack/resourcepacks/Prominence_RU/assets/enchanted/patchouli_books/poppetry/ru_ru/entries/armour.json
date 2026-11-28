@@ -1,0 +1,17 @@
+{
+ "name": "Броня",
+ "icon": "enchanted:armour_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколки брони защищают часть брони, надетую на подопечного, когда она ломается.$(br2)$(bold)Прочная$() Одно дополнительное использование.$(br)$(bold)Наполненная$() Полностью восстанавливает прочность брони"
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/armour_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

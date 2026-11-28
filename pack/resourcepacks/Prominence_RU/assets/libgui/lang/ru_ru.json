@@ -1,0 +1,17 @@
+{
+ "option.libgui.darkmode": "Темный режим",
+ "options.libgui.libgui_settings": "Настройки LibGui",
+ "widget.libgui.item_slot.narration.title": "Слот предмета %s из %s",
+ "widget.libgui.labeled_slider.narration.title": "Ползунок %s: в положении %s между %s и %s",
+ "widget.libgui.scroll_bar.narration.title": "Полоса прокрутки",
+ "widget.libgui.slider.narration.title": "Ползунок: на %s между %s и %s",
+ "widget.libgui.slider.narration.usage": "Перемещение путем перетаскивания или с помощью клавиш со стрелками",
+ "widget.libgui.tab.narration.position": "Вкладка %s из %s",
+ "widget.libgui.tab.narration.title": "%s вкладка",
+ "widget.libgui.text_field.narration.suggestion": "Предложение: %s",
+ "widget.libgui.text_field.narration.title": "Текстовое поле: %s",
+ "widget.libgui.toggle_button.narration.named": "Кнопка переключения: %s (%s)",
+ "widget.libgui.toggle_button.narration.off": "Выкл.",
+ "widget.libgui.toggle_button.narration.on": "Вкл.",
+ "widget.libgui.toggle_button.narration.unnamed": "Кнопка переключения: %s"
+}

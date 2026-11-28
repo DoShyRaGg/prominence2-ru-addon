@@ -1,0 +1,9 @@
+{
+ "blur.midnightconfig.category.screens": "Экраны",
+ "blur.midnightconfig.category.style": "Вид",
+ "blur.midnightconfig.ease": "Легкость анимации",
+ "blur.midnightconfig.fadeOutTimeMillis": "Время затухания (в миллисекундах)",
+ "blur.midnightconfig.gradientEndAlpha": "Градиент Конец Альфа",
+ "blur.midnightconfig.gradientStartAlpha": "Градиент Старт Альфа",
+ "blur.midnightconfig.showScreenTitle": "Заголовок экрана журнала"
+}

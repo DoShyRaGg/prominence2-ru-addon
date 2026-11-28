@@ -1,0 +1,9 @@
+{
+ "commands.config.getwithtype": "Конфигурация для %s типа %s найдена в %s",
+ "commands.config.noconfig": "Конфиг для %s типа %s не найден",
+ "commands.porting_lib.arguments.enum.invalid": "Константа перечисления должна быть одной из {0}, найдена {1}",
+ "porting_lib.entity_gravity": "Гравитация",
+ "porting_lib.name_tag_distance": "Расстояние рендеринга именной метки",
+ "porting_lib.step_height": "Высота шага",
+ "porting_lib.swim_speed": "Скорость плавания"
+}

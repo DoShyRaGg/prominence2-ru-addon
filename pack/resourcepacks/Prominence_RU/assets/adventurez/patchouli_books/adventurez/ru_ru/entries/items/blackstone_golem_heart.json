@@ -1,0 +1,17 @@
+{
+ "name": "Сердце Чернокаменного голема",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:blackstone_golem_heart",
+   "link_recipe": false,
+   "text": "Сердце Чернокаменного голема выпадает из босса и годится для трёх вещей: это материал для Руки голема, им можно напитать себя ради баффа или усилить им железного голема!"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

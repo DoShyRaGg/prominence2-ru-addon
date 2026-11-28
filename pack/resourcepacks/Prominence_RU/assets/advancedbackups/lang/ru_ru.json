@@ -1,0 +1,7 @@
+{
+ "advancedbackups.backup_cancelled": "Резервное копирование отменено!",
+ "advancedbackups.backup_failed": "Резервное копирование не удалось!\nПодробности в логе.",
+ "advancedbackups.backup_finished": "Резервная копия готова!",
+ "advancedbackups.backup_starting": "Резервное копирование началось!",
+ "advancedbackups.progress": "Идёт резервное копирование: %1$s%%"
+}

@@ -1,0 +1,19 @@
+{
+ "allthetrims.website": "Мой сайт",
+ "emi.category.allthetrims.smithing": "Обрезка брони",
+ "item.allthetrims.dummy_armour": "Любая броня",
+ "item.allthetrims.dummy_material": "Любой материал",
+ "item.allthetrims.dummy_trim_template": "Любой шаблон отделки",
+ "item.allthetrims.dummy_trimmed_armour": "Любая отделанная броня",
+ "text.allthetrims.material": "%s Материал",
+ "tooltip.elytratrims.missing": "§cДля отображения отделки нужен Elytra Trims",
+ "yacl.allthetrims.category.general": "Общее",
+ "yacl.allthetrims.description.debug1": "Переключить режим отладки",
+ "yacl.allthetrims.description.debug2": "Если эта опция включена, файлы отладки будут создаваться в папке с игрой.",
+ "yacl.allthetrims.description.debug3": "§cТребуется перезагрузка и присоединение к миру для создания файлов отладки.",
+ "yacl.allthetrims.description.main": "Основные настройки",
+ "yacl.allthetrims.group.main": "Главная",
+ "yacl.allthetrims.name.debug": "Отладка",
+ "yacl.allthetrims.title": "Все настройки тримов",
+ "yacl.allthetrims.tooltip.general": "Общие настройки"
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "prominence_seasonal_unlock",
+  "version": "1.0.0",
+  "name": "Prominence: Year-round Scarred Night",
+  "description": "Removes the October 20 - November 12 date window from Spellblades X Prominence: Sir Scar Crow can be summoned with the Devious Jack o'Lantern and the Scarred Night quest chapter unlocks at any time of year. Marked client-only so it stays out of Just Enough Structures' loot index fingerprint; it works in single player (the integrated server runs in the client), not on a dedicated server.",
+  "authors": ["Prominence patches"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["prominence_seasonal_unlock.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1"
+  },
+  "suggests": {
+    "sbprom": "*"
+  }
+}

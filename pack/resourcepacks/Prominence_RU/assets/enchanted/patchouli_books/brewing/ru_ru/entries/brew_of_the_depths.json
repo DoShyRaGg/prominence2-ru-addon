@@ -1,0 +1,16 @@
+{
+ "name": "Зелье глубин",
+ "icon": "enchanted:brew_of_the_depths",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Это зелье позволяет дышать под водой несколько минут."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_the_depths"
+  }
+ ],
+ "read_by_default": true
+}

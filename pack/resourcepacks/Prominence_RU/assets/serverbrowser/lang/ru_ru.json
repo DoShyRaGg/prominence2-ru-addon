@@ -1,0 +1,10 @@
+{
+ "serverbrowser.button.favorite": "Любимый",
+ "serverbrowser.button.filter": "Фильтровать серверы",
+ "serverbrowser.button.history": "История (НЗП)",
+ "serverbrowser.button.next_page": "Далее: %s",
+ "serverbrowser.button.prev_page": "Предыдущий",
+ "serverbrowser.button.register": "Регистрация сервера",
+ "serverbrowser.error.unreachable_website": "В данный момент сайт недоступен",
+ "serverbrowser.server.official": "Официальный"
+}

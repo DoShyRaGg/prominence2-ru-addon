@@ -1,0 +1,6 @@
+{
+ "cameraoverhaul.config.cameraSmoothing.desc": "Общее сглаживание наклона и поворота камеры. На игровой процесс (прицеливание) не влияет.",
+ "cameraoverhaul.config.cameraSmoothing.name": "Коэффициент сглаживания камеры",
+ "cameraoverhaul.config.contextTransitionSmoothing.desc": "Насколько плавно камера переходит между режимами, например между ходьбой и плаванием.",
+ "cameraoverhaul.config.contextTransitionSmoothing.name": "Сглаживание смены режимов"
+}

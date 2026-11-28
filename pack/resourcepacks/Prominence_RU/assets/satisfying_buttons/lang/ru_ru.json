@@ -1,0 +1,12 @@
+{
+ "satisfying_buttons.configuration.AnimationEnabled": "Анимация включена",
+ "satisfying_buttons.configuration.ButtonSoundPitch": "Высота звука",
+ "satisfying_buttons.configuration.ButtonSoundVolume": "Громкость",
+ "satisfying_buttons.configuration.ButtonUnhoverSoundEnabled": "Звук при наведении включен",
+ "satisfying_buttons.configuration.DarkenButtonColor": "Затемнение цвета",
+ "satisfying_buttons.configuration.DarkenButtonOnHover": "Кнопка затемнения при наведении",
+ "satisfying_buttons.configuration.DarkenButtonOnHoverTime": "Затемнение при наведении",
+ "satisfying_buttons.configuration.FadeInVanillaWidgetTexture": "Выцветание ванильной текстуры",
+ "satisfying_buttons.configuration.FadeInVanillaWidgetTextureOnHoverTime": "Fade In Vanilla Time",
+ "satisfying_buttons.configuration.SoundEnabled": "Звук включен"
+}

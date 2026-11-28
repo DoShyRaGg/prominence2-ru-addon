@@ -1,0 +1,11 @@
+{
+ "packAction.copyId.description": "Удерживайте %s, чтобы скопировать",
+ "packAction.copyId.success": "Скопировано!",
+ "packAction.copyId.title": "Копировать идентификатор пакета",
+ "packAction.reloadSettings.description": "Удерживайте %s, чтобы перезагрузить",
+ "packAction.reloadSettings.success": "Перезагрузка!",
+ "packAction.reloadSettings.title": "Обновить настройки",
+ "packAction.toggleDebug.description": "Удерживайте %s для переключения",
+ "packAction.toggleDebug.success": "Переключено!",
+ "packAction.toggleDebug.title": "Переключить идентификаторы пакетов"
+}

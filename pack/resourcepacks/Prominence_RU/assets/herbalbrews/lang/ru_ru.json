@@ -1,0 +1,5 @@
+{
+ "text.autoconfig.herbalbrews.title": "Травяное пиво",
+ "tooltip.herbalbrews.damage_reduction": "Если надето: снижает %s на %s",
+ "tooltip.herbalbrews.magic_damage": "[Магический урон]"
+}

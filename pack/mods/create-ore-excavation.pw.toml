@@ -1,0 +1,13 @@
+name = "Create Ore Excavation"
+filename = "createoreexcavation-fabric-1.20-1.6.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ResbpANg/versions/7ATSqt1i/createoreexcavation-fabric-1.20-1.6.2.jar"
+hash-format = "sha512"
+hash = "09f47dff3eb28720971d76e985c82061992323a74246d063fe2416c21b7b7d805031ee943069a4a263e6993dfeda90457f2be4e54c30126ab5d19a531c02f61c"
+
+[update]
+[update.modrinth]
+mod-id = "ResbpANg"
+version = "7ATSqt1i"

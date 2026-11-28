@@ -1,0 +1,47 @@
+{
+ "name": "Птица-курьер",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Эти крупные похожие на попугаев птицы родом из тропических зарослей стали слишком тяжёлыми, чтобы летать.$(br2)Вместо этого они прыгают по ветвям на мощных ногах в поисках ягод и других плодов.$(br2)Это популярный скакун у гонцов: с небольшой поклажей они бегают очень быстро."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:courierbird",
+   "title": "Птица-курьер",
+   "text": "$(br)Птица-курьер.",
+   "scale": 0.55,
+   "offset": 0.45,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:courierbird"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:courierbird"
+  }
+ ]
+}

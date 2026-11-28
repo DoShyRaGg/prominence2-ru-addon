@@ -1,0 +1,14 @@
+{
+  "_comment": "Моды базовой сборки Prominence II 4.1.9, которые аддон убирает. Скрипт pre-launch переносит jar с этим modid (из fabric.mod.json) в mods-disabled/, если файл не установлен самим packwiz (packwiz.json). Ничего не удаляет; повторный запуск безопасен.",
+  "remove": [
+    {"modid": "skinlayers3d", "reason": "3D Skin Layers: ~0,5% кадра, от него ничего не зависит"},
+    {"modid": "chunky", "reason": "Chunky: нужен только для прегенерации; конфликт Distant Horizons + C2ME"},
+    {"modid": "inventorysorter", "reason": "Inventory Sorter: заменён Inventory Profiles Next"},
+    {"modid": "ktnilcks", "reason": "Item Locks: заменён Inventory Profiles Next"},
+    {"modid": "nightconfigfixes", "reason": "Night Config Fixes: несовместим с C2ME"},
+    {"modid": "betterbeds", "reason": "Better Beds: кровати рисует Enhanced Block Entities"},
+    {"modid": "thermoo", "reason": "Thermoo: остаток без зависящих модов, ломал Dynamic Resource Bars"},
+    {"modid": "unsafe-world-random-access-detector", "reason": "конфликт с C2ME"},
+    {"modid": "fzzy_config", "reason": "старая 0.7.0 из сборки; 0.7.7 ставит packwiz"}
+  ]
+}

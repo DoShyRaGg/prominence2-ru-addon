@@ -1,0 +1,18 @@
+{
+ "name": "Полка для куколок",
+ "icon": "enchanted:poppet_shelf",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Полка для куколок позволяет ведьме пользоваться куколками, не держа их в инвентаре. Работает между измерениями и может быть очень мощной."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:poppet_shelf"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false,
+ "sortnum": -1
+}

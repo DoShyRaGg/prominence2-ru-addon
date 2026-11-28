@@ -1,0 +1,17 @@
+{
+ "name": "Эндербородавочник",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Эндербородавочники появляются в Энде и пытаются столкнуть вас в пустоту"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:enderwarthog",
+   "scale": 0.6
+  }
+ ]
+}

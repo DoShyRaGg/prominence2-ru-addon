@@ -1,0 +1,13 @@
+name = "Hybrid Aquatic"
+filename = "hybrid_aquatic-fabric-1.20.1-1.7.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HH4FjUqN/versions/XEPUjFWy/hybrid_aquatic-fabric-1.20.1-1.7.4.jar"
+hash-format = "sha512"
+hash = "aa610fad190bbb88ae450d3778df4248795780d105aad7467194c32785d66e4c441b4ea204755333321185b6547a0905b909824b216817bb174e133f69d1ada1"
+
+[update]
+[update.modrinth]
+mod-id = "HH4FjUqN"
+version = "XEPUjFWy"

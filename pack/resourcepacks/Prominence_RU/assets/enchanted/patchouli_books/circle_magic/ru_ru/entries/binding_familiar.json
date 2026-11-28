@@ -1,0 +1,17 @@
+{
+ "name": "Фамильяр",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:binding",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Familiar",
+   "text": "Этот обряд привязывает к вам фамильяра, дающего ведьме бонусы. Подробнее о фамильярах — в главе «Фамильяры» книги «Искусство колдовства»."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:bind_familiar"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,9 @@
+{
+ "item.supplementaries.cannon_boat": "%s с пушкой",
+ "item.supplementaries.cannon_boat_bamboo": "Бамбуковый плот с пушкой",
+ "item.supplementaries.way_sign": "Указатель: %s",
+ "itemGroup.supplementaries": "Дополнения",
+ "painting.supplementaries.bombs.author": "Уничтожается растениями",
+ "subtitles.supplementaries.aeugh": "Иглобрюх",
+ "supplementaries.gui.controls": "Дополнения"
+}

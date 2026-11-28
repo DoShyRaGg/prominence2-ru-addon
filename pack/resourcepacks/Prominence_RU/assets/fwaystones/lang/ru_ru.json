@@ -1,0 +1,21 @@
+{
+ "fwaystones.config.tooltip.lock_search": "Не выбирать автоматический поиск",
+ "fwaystones.config.tooltip.make_global": "Сделать путевой камень глобальным",
+ "fwaystones.config.tooltip.make_non_global": "Сделать waystone неглобальным",
+ "fwaystones.config.tooltip.unlock_search": "Автоматический выбор поиска",
+ "fwaystones.discover_item_paid.arg_color": "#FFFF55",
+ "fwaystones.discover_waystone.arg_color": "#55FFFF",
+ "fwaystones.gui.contains_subsequence": "Поиск подпоследовательности букв",
+ "fwaystones.gui.dimension_tooltip": "Измерение: %s",
+ "fwaystones.integration.journeymap.category": "Ткань-Waystones",
+ "fwaystones.learned.infinite.multiple.arg_color": "#55FFFF",
+ "fwaystones.learned.multiple.arg_color": "#55FFFF",
+ "fwaystones.local_void.tooltip.arg_color": "#FFFF55",
+ "fwaystones.scroll.infinite_tooltip.arg_color": "#FFFF55",
+ "fwaystones.scroll.tooltip.arg_color": "#FFFF55",
+ "fwaystones.void_totem.tooltip.arg_color": "#FFFF55",
+ "fwaystones.waystone_tooltip.name.arg_color": "#00АААА",
+ "itemGroup.fwaystones.fwaystones": "Путевые камни",
+ "text.config.fwaystones/config.option.worldgen.unbreakable_generated_waystones": "Должны ли сгенерированные Путевые камни быть неразрушимыми?",
+ "text.config.fwaystones/config.option.worldgen.village_waystone_weight": "Вес путевого камня в деревне (игнорируется при min/max)"
+}

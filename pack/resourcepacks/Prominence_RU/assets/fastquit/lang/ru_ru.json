@@ -1,0 +1,21 @@
+{
+ "fastquit.config.compat": "Совместимость модов",
+ "fastquit.config.compat.allowMultipleServers": "Несколько миров одновременно",
+ "fastquit.config.compat.allowMultipleServers.description": "Если включено, можно зайти в новый мир, пока старый ещё сохраняется.\nВ ванильном Minecraft это безопасно, но некоторые моды могут сбоить, когда одновременно работают 2 сервера.",
+ "fastquit.config.compat.allowMultipleServers.disabledForCompat": "§cПараметр отключён во избежание проблем со следующими модами:\n%s",
+ "fastquit.config.general": "Общее",
+ "fastquit.config.performance": "Производительность",
+ "text.autoconfig.fastquit.category.compat": "Совместимость модов",
+ "text.autoconfig.fastquit.category.default": "Общее",
+ "text.autoconfig.fastquit.category.performance": "Производительность",
+ "text.autoconfig.fastquit.option.allowMultipleServers": "Несколько миров одновременно",
+ "text.autoconfig.fastquit.option.allowMultipleServers.@Tooltip": "Если включено, можно зайти в новый мир, пока старый ещё сохраняется.\nВ ванильном Minecraft это безопасно, но некоторые моды могут сбоить, когда одновременно работают 2 сервера.",
+ "text.autoconfig.fastquit.option.backgroundPriority": "Приоритет фонового потока",
+ "text.autoconfig.fastquit.option.backgroundPriority.@Tooltip": "Приоритет потока сервера при фоновом сохранении мира.\nПовышает производительность клиента во время сохранения, но само сохранение займёт больше времени.",
+ "text.autoconfig.fastquit.option.renderSavingScreen": "Показывать экран «Сохранение мира»",
+ "text.autoconfig.fastquit.option.renderSavingScreen.@Tooltip": "При большой дальности прорисовки выход из мира может занять время: клиенту нужно очистить хранилище чанков.\nЕсли включено, будет показан экран «Сохранение мира».",
+ "text.autoconfig.fastquit.option.showSavingTime": "Показывать время сохранения",
+ "text.autoconfig.fastquit.option.showSavingTime.@Tooltip": "Показывать ли время сохранения мира в уведомлениях и списке миров.",
+ "text.autoconfig.fastquit.option.showToasts": "Показывать уведомления",
+ "text.autoconfig.fastquit.option.showToasts.@Tooltip": "Показывать ли уведомление, когда мир сохранится."
+}

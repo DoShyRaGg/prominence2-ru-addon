@@ -1,0 +1,18 @@
+{
+ "name": "Проклятие порчи",
+ "icon": "minecraft:spider_eye",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Curse of Blight",
+   "text": "На большой площади гибнут растения, трава и земля гниют, животные болеют, а жители превращаются в зомби."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:blight"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

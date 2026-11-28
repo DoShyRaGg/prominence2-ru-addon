@@ -1,0 +1,13 @@
+{
+ "badwithernocookiereloaded.general.tooltip": "Глобальные основные звуки и события, которые вы можете отменить.",
+ "badwithernocookiereloaded.localized settings.silenceus": "Пример:entity.sheep.step — используйте /listen для других звуков.",
+ "badwithernocookiereloaded.xtra.tooltip": "Дополнительные локализованные звуки, которые можно отменить",
+ "text.autoconfig.bwncr.option.general": "Общее",
+ "text.autoconfig.bwncr.option.general.debugMode": "Режим отладки",
+ "text.autoconfig.bwncr.option.general.silenceDragon": "Безмолвный Дракон",
+ "text.autoconfig.bwncr.option.general.silenceLightning": "Тишина Молния",
+ "text.autoconfig.bwncr.option.general.silenceTrader": "Безмолвный торговец",
+ "text.autoconfig.bwncr.option.general.silenceUs": "Заставьте нас замолчать",
+ "text.autoconfig.bwncr.option.general.silenceWither": "Тишина Увядание",
+ "text.autoconfig.bwncr.title": "Bad Wither No Cookie - Перезагрузка"
+}

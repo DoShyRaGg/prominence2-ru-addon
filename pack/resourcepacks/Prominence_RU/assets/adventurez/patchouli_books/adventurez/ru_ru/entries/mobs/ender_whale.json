@@ -1,0 +1,40 @@
+{
+ "name": "Кит Края",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Киты Края — дружелюбные существа, летающие в пустоте. На них можно ездить, даже вдвоём с другом, и призывать их флейтой Края. Раздобудьте плод хоруса и создайте плод хоруса на палке, чтобы управлять ими"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:ender_whale",
+   "rotate": false,
+   "default_rotation": 25.0,
+   "scale": 0.6,
+   "offset": -0.3
+  },
+  {
+   "type": "spotlight",
+   "item": "adventurez:ender_flute",
+   "link_recipe": true,
+   "text": "Флейта Края — древний инструмент, призывающий китов Края, чтобы прокатиться"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:ender_flute"
+  },
+  {
+   "type": "spotlight",
+   "item": "adventurez:chorus_fruit_on_a_stick",
+   "link_recipe": true,
+   "text": "Плод хоруса на палке — простая палка для управления китами Края: они обожают эти плоды"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:chorus_fruit_on_a_stick"
+  }
+ ]
+}

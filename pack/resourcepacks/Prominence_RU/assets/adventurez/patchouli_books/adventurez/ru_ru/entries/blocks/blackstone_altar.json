@@ -1,0 +1,41 @@
+{
+ "name": "Чернокаменный алтарь",
+ "icon": "minecraft:dragon_egg",
+ "category": "adventurez:block_category",
+ "pages": [
+  {
+   "type": "text",
+   "title": "Чернокаменный алтарь",
+   "text": "Этот алтарь сделан из чернокамня, который встречается в глубинах Незера. Постройте его в Незере, чтобы призвать самое смертоносное существо, какое вы когда-либо видели."
+  },
+  {
+   "type": "multiblock",
+   "text": "Платформу можно построить из любого вида чернокамня",
+   "multiblock": {
+    "pattern": [
+     [
+      "     S     ",
+      " PPPPPPPPP ",
+      " PCCCCCCCP ",
+      " PCPPPPPCP ",
+      " PCPOOOPCP ",
+      "SPCPO0OPCPS",
+      " PCPOOOPCP ",
+      " PCPPPPPCP ",
+      " PCCCCCCCP ",
+      " PPPPPPPPP ",
+      "     S     "
+     ]
+    ],
+    "mapping": {
+     "S": "adventurez:chiseled_polished_blackstone_holder",
+     "P": "minecraft:polished_blackstone",
+     "O": "minecraft:polished_blackstone_bricks",
+     "C": "minecraft:cracked_polished_blackstone_bricks",
+     "0": "minecraft:polished_blackstone"
+    },
+    "symmetrical": true
+   }
+  }
+ ]
+}

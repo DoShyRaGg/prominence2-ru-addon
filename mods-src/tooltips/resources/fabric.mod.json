@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "prominence_tooltips",
+  "version": "1.0.0",
+  "name": "Prominence: Tooltips",
+  "description": "Armor trim materials show their Better Trims effect with the configured numbers; hold W over anything enchanted (Alt over Create Ponder items and TACZ guns) to see what each enchantment actually does at its level (vanilla, Zenith, Spell Power, Combat Roll with real numbers; others: their description plus damage/protection read from the enchantment), its max level and what it cannot be combined with.",
+  "authors": [
+    "Prominence patches"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "prominence.tooltips.Tooltips"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "fabric-item-api-v1": "*"
+  },
+  "suggests": {
+    "bettertrims": "*",
+    "zenith": "*",
+    "idwtialsimmoedm": "*"
+  }
+}

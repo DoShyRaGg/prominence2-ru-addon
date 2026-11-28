@@ -1,0 +1,35 @@
+{
+ "name": "Защита",
+ "icon": "minecraft:shield",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection",
+   "text": "Призывает непроницаемый купол, сквозь который могут пройти только крадущиеся игроки. $(br2)Привязанный или окроплённый кровью путевой камень позволяет выбрать другое место. $(br2)Требует дополнительно 4 силы за тик."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (Large)",
+   "text": "Призывает непроницаемый купол, сквозь который могут пройти только крадущиеся игроки. $(br2)Привязанный или окроплённый кровью путевой камень позволяет выбрать другое место.  $(br2)Требует дополнительно 6 силы за тик."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_large"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Protection (Temporary)",
+   "text": "Призывает на 60 секунд купол, сквозь который ничто не может пройти. $(br2)Привязанный или окроплённый кровью путевой камень позволяет выбрать другое место."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:protection_temporary"
+  }
+ ],
+ "read_by_default": true
+}

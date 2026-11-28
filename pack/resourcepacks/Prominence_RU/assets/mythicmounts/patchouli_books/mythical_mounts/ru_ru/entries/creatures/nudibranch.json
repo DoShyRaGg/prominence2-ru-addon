@@ -1,0 +1,47 @@
+{
+ "name": "Голожаберник",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Эти мягкие беспозвоночные родом из тропических океанов плавают у коралловых рифов, поедая водоросли и ламинарию.$(br2)Вне воды они постоянно выделяют целебную слизь, позволяющую греться на солнце, не высыхая, хотя от воды отходят редко."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:nudibranch",
+   "title": "Мотылёк",
+   "text": "$(br)Тропический голожаберник.",
+   "scale": 0.5,
+   "offset": 0.65,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:nudibranch"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:nudibranch"
+  }
+ ]
+}

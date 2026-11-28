@@ -1,0 +1,13 @@
+{
+ "name": "Лицензия",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:about",
+ "read_by_default": true,
+ "pages": [
+  {
+   "title": "Лицензия",
+   "type": "patchouli:text",
+   "text": "Исходный код и ресурсы проекта — все права защищены."
+  }
+ ]
+}

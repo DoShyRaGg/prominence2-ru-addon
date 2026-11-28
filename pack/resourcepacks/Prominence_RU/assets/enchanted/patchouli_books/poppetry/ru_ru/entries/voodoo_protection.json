@@ -1,0 +1,17 @@
+{
+ "name": "Защита от вуду",
+ "icon": "enchanted:voodoo_protection_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколка защиты от вуду, как следует из названия, защищает подопечного от куколок вуду.$(br2)$(bold)Прочная$() Одно дополнительное использование.$(br)$(bold)Наполненная$() Наказывает нападающего."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/voodoo_protection_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

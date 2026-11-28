@@ -1,0 +1,7 @@
+{
+ "config.endermanoverhaul.allowPickingUpBlocks": "Разрешить подбирать блоки",
+ "config.endermanoverhaul.endEndermanTeleportChance": "Шанс телепортации Enderman",
+ "config.endermanoverhaul.friendlyEndermanDespawn": "Дружелюбный Эндермен Деспаун",
+ "config.endermanoverhaul.friendlyEndermanTeleport": "Дружественный телепорт Эндермена",
+ "subtitles.endermanoverhaul.entity.icy_pearl.hit": "Ледяные жемчужные хиты"
+}

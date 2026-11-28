@@ -1,0 +1,34 @@
+{
+ "name": "Перегонный куб",
+ "icon": "enchanted:distillery",
+ "category": "enchanted:distillation",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Перегонный куб позволяет ведьмам разделять материал на составляющие, используя разницу температур кипения и конденсации. $(br2)Ставьте рядом с алтарём с достаточной силой."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:distillery[facing=north,lit=true]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:distillery"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

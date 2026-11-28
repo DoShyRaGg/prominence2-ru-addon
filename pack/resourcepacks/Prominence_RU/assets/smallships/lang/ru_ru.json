@@ -1,0 +1,17 @@
+{
+ "category.smallships": "Корабли (Small Ships)",
+ "entity.smallships.dhow": "Дау",
+ "gui.smallships.dockyard.about.smallships.dhow": "Дау — двухмачтовое парусное судно, на которое можно установить до четырёх пушек, по две с каждого борта. Боковой ветер даёт ему прибавку к скорости. С полным грузовым трюмом оно сохраняет полную скорость. В тёплых водах оно плавает быстрее.",
+ "item.smallships.acacia_dhow": "Акациевая дау",
+ "item.smallships.bamboo_dhow": "Бамбуковая дау",
+ "item.smallships.birch_dhow": "Берёзовая дау",
+ "item.smallships.cherry_dhow": "Вишнёвая дау",
+ "item.smallships.crimson_dhow": "Багровая дау",
+ "item.smallships.dark_oak_dhow": "Дау из тёмного дуба",
+ "item.smallships.jungle_dhow": "Тропическая дау",
+ "item.smallships.mangrove_dhow": "Мангровая дау",
+ "item.smallships.oak_dhow": "Дубовая дау",
+ "item.smallships.spruce_dhow": "Еловая дау",
+ "item.smallships.warped_dhow": "Искажённая дау",
+ "smallships.creative_mode_tab": "Корабли"
+}

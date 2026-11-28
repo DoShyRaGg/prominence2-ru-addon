@@ -1,0 +1,17 @@
+{
+ "name": "Колдовство: Травничество",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ведьмам понадобятся разные магические и обычные растения; способы их добычи и свойства описаны в книге «Колдовство: Травничество»"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_herbology"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 0
+}

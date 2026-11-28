@@ -1,0 +1,13 @@
+{
+ "midnightconfig.action.color_chooser": "Открыть выбор цвета",
+ "midnightconfig.action.file_chooser": "Открыть выбор файла",
+ "midnightconfig.action.list_index": "Список редактирования по индексу %s",
+ "midnightlib.curseforge": "CurseForge",
+ "midnightlib.midnightconfig.background_texture": "Текстура фона экрана конфигурации",
+ "midnightlib.midnightconfig.enum.ConfigButton.MODMENU": "§bМодМеню",
+ "midnightlib.midnightconfig.midnighthats_description": "§nПолночные шляпы",
+ "midnightlib.midnightconfig.midnightlib_description": "§nПолночная библиотека",
+ "midnightlib.midnightconfig.special_hats": "Включить шляпы болельщика",
+ "midnightlib.modrinth": "Модринт",
+ "modmenu.descriptionTranslation.midnightlib": "Общая библиотека для модов Team MidnightDust.\nОбеспечивает API конфигурации, автоматическую интеграцию с другими модами, общие утилиты и косметические средства."
+}

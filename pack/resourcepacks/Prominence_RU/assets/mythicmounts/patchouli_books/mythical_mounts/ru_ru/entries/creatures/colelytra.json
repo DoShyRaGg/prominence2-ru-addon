@@ -1,0 +1,47 @@
+{
+ "name": "Колелитра",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Эти яркие жуки родом со сказочных Грибных островов мирно живут рядом с грибными коровами.$(br2)Взрослые жуки заботятся о потомстве, защищая и кормя его, пока не затвердеют панцири.$(br2)Считается, что цвет панциря зависит от природных пигментов в их грибной диете."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:colelytra",
+   "title": "Колелитра",
+   "text": "$(o)Примечание автора: особая благодарность $(l)@Atlan$()$(o), первым описавшему этого чудесного зверя!",
+   "scale": 0.6,
+   "offset": 0.2,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:colelytra"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:colelytra"
+  }
+ ]
+}

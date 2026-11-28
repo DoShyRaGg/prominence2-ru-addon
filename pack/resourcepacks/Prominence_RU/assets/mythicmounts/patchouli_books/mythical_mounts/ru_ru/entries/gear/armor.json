@@ -1,0 +1,13 @@
+{
+ "name": "Броня",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Боевых скакунов можно облачить в броню для дополнительной защиты.$(br2)Большинство обычных конских доспехов можно подогнать под легендарных существ."
+  }
+ ],
+ "sortnum": 1
+}

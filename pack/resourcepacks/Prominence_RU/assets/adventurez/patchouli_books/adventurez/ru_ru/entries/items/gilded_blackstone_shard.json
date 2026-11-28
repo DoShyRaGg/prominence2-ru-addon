@@ -1,0 +1,17 @@
+{
+ "name": "Осколок позолоченного чернокамня",
+ "icon": "adventurez:gilded_blackstone_shard",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:gilded_blackstone_shard",
+   "link_recipe": false,
+   "text": "Осколки позолоченного чернокамня можно найти в бастионах Незера, получить с пиглинов-громил или выменять у пиглинов"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

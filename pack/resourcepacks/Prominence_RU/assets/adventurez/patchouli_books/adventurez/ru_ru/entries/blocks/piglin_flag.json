@@ -1,0 +1,17 @@
+{
+ "name": "Флаг пиглинов",
+ "icon": "adventurez:piglin_flag",
+ "category": "adventurez:block_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:piglin_flag",
+   "link_recipe": false,
+   "text": "Флаг пиглинов — редкий блок, выпадающий из Зверя пиглинов. Успокаивает ближайших пиглинов, когда игрок подходит. Зарядка 2 минуты."
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

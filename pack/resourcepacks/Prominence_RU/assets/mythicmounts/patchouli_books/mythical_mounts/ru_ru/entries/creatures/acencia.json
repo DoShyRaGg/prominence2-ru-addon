@@ -1,0 +1,47 @@
+{
+ "name": "Асенсия",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ловкие и неуловимые, эти похожие на леопардов кошки взбираются по отвесным поверхностям и обрушиваются на ничего не подозревающую добычу.$(br2)Дикие асенсии — мастера маскировки и остаются незаметными и для добычи, и для чужаков.$(br2)Несмотря на одиночный нрав, они бывают очень ласковыми, если завоевать их доверие."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:acencia",
+   "title": "Асенсия",
+   "text": "$(o)Примечание автора: победитель первого опроса мобов сообщества, предложил $(l)@God!",
+   "scale": 0.75,
+   "offset": 0.1,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:acencia"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:acencia"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+FOG_DENSITY=0.3
+LPV_FOG=false
+LPV_FOG_STRENGTH=0.75
+TAA=false
+VL_SAMPLES=12
+shadowDistance=128.0

@@ -1,0 +1,29 @@
+{
+ "name": "Стиракс",
+ "icon": "minecraft:textures/item/snowball.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Стиракс, или «снежный колокольчик», — род крупных кустарников семейства стираксовых. Несмотря на название, растёт в тёплом климате Азии.$(br2)Его смола используется для очищения, усмирения гнева и снятия напряжения.$(br2)$(bold)Добыча:$()$(br)Выпадает из высокой травы"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:snowbell[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Изготовление пластин",
+  "icon": "ad_astra:compressor",
+  "sortnum": 1,
+  "category": "ad_astra:the_first_launch",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Компрессор",
+      "item": "ad_astra:compressor",
+      "text": "Получив энергию, скрафтите компрессор. Эта машина спрессовывает слитки и блоки в пластины, которые нужны для множества рецептов."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:compressor"
+    }
+  ]
+}

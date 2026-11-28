@@ -1,0 +1,13 @@
+name = "Create Immersive Aircrafts"
+filename = "Create Immersive Aircrafts Resource Pack 1.20.1 - 3.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/u2gFNctb/versions/aWArgaZa/Create%20Immersive%20Aircrafts%20Resource%20Pack%201.20.1%20-%203.0.zip"
+hash-format = "sha512"
+hash = "ace5a74d108a26643081584ec9bda237d13533943666a152453f2c4fea8f3de236e38905931450bd2c91f76fedb0ac6db62ecfc0d69ee31a6c5b4c63bc244ba2"
+
+[update]
+[update.modrinth]
+mod-id = "u2gFNctb"
+version = "aWArgaZa"

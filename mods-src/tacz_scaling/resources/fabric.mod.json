@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "prominence_tacz_scaling",
+  "version": "1.7.0",
+  "name": "Prominence: TACZ RPG Scaling",
+  "description": "Scales TACZ bullet and explosion damage with the Ranged Weapon API damage attribute (same formula as Gun Scaling) and adds per-weapon-class gun skill attributes for the Pufferfish's Skills gun trees; injects the period-gun loot pools into structure chests (data/*/loot_injections). Config: config/prominence_tacz_scaling.json",
+  "authors": ["Prominence patches"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["prominence.taczscaling.GunsInit"],
+    "client": ["prominence.taczscaling.GunsClientInit"]
+  },
+  "mixins": ["prominence_tacz_scaling.mixins.json", "prominence_tacz_perks.mixins.json", "prominence_tacz_gunpacks.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "tacz": "*",
+    "ranged_weapon_api": "*",
+    "puffish_skills": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-loot-api-v2": "*"
+  }
+}

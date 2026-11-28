@@ -1,0 +1,483 @@
+{
+  "root": {
+    "title": "§f凌 §bСнайперская школа",
+    "description": "§7Основы стрельбы из снайперской винтовки.\n \n§f凌 §2+5% §7к урону\n§f磊 §2+10% §7к урону в голову",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/m700.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_headshot",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.3
+  },
+  "b0_1": {
+    "title": "§f凌 §bДыхание",
+    "description": "§7Задержка дыхания перед выстрелом.\n \n§f牢 §2-15% §7разброса",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/scope_lpvo_1_6.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_spread",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b0_2": {
+    "title": "§f鹿 §bХолодный расчёт",
+    "description": "§7Чем дальше цель, тем вернее выстрел.\n \n§f凌 §2+15% §7к урону по целям дальше 30 блоков",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/338.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage_far",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b0_f1": {
+    "title": "§b壟 §bСнайпер",
+    "description": "§7Один выстрел — одна цель. Оружие стреляет реже, а огонь от бедра небрежен.\n \n§f磊 §2+35% §7к урону в голову\n§f磊 §2+15% §7к пробитию брони\n§f籠 §c-15% §7к скорострельности\n§f牢 §c+50% §7разброса от бедра",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/ai_awp.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_headshot",
+          "value": 0.35,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_armor_pierce",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_rpm",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_hip_spread",
+          "value": -0.5,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b0_f2": {
+    "title": "§b壟 §bОхотник за головами",
+    "description": "§7Меткие убийства подпитывают охоту. Попадания не в голову слабее.\n \n§f鹿 §7Убийство в голову: §f+1 патрон§7 в магазин и §fСкорость I§7 на 4 с\n§f磊 §2+15% §7к урону в голову\n§f凌 §c-15% §7к урону при попадании не в голову",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/m95.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_headhunter",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_headshot",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage_body",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b1_1": {
+    "title": "§f凌 §bДальнобой",
+    "description": "§7Пристрелка на большие дистанции.\n \n§f凌 §2+30% §7к дальности без потери урона\n§f凌 §2+15% §7к скорости пули",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/scope_standard_8x.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_range",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_velocity",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b1_2": {
+    "title": "§f鹿 §bСквозное ранение",
+    "description": "§7Пуля проходит навылет и находит следующую цель.\n \n§f磊 §2+1 §7к числу целей, пробиваемых пулей",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/ammo_mod_fmj.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_pierce",
+          "value": 1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b1_f1": {
+    "title": "§b壟 §bБронебой",
+    "description": "§7Пули прошивают броню и строй врагов. Прицеливание медленнее.\n \n§f磊 §2+25% §7к пробитию брони\n§f磊 §2+1 §7к числу целей, пробиваемых пулей\n§f牢 §c+20% §7к времени прицеливания",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/m107.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_armor_pierce",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_pierce",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_ads",
+          "value": -0.2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b1_f2": {
+    "title": "§b壟 §bКрупный калибр",
+    "description": "§7Тяжёлая пуля сбивает с ног. Темп ниже.\n \n§f凌 §2+15% §7к урону\n§f牢 §2+0.3 §7к силе отбрасывания\n§f籠 §c-15% §7к скорострельности",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/50bmg.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_knockback",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_rpm",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b2_1": {
+    "title": "§f凌 §bБыстрый прицел",
+    "description": "§7Вскинуть винтовку — дело мгновения.\n \n§f牢 §2-25% §7к времени прицеливания",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/scope_hamr.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_ads",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b2_2": {
+    "title": "§f鹿 §bПервый выстрел",
+    "description": "§7Первая пуля решает исход боя.\n \n§f凌 §2+25% §7к урону по целям с полным здоровьем",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/kar98.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage_full_hp",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b2_f1": {
+    "title": "§b壟 §bПризрак",
+    "description": "§7Бьёт из засады и редко промахивается. Раненых добивает хуже.\n \n§f凌 §2+25% §7к урону по целям с полным здоровьем\n§f磊 §210% §7шанс критического выстрела (§f×1.5§7 урона)\n§f凌 §c-15% §7к урону по целям с запасом здоровья ниже 30%",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/muzzle_silencer_vulture.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage_full_hp",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_crit",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_damage_low_hp",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b2_f2": {
+    "title": "§b壟 §bСкорострел",
+    "description": "§7Самозарядная винтовка в руках мастера. Выстрелы в голову слабее.\n \n§f籠 §2+15% §7к скорострельности\n§f牢 §2-30% §7отдачи\n§f磊 §c-20% §7к урону в голову",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/sks_tactical.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_rpm",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_recoil",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:sniper_headshot",
+          "value": -0.2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  }
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Варка еды",
+ "icon": "minecraft:cooked_beef",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ещё ведьмин котёл можно использовать, чтобы варить еду без топлива. Это эффективный способ готовки, подходящий для любой еды. $(br2)Пока работает только с ванильной едой, позже добавится больше."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/cooked_beef"
+  }
+ ],
+ "read_by_default": true
+}

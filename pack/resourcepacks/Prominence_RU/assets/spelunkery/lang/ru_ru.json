@@ -1,0 +1,16 @@
+{
+ "block.spelunkery.true_crown": "Корона дураков",
+ "item.spelunkery.diamond_pick_on_a_stick": "Алмазная кирка на палке",
+ "item.spelunkery.iron_pick_on_a_stick": "Железная кирка на палке",
+ "item.spelunkery.netherite_pick_on_a_stick": "Незеритовая кирка на палке",
+ "itemGroup.spelunkery": "Спелеология",
+ "subtitles.entity.jangle": "Дурацкие джинглы",
+ "tag.spelunkery.blastable_foods": "Взрывоопасная еда",
+ "tag.spelunkery.magma_cube_foods": "Еда из магматического куба",
+ "tag.spelunkery.pebbles": "Камешки",
+ "tag.spelunkery.portal_fluid": "Пространственные слезы",
+ "tag.spelunkery.slime_foods": "Еда для слизи",
+ "tag.spelunkery.smeltable_foods": "Пахнущие продукты",
+ "tag.spelunkery.spring_water": "Родниковая вода",
+ "tooltip.spelunkery.crown_1": "Связанный"
+}

@@ -1,0 +1,747 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_gear"
+	group: "5EA21B61C2E147CB"
+	icon: "advancednetherite:netherite_diamond_ingot"
+	id: "6D4A921838EBE915"
+	images: [ ]
+	order_index: 9
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.7cb763fc4605}"
+				""
+				"{prominence.quest.d64a1794a403}"
+			]
+			icon: "advancednetherite:netherite_diamond_ingot"
+			id: "4FA42079243E3F76"
+			rewards: [
+				{
+					id: "5AF71F5440154B3C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.860b1852ea35}"
+			tasks: [
+				{
+					id: "183FC7836BBFCF7C"
+					item: "minecraft:netherite_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.9a955fa9f71c}"
+			x: 0.0d
+			y: 8.15d
+		}
+		{
+			dependencies: ["4FA42079243E3F76"]
+			description: ["{prominence.quest.9a9f6f9190b0}"]
+			icon: "advancednetherite:netherite_iron_ingot"
+			id: "43F663CC29C1C313"
+			rewards: [
+				{
+					id: "3146A580DBB14A7A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "480B0C62E6D06406"
+					item: "advancednetherite:netherite_iron_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d1df89302e0e}"
+			x: 0.0d
+			y: 5.15d
+		}
+		{
+			dependencies: ["43F663CC29C1C313"]
+			description: ["{prominence.quest.15b6e1c63c76}"]
+			hide_until_deps_visible: true
+			icon: "advancednetherite:netherite_gold_ingot"
+			id: "58078ADCA345F0CB"
+			rewards: [
+				{
+					id: "38C2540ED769D604"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7F153401491E2AFE"
+					item: "advancednetherite:netherite_gold_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.74bd711d3b88}"
+			x: 0.0d
+			y: 3.6d
+		}
+		{
+			dependencies: ["58078ADCA345F0CB"]
+			description: ["{prominence.quest.b212369344a1}"]
+			hide_until_deps_visible: true
+			icon: "advancednetherite:netherite_emerald_ingot"
+			id: "64C7C06CD2F166FB"
+			rewards: [
+				{
+					id: "4536F350647E323D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3579502108DE1427"
+					item: "advancednetherite:netherite_emerald_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0bfb51f11e7d}"
+			x: 0.0d
+			y: 2.05d
+		}
+		{
+			dependencies: ["64C7C06CD2F166FB"]
+			description: [
+				"{prominence.quest.ed68cf0ef0ac}"
+				""
+				"{prominence.quest.9a81d10bcdb7}"
+			]
+			hide_until_deps_visible: true
+			icon: "advancednetherite:netherite_diamond_ingot"
+			id: "750D6ED39BD690D4"
+			rewards: [
+				{
+					id: "7B19988FD30B9A35"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "25DA3496A64CC18F"
+					item: "advancednetherite:netherite_diamond_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e67ec823f140}"
+			x: 0.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["4FA42079243E3F76"]
+			description: ["{prominence.quest.302f6105b8a4}"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "668E33D9754BDA8E"
+			rewards: [
+				{
+					id: "4D4BF094C6A89A0B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1B273142F227849A"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.0f843719b755}"
+			x: 0.0d
+			y: 11.15d
+		}
+		{
+			description: [
+				"{prominence.quest.9125c50dd704}"
+				""
+				"{prominence.quest.c03cb6adc5e1}"
+				""
+				"{prominence.quest.6b6f7a9f81e6}"
+			]
+			icon: "minecraft:sentry_armor_trim_smithing_template"
+			id: "1C21473601134950"
+			rewards: [
+				{
+					id: "59AD099EC271D1BD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.a89bf870508a}"
+			tasks: [
+				{
+					id: "579F38E923C0B0C4"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:sentry_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:dune_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:coast_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:wild_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:ward_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:eye_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:vex_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:tide_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:snout_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:rib_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:spire_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:wayfinder_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:shaper_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:silence_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:raiser_armor_trim_smithing_template"
+								}
+								{
+									Count: 1b
+									id: "minecraft:host_armor_trim_smithing_template"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.97001b36f293}"
+			x: 0.0d
+			y: 18.55d
+		}
+		{
+			dependencies: ["1C21473601134950"]
+			description: [
+				"{prominence.quest.9d97e0a60a0e}"
+				""
+				"{prominence.quest.3bcd618220d8}"
+				""
+				"{prominence.quest.0b5c290c39d9}"
+			]
+			icon: "minecraft:diamond"
+			id: "7845C6A26103D929"
+			rewards: [
+				{
+					id: "667F5906944F194B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "616314077A19893F"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.464eb5057207}"
+			x: 0.0d
+			y: 15.55d
+		}
+		{
+			dependencies: ["1C21473601134950"]
+			description: [
+				"{prominence.quest.ec1a735822a8}"
+				""
+				"{prominence.quest.d2f69390d35e}"
+			]
+			icon: "minecraft:redstone"
+			id: "78412D29B4D1BD98"
+			rewards: [
+				{
+					id: "75A1287A42E5A651"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "57ABE4DCD26D822E"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.a23605237e63}"
+			x: 2.85d
+			y: 17.62d
+		}
+		{
+			dependencies: ["1C21473601134950"]
+			description: [
+				"{prominence.quest.00431717adfb}"
+				""
+				"{prominence.quest.3211111df7e9}"
+				""
+				"{prominence.quest.b59d7376b08a}"
+			]
+			icon: "minecraft:quartz"
+			id: "79E8762F4A87ACE4"
+			rewards: [
+				{
+					id: "3E6731BF935B8EAD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "355B3E11292806A0"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.362c270cba64}"
+			x: 1.76d
+			y: 20.98d
+		}
+		{
+			dependencies: ["1C21473601134950"]
+			description: [
+				"{prominence.quest.1759a05463b0}"
+				""
+				"{prominence.quest.4174fa3c79ac}"
+				""
+				"{prominence.quest.408e455b53bc}"
+			]
+			icon: "minecraft:nether_brick"
+			id: "663696E9C109DE25"
+			rewards: [
+				{
+					id: "188B9F67F104D867"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4E92957B3F07F0B7"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.fa1ae8d02087}"
+			x: -1.76d
+			y: 20.98d
+		}
+		{
+			dependencies: ["1C21473601134950"]
+			description: [
+				"{prominence.quest.211b464af3bc}"
+				""
+				"{prominence.quest.13ab3885dbbc}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "26791B2A5882B2C9"
+			rewards: [
+				{
+					id: "77534F7A47A8DFFA"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4454206B4D202446"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.c0cffd26856a}"
+			x: -2.85d
+			y: 17.62d
+		}
+		{
+			description: [
+				"{prominence.quest.089c7d5a33de}"
+				""
+				"{prominence.quest.25507ff8bcb4}"
+			]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:iron_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "13529B4CC995C1D0"
+			rewards: [
+				{
+					id: "4761EABC8322384A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.f438e5c56222}"
+			tasks: [
+				{
+					id: "44494A53F392FAB6"
+					item: "forcemaster_rpg:forcemaster_spell_book"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.4b850f8a1dfd}"
+			x: 0.0d
+			y: 32.83d
+		}
+		{
+			dependencies: ["13529B4CC995C1D0"]
+			description: ["{prominence.quest.ff4b262c9dfc}"]
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:iron_knuckle"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7A4B302056757FAC"
+			rewards: [
+				{
+					id: "26D449226F7F557F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3BAC5F013F8D2F94"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:iron_knuckle"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a197e6ffe8a2}"
+			x: 0.0d
+			y: 29.83d
+		}
+		{
+			dependencies: ["13529B4CC995C1D0"]
+			description: [
+				"{prominence.quest.14a946f39743}"
+				""
+				"{prominence.quest.8bf4e4e74e15}"
+			]
+			icon: "forcemaster_rpg:forcemaster_spell_book"
+			id: "7DFDB4FB4A9E2D98"
+			rewards: [
+				{
+					id: "5CEFEE47DEA4601F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "673C7EC23F0BC6A6"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.91e6cb7c1b76}"
+			x: 0.0d
+			y: 35.83d
+		}
+		{
+			dependencies: ["7A4B302056757FAC"]
+			description: ["{prominence.quest.59190d045d93}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:oriene_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "531A13FE287471DC"
+			rewards: [
+				{
+					id: "15CCAAE3938A1835"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "16D3C63A40A5C375"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:oriene_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2d2f40e98e34}"
+			x: 0.0d
+			y: 28.28d
+		}
+		{
+			dependencies: ["531A13FE287471DC"]
+			description: ["{prominence.quest.154a8fd28b0a}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:phasleb_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2764CEA0959C33B3"
+			rewards: [
+				{
+					id: "522B6567AB0752A4"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "683DBE6181EA7EB8"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:phasleb_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c31cbf4afa19}"
+			x: 0.0d
+			y: 26.73d
+		}
+		{
+			dependencies: ["2764CEA0959C33B3"]
+			description: ["{prominence.quest.9d6f535292cb}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "forcemaster_rpg:aken_chest"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "2D866672ABF158D4"
+			rewards: [
+				{
+					id: "5E83EE4FB1191716"
+					type: "xp"
+					xp: 300
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "57A424641707BA23"
+					item: {
+						Count: 1
+						id: "forcemaster_rpg:aken_chest"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.dac5bb97916b}"
+			x: 0.0d
+			y: 25.18d
+		}
+		{
+			description: [
+				"{prominence.quest.70b4ed451e8f}"
+				""
+				"{prominence.quest.6f62582cdb99}"
+			]
+			icon: "immersive_armors:warrior_chestplate"
+			id: "599AC727418A1CDA"
+			rewards: [
+				{
+					id: "7577B2B821B24475"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "40ABF117033BDD57"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "immersive_armors:bone_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:wither_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:warrior_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:heavy_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:robe_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:slime_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:divine_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:prismarine_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:emerald_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:wooden_chestplate"
+								}
+								{
+									Count: 1b
+									id: "immersive_armors:steampunk_chestplate"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3ea26cbe66c7}"
+			x: 0.0d
+			y: 40.53d
+		}
+	]
+	title: "{prominence.quest.da6ff65d7e65}"
+	autofocus_id: "4FA42079243E3F76"
+}

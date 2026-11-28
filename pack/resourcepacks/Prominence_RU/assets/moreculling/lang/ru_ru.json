@@ -1,0 +1,6 @@
+{
+ "moreculling.config.option.beaconBeamCulling": "Отсечение лучей маяка",
+ "moreculling.config.option.beaconBeamCulling.tooltip": "Отсекает лучи маяка вне поля зрения",
+ "moreculling.config.option.endGatewayCulling": "Отсечение шлюзов Края",
+ "moreculling.config.option.endGatewayCulling.tooltip": "Позволяет другим блокам отсекаться относительно шлюзов Края"
+}

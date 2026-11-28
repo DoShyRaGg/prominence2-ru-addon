@@ -1,0 +1,12 @@
+{
+  "name": "Зачарование «Жатва»",
+  "icon": "minecraft:enchanted_book",
+  "category": "archon:effects_enchants",
+  "sortnum": 6,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Зачарование «Жатва» накладывается на оружие, топоры и посох нежити. С его помощью добывают $(l:archon:necromancy/souls)души$(). «Жатва» — сокровищное зачарование: получить его можно только у $(l:archon:world/wizard)волшебника$() или жителя-библиотекаря."
+    }
+  ]
+}

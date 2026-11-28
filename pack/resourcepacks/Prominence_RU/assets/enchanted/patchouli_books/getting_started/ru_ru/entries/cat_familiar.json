@@ -1,0 +1,18 @@
+{
+ "name": "Кот",
+ "icon": "enchanted:textures/patchouli/black_cat.png",
+ "category": "enchanted:familiars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Коты — самые частые фамильяры ведьм. Фамильяр-кот усиливает проклятия и их снятие.$(br2)Котов можно найти и приручить в деревнях и хижинах на болотах."
+  },
+  {
+   "type": "patchouli:image",
+   "images": [
+    "enchanted:textures/patchouli/black_cat.png"
+   ]
+  }
+ ],
+ "read_by_default": true
+}

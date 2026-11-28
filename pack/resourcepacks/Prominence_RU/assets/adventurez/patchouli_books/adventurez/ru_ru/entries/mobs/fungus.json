@@ -1,0 +1,25 @@
+{
+ "name": "Грибник",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Красных и коричневых грибников можно встретить на редких грибных островах; обычно они мирные. Время от времени они какают грибами"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:red_fungus"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:brown_fungus"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

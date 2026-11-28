@@ -1,0 +1,17 @@
+{
+ "name": "Огонь",
+ "icon": "enchanted:fire_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколки огня защищают подопечного от смерти в огне.$(br2)$(bold)Прочная$() Одно дополнительное использование.$(br)$(bold)Наполненная$() Даёт 10 секунд огнестойкости."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/fire_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

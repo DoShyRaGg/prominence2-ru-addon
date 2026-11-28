@@ -1,0 +1,22 @@
+{
+ "ftbchunks": "ФТБ-куски",
+ "ftbchunks.fps": "FPS: %d",
+ "ftbchunks.piston_protection": "Защита от поршней",
+ "ftbchunks.piston_protection.tooltip": "Если включено, поршни не могут двигать блоки через границы приватов разных команд (если только блок не входит в приват или не выходит из него с режимом редактирования «Публично»).\nЕсли включено «disable_protection», этот параметр игнорируется.",
+ "ftbchunks.team_prop_defaults": "Свойства команд по умолчанию",
+ "ftbchunks.team_prop_defaults.def_allow_explosions": "Разрешить урон от взрывов",
+ "ftbchunks.team_prop_defaults.def_block_edit": "Режим редактирования блоков",
+ "ftbchunks.team_prop_defaults.def_block_edit_interact": "Режим редактирования и взаимодействия с блоками",
+ "ftbchunks.team_prop_defaults.def_block_interact": "Режим взаимодействия с блоками",
+ "ftbchunks.team_prop_defaults.def_claim_visibility": "Видимость приватов",
+ "ftbchunks.team_prop_defaults.def_entity_attack": "Режим атаки неживых существ",
+ "ftbchunks.team_prop_defaults.def_entity_interact": "Режим взаимодействия с существами",
+ "ftbchunks.team_prop_defaults.def_fake_player_ids": "Разрешить ботов-игроков по ID",
+ "ftbchunks.team_prop_defaults.def_fake_players": "Разрешить всех ботов-игроков",
+ "ftbchunks.team_prop_defaults.def_mob_griefing": "Разрешить мобам разрушать блоки",
+ "ftbchunks.team_prop_defaults.def_named_fake_players": "Именованные боты-игроки",
+ "ftbchunks.team_prop_defaults.def_player_visibility": "Видимость местоположения",
+ "ftbchunks.team_prop_defaults.def_pvp": "Разрешить PvP",
+ "key.categories.ftbchunks": "ФТБ-куски",
+ "minimap.info.ftbchunks.fps.title": "ФПС"
+}

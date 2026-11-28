@@ -1,0 +1,11 @@
+{
+ "_comment27": "Интерфейс",
+ "advancements.techreborn.quantumsolar": "Сол",
+ "advancements.techreborn.root": "Техновозрождение",
+ "item.modifiers.all_equipment": "При полном комплекте:",
+ "item.modifiers.full_suit": "Эффект комплекта:",
+ "item.modifiers.power": "При наличии энергии:",
+ "item.techreborn.gps": "GPS",
+ "itemGroup.techreborn.item_group": "Техновозрождение",
+ "techreborn.jei.recipe.energy": "Энергия"
+}

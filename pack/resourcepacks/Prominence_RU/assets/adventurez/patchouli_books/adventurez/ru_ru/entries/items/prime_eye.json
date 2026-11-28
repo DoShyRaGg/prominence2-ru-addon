@@ -1,0 +1,16 @@
+{
+ "name": "Первичное око",
+ "icon": "adventurez:prime_eye",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:prime_eye",
+   "text": "Первичное око — остаток Ока, может выпасть из него. Наполните его жемчугом Края на наковальне — при броске оно наносит вам меньше урона"
+  },
+  {
+   "type": "empty",
+   "draw_filler": false
+  }
+ ]
+}

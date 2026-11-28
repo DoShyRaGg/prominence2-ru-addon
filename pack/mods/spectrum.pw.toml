@@ -1,0 +1,13 @@
+name = "Spectrum"
+filename = "spectrum-1.8.15.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3rc31Hgo/versions/1NXdW4Ie/spectrum-1.8.15.jar"
+hash-format = "sha512"
+hash = "41ba07f89388e911c38e06f4a97b43c43dcc46c5e4f21e5120f6dd1249829b423e4a3be57e7c03f5c0c0b3b2b9323289a07c9a7fbba7840b012968a02be5ed93"
+
+[update]
+[update.modrinth]
+mod-id = "3rc31Hgo"
+version = "1NXdW4Ie"

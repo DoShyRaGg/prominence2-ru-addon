@@ -1,0 +1,13 @@
+name = "[TaCZ]Helldivers:Escalation of freedom"
+filename = "[eof]helldivers_gun_pack.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1ca9a69b9ccda90c6223d87dce9217b0961d24bc"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9341504
+project-id = 1091118

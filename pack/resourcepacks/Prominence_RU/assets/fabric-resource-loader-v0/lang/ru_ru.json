@@ -1,0 +1,7 @@
+{
+ "pack.description.modResources": "Ресурсы модов.",
+ "pack.name.fabricMod": "Мод ткани \"%s\"",
+ "pack.name.fabricMods": "Тканевые моды",
+ "pack.source.builtinMod": "встроенный: %s",
+ "pack.source.fabricmod": "Ткань мод"
+}

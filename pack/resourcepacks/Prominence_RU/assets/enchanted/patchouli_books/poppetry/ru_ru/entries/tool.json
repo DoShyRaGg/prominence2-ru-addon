@@ -1,0 +1,17 @@
+{
+ "name": "Инструмент",
+ "icon": "enchanted:tool_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколки инструмента защищают инструмент в руке подопечного, когда он ломается.$(br2)$(bold)Прочная$() Одно дополнительное использование.$(br)$(bold)Наполненная$() Полностью восстанавливает прочность инструмента"
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/tool_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

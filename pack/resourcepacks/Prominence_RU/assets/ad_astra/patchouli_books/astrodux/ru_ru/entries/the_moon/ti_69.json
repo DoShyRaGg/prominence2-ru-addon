@@ -1,0 +1,19 @@
+{
+  "name": "Ti-69",
+  "icon": "ad_astra:ti_69",
+  "sortnum": 4,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Ti-69",
+      "item": "ad_astra:ti_69",
+      "text": "Ti-69 — карманное устройство, показывающее кислород, температуру и гравитацию вокруг. С его помощью можно проверить, безопасно ли здесь."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Рецепт Ti-69",
+      "recipe": "ad_astra:ti_69"
+    }
+  ]
+}

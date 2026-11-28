@@ -1,0 +1,29 @@
+{
+ "name": "Тлеющий мох",
+ "icon": "enchanted:textures/block/ember_moss.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Тлеющий мох (род Takakia) — растение с очень странным и уникальным защитным механизмом: оно вспыхивает от малейшего прикосновения.$(br2)Собирать ножницами, чтобы не уничтожить.$(br)$(br2)$(bold)Добыча:$()$(br)Мутирует из небольших растений."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:ember_moss"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

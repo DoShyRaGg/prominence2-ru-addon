@@ -1,0 +1,13 @@
+name = "Crops XP"
+filename = "crops_xp-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/YGghB4aT/versions/zgomEKYM/crops_xp-1.0.0.jar"
+hash-format = "sha512"
+hash = "9b0c543d821468e1d505f677ee8affcb22247abd69e842bb22246616a006f34e3b3d1d9c899bb18dadb1be7e131004554b14165b0356fe895a6816a18d10a9c8"
+
+[update]
+[update.modrinth]
+mod-id = "YGghB4aT"
+version = "zgomEKYM"

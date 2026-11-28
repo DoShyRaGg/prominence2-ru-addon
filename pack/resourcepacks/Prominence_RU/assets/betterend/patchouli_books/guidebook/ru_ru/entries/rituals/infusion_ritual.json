@@ -1,0 +1,64 @@
+{
+ "name": "Ритуал наполнения",
+ "icon": "betterend:infusion_pedestal",
+ "read_by_default": true,
+ "category": "betterend:rituals",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Наполняйте предметы силой стихий."
+  },
+  {
+   "type": "crafting",
+   "title": "Подготовка структуры",
+   "text": "Сначала создайте $(bold)пьедестал наполнения$() и 8 пьедесталов $(bold)любого$() другого типа.",
+   "recipe": "betterend:infusion_pedestal"
+  },
+  {
+   "type": "image",
+   "text": "Затем поставьте пьедестал наполнения в центр, а остальные — вокруг.",
+   "border": true,
+   "images": [
+    "betterend:textures/images/infusion_ritual/infusion_ritual_start.png",
+    "betterend:textures/images/infusion_ritual/infusion_ritual_full.png"
+   ]
+  },
+  {
+   "type": "image",
+   "title": "Наполнение",
+   "text": "Когда структура ритуала готова, можно начинать наполнение.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/infusion_ritual/ritual_structure.png"
+   ]
+  },
+  {
+   "type": "image",
+   "text": "Положите основной ингредиент на $(bold)пьедестал наполнения$(), а катализаторы — на остальные.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/infusion_ritual/ritual_ready.png"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Рецепты можно посмотреть в $(l:https://www.curseforge.com/minecraft/mc-mods/roughly-enough-items)REI$(/l).$(br2)Чтобы начать наполнение, положите основной ингредиент последним или нажмите ПКМ по $(bold)пьедесталу наполнения$()."
+  },
+  {
+   "type": "image",
+   "text": "Затем дождитесь завершения ритуала.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/infusion_ritual/ritual_started.png"
+   ]
+  },
+  {
+   "type": "image",
+   "text": "И заберите результат.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/infusion_ritual/ritual_finished.png"
+   ]
+  }
+ ]
+}

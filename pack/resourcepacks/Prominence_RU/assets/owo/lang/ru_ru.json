@@ -1,0 +1,18 @@
+{
+ "text.owo.config.button.done": "Готово",
+ "text.owo.config.button.exit_minecraft": "Выйти из Майнкрафта",
+ "text.owo.config.button.ignore_restart": "Перезагрузить позже",
+ "text.owo.config.button.range.edit_as_text": "Редактировать как текст",
+ "text.owo.config.button.range.edit_with_slider": "Редактировать с помощью ползунка",
+ "text.owo.config.button.reload": "Перезагрузить",
+ "text.owo.config.list.add_entry": "Добавить запись",
+ "text.owo.config.must_restart": "Для применения некоторых внесенных вами изменений требуется перезагрузка.",
+ "text.owo.config.search": "Искать...",
+ "text.owo.config.search.matches": "%d из %d",
+ "text.owo.config.search.no_matches": "Нет совпадений",
+ "text.owo.configure_hot_reload.choose_file": "Выбрать файл",
+ "text.owo.configure_hot_reload.choose_ui_model_source": "Выберите источник модели пользовательского интерфейса",
+ "text.owo.configure_hot_reload.reload_from.unset": "Сброшено",
+ "text.owo.configure_hot_reload.save": "Сохранить",
+ "text.owo.configure_hot_reload.title": "Настроить горячую перезагрузку"
+}

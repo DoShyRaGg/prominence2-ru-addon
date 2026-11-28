@@ -1,0 +1,29 @@
+{
+ "name": "Цветы красавки",
+ "icon": "enchanted:textures/item/belladonna_flower.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Atropa Belladonna, более известная как красавка, — ядовитое растение семейства паслёновых. $(br2)Листья и ягоды этого растения крайне ядовиты для людей, обращаться с ними нужно осторожно.$(br2)$(bold)Добыча:$()$(br)Выпадает из высокой травы"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:belladonna[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

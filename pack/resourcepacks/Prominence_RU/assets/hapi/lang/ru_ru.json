@@ -1,0 +1,6 @@
+{
+ "item.hapi.creature_net": "Сеть существ",
+ "item.hapi.creature_net.description": "Сохраненный объект: %s",
+ "item.hapi.creature_net.function": "Позволяет ловить и перемещать водных существ.",
+ "item.hapi.creature_net.properties": "Размещенные существа становятся пассивными и не исчезают."
+}

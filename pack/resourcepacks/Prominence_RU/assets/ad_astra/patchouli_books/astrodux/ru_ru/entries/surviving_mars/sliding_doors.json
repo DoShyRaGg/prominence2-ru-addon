@@ -1,0 +1,29 @@
+{
+  "name": "Раздвижные двери",
+  "icon": "ad_astra:ostrum_sliding_door",
+  "sortnum": 3,
+  "category": "ad_astra:surviving_mars",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Раздвижные двери",
+      "item": "ad_astra:airlock",
+      "text": "Раздвижные двери — большие двери 3×3. В закрытом виде они удерживают кислород, поэтому отлично подходят для шлюзов. Их можно запереть, нажав по ним Shift+ПКМ гаечным ключом. Запертые двери открываются только редстоуном."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:iron_sliding_door",
+      "recipe2": "ad_astra:steel_sliding_door"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:desh_sliding_door",
+      "recipe2": "ad_astra:ostrum_sliding_door"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "ad_astra:airlock",
+      "recipe2": "ad_astra:reinforced_door"
+    }
+  ]
+}

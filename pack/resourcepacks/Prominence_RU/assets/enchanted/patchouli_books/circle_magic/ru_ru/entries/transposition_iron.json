@@ -1,0 +1,17 @@
+{
+ "name": "Переместить железо",
+ "icon": "minecraft:raw_iron",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Transpose Iron",
+   "text": "Переносит всё полезное железо из-под круга на поверхность, оставляя камень на месте."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:transpose_iron"
+  }
+ ],
+ "read_by_default": true
+}

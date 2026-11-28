@@ -1,0 +1,8133 @@
+{
+"version": 1,
+"_comment": "Prominence TaCZ recipe balance: numbers only. The core reads each recipe from the player's own TaCZ / Elite X jar or gun pack zip, sets these counts, adds/drops the listed materials and writes config/paxi/datapacks/Prominence_tacz_balance_local.zip.",
+"sources": {
+"tacz": {
+"modid": "tacz",
+"prefix": "assets/tacz/custom/tacz_default_gun/"
+},
+"elitex": {
+"modid": "elitex",
+"prefix": "assets/elitex/custom/elitex_quality_guns/"
+}
+},
+"recipes": [
+{
+"path": "data/antiques/recipes/ammo/bp_rev/104_swiss.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 8
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rev/106x25.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 8
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rifle/11mm_dutch.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:gunpowder"
+},
+5
+]
+],
+"result_count": 16
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rifle/11mm_gras.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 12
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rifle/11mm_mauser.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 12
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rifle/11mm_werndl.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 12
+},
+{
+"path": "data/antiques/recipes/ammo/bp_rifle/41_swiss.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 16
+},
+{
+"path": "data/antiques/recipes/ammo/smokeless_rifle/8mm_lebel.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"result_count": 11
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/beaum71.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+3
+],
+[
+{
+"tag": "minecraft:acacia_logs"
+},
+6
+]
+]
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/gew71.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+3
+],
+[
+{
+"tag": "minecraft:oak_logs"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+1
+]
+]
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/gras74.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+3
+],
+[
+{
+"tag": "minecraft:oak_logs"
+},
+7
+]
+]
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/keene.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+4
+],
+[
+{
+"tag": "minecraft:spruce_logs"
+},
+4
+]
+]
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/vtterli69_71.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+4
+],
+[
+{
+"tag": "minecraft:acacia_logs"
+},
+4
+]
+]
+},
+{
+"path": "data/antiques/recipes/gun/bp_rifle/werndl.json",
+"source": "antiques_gunpack_v0.2.3.1_fix.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+3
+],
+[
+{
+"tag": "minecraft:oak_logs"
+},
+5
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/dmr_rifles_ammo.json",
+"source": "elitex",
+"result_count": 64
+},
+{
+"path": "data/elitex/recipes/ammo/five_seven_ammo.json",
+"source": "elitex",
+"result_count": 56
+},
+{
+"path": "data/elitex/recipes/ammo/kar98k_ammo.json",
+"source": "elitex",
+"result_count": 45
+},
+{
+"path": "data/elitex/recipes/ammo/origin_electric_staff_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+5
+],
+[
+{
+"item": "minecraft:glowstone_dust"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/origin_fire_staff_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+],
+[
+{
+"item": "minecraft:blaze_powder"
+},
+3
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/origin_ice_staff_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/origin_wind_staff_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+5
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/ray_gun_mk2_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/raygun_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/rifles_ammo.json",
+"source": "elitex",
+"result_count": 64
+},
+{
+"path": "data/elitex/recipes/ammo/sig_fury_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/ammo/sp_ammo.json",
+"source": "elitex",
+"result_count": 48
+},
+{
+"path": "data/elitex/recipes/ammo/trs_bull_ammo.json",
+"source": "elitex",
+"result_count": 48
+},
+{
+"path": "data/elitex/recipes/ammo/waffe_ammo.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/attachments/elite_smg_suppressor.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/ak47.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+33
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/akx105.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+33
+],
+[
+{
+"item": "minecraft:stick"
+},
+1
+],
+[
+{
+"item": "minecraft:black_dye"
+},
+1
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/an94.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+32
+],
+[
+{
+"item": "minecraft:stick"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/benelli_super.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/eb800.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "minecraft:planks"
+},
+7
+],
+[
+{
+"item": "minecraft:leather"
+},
+4
+],
+[
+{
+"item": "minecraft:quartz"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/fh_scar18.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/five_seven.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/fs_scar19.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/inter_m200.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+45
+],
+[
+{
+"item": "minecraft:glass"
+},
+2
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+1
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/jrx.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/m16.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/m249x.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+64
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/m4_sopmod.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/mcs_spear.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/mgr338.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+64
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/mp5_classic.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/mp7r.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/psg1.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+45
+],
+[
+{
+"item": "minecraft:glass"
+},
+3
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/sassy_dmr.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+35
+],
+[
+{
+"item": "minecraft:glass"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/spaz12.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/springfield_m1911.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+]
+]
+},
+{
+"path": "data/elitex/recipes/gun/trs_bull.json",
+"source": "elitex",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+]
+]
+},
+{
+"path": "data/hamster/recipes/ammo/12g.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/12g_buckshot.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"tag": "forge:nuggets/iron"
+},
+12
+]
+],
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/12g_dart.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/12g_dragonbreath.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/12g_penny.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/12g_slug.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/12g_wire.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 24
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo_fmj.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo_hp.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo_hv.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo_i.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/compact_ammo_ps.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/flares_ammo.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"result_count": 7
+},
+{
+"path": "data/hamster/recipes/ammo/harpoon.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:string"
+},
+3
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"tag": "forge:nuggets/iron"
+},
+12
+]
+]
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo_fmj.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo_hp.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo_hv.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo_i.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/long_ammo_ps.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo_fmj.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo_hp.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo_hv.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo_i.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/medium_ammo_ps.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip"
+},
+{
+"path": "data/hamster/recipes/ammo/snowball_ammo.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"item": "minecraft:snowball"
+},
+10
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/drum_mag.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/gas_tube.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:slimeballs"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/gew98_scope.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:glass"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+4
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/lebel_scope.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:glass"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+4
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/m1873_flapper_device.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/pedersendevice.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+6
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/ppco_scope.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:glass"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+4
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/puscope.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:glass"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+7
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/rifle_bipod.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/rifle_grip.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+20
+]
+]
+},
+{
+"path": "data/hamster/recipes/attachments/unertl_scope.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "forge:glass"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+3
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/auto5.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+5
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+3
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/bergman1896.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/berthier.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+29
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/colt1873.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/coltm1851.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+],
+[
+{
+"item": "minecraft:tripwire_hook"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/coltm1878db.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+6
+],
+[
+{
+"item": "minecraft:tripwire_hook"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/coltm1892.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/flaregun.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+5
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+],
+[
+{
+"item": "minecraft:fire_charge"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/gew98.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+34
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+5
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+7
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/krag.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/lebel1886.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+29
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+9
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+11
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/luger1906.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+9
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/lugerp08.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/m1879revolver.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/m1887.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/m1897.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+20
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+],
+[
+{
+"item": "minecraft:tripwire_hook"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/m1903.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+5
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+3
+],
+[
+{
+"tag": "minecraft:logs"
+},
+7
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/m1garand.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+15
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/madsen.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+65
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+30
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"item": "minecraft:chain"
+},
+10
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/makarov.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+2
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/mosin91.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/mosin9130.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/mp18.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+14
+],
+[
+{
+"item": "minecraft:piston"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/nagantcarbine.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+2
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/nagantm1895.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/p17.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+30
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+9
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+7
+],
+[
+{
+"tag": "minecraft:logs"
+},
+10
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/remington1875.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+],
+[
+{
+"item": "minecraft:tripwire_hook"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/sharps.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+32
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+10
+],
+[
+{
+"tag": "minecraft:logs"
+},
+10
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/sks.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+20
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+12
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "minecraft:logs"
+},
+5
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/smg0818.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+13
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"item": "minecraft:piston"
+},
+2
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/smle_mk3.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+5
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+7
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/sw_mk2.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/type99.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/webley.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+1
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/win1873.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+]
+]
+},
+{
+"path": "data/hamster/recipes/gun/win1894.json",
+"source": "GunpowderRevolution_gunpack_v1.5.4hf1.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+9
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/12g.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"tag": "forge:nuggets/iron"
+},
+13
+]
+],
+"result_count": 24
+},
+{
+"path": "data/tacz/recipes/ammo/22wmr.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/300blk.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+]
+],
+"result_count": 50
+},
+{
+"path": "data/tacz/recipes/ammo/308.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+14
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/30_06.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+3
+]
+],
+"result_count": 36
+},
+{
+"path": "data/tacz/recipes/ammo/338.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+],
+"result_count": 24
+},
+{
+"path": "data/tacz/recipes/ammo/357mag.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/40mm.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/45_70.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+10
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+],
+"result_count": 48
+},
+{
+"path": "data/tacz/recipes/ammo/45acp.json",
+"source": "tacz",
+"result_count": 40
+},
+{
+"path": "data/tacz/recipes/ammo/46x30.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+]
+],
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/500mag.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+9
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+],
+"result_count": 42
+},
+{
+"path": "data/tacz/recipes/ammo/50ae.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+10
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+],
+"result_count": 48
+},
+{
+"path": "data/tacz/recipes/ammo/50bmg.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+17
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+],
+"result_count": 30
+},
+{
+"path": "data/tacz/recipes/ammo/545x39.json",
+"source": "tacz",
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/556x45.json",
+"source": "tacz",
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/57x28.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+4
+]
+],
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/58x42.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+13
+]
+],
+"result_count": 53
+},
+{
+"path": "data/tacz/recipes/ammo/68x51fury.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+]
+],
+"result_count": 53
+},
+{
+"path": "data/tacz/recipes/ammo/762x25.json",
+"source": "tacz",
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/762x39.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+12
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+]
+],
+"result_count": 47
+},
+{
+"path": "data/tacz/recipes/ammo/762x54.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+14
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/792x57.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/ammo/9mm.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+9
+]
+],
+"result_count": 60
+},
+{
+"path": "data/tacz/recipes/ammo/rpg_rocket.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+17
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+7
+]
+],
+"result_count": 4
+},
+{
+"path": "data/tacz/recipes/attachments/ammo_mod_fmj.json",
+"source": "tacz",
+"counts": [
+[
+{
+"item": "minecraft:crying_obsidian"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/deagle_golden_long_barrel.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/extended_mag_2.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/extended_mag_3.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/muzzle_brake_cthulhu.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/muzzle_brake_mastiff_sg.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+17
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/muzzle_brake_trex.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/muzzle_choke_sg.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_amg_10.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_mk4ert.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_mk5hd.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+5
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_reap_ir.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+7
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+2
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+10
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+7
+],
+[
+{
+"item": "minecraft:shroomlight"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_standard_8x.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+7
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_xl50.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+5
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+9
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+6
+],
+[
+{
+"item": "minecraft:shroomlight"
+},
+3
+],
+[
+{
+"item": "minecraft:observer"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/scope_xm157.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+4
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+6
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"item": "minecraft:observer"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/shotgun_extended_mag_3.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/sight_exp3.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/sight_uh1.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+6
+],
+[
+{
+"tag": "forge:glass"
+},
+3
+],
+[
+{
+"item": "minecraft:observer"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/sniper_extended_mag_1.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/sniper_extended_mag_2.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/sniper_extended_mag_3.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+2
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/stock_heavy_ctr.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:leather"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/attachments/stock_tactical_ar.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:leather"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/aa12.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/ai_awp.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/ak12.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/ak47.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/aug.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/b93r.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "minecraft:logs"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/cz75.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/deagle.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/deagle_golden.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+4
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/fn_evolys.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+7
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+35
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/fn_fal.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/g36k.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hcar.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hk416d.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hk_g3.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hk_mk23.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hk_mp5a5.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hk_mp7a1.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/hm50b.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/kar98.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "minecraft:logs"
+},
+23
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+7
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/lonetrail.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m1014.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m107.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+25
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m16a1.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+],
+[
+{
+"tag": "minecraft:logs"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m16a4.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+5
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m1897.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+20
+],
+[
+{
+"tag": "minecraft:logs"
+},
+8
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m1911.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m249.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+39
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m320.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+34
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m4a1.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+4
+],
+[
+{
+"tag": "minecraft:logs"
+},
+6
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m700.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+35
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m870.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/m95.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/mcx_spear_lt.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/minigun.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+38
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/mk14.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+25
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/mk18.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+],
+[
+{
+"tag": "minecraft:logs"
+},
+6
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/mrad.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/p320.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/p90.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/pkm.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+35
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+7
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/qbz_191.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+25
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+3
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/qbz_95.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+],
+[
+{
+"tag": "minecraft:logs"
+},
+4
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/qr_24.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+8
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/rhino357.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/lapis"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "minecraft:logs"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/rpg7.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+40
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+],
+[
+{
+"tag": "minecraft:logs"
+},
+6
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/rpk.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+41
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+6
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/scar_h.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/scar_l.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/scar_mk20.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/sks_tactical.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+34
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+7
+],
+[
+{
+"tag": "minecraft:logs"
+},
+10
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/spas_12.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/spr15hb.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+29
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/svd.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/taurus500.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/tec_9.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/timeless50.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/type_81.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+27
+],
+[
+{
+"tag": "minecraft:logs"
+},
+9
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/ump45.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+24
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+1
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/urgi.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+],
+[
+{
+"tag": "minecraft:logs"
+},
+6
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/uzi.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+]
+]
+},
+{
+"path": "data/tacz/recipes/gun/vector45.json",
+"source": "tacz",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/ac7_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+17
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+8
+]
+],
+"result_count": 7
+},
+{
+"path": "data/zeta/recipes/ammo/ar_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+1
+]
+],
+"result_count": 20
+},
+{
+"path": "data/zeta/recipes/ammo/arrow_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:dusts/redstone"
+},
+3
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+1
+],
+[
+{
+"tag": "minecraft:arrows"
+},
+1
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/eat411_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+1
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+2
+],
+[
+{
+"item": "minecraft:tnt"
+},
+1
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/flam_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/quartz"
+},
+2
+],
+[
+{
+"tag": "minecraft:coals"
+},
+16
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+3
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/gp31_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"result_count": 7
+},
+{
+"path": "data/zeta/recipes/ammo/gr8_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/heavy_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+11
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+11
+]
+],
+"result_count": 7
+},
+{
+"path": "data/zeta/recipes/ammo/las_16_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+15
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/mgx_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+3
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/p113_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+29
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+12
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/p4_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+6
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+6
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/plas_1_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+8
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+13
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/railgun_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+4
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/rl77_rocket.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+]
+]
+},
+{
+"path": "data/zeta/recipes/ammo/s11_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:dusts/redstone"
+},
+6
+],
+[
+{
+"item": "minecraft:spider_eye"
+},
+2
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+]
+],
+"result_count": 8
+},
+{
+"path": "data/zeta/recipes/ammo/sg225sp_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+22
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+9
+],
+[
+{
+"tag": "forge:nuggets/iron"
+},
+26
+]
+],
+"result_count": 5
+},
+{
+"path": "data/zeta/recipes/ammo/sg8_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"tag": "forge:nuggets/iron"
+},
+5
+]
+],
+"result_count": 43
+},
+{
+"path": "data/zeta/recipes/ammo/sg8f_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:nuggets/iron"
+},
+15
+]
+],
+"result_count": 43
+},
+{
+"path": "data/zeta/recipes/ammo/sg8s_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"result_count": 43
+},
+{
+"path": "data/zeta/recipes/ammo/ultimatum_ammo.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+2
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+4
+],
+[
+{
+"item": "minecraft:tnt"
+},
+1
+]
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ap_arrow.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/gr8_f.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/gr8_he.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/grip_exp.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/he_arrow.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"item": "minecraft:tnt"
+},
+3
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ice_bl.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+17
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ice_he.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ice_hl.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+11
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ice_qh.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+9
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+12
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/ice_sf.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/jet.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/laser_de.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/muzzle_duck.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/muzzle_focus_lens.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/muzzle_full.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/muzzle_giant.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/muzzle_half.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/pos_arrow.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/scope_apw.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+13
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+13
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/scope_r6.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/scope_sup.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+15
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/scythe_aim.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/sight_dot.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/sight_l.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/sight_pist.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/sight_plasma.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/sight_shotgun.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/spear_scope.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:dusts/redstone"
+},
+47
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+23
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sh20.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+2
+],
+[
+{
+"item": "minecraft:tinted_glass"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup11.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+9
+],
+[
+{
+"tag": "minecraft:coals"
+},
+18
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup12.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:rods/blaze"
+},
+7
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+7
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup13.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/lapis"
+},
+38
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup3.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:storage_blocks/iron"
+},
+2
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup33.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/copper"
+},
+31
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/attachment/stock_sup8.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/amethyst"
+},
+38
+],
+[
+{
+"tag": "forge:dusts/glowstone"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_plate"
+},
+"count": 2
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ac7.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+29
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/apw1.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+13
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+2
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ar2.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+16
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+4
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ar21.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ar32.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+18
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ar59.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:leather"
+},
+4
+],
+[
+{
+"tag": "minecraft:wool"
+},
+4
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ar61.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+29
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+5
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/arc12.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/arc3.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+7
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+12
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/br_14.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+8
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/cqc30.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/copper"
+},
+8
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/crossbow.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:string"
+},
+1
+],
+[
+{
+"item": "minecraft:tnt"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/dbs2.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "minecraft:logs"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/eat411.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:gunpowder"
+},
+25
+],
+[
+{
+"item": "minecraft:tnt"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/flam66.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/gl21.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+28
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+5
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/gl28.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+37
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/gp31.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/gr8.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+32
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las12.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+3
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las13.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+2
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las58.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las98.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+12
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las_16.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+22
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/las_5.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:gems/amethyst"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/m1000.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+36
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/m105.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+13
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/m206.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+46
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/mgx42.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+10
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+15
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+20
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/mp98.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+11
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/p113.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+10
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/p35.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+1
+],
+[
+{
+"item": "minecraft:spider_eye"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/p4.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+7
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/p92.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+5
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/plas45.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+44
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+11
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/plas_1.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+17
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/plas_101.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+16
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/quasar.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+26
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+13
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/r2.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+32
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+7
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+4
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/r4.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+9
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+9
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/r6.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "minecraft:logs"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+41
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/r72.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+18
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+],
+[
+{
+"tag": "forge:leather"
+},
+4
+],
+[
+{
+"tag": "minecraft:wool"
+},
+8
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/railgun.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+11
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/rl77.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+7
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+4
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/s11.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+21
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg20.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+17
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+8
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+4
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg225sp.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+25
+],
+[
+{
+"tag": "forge:gems/quartz"
+},
+6
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg451.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+3
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg8.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+23
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg8p.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+9
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+1
+],
+[
+{
+"tag": "forge:gems/emerald"
+},
+2
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg8s.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+14
+],
+[
+{
+"tag": "forge:gems/lapis"
+},
+14
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/sg97.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+7
+],
+[
+{
+"tag": "minecraft:logs"
+},
+1
+],
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+3
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/smg32.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+12
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+6
+],
+[
+{
+"tag": "forge:dusts/redstone"
+},
+12
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 8
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/spear.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:gems/diamond"
+},
+2
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+5
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+1
+],
+[
+{
+"tag": "forge:ingots/iron"
+},
+33
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:calorite_ingot"
+},
+"count": 10
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/ultimatum.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+15
+],
+[
+{
+"item": "minecraft:end_crystal"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:desh_ingot"
+},
+"count": 6
+}
+]
+},
+{
+"path": "data/zeta/recipes/gun/vg70.json",
+"source": "[eof]helldivers_gun_pack.zip",
+"counts": [
+[
+{
+"tag": "forge:ingots/iron"
+},
+19
+],
+[
+{
+"tag": "forge:ingots/gold"
+},
+7
+],
+[
+{
+"tag": "forge:ingots/netherite"
+},
+2
+],
+[
+{
+"tag": "forge:rods/blaze"
+},
+1
+]
+],
+"add": [
+{
+"item": {
+"item": "ad_astra:ostrum_ingot"
+},
+"count": 8
+}
+]
+}
+]
+}

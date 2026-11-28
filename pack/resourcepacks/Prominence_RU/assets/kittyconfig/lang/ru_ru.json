@@ -1,0 +1,4 @@
+{
+ "messages.kittyconfig.failedPerimissionCheck": "У вас нет разрешения на редактирование конфигов на этом сервере.",
+ "messages.kittyconfig.sync.failed": "Не удалось синхронизировать конфигурации с клиентом."
+}

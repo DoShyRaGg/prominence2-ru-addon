@@ -1,0 +1,16 @@
+{
+ "name": "Золотой мел",
+ "icon": "enchanted:golden_chalk",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Золотой мел нужен для центрального знака магического круга, который активируется ПКМ. Без центрального знака ни один обряд не сработает."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/golden_chalk"
+  }
+ ],
+ "read_by_default": true
+}

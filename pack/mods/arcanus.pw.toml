@@ -1,0 +1,13 @@
+name = "Arcanus"
+filename = "Arcanus-Fabric-0.112.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/UnnRjucf/versions/c4dEultA/Arcanus-Fabric-0.112.12.jar"
+hash-format = "sha512"
+hash = "f0260dc01656b7fb2e4ed9f11f1cbf1fb573cc0b4fdd622d1ccc1936ec9b78113559f910206d1ec6cde412cd2074793e4ab7b66bf3ec4fe4a8d327006c724d5d"
+
+[update]
+[update.modrinth]
+mod-id = "UnnRjucf"
+version = "c4dEultA"

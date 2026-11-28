@@ -1,0 +1,16 @@
+{
+ "name": "Улучшения чаши",
+ "icon": "enchanted:chalice_filled",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "На алтарь можно поставить чашу, чтобы увеличить запас силы. $(br2)$(bold)Чаша$() +1x запас силы$(br)$(bold)Наполненная чаша$() +2x запас силы.$(br2)Чашу можно наполнить, использовав на ней редстоуновый суп."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:chalice"
+  }
+ ],
+ "read_by_default": true
+}

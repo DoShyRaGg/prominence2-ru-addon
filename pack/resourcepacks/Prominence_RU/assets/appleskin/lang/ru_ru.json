@@ -1,0 +1,12 @@
+{
+ "text.autoconfig.appleskin.option.maxHudOverlayFlashAlpha.@Tooltip": "Значение альфа мигающих значков в наиболее видимой точке (1,0 = полностью непрозрачно, 0,0 = полностью прозрачно)",
+ "text.autoconfig.appleskin.option.showFoodDebugInfo.@Tooltip": "Если это правда, на экране отладки отображается уровень голода, насыщения и истощения.",
+ "text.autoconfig.appleskin.option.showFoodExhaustionHudUnderlay.@Tooltip": "Если это правда, ваше истощение еды отображается в виде индикатора прогресса за полосой голода.",
+ "text.autoconfig.appleskin.option.showFoodHealthHudOverlay.@Tooltip": "Если это правда, на шкале здоровья отображается предполагаемое здоровье, восстанавливаемое едой.",
+ "text.autoconfig.appleskin.option.showFoodValuesHudOverlay.@Tooltip": "Если true, показывает голод (и насыщение, если showSaturationHudOverlay имеет значение true), который будет восстановлен едой, которую вы держите в данный момент.",
+ "text.autoconfig.appleskin.option.showFoodValuesHudOverlayWhenOffhand.@Tooltip": "Если true, включает наложение голода/насыщения/здоровья для еды в левой руке.",
+ "text.autoconfig.appleskin.option.showFoodValuesInTooltip.@Tooltip": "Если true, в подсказке отображаются значения голода и насыщения пищи, удерживая SHIFT.",
+ "text.autoconfig.appleskin.option.showFoodValuesInTooltipAlways.@Tooltip": "Если это правда, значения голода и насыщения еды автоматически отображаются в подсказке (без необходимости удерживать SHIFT).",
+ "text.autoconfig.appleskin.option.showSaturationHudOverlay.@Tooltip": "Если это правда, отображается текущий уровень насыщения, наложенный на полосу голода.",
+ "text.autoconfig.appleskin.option.showVanillaAnimationsOverlay.@Tooltip": "Если это правда, наложение здоровья/голода будет трястись в соответствии с анимацией значков Minecraft."
+}

@@ -1,0 +1,8 @@
+name = "Prominence: Anvil prior-work cap"
+filename = "prominence-anvil-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.0.0/prominence-anvil-1.0.0.jar"
+hash-format = "sha512"
+hash = "ecd0cd666a4e7a5a4e1e235a7cae9ae123d30a868256db1e07d81037004b4e746fd44eebafafdbd388db37cbe7ee0247eb54b58bb7eed863532219d09989cccb"

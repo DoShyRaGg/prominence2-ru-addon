@@ -1,0 +1,15 @@
+{
+ "item.travelersbackpack.lantern_upgrade": "Улучшение-фонарь",
+ "item.travelersbackpack.lantern_upgrade_active": "§2Динамическое освещение активно",
+ "item.travelersbackpack.lantern_upgrade_missing": "§4Динамическое освещение неактивно — нужен мод LambDynamicLights",
+ "item.travelersbackpack.lantern_upgrade_tooltip": "Даёт рюкзаку источник света",
+ "screen.travelersbackpack.lantern_upgrade": "Фонарь",
+ "text.autoconfig.travelersbackpack.option.backpackSettings.explosionResistant": "Взрывоустойчивый",
+ "text.autoconfig.travelersbackpack.option.backpackSettings.fireResistant": "Огнестойкий",
+ "text.autoconfig.travelersbackpack.option.backpackSettings.neverDespawn": "Не исчезает",
+ "text.autoconfig.travelersbackpack.option.backpackUpgrades.enableLanternUpgrade": "Включить улучшение-фонарь",
+ "text.autoconfig.travelersbackpack.option.client.disableScrollWheel": "Отключить колёсико мыши",
+ "text.autoconfig.travelersbackpack.option.client.enableToolCycling": "Включить смену инструментов",
+ "text.autoconfig.travelersbackpack.option.client.toolsOverlay.allowHotbarScrolling": "Прокрутка панели быстрого доступа",
+ "text.autoconfig.travelersbackpack.option.client.toolsOverlay.displayEmptySlots": "Показывать пустые слоты"
+}

@@ -1,0 +1,15 @@
+{
+ "area_selector.tooltip.complete_selection": "Выбор: от %s до %s",
+ "area_selector.tooltip.no_selection": "На данный момент ни одна область не выбрана.",
+ "area_selector.tooltip.partial_selection": "Первая позиция: %s",
+ "area_selector.use.feedback.requires_op": "Для этого элемента требуются разрешения оператора.",
+ "area_selector.use.feedback.reset": "Выбор очищен.",
+ "area_selector.use.feedback.success_first": "Успешно выбрана первая позиция.",
+ "area_selector.use.feedback.success_second": "Успешно выбрана вторая позиция.",
+ "area_selector.use.feedback.to_reset": "Щелкните, удерживая клавишу Shift, чтобы отменить выбор.",
+ "item.porting_lib.area_selector": "Выбор области",
+ "quickexport.command.feedback.escape": "Пути не могут содержать «..», поскольку они могут использоваться для выхода из каталога экспорта.",
+ "quickexport.command.feedback.exported": "Экспортировано в %s",
+ "quickexport.command.feedback.failed": "Не удалось экспортировать область. Подробности см. в журнале.",
+ "quickexport.command.feedback.hold_selector": "Вы должны держать в руках инструмент выбора области, на котором выбрана область."
+}

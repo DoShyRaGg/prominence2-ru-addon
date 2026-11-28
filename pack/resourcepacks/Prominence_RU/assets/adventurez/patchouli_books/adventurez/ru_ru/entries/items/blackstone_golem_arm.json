@@ -1,0 +1,17 @@
+{
+ "name": "Рука голема",
+ "icon": "adventurez:blackblackstone_golem_arm",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:blackstone_golem_arm",
+   "link_recipe": true,
+   "text": "Рука Чернокаменного голема — оружие, создаваемое из сердца Чернокаменного голема; позволяет бросать во врагов камни. Зарядите, удерживая ПКМ, пока не засветится красным, и бросьте камень, отпустив кнопку"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:blackstone_golem_arm"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "death_knights.configuration.client": "клиент",
+ "death_knights.configuration.example": "пример",
+ "example_mod.configuration.client": "клиент",
+ "example_mod.configuration.example": "пример",
+ "opacpvp.configuration.client": "клиент",
+ "opacpvp.configuration.example": "пример",
+ "welcomescreen.configuration.client": "клиент",
+ "welcomescreen.configuration.example": "пример"
+}

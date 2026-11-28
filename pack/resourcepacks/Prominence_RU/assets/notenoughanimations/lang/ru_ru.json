@@ -1,0 +1,17 @@
+{
+ "text.nea.animateLanterns": "Анимированные фонарики",
+ "text.nea.animateLanterns.tooltip": "Добавляет анимацию качания фонарям, пока они удерживаются.",
+ "text.nea.enable.applyRotationLockToEveryone": "Применить блокировку вращения ко всем",
+ "text.nea.enable.applyRotationLockToEveryone.tooltip": "Применить блокировку вращения ко всем, а не только к игроку",
+ "text.nea.enable.clampCrossbowAnimations": "Анимация зажима арбалета",
+ "text.nea.enable.clampCrossbowAnimations.tooltip": "Зажимает анимацию",
+ "text.nea.enable.customBowRotationLock": "Пользовательский замок вращения лука",
+ "text.nea.enable.customBowRotationLock.tooltip": "Помещает тело под углом при использовании пользовательской анимации лука.",
+ "text.nea.holdUpItemsMode.CONFIG_INVERTED": "Не элементы конфигурации",
+ "text.nea.line.rotationAngle": "Угол поворота",
+ "text.nea.maxBlockingAngle": "Угол блокировки",
+ "text.nea.maxBlockingAngle.tooltip": "Установите угол блокировки вращения. Работает только в режиме «Нет».",
+ "text.nea.maxNormalAngle": "Нормальный угол",
+ "text.nea.maxNormalAngle.tooltip": "Установите обычный угол блокировки вращения. Работает только в режиме «Нет».",
+ "text.nea.tab.lantern": "Фонари"
+}

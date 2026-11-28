@@ -1,0 +1,17 @@
+{
+ "name": "Наполненные куколки",
+ "icon": "enchanted:infused_poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Наполненная куколка — улучшенная версия, усиливающая эффекты куклы. Её можно использовать в прялке вместо обычной куколки.$(br2)Наполненные куколки никогда не срабатывают впустую."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/infused_poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false
+}

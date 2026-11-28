@@ -1,0 +1,29 @@
+{
+ "name": "Цветы аконита",
+ "icon": "enchanted:textures/item/wolfsbane_flower.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Аконит, в народе волчья отрава, — название многих цветковых растений горных районов Европы, Северной Америки и Азии.$(br2)Корни аконита содержат много аконитина — сильного нейро- и кардиотоксина.$(br2)$(bold)Добыча:$()$(br)Выпадает из высокой травы"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:wolfsbane[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

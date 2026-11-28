@@ -1,0 +1,16 @@
+{
+ "name": "Метки-образцы",
+ "icon": "enchanted:taglock",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Набор меток собирает связь с другим существом — от крови до волос. Можно использовать на существах или на кроватях, где кто-то спал."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:taglock_kit"
+  }
+ ],
+ "read_by_default": true
+}

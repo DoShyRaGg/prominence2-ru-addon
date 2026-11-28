@@ -1,0 +1,10 @@
+{
+ "lambdynlights": "ЯгненокДинамическийОгни",
+ "lambdynlights.key.toggle_fps_dynamic_lighting": "Переключить освещение от первого лица",
+ "lambdynlights.key.toggle_fps_dynamic_lighting.info": "Динамическое освещение от первого лица: %s",
+ "lambdynlights.option.light_sources.glowing_effect": "Светящийся эффект",
+ "lambdynlights.option.light_sources.glowing_effect.tooltip": "Включает динамическое освещение объектов с эффектом свечения.",
+ "lambdynlights.option.light_sources.sonic_boom": "Смотритель Соник Бум",
+ "lambdynlights.option.light_sources.sonic_boom.tooltip": "Включает динамическое освещение частиц атаки звукового удара Стража.",
+ "modmenu.bluesky": "Блюскай"
+}

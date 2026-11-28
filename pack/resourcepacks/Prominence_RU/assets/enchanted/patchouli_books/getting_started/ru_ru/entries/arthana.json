@@ -1,0 +1,16 @@
+{
+ "name": "Артана",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:tools",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Артана — ритуальный нож, обычно используемый для жертвоприношений; с ним мобы роняют редкие магические материалы. Возможные материалы:$(br2)$(bold)Волк$() Собачий язык$(br)$(bold)Крипер$() Сердце крипера$(br)$(bold)Летучая мышь$() Шерсть летучей мыши"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:arthana"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Гигантский мотылёк",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Говорят, эти мотыльки живут в самых тёмных лесах и жадно летят к ярким предметам.$(br2)Несмотря на огромный размер, они хрупки и должны беречь нежные крылья, пролетая сквозь заросли веток.$(br2)Они покрыты густым плюшевым мехом."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:moth",
+   "title": "Мотылёк",
+   "text": "$(br)$(o)Для $(l)@Sushi$()$(o), спасибо за всю помощь! ^_^",
+   "scale": 0.5,
+   "offset": 0.3,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:moth"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:moth"
+  }
+ ]
+}

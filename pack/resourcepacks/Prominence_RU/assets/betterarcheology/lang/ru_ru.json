@@ -1,0 +1,9 @@
+{
+ "advancements.netherite_brush.description": "Иногда путь к величию вымощен сомнительными решениями, но никогда — пылью.",
+ "advancements.netherite_brush.title": "Безумные инвестиции",
+ "config.notify.disabled": "Эта функция отключена в конфиге!",
+ "filled_map.catacombs": "Карта исследователя катакомб",
+ "filled_map.light": "Карта Храма Света",
+ "item.betterarcheology.netherite_brush": "Незеритовая кисть",
+ "itemGroup.betterarcheology": "Лучшая археология"
+}

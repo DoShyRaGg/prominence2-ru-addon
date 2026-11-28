@@ -1,0 +1,10 @@
+{
+ "config.rightclickharvest.experienceType": "Опыт",
+ "config.rightclickharvest.experienceType.cost": "Тратить опыт",
+ "config.rightclickharvest.experienceType.none": "Нет",
+ "config.rightclickharvest.experienceType.reward": "Давать опыт",
+ "config.rightclickharvest.experienceType.tooltip": "Отнимать или давать опыт за сбор урожая.",
+ "config.rightclickharvest.showServerWarning": "Предупреждение о сервере",
+ "config.rightclickharvest.showServerWarning.tooltip": "Показывать ли предупреждение об игре на сервере без RightClickHarvest.",
+ "text.rightclickharvest.install_on_server_warning": "RightClickHarvest не установлен на сервере. Для работы мод должен стоять на сервере (и по желанию на клиенте). Установите %s в %s в настройках, чтобы скрыть это сообщение."
+}

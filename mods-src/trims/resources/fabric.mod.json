@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "prominence_trims",
+  "version": "1.0.0",
+  "name": "Prominence: Trims",
+  "description": "Armor-trim materials of the Prominence pack: #minecraft:trim_materials keeps only materials that do something or were kept for their looks (All The Trims puts every item in it), and those decorative materials get effects of their own, stronger for the hard-to-get ones. Numbers and the list: config/prominence_trims.json.",
+  "authors": ["Prominence patches"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["prominence.trims.Trims"]
+  },
+  "mixins": ["prominence_trims.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.15",
+    "minecraft": "1.20.1",
+    "fabric-lifecycle-events-v1": "*"
+  }
+}

@@ -1,0 +1,8 @@
+name = "Prominence: Iris DH Projection Fix"
+filename = "prominence-iris-dh-fix-1.0.0.jar"
+side = "client"
+
+[download]
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.0.0/prominence-iris-dh-fix-1.0.0.jar"
+hash-format = "sha512"
+hash = "ef95bb9b4edf7b07550074ce69b1ea3d657b9fd06527b75c137836381f8680d173ccd1663e606130333eb683b3cbd040db9dd3148d67db3a857857d4dca99c23"

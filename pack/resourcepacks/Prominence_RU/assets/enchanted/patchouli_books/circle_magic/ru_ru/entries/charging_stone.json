@@ -1,0 +1,17 @@
+{
+ "name": "Настроенный камень",
+ "icon": "enchanted:attuned_stone_charged",
+ "category": "enchanted:charging",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Attuned Stone",
+   "text": "«Сбор силы» наполняет настроенный камень магической энергией. Такой камень можно использовать по-разному, например вместо алтаря или для создания магических предметов."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:charging_stone"
+  }
+ ],
+ "read_by_default": true
+}

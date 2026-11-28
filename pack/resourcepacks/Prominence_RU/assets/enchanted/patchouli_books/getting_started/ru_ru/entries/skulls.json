@@ -1,0 +1,26 @@
+{
+ "name": "Улучшения черепов",
+ "icon": "enchanted:chalice_filled",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Черепа увеличивают и запас силы, и скорость восстановления алтаря — с разной эффективностью. $(br2)$(bold)Скелет$() +1x запас силы +1x восстановление$(br)$(bold)Иссушитель$() +2x запас силы +2x восстановление$(br)$(bold)Игрок$() +2.5x запас силы +3x восстановление"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "minecraft:skeleton_skull"
+    },
+    "pattern": [
+     [
+      " 0 "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

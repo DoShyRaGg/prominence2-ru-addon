@@ -1,0 +1,7 @@
+{
+ "effect.shield_overhaul.stun": "Оглушён",
+ "effect.shield_overhaul.stun.description": "Цель не может двигаться, использовать предметы и атаковать.",
+ "effect.shield_overhaul.stun_immunity": "Иммунитет к оглушению",
+ "enchantment.shield_overhaul.vigor": "Бодрость",
+ "enchantment.shield_overhaul.vigor.desc": "Удар щитом сильнее отбрасывает, в зависимости от уровня зачарования."
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Жарка",
+ "icon": "minecraft:beef",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Broiling",
+   "text": "Быстро готовит всю сырую еду внутри круга. $(br2)Жар так силён, что часть еды может сгореть."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:broiling"
+  }
+ ],
+ "read_by_default": true
+}

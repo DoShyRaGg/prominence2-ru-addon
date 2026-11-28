@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "prominence_smooth",
+  "version": "1.5.2",
+  "name": "Prominence: Smooth Frames",
+  "description": "Stutter fixes and a freeze recorder for Prominence II (tuned on a hybrid-core laptop CPU with ZGC). Records what the render/server thread was doing during every long frame or tick to logs/prominence_freezes.log; raises Render/Server thread priority over world-gen, LOD, backup and indexing threads; re-meshes chunks in the background on a Serene Seasons sub-season change instead of reloading the renderer; throttles the full save on pause; lets only the player's own block changes block the frame in Sodium; v1.1: Collective/Ore Harvester id lists compiled once (multi-second freeze on every respawn/dimension change), no save on loading screens, Block Swap retro-gen palette check, no hidden FTB minimap rebuild, world saved data written in the background; v1.2: Serene Seasons colours answered at once in dimensions without seasons (Xaero map + Mine Cells leaves froze up to 3 s); v1.3: classes the game needed after the main menu last time are loaded in the background while the menu is open (first-use class loading froze frames up to 3.8 s), Particle Rain asks for a block's biome once per tick, Iris keeps its block id table across dimension changes, Ore Harvester answers memoised, background threads keep their own priority, time-to-safepoint logged. v1.4: after a slow frame only the first of its catch-up client ticks spawns ambient block particles (arriving in the Overworld ran 10 ticks of them per frame, 0.3-1.5 s frames for 10-15 s), long frames get JFR execution samples (exact, not safepoint-biased) and the client tick count, NVIDIA VRAM free/evictions logged. v1.4.1: per freeze the stuck thread CPU share, the longest stack-sample wait and watchdog stalls (tells JVM/OS/memory stalls apart), JFR ZGC page allocations and uncommits. v1.4.2: the hidden FTB minimap texture is rebuilt again while the FTB Chunks claim screen is open (it draws that texture; it was an empty grid); Particle Rain rain/snow answers cached per block for 30 s (Serene Seasons made each one expensive in winter). Config: config/prominence_smooth.json",
+  "authors": ["Prominence patches"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["prominence.smooth.SmoothInit"]
+  },
+  "mixins": [
+    {
+      "config": "prominence_smooth.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1"
+  },
+  "suggests": {
+    "sodium": "*",
+    "sereneseasons": "*"
+  }
+}

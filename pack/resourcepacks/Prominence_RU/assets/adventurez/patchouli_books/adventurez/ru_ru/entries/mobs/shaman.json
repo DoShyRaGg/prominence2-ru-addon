@@ -1,0 +1,16 @@
+{
+ "name": "Шаман",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Шаман — болотное существо, которое в детстве упало в алхимический котёл. С тех пор оно экспериментирует со злой и ядовитой магией"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:shaman"
+  }
+ ]
+}

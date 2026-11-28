@@ -1,0 +1,13 @@
+name = "Create: Dragons Plus"
+filename = "create-dragons-plus-fabric-1.20.1-1.11.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dzb1a5WV/versions/dvnIbsev/create-dragons-plus-fabric-1.20.1-1.11.9.jar"
+hash-format = "sha512"
+hash = "457c204fcd88e6e267ea162abcea6a00b756eceb572435ee6856974363b0047b4c8192001dd71e2a80bbcba2214b973b965d95aa16625a9da966f497f8014b8e"
+
+[update]
+[update.modrinth]
+mod-id = "dzb1a5WV"
+version = "dvnIbsev"

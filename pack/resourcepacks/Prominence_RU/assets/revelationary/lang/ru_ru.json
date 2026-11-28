@@ -1,0 +1,9 @@
+{
+ "commands.revelationary.advancement.grant": "Предоставлено %d улучшений до %s в %s:%s",
+ "commands.revelationary.advancement.revoke": "Отменено %d улучшений из %s в %s:%s",
+ "commands.revelationary.advancement.sync": "Синхронизировано %d улучшений с %s на %s в %s:%s",
+ "text.autoconfig.Revelationary.option.NameForCloakedBlocks": "Имя для скрытых блоков",
+ "text.autoconfig.Revelationary.option.NameForCloakedItems": "Имя для скрытых предметов",
+ "text.autoconfig.Revelationary.option.UseTargetBlockOrItemNameInsteadOfScatter": "Используйте имя целевого блока/предмета вместо того, чтобы разбрасывать его.",
+ "text.autoconfig.Revelationary.title": "Откровенный"
+}

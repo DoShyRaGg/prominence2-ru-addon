@@ -1,0 +1,543 @@
+{
+ "version": 1,
+ "_comment": "Pictures made on the player machine from their own jars (TaCZ assets are CC BY-NC-ND: no derived files in this repo)",
+ "tacz_icons": {
+  "modid": "tacz",
+  "icons": [
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/20x82.png",
+    "out": "assets/prominence/textures/skill/20x82.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/338.png",
+    "out": "assets/prominence/textures/skill/338.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/40mm.png",
+    "out": "assets/prominence/textures/skill/40mm.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/50bmg.png",
+    "out": "assets/prominence/textures/skill/50bmg.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/556x45.png",
+    "out": "assets/prominence/textures/skill/556x45.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/762x39.png",
+    "out": "assets/prominence/textures/skill/762x39.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/762x54.png",
+    "out": "assets/prominence/textures/skill/762x54.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/ammo/slot/rpg_rocket.png",
+    "out": "assets/prominence/textures/skill/rpg_rocket.png",
+    "framed": false,
+    "ammo": true
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_fmj.png",
+    "out": "assets/prominence/textures/skill/ammo_mod_fmj.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_he.png",
+    "out": "assets/prominence/textures/skill/ammo_mod_he.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_hp.png",
+    "out": "assets/prominence/textures/skill/ammo_mod_hp.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_i.png",
+    "out": "assets/prominence/textures/skill/ammo_mod_i.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_slug.png",
+    "out": "assets/prominence/textures/skill/ammo_mod_slug.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/bayonet_6h3.png",
+    "out": "assets/prominence/textures/skill/bayonet_6h3.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/bayonet_m9.png",
+    "out": "assets/prominence/textures/skill/bayonet_m9.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/extended_mag_2.png",
+    "out": "assets/prominence/textures/skill/extended_mag_2.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/extended_mag_3.png",
+    "out": "assets/prominence/textures/skill/extended_mag_3.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_cqr.png",
+    "out": "assets/prominence/textures/skill/grip_cqr.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_vertical_military.png",
+    "out": "assets/prominence/textures/skill/grip_vertical_military.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/grip_vertical_ranger.png",
+    "out": "assets/prominence/textures/skill/grip_vertical_ranger.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/laser_compact_slot.png",
+    "out": "assets/prominence/textures/skill/laser_compact.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/light_extended_mag_2.png",
+    "out": "assets/prominence/textures/skill/light_extended_mag_2.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_cyclone_d2.png",
+    "out": "assets/prominence/textures/skill/muzzle_brake_cyclone_d2.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_mastiff_sg.png",
+    "out": "assets/prominence/textures/skill/muzzle_brake_mastiff_sg.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_brake_pioneer.png",
+    "out": "assets/prominence/textures/skill/muzzle_brake_pioneer.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_choke_sg.png",
+    "out": "assets/prominence/textures/skill/muzzle_choke_sg.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_compensator_trident.png",
+    "out": "assets/prominence/textures/skill/muzzle_compensator_trident.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_duckbill_sg.png",
+    "out": "assets/prominence/textures/skill/muzzle_duckbill_sg.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_phantom_s1.png",
+    "out": "assets/prominence/textures/skill/muzzle_silencer_phantom_s1.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/muzzle_silencer_vulture.png",
+    "out": "assets/prominence/textures/skill/muzzle_silencer_vulture.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_light.png",
+    "out": "assets/prominence/textures/skill/oem_stock_light.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/oem_stock_tactical.png",
+    "out": "assets/prominence/textures/skill/oem_stock_tactical.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_acog_ta31.png",
+    "out": "assets/prominence/textures/skill/scope_acog_ta31.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_elcan_4x.png",
+    "out": "assets/prominence/textures/skill/scope_elcan_4x.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_hamr_slot.png",
+    "out": "assets/prominence/textures/skill/scope_hamr.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_lpvo_1_6.png",
+    "out": "assets/prominence/textures/skill/scope_lpvo_1_6.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/scope_standard_8x.png",
+    "out": "assets/prominence/textures/skill/scope_standard_8x.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/shotgun_extended_mag_2.png",
+    "out": "assets/prominence/textures/skill/shotgun_extended_mag_2.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_552.png",
+    "out": "assets/prominence/textures/skill/sight_552.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_acro_pistol.png",
+    "out": "assets/prominence/textures/skill/sight_acro_pistol.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/sight_fastfire_pistol.png",
+    "out": "assets/prominence/textures/skill/sight_fastfire_pistol.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/sniper_extended_mag_2.png",
+    "out": "assets/prominence/textures/skill/sniper_extended_mag_2.png",
+    "framed": true,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_hk_slim_line.png",
+    "out": "assets/prominence/textures/skill/stock_hk_slim_line.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_ripstock.png",
+    "out": "assets/prominence/textures/skill/stock_ripstock.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/stock_tactical_ar.png",
+    "out": "assets/prominence/textures/skill/stock_tactical_ar.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/aa12.png",
+    "out": "assets/prominence/textures/skill/aa12.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/ai_awp.png",
+    "out": "assets/prominence/textures/skill/ai_awp.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/ak47.png",
+    "out": "assets/prominence/textures/skill/ak47.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/b93r_slot.png",
+    "out": "assets/prominence/textures/skill/b93r.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/cz75.png",
+    "out": "assets/prominence/textures/skill/cz75.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/db_long.png",
+    "out": "assets/prominence/textures/skill/db_long.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/db_short.png",
+    "out": "assets/prominence/textures/skill/db_short.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/deagle.png",
+    "out": "assets/prominence/textures/skill/deagle.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/deagle_golden.png",
+    "out": "assets/prominence/textures/skill/deagle_golden.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/fn_evolys.png",
+    "out": "assets/prominence/textures/skill/fn_evolys.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/fn_fal.png",
+    "out": "assets/prominence/textures/skill/fn_fal.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/g36k.png",
+    "out": "assets/prominence/textures/skill/g36k.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/glock_17.png",
+    "out": "assets/prominence/textures/skill/glock_17.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/hk416d.png",
+    "out": "assets/prominence/textures/skill/hk416d.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/hk_mp5a5.png",
+    "out": "assets/prominence/textures/skill/hk_mp5a5.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/kar98.png",
+    "out": "assets/prominence/textures/skill/kar98.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m1014.png",
+    "out": "assets/prominence/textures/skill/m1014.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m107.png",
+    "out": "assets/prominence/textures/skill/m107.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m16a4.png",
+    "out": "assets/prominence/textures/skill/m16a4.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m1911.png",
+    "out": "assets/prominence/textures/skill/m1911.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m249.png",
+    "out": "assets/prominence/textures/skill/m249.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m320.png",
+    "out": "assets/prominence/textures/skill/m320.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m4a1.png",
+    "out": "assets/prominence/textures/skill/m4a1.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m700.png",
+    "out": "assets/prominence/textures/skill/m700.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m870.png",
+    "out": "assets/prominence/textures/skill/m870.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m95.png",
+    "out": "assets/prominence/textures/skill/m95.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/m9a4.png",
+    "out": "assets/prominence/textures/skill/m9a4.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/minigun.png",
+    "out": "assets/prominence/textures/skill/minigun.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/mk14.png",
+    "out": "assets/prominence/textures/skill/mk14.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/p320.png",
+    "out": "assets/prominence/textures/skill/p320.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/p90.png",
+    "out": "assets/prominence/textures/skill/p90.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/rhino357.png",
+    "out": "assets/prominence/textures/skill/rhino357.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/rpg7.png",
+    "out": "assets/prominence/textures/skill/rpg7.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/rpk.png",
+    "out": "assets/prominence/textures/skill/rpk.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/scar_h.png",
+    "out": "assets/prominence/textures/skill/scar_h.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/sks_tactical.png",
+    "out": "assets/prominence/textures/skill/sks_tactical.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/spas_12.png",
+    "out": "assets/prominence/textures/skill/spas_12.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/taurus500.png",
+    "out": "assets/prominence/textures/skill/taurus500.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/taurus943.png",
+    "out": "assets/prominence/textures/skill/taurus943.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/ump45.png",
+    "out": "assets/prominence/textures/skill/ump45.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/uzi.png",
+    "out": "assets/prominence/textures/skill/uzi.png",
+    "framed": false,
+    "ammo": false
+   },
+   {
+    "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/gun/slot/vector45.png",
+    "out": "assets/prominence/textures/skill/vector45.png",
+    "framed": false,
+    "ammo": false
+   }
+  ],
+  "effect": {
+   "src": "assets/tacz/custom/tacz_default_gun/assets/tacz/textures/attachment/slot/ammo_mod_hp.png",
+   "out": "assets/prominence/textures/mob_effect/gun_frenzy.png",
+   "framed": true,
+   "ammo": false
+  }
+ },
+ "quest_images": [
+  {
+   "name": "alloy_forge",
+   "out": "assets/prominence_quests/textures/quests/alloy_forge.png"
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "config.craftingtweaks.client": "Клиент",
+ "config.craftingtweaks.client.disabledAddons": "Отключённые дополнения",
+ "config.craftingtweaks.client.disabledAddons.tooltip": "Укажите ID модов, для которых нужно отключить поддержку Crafting Tweaks.",
+ "config.craftingtweaks.client.hideVanillaCraftingGuide": "Скрыть книгу рецептов",
+ "config.craftingtweaks.client.hideVanillaCraftingGuide.tooltip": "Мы оба знаем, что JEI гораздо лучше. Этот параметр прячет кнопку ванильной книги рецептов, а не сдвигает её.",
+ "config.craftingtweaks.client.mode": "Режим",
+ "config.craftingtweaks.client.mode.tooltip": "DEFAULT — кнопки и клавиши. BUTTONS — только кнопки. HOTKEYS — только клавиши. DISABLED — полностью отключено.",
+ "config.craftingtweaks.client.rightClickCraftsStack": "ПКМ крафтит стак",
+ "config.craftingtweaks.client.rightClickCraftsStack.tooltip": "Если включено, ПКМ по слоту результата на верстаке скрафтит полный стак.",
+ "config.craftingtweaks.common": "Обычный",
+ "config.craftingtweaks.common.compressDenylist": "Запрет на сжатие",
+ "config.craftingtweaks.common.compressDenylist.tooltip": "Список предметов modid:name, которые клавиша сжатия не будет крафтить.",
+ "config.craftingtweaks.common.compressRequiresCraftingGrid": "Сжатие только в сетке крафта",
+ "config.craftingtweaks.common.compressRequiresCraftingGrid.tooltip": "Выключите, чтобы (рас)сжатие работало и вне окон крафта (только в инвентаре игрока и если мод стоит на сервере)",
+ "config.craftingtweaks.title": "Crafting Tweaks",
+ "key.categories.craftingtweaks": "Crafting Tweaks",
+ "key.craftingtweaks.transfer_stack": "Перенести в сетку крафта"
+}

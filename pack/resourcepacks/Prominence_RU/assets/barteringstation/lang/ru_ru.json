@@ -1,0 +1,5 @@
+{
+ "block.barteringstation.bartering_station": "Станция обмена",
+ "container.barteringstation.bartering_station": "§6Бартерная станция",
+ "gui.barteringstation.bartering_station.piglins": "Найдено %s свиней поблизости для обмена"
+}

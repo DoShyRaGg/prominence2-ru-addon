@@ -1,0 +1,45 @@
+# working files of the maintainer
+.work/
+__pycache__/
+*.pyc
+
+# build output: jars go to GitHub Releases, never into git
+build/
+.gradle/
+run/
+out/
+*.jar
+*.class
+
+# anything from a game instance / Prism
+saves/
+Distant_Horizons_server_data/
+*.sqlite
+*.sqlite-journal
+logs/
+crash-reports/
+screenshots/
+*.jfr
+*.hprof
+accounts.json
+usercache.json
+usernamecache.json
+/options.txt
+servers.dat
+instance.cfg
+mmc-pack.json
+# a whole game folder dropped into the repo by mistake (anchored: assets/minecraft/ in the resource pack must stay)
+/.minecraft/
+/minecraft/
+prominence-addon/state.json
+prominence-addon/backup/
+prominence-addon/uninstalled/
+mods-disabled/
+packwiz.json
+
+# backups
+*.bak
+*.bak_*
+*_backup_original/
+backup/
+backups/

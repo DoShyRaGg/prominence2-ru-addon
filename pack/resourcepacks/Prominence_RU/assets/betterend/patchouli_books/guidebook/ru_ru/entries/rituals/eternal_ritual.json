@@ -1,0 +1,44 @@
+{
+ "name": "Вечный ритуал",
+ "icon": "betterend:eternal_pedestal",
+ "read_by_default": true,
+ "category": "betterend:rituals",
+ "pages": [
+  {
+   "type": "text",
+   "text": "«Не самый простой способ вернуться в Верхний мир».$(br2)Путешествуя по Энду, можно наткнуться на древние руины."
+  },
+  {
+   "type": "image",
+   "text": "Там есть разрушенная (или целая) рамка из $(bold)рунного флаволита$() и шесть пьедесталов вокруг неё.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/eternal_ritual/portal_structure.png"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Это остатки величественных порталов, когда-то соединявших Энд и Верхний мир.$(br2)Чтобы активировать портал, нужно восстановить рамку (если она сломана)."
+  },
+  {
+   "type": "image",
+   "text": "И поставить на пьедесталы 6 $(bold)вечных кристаллов$().",
+   "border": false,
+   "images": [
+    "betterend:textures/images/eternal_ritual/portal_frame_full.png"
+   ]
+  },
+  {
+   "type": "image",
+   "text": "Когда вы поставите последний кристалл, портал активируется.",
+   "border": false,
+   "images": [
+    "betterend:textures/images/eternal_ritual/ritual_finished.png"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "$(bold)Рунный флаволит$() (для восстановления рамки) и $(bold)вечные кристаллы$() можно получить $(l:rituals/infusion_ritual)ритуалом наполнения$(/l)."
+  }
+ ]
+}

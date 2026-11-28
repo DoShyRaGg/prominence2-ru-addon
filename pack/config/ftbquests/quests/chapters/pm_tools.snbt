@@ -1,0 +1,1448 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_tools"
+	group: "5EA21B61C2E147CB"
+	icon: "justhammers:iron_hammer"
+	id: "29B0EC492DE22BEE"
+	images: [ ]
+	order_index: 13
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{prominence.quest.fdf5b8aa22eb}"]
+			icon: "justhammers:iron_hammer"
+			id: "6196F84C6C2260E8"
+			rewards: [
+				{
+					id: "3DC6EE0DAB2EDEA8"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.54db9ecd2898}"
+			tasks: [
+				{
+					id: "76F1371DACE5A7C5"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.d307a30af8f2}"
+			x: 0.045d
+			y: 5.95d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.f1a8c81169f2}"
+				""
+				"{prominence.quest.a441017a3ac4}"
+			]
+			icon: "justhammers:iron_hammer"
+			id: "1C1E3E3F3C91975D"
+			rewards: [
+				{
+					id: "6D06A94AF14621A3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.368dc0c37f8f}"
+			tasks: [
+				{
+					id: "7EEC7F43BCBF4208"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "justhammers:stone_hammer"
+								}
+								{
+									Count: 1b
+									id: "justhammers:iron_hammer"
+								}
+								{
+									Count: 1b
+									id: "justhammers:gold_hammer"
+								}
+								{
+									Count: 1b
+									id: "justhammers:diamond_hammer"
+								}
+								{
+									Count: 1b
+									id: "justhammers:netherite_hammer"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.4c25d9ff446b}"
+			x: 0.045d
+			y: 2.05d
+		}
+		{
+			dependencies: ["1C1E3E3F3C91975D"]
+			description: [
+				"{prominence.quest.85e6358df8d0}"
+				""
+				"{prominence.quest.0d17f454c4c4}"
+			]
+			hide_until_deps_visible: true
+			icon: "justhammers:impact_core"
+			id: "1C4ECEE15BBE6897"
+			rewards: [
+				{
+					id: "2C92E2B7ABA7607D"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.bfba89c7b6f3}"
+			tasks: [
+				{
+					id: "3F8272402F09A552"
+					item: "justhammers:impact_core"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a1e897da20fd}"
+			x: 0.045d
+			y: 0.5d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.794864633298}"
+				""
+				"{prominence.quest.4b9de8579c70}"
+			]
+			icon: "onlyexcavators:iron_excavator"
+			id: "53925E552F039065"
+			rewards: [
+				{
+					id: "386032E0E343A956"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.49cd76f5c15e}"
+			tasks: [
+				{
+					id: "1DB68B920466137C"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "onlyexcavators:wooden_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:stone_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:iron_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:gold_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:lapis_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:redstone_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:diamond_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:emerald_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:obsidian_excavator"
+								}
+								{
+									Count: 1b
+									id: "onlyexcavators:netherite_excavator"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.74ac67cc7a7a}"
+			x: 1.955d
+			y: 2.55d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.6e4726f7c6fb}"
+				""
+				"{prominence.quest.0369b3d99f6d}"
+			]
+			icon: "minecraft:oak_log"
+			id: "5FE74994539C5DFB"
+			rewards: [
+				{
+					id: "66A7B551B41315A0"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.acd84e58d0b4}"
+			tasks: [
+				{
+					id: "5C9948E353046854"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.6d0cc6d48da9}"
+			x: 3.185d
+			y: 3.63d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.17d291f35999}"
+				""
+				"{prominence.quest.0091df0233cd}"
+			]
+			icon: "minecraft:iron_ore"
+			id: "2E987444FD4F1E03"
+			rewards: [
+				{
+					id: "5F84E8D43C08A4AD"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "{prominence.quest.2a120108cecf}"
+			tasks: [
+				{
+					id: "1F30876920B035EC"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.965ea1b813b9}"
+			x: 3.855d
+			y: 5.13d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: ["{prominence.quest.26bc0756659e}"]
+			icon: "minecraft:wheat"
+			id: "380E2E194A0649EA"
+			rewards: [
+				{
+					id: "1B65BDEC32F1C1A4"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.e77db0d89493}"
+			tasks: [
+				{
+					id: "4F6FBF15ED4A83C1"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.886f43298ea5}"
+			x: 3.855d
+			y: 6.77d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: ["{prominence.quest.60b10eb5c857}"]
+			icon: "minecraft:chest"
+			id: "342B845F2EE1C72B"
+			rewards: [
+				{
+					id: "12B62910B2B07619"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.f2ce64f5b01c}"
+			tasks: [
+				{
+					id: "118F7EEDBF8730A9"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.461d9f1e4cba}"
+			x: 3.185d
+			y: 8.27d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.9206dfcbbb69}"
+				""
+				"{prominence.quest.f8c965ec610c}"
+			]
+			icon: "minecraft:cobblestone"
+			id: "5190841D0A12C776"
+			rewards: [
+				{
+					id: "4BB0D2431D614DD1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "79740E16E39E72EF"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.1b8d599719d0}"
+			x: 1.955d
+			y: 9.35d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.2397d172e8ed}"
+				""
+				"{prominence.quest.50df85f90dda}"
+			]
+			icon: "minecraft:crafting_table"
+			id: "41545267E1E790CE"
+			rewards: [
+				{
+					id: "20FA604F3C623091"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1F4510E073349E2F"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.84c6affc4d14}"
+			x: 0.385d
+			y: 9.83d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.ea64e722338f}"
+				""
+				"{prominence.quest.42ce3fa96ce7}"
+			]
+			icon: "minecraft:lantern"
+			id: "100EBB098BE2F2E6"
+			rewards: [
+				{
+					id: "12BBD3E49DEFE3FD"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.f055768db24b}"
+			tasks: [
+				{
+					id: "7E6F9164D8551692"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:lantern"
+								}
+								{
+									Count: 1b
+									id: "minecraft:soul_lantern"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.cc2952f0547f}"
+			x: -1.245d
+			y: 9.63d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.4d687e2d397a}"
+				""
+				"{prominence.quest.a526e102ab6f}"
+			]
+			icon: "minecraft:leather_boots"
+			id: "26CFC0A2DF00F3F7"
+			rewards: [
+				{
+					id: "543770EF504D893B"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.e07ea4165cec}"
+			tasks: [
+				{
+					id: "7BCB3DC3ED77C738"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.67d8c7f42ace}"
+			x: -2.645d
+			y: 8.78d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: ["{prominence.quest.2b4542f287fb}"]
+			icon: "minecraft:emerald"
+			id: "438F95423D12AAA9"
+			rewards: [
+				{
+					id: "55CECFFCC08750DE"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.7865b23f190d}"
+			tasks: [
+				{
+					id: "32B7413E19D09469"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.573b4cc26671}"
+			x: -3.565d
+			y: 7.42d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: ["{prominence.quest.e17c89d3e70e}"]
+			icon: "minecraft:chest_minecart"
+			id: "1BEA0EEE3D7F4FD3"
+			rewards: [
+				{
+					id: "319F0A82175B1FED"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.3613d8170003}"
+			tasks: [
+				{
+					id: "7B2B796524ED91D0"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.82307b973f20}"
+			x: -3.855d
+			y: 5.81d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: ["{prominence.quest.65107ed7906b}"]
+			icon: "minecraft:experience_bottle"
+			id: "6D7C8A3964E02FCB"
+			rewards: [
+				{
+					id: "36F1FAE5F3EA6930"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.dadcf1b017ce}"
+			tasks: [
+				{
+					id: "648F1BC4193327BF"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.a5782cd7f30c}"
+			x: -3.445d
+			y: 4.22d
+		}
+		{
+			dependencies: ["6196F84C6C2260E8"]
+			description: [
+				"{prominence.quest.b893cfe33c68}"
+				""
+				"{prominence.quest.060e89e5ceea}"
+				"{@pagebreak}"
+				"{image:prominence_quests:textures/quests/alloy_forge.png width:180 height:137 align:center}"
+				""
+				"{prominence.quest.482f72300d5a}"
+				"{prominence.quest.7beafcb7817d}"
+				"{prominence.quest.cf2e74a4b26b}"
+				"{prominence.quest.9b8f84cede80}"
+				""
+				"{prominence.quest.07e35620e292}"
+			]
+			icon: "alloy_forgery:stone_bricks_forge_controller"
+			id: "3CC8123EF22F3AC3"
+			rewards: [
+				{
+					id: "649BDE28ECC0E688"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "{prominence.quest.f41c87c84ecf}"
+			tasks: [
+				{
+					id: "1E2C50405D17F869"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "alloy_forgery:bricks_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:stone_bricks_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:deepslate_bricks_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:polished_blackstone_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:prismarine_bricks_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:end_stone_bricks_forge_controller"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6749a9b73baa}"
+			x: -2.155d
+			y: 2.73d
+		}
+		{
+			dependencies: ["3CC8123EF22F3AC3"]
+			description: [
+				"{prominence.quest.ee7abb129db3}"
+				""
+				"{prominence.quest.b1148fc7339f}"
+				"{prominence.quest.c5141aedf9b6}"
+				"{prominence.quest.3cec181f7704}"
+				"{prominence.quest.4c82c3e78985}"
+				""
+				"{prominence.quest.802a923f86f8}"
+				""
+				"{prominence.quest.1ffd6747eb2f}"
+				""
+				"{prominence.quest.488e02611fc3}"
+			]
+			hide_until_deps_visible: true
+			icon: "alloy_forgery:end_stone_bricks_forge_controller"
+			id: "4B9A3B07246AD98F"
+			rewards: [
+				{
+					id: "33B1FBD262B6CE9B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.f41c87c84ecf}"
+			tasks: [
+				{
+					id: "44F3F9B26A56C2AB"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "alloy_forgery:polished_blackstone_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:prismarine_bricks_forge_controller"
+								}
+								{
+									Count: 1b
+									id: "alloy_forgery:end_stone_bricks_forge_controller"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.492fa49f2461}"
+			x: -3.025d
+			y: 1.45d
+		}
+		{
+			description: ["{prominence.quest.ee866bf374ca}"]
+			icon: "handcrafted:oak_chair"
+			id: "41C9EDA0CE2B1695"
+			rewards: [
+				{
+					id: "3743F7514650ED11"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.3107707a9c0c}"
+			tasks: [
+				{
+					id: "797222153907070C"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.9b58c84535cc}"
+			x: 0.0d
+			y: 17.43d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: [
+				"{prominence.quest.8c5514bfdbc1}"
+				""
+				"{prominence.quest.9dfc00fc6c06}"
+			]
+			icon: "chipped:mason_table"
+			id: "3EBDA77BC5DC1F28"
+			rewards: [
+				{
+					id: "127FD5116D12EE8F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "{prominence.quest.ee66d9beb6ed}"
+			tasks: [
+				{
+					id: "74BC8EB4F2935423"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "chipped:botanist_workbench"
+								}
+								{
+									Count: 1b
+									id: "chipped:glassblower"
+								}
+								{
+									Count: 1b
+									id: "chipped:carpenters_table"
+								}
+								{
+									Count: 1b
+									id: "chipped:loom_table"
+								}
+								{
+									Count: 1b
+									id: "chipped:mason_table"
+								}
+								{
+									Count: 1b
+									id: "chipped:alchemy_bench"
+								}
+								{
+									Count: 1b
+									id: "chipped:tinkering_table"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.93edd4ca2a43}"
+			x: 0.0d
+			y: 14.23d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.77664ed008f2}"]
+			icon: "stoneworks:granite_pavers"
+			id: "4CF5A97B4CC45C31"
+			rewards: [
+				{
+					id: "42806447A3D2D319"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "400CD88CEF54151E"
+					item: "stoneworks:granite_pavers"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.fb5194d1be2a}"
+			x: 2.06d
+			y: 14.98d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.ee682f829609}"]
+			icon: "twigs:twig"
+			id: "22C1C755108ED314"
+			rewards: [
+				{
+					id: "605D8371419DD701"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1787EA37E73E4585"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "twigs:twig"
+								}
+								{
+									Count: 1b
+									id: "twigs:pebble"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.57fc379a052d}"
+			x: 3.15d
+			y: 16.87d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: [
+				"{prominence.quest.11ebaa216d53}"
+				""
+				"{prominence.quest.5dc7bac12b0e}"
+			]
+			icon: "handcrafted:oak_chair"
+			id: "14EB0F512840D6F4"
+			rewards: [
+				{
+					id: "331B271A766FE148"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "449F0EC2803074D6"
+					item: "handcrafted:oak_chair"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c89eb7c24c15}"
+			x: 2.77d
+			y: 19.03d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.7ee2c377f765}"]
+			icon: "decorative_blocks:chandelier"
+			id: "4CF90E53D1A4C05E"
+			rewards: [
+				{
+					id: "245836F0C900304E"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1DA5FC8A012D30B4"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "decorative_blocks:chandelier"
+								}
+								{
+									Count: 1b
+									id: "decorative_blocks:brazier"
+								}
+								{
+									Count: 1b
+									id: "decorative_blocks:oak_beam"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2839925a0e98}"
+			x: 1.09d
+			y: 20.44d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.f97026d840f8}"]
+			icon: "thaumon:greatwood_log"
+			id: "5FCD17B909403889"
+			rewards: [
+				{
+					id: "758EA65908675A3F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6DC60FA8B45999BD"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "thaumon:greatwood_log"
+								}
+								{
+									Count: 1b
+									id: "thaumon:silverwood_log"
+								}
+								{
+									Count: 1b
+									id: "thaumon:eldritch_stone"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5c21dfe973a0}"
+			x: -1.09d
+			y: 20.44d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.11333e750b9e}"]
+			icon: "minecraft:jack_o_lantern"
+			id: "329DD8030CDBD1D4"
+			rewards: [
+				{
+					id: "555741D98561FFD1"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "14B765F72A5B13D1"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.8ac60b225fec}"
+			x: -2.77d
+			y: 19.03d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.7f8e83b8952c}"]
+			icon: "convenientdecor:cyan_umbrella"
+			id: "3B12D17E04124B8D"
+			rewards: [
+				{
+					id: "4BBAF37799446FD2"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "29E6162497CE525D"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "convenientdecor:cyan_umbrella"
+								}
+								{
+									Count: 1b
+									id: "convenientdecor:blue_raincoat"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.fcf9c80830be}"
+			x: -3.15d
+			y: 16.87d
+		}
+		{
+			dependencies: ["41C9EDA0CE2B1695"]
+			description: ["{prominence.quest.d56fb8be573a}"]
+			icon: "winterly:red_gift_box"
+			id: "5C2FDEAF6FDA2EF0"
+			rewards: [
+				{
+					id: "32E94577A352E4FD"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "70582F9793FC1CAC"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "winterly:red_gift_box"
+								}
+								{
+									Count: 1b
+									id: "winterly:garland_lights"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.99130128670e}"
+			x: -2.06d
+			y: 14.98d
+		}
+		{
+			description: ["{prominence.quest.5592b1b19ca2}"]
+			icon: "appbot:fluix_mana_pool"
+			id: "4B9A679A49368D5A"
+			rewards: [
+				{
+					id: "151C0B0AFD3AB38A"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.ceb194544140}"
+			tasks: [
+				{
+					id: "549A519A507654B1"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.37420d9a2fd7}"
+			x: -0.54d
+			y: 29.05d
+		}
+		{
+			dependencies: ["4B9A679A49368D5A"]
+			description: ["{prominence.quest.cc8fbc7cf559}"]
+			icon: "appbot:mana_storage_cell_1k"
+			id: "77C461C6EA006B30"
+			rewards: [
+				{
+					id: "4BA48FDC3B7E2B59"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.72864d920689}"
+			tasks: [
+				{
+					id: "742984C8594A94CD"
+					item: "appbot:mana_storage_cell_1k"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a84927cd8495}"
+			x: -0.54d
+			y: 26.05d
+		}
+		{
+			dependencies: ["77C461C6EA006B30"]
+			description: ["{prominence.quest.66f22441c241}"]
+			hide_until_deps_visible: true
+			icon: "appbot:fluix_mana_pool"
+			id: "4C1794F22E169E55"
+			rewards: [
+				{
+					id: "3AA48CBBC3285F05"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5EFEE10F91ADAE6E"
+					item: "appbot:fluix_mana_pool"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d9f7de8e2d00}"
+			x: -1.19d
+			y: 24.64d
+		}
+		{
+			dependencies: ["77C461C6EA006B30"]
+			description: ["{prominence.quest.6c3f3cad3139}"]
+			hide_until_deps_visible: true
+			icon: "appbot:mana_p2p_tunnel"
+			id: "53225445F6B8EA3D"
+			rewards: [
+				{
+					id: "6BAA3944B691D701"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6F3B8D61A7DACF71"
+					item: "appbot:mana_p2p_tunnel"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a33aafd94759}"
+			x: 0.11d
+			y: 24.64d
+		}
+		{
+			dependencies: ["4B9A679A49368D5A"]
+			description: ["{prominence.quest.d1f7db9f5620}"]
+			icon: "create:polished_rose_quartz"
+			id: "580965B998176714"
+			rewards: [
+				{
+					id: "4494E0902F99D2AB"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.7117ce2924e1}"
+			tasks: [
+				{
+					id: "103863A6D12161C3"
+					item: "ae2:charged_certus_quartz_crystal"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.24280cb9b30d}"
+			x: 2.28d
+			y: 30.08d
+		}
+		{
+			dependencies: ["580965B998176714"]
+			description: [
+				"{prominence.quest.520efe73729b}"
+				""
+				"{prominence.quest.805be1354edc}"
+			]
+			hide_until_deps_visible: true
+			icon: "ae2:inscriber"
+			id: "1BB281A7ED271C34"
+			rewards: [
+				{
+					id: "53B708ED112535E1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1070D5D0D61CA813"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.252069e657a0}"
+			x: 3.73d
+			y: 30.61d
+		}
+		{
+			dependencies: ["4B9A679A49368D5A"]
+			description: [
+				"{prominence.quest.d982a3b5a663}"
+				""
+				"{prominence.quest.ddd47c63dd80}"
+			]
+			icon: "techreborn:distillation_tower"
+			id: "5DCC6E2D22EC4CB1"
+			rewards: [
+				{
+					id: "184F97A7C2A388A4"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "771DE0ABAE541B57"
+					item: "techreborn:distillation_tower"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3d53f380ca0c}"
+			x: -1.29d
+			y: 31.95d
+		}
+		{
+			dependencies: ["4B9A679A49368D5A"]
+			description: [
+				"{prominence.quest.132bd68dfbd3}"
+				""
+				"{prominence.quest.92521c3eb955}"
+			]
+			icon: "minecraft:raw_copper"
+			id: "3B84E54F10901180"
+			rewards: [
+				{
+					id: "135FC79EBDEF20FF"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.8d0cf99f9377}"
+			tasks: [
+				{
+					id: "375EF635E8E45A2D"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.7bdecfb7078c}"
+			x: -3.53d
+			y: 29.34d
+		}
+		{
+			description: ["{prominence.quest.3472a02f69a2}"]
+			icon: "spelunkery:depth_gauge"
+			id: "416C9AFC15FC87EA"
+			rewards: [
+				{
+					id: "13963550F99E9D26"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6666C586FB89F52B"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.cbc331281dd1}"
+			x: -0.695d
+			y: 38.95d
+		}
+		{
+			dependencies: ["416C9AFC15FC87EA"]
+			description: ["{prominence.quest.bc4dbfc9eac9}"]
+			icon: "spelunkery:flint_hammer_and_chisel"
+			id: "1361DD8E690641A6"
+			rewards: [
+				{
+					id: "5B2A472D9294A464"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4B30D85E6C32A0C8"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "spelunkery:flint_hammer_and_chisel"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6442bb1bf4d8}"
+			x: -0.695d
+			y: 36.35d
+		}
+		{
+			dependencies: ["416C9AFC15FC87EA"]
+			description: ["{prominence.quest.37603d91ccf4}"]
+			id: "7D70B69223756EC6"
+			rewards: [
+				{
+					id: "25F38D724595364F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "42294DAB2AA6D31F"
+					item: "spelunkery:depth_gauge"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f3f66e490adf}"
+			x: 1.905d
+			y: 38.95d
+		}
+		{
+			dependencies: ["7D70B69223756EC6"]
+			description: ["{prominence.quest.ad3e390f3aed}"]
+			hide_until_deps_visible: true
+			id: "7FB5EED9B5F8CA28"
+			rewards: [
+				{
+					id: "38E1F3F5226B10F3"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5265A31B597F44AD"
+					item: "spelunkery:echo_fork"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.66c0a92752b8}"
+			x: 3.405d
+			y: 38.95d
+		}
+		{
+			dependencies: ["416C9AFC15FC87EA"]
+			description: ["{prominence.quest.c18ec1ccff25}"]
+			id: "2D9D8E6D9E54D399"
+			rewards: [
+				{
+					id: "54342388023D6459"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "52B8301AA8E36F1E"
+					item: "storagedrawers:oak_full_drawers_1"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.84e089efc7c5}"
+			x: -1.385d
+			y: 41.46d
+		}
+		{
+			dependencies: ["2D9D8E6D9E54D399"]
+			description: ["{prominence.quest.ed3f6bb11b7c}"]
+			hide_until_deps_visible: true
+			id: "139B07441C025944"
+			rewards: [
+				{
+					id: "368C87CB88EB1255"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "56AB448F35483287"
+					item: "storagedrawers:controller"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.9c51193769af}"
+			x: -1.785d
+			y: 42.9d
+		}
+		{
+			dependencies: ["416C9AFC15FC87EA"]
+			description: ["{prominence.quest.3345a6064bd6}"]
+			id: "790A80F7C0701D8E"
+			rewards: [
+				{
+					id: "730E7D1BB8E84707"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "66E3C8AAAA6A22E7"
+					item: "bountiful:bountyboard"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.cbd9ee45d6fe}"
+			x: -3.205d
+			y: 38.26d
+		}
+	]
+	title: "{prominence.quest.98cff577acfa}"
+	autofocus_id: "6196F84C6C2260E8"
+}

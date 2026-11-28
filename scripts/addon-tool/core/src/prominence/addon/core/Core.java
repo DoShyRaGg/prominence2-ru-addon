@@ -1,0 +1,140 @@
+package prominence.addon.core;
+
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Map;
+import java.util.Set;
+
+/**
+ * Prominence II addon core: runs after packwiz-installer (started by prominence-addon.jar, the pre-launch command).
+ * Usage: java -jar addon-core.jar <minecraft dir> [apply|--rollback|--uninstall|--reapply|--enable|--status]
+ * Rules: never block the game (every step catches its errors, exit code always 0); config patches once and never over
+ * a value the player changed; text steps are idempotent (already converted text is not touched again) and re-run
+ * when a file changed (e.g. after a pack update); originals go to prominence-addon/backup before the first change.
+ */
+public final class Core {
+    public static final String VERSION = "1.0.0";
+
+    private Core() {
+    }
+
+    public static void main(String[] args) {
+        Path mc = Path.of(args.length > 0 ? args[0] : ".").toAbsolutePath().normalize();
+        String mode = args.length > 1 ? args[1] : "apply";
+        Ctx c = new Ctx(mc);
+        try {
+            c.loadState();
+            c.log("addon core " + VERSION + ", mode " + mode + ", game folder " + mc);
+            switch (mode) {
+                case "--rollback" -> Steps.rollback(c, false);
+                case "--uninstall" -> Steps.rollback(c, true);
+                case "--enable" -> {
+                    c.state.remove("disabled");
+                    c.log("enabled again; the next launch applies the addon");
+                }
+                case "--reapply" -> {
+                    c.state.remove("patches");
+                    c.state.remove("packsEnabled");
+                    c.state.remove("localDataInputs");
+                    c.state.remove("disabled");
+                    c.log("reapply: patch records cleared, applying now");
+                    apply(c);
+                }
+                case "--status" -> c.log("state: " + Json.write(c.state).replace("\n", " "));
+                default -> apply(c);
+            }
+        } catch (Throwable t) {
+            c.error("core", t);
+        } finally {
+            try {
+                c.saveState();
+            } catch (Throwable ignored) {
+            }
+            c.flushLog();
+        }
+        System.exit(0);
+    }
+
+    @SuppressWarnings("unchecked")
+    private static void apply(Ctx c) {
+        if (Boolean.TRUE.equals(c.state.get("disabled"))) {
+            c.log("the addon is switched off (after --rollback); run with --enable to turn it on");
+            return;
+        }
+        c.state.put("core", VERSION);
+        step(c, "remove-list", () -> Steps.removeList(c));
+        Set<String> ruQuest = keys(c, "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json");
+        Set<String> ruAddon = keys(c, "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json");
+        Map<String, Object> en = harvested(c);
+        Map<String, Object> data = new LinkedHashMap<>();
+        try {
+            Path d = c.addon.resolve("data_i18n.json");
+            if (Files.exists(d)) data = (Map<String, Object>) Json.parse(Files.readString(d));
+        } catch (Exception e) {
+            c.error("reading data_i18n.json", e);
+        }
+        final Map<String, Object> dataF = data;
+        step(c, "quests", () -> new Quests(en, ruQuest).run(c));
+        step(c, "patches after quests", () -> Steps.patches(c, "quests"));
+        step(c, "skill trees", () -> Texts.skills(c, ruAddon));
+        step(c, "FancyMenu", () -> Texts.fancyMenu(c, ruAddon, en, (Map<String, Object>) dataF.getOrDefault("tips", Map.of())));
+        step(c, "config patches", () -> Steps.patches(c, "configs"));
+        step(c, "books/data", () -> {
+            if (dataF.containsKey("targets")) new LocalData(c).run(dataF);
+        });
+        step(c, "TaCZ recipe balance", () -> {
+            Path b = c.addon.resolve("tacz_balance.json");
+            if (Files.exists(b)) new TaczBalance(c).run((Map<String, Object>) Json.parse(Files.readString(b)));
+        });
+        step(c, "pictures", () -> {
+            Path a = c.addon.resolve("art.json");
+            if (Files.exists(a)) new Art(c).run((Map<String, Object>) Json.parse(Files.readString(a)));
+        });
+        step(c, "local English", () -> {
+            Files.createDirectories(c.addon);
+            Files.writeString(c.addon.resolve("en_harvest.json"), Json.write(en));
+            Steps.writeLocalLang(c, en);
+        });
+        step(c, "resource packs", () -> Steps.packs(c, List.of("file/Prominence_RU", "file/Prominence_RU_local")));
+        c.log("done");
+    }
+
+    interface Step {
+        void run() throws Exception;
+    }
+
+    private static void step(Ctx c, String name, Step s) {
+        try {
+            s.run();
+        } catch (Throwable t) {
+            c.error(name, t);
+        }
+    }
+
+    @SuppressWarnings("unchecked")
+    private static Set<String> keys(Ctx c, String rel) {
+        try {
+            Path p = c.mc.resolve(rel);
+            if (Files.exists(p)) return ((Map<String, Object>) Json.parse(Files.readString(p))).keySet();
+            c.log("no " + rel + " (resource pack not installed yet?)");
+        } catch (Exception e) {
+            c.error("reading " + rel, e);
+        }
+        return new HashSet<>();
+    }
+
+    /** English strings taken from the player's files on earlier runs (the files now hold keys) */
+    @SuppressWarnings("unchecked")
+    private static Map<String, Object> harvested(Ctx c) {
+        try {
+            Path p = c.addon.resolve("en_harvest.json");
+            if (Files.exists(p)) return (Map<String, Object>) Json.parse(Files.readString(p));
+        } catch (Exception e) {
+            c.error("reading en_harvest.json", e);
+        }
+        return new LinkedHashMap<>();
+    }
+}

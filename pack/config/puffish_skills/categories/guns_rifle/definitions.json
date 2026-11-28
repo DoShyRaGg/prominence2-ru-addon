@@ -1,0 +1,467 @@
+{
+  "root": {
+    "title": "§f凌 §aСтроевая подготовка",
+    "description": "§7Основы стрельбы из винтовки.\n \n§f凌 §2+5% §7к урону\n§f牢 §2-10% §7отдачи",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/circle_selected.png",
+        "available": "prominent_talents:textures/frames/circle.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/m16a4.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_damage",
+          "value": 0.05,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_recoil",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.3
+  },
+  "b0_1": {
+    "title": "§f凌 §aКонтроль отдачи",
+    "description": "§7Ствол не уводит после очереди.\n \n§f牢 §2-15% §7отдачи",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/muzzle_brake_cyclone_d2.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_recoil",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b0_2": {
+    "title": "§f鹿 §aТемп огня",
+    "description": "§7Быстрее спуск, быстрее затвор.\n \n§f籠 §2+6% §7к скорострельности",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/m4a1.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_rpm",
+          "value": 0.06,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b0_f1": {
+    "title": "§a壟 §aШтурмовик",
+    "description": "§7Мастер автоматического огня. Дальние цели даются хуже.\n \n§f籠 §2+10% §7к скорострельности\n§f牢 §2-20% §7отдачи\n§f凌 §c-20% §7к дальности без потери урона",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/ak47.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_rpm",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_recoil",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_range",
+          "value": -0.2,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b0_f2": {
+    "title": "§a壟 §aПодавление",
+    "description": "§7Плотный огонь прижимает врага. Выстрелы в голову слабее.\n \n§f鹿 §7Попадание: §fМедлительность I§7 на 1 с\n§f鹿 §210% §7шанс не потратить патрон\n§f磊 §c-15% §7к урону в голову",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/g36k.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_suppress",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_ammo_save",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_headshot",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b1_1": {
+    "title": "§f凌 §aТвёрдая рука",
+    "description": "§7Ровный хват и спокойное дыхание.\n \n§f牢 §2-15% §7разброса",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/grip_vertical_ranger.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_spread",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b1_2": {
+    "title": "§f鹿 §aТочка попадания",
+    "description": "§7Вы знаете, куда целиться.\n \n§f磊 §2+15% §7к урону в голову",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/scope_acog_ta31.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_headshot",
+          "value": 0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b1_f1": {
+    "title": "§a壟 §aМарксман",
+    "description": "§7Точный огонь на дальней дистанции. Темп ниже.\n \n§f凌 §2+20% §7к урону по целям дальше 30 блоков\n§f牢 §2-20% §7к времени прицеливания\n§f籠 §c-15% §7к скорострельности",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/mk14.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_damage_far",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_ads",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_rpm",
+          "value": -0.15,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b1_f2": {
+    "title": "§a壟 §aПервый выстрел",
+    "description": "§7Первая пуля решает исход боя. От бедра стрелять сложнее.\n \n§f凌 §2+30% §7к урону по целям с полным здоровьем\n§f磊 §2+10% §7к урону в голову\n§f牢 §c+40% §7разброса от бедра",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/fn_fal.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_damage_full_hp",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_headshot",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_hip_spread",
+          "value": -0.4,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b2_1": {
+    "title": "§f凌 §aНалегке",
+    "description": "§7Винтовка почти не сковывает движений.\n \n§f牢 §2-25% §7к замедлению от веса оружия",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/stock_tactical_ar.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_weight",
+          "value": 0.25,
+          "operation": "addition"
+        }
+      }
+    ]
+  },
+  "b2_2": {
+    "title": "§f鹿 §aБронебойные патроны",
+    "description": "§7Пуля, которую не остановит броня.\n \n§f磊 §2+10% §7к пробитию брони",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/diamond_selected.png",
+        "available": "prominent_talents:textures/frames/diamond.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/556x45.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_armor_pierce",
+          "value": 0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.2
+  },
+  "b2_f1": {
+    "title": "§a壟 §aБронебой",
+    "description": "§7Пули прошивают броню и строй врагов. Темп ниже.\n \n§f磊 §2+20% §7к пробитию брони\n§f磊 §2+1 §7к числу целей, пробиваемых пулей\n§f籠 §c-10% §7к скорострельности",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/scar_h.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_armor_pierce",
+          "value": 0.2,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_pierce",
+          "value": 1,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_rpm",
+          "value": -0.1,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  },
+  "b2_f2": {
+    "title": "§a壟 §aВетеран",
+    "description": "§7Стреляет на ходу и восстанавливается в бою. Урон чуть ниже.\n \n§f牢 §2-30% §7разброса в движении\n§f鹿 §23% §7урона восстанавливает здоровье (до 3 сердец за попадание)\n§f凌 §c-5% §7к урону",
+    "frame": {
+      "type": "texture",
+      "data": {
+        "unlocked": "prominent_talents:textures/frames/fate_selected.png",
+        "available": "prominent_talents:textures/frames/fate.png"
+      }
+    },
+    "icon": {
+      "type": "texture",
+      "data": {
+        "texture": "prominence:textures/skill/hk416d.png"
+      }
+    },
+    "rewards": [
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_move_spread",
+          "value": 0.3,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_lifesteal",
+          "value": 0.03,
+          "operation": "addition"
+        }
+      },
+      {
+        "type": "puffish_skills:attribute",
+        "data": {
+          "attribute": "prominence:rifle_damage",
+          "value": -0.05,
+          "operation": "addition"
+        }
+      }
+    ],
+    "size": 1.4
+  }
+}

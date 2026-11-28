@@ -1,0 +1,13 @@
+name = "TaCZ Tweaks"
+filename = "tacz-tweaks-3.0.0-alpha.11+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H8peNuJG/versions/qeiW1DHt/tacz-tweaks-3.0.0-alpha.11%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "c41afc7b4de65d77a830cbd8c965fe660cb615c7190622ab939d31e4690bbf441842e303f65221a77ea9fbd921880d059ed8acd928176228ad286469026c7b60"
+
+[update]
+[update.modrinth]
+mod-id = "H8peNuJG"
+version = "qeiW1DHt"

@@ -1,0 +1,13 @@
+name = "Weather Glass"
+filename = "weatherglass-0.6.2-1.20.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7dc861b0e34ed46e3cc0fc7a671c3feff834db25"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9613315
+project-id = 1757481

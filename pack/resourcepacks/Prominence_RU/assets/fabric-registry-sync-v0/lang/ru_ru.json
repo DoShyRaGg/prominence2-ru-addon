@@ -1,0 +1,7 @@
+{
+ "fabric-registry-sync-v0.unknown-remote.footer": "И %d еще...",
+ "fabric-registry-sync-v0.unknown-remote.subtitle.1": "Обычно это вызвано несовпадением модов, установленных между клиентом и сервером.",
+ "fabric-registry-sync-v0.unknown-remote.subtitle.2": "Дополнительные сведения см. в журналах клиента.\nСледующие пространства имен записей реестра могут быть связаны:",
+ "fabric-registry-sync-v0.unknown-remote.title.plural": "Получено %d записей реестра, неизвестных этому клиенту.",
+ "fabric-registry-sync-v0.unknown-remote.title.singular": "Получена запись реестра, неизвестная этому клиенту."
+}

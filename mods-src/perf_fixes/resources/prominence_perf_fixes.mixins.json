@@ -1,0 +1,39 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "prominence.perffixes.mixin",
+  "plugin": "prominence.perffixes.PerfPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "SoundSystemMixin",
+    "ReactiveMusicMixin",
+    "GeyserManagerMixin",
+    "SatinDepthMixin",
+    "TaczStencilMixin",
+    "JesFingerprintMixin",
+    "ReequipMixin",
+    "TclayerRegexMixin",
+    "SpellHudMockMixin",
+    "DrbThermooMixin",
+    "MmvRendererTargetsMixin",
+    "AdventurezKeysMixin",
+    "IrisPlayerShadowMixin",
+    "LdlRebuildMixin",
+    "SodiumLightRebuildMixin",
+    "IrisEquipmentLightMixin",
+    "LangFileMixin",
+    "DfrTextMixin",
+    "SuffixArrayMixin",
+    "LazySearchMixin",
+    "ModernFixModelCacheMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [
+    "PolymorphRecipeMixin",
+    "TierifyReforgeSoundMixin",
+    "CreateEmiDrainMixin",
+    "RecipeEssentialsFirstMatchMixin"
+  ]
+}

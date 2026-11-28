@@ -1,0 +1,17 @@
+{
+ "name": "Призыв фамильяра",
+ "icon": "enchanted:arthana",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Summon Familiar",
+   "text": "Призывает фамильяра, привязанного к проводящему обряд, телепортируя его в круг. Этот обряд может призвать отпущенных или погибших фамильяров."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:summon_familiar"
+  }
+ ],
+ "read_by_default": true
+}

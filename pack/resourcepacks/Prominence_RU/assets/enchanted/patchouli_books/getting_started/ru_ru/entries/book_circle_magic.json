@@ -1,0 +1,17 @@
+{
+ "name": "Колдовство: Магия кругов",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Магия кругов — мощный способ собрать магическую энергию и сосредоточить её в определённый эффект. Подробно — в книге «Колдовство: Магия кругов»."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_circle_magic"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 3
+}

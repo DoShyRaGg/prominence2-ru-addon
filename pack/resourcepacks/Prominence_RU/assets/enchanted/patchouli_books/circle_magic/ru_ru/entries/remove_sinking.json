@@ -1,0 +1,18 @@
+{
+ "name": "Очищение от погружения",
+ "icon": "minecraft:water_bucket",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Cleanse Sinking",
+   "text": "Снимает погружение с выбранного существа. $(br2)Если мастерства заклинателя не хватит, чтобы снять проклятие, есть шанс сделать только хуже."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:remove_sinking"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 3
+}

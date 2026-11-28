@@ -1,0 +1,66 @@
+This repository holds two kinds of content under different terms.
+
+================================================================================
+1. Our own code and content: MIT License
+================================================================================
+
+Covers: the mods in mods-src/ (and the jars built from them), the addon tool
+(scripts/addon-tool/, prominence-addon.jar, addon-core.jar), all scripts and
+generators (scripts/, resourcepack/tools/, datapacks/tools/, generators inside
+mods-src/), the documentation (README.md, MODS.md, docs/), our own quest
+chapters and skill trees, our own lore books, and our own images.
+
+MIT License
+
+Copyright (c) 2026 Prominence II addon contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================================================================================
+2. Translations: NOT under the MIT License
+================================================================================
+
+Covers: the Russian lang files (pack/resourcepacks/Prominence_RU/**/lang/
+ru_ru.json), translated book pages (Patchouli, AE2/ExtendedAE guide, Lavender),
+translated advancements and data texts in the datapacks (Prominence_RU_advancements,
+Prominence_RU_data), and the Russian texts in pack/prominence-addon/data_i18n.json
+and in the quest, skill-tree and menu key files.
+
+These are unofficial fan translations of texts written by the authors of
+Prominence II and of the individual mods. They are machine translation (Google Translate)
+and translation with AI assistance. There was no full proofreading: mistakes
+were fixed while playing the pack, so what the game shows often (quests,
+interface, the main mods) is checked better than rarely seen mods. If you find
+a broken line, open an issue. All rights to the original texts
+belong to their authors; no claim is made on them and no licence is granted
+for them here. They are shared only so that players of the original modpack
+can play it in Russian. If you are the author of a mod or of Prominence II and
+do not want a translation of your text here, open an issue in this repository
+(the Issues tab on GitHub), and it will be removed.
+
+Neither part covers Prominence II itself, third-party mods, gun packs, shaders
+or datapacks downloaded by packwiz: they belong to their authors and are
+downloaded from their own pages under their own licences.
+
+--------------------------------------------------------------------------------
+Кратко по-русски: наш код и собственный контент (моды, скрипты, генераторы,
+документация, наши главы квестов и деревья навыков, лорные книги, картинки) —
+под MIT. Переводы (lang, страницы книг, достижения, тексты в датапаках) — не под
+MIT: это неофициальные переводы, права на оригинальные тексты принадлежат их
+авторам; по просьбе автора перевод будет убран.

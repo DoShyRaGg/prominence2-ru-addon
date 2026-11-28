@@ -1,0 +1,18 @@
+{
+ "argument.sparkweave.debug.dump_recipes.type_not_found": "Тип рецепта не найден: %s",
+ "argument.sparkweave.registry.not_found": "Реестр не найден: %s",
+ "chat.sparkweave.open_folder": "Нажмите, чтобы просмотреть в проводнике",
+ "commands.sparkweave.debug.dump_recipes.multi_success": "Успешно экспортированы рецепты для %s типов.",
+ "commands.sparkweave.debug.dump_recipes.multi_success_path": "Рецепты для %s типов успешно экспортированы в %s.",
+ "commands.sparkweave.debug.dump_recipes.success": "Рецепты для типа %s успешно экспортированы.",
+ "commands.sparkweave.debug.dump_recipes.success_path": "Рецепты для типов от %s до %s успешно экспортированы.",
+ "commands.sparkweave.debug.dump_registries.multi_success": "Успешно экспортировано %s реестров.",
+ "commands.sparkweave.debug.dump_registries.multi_success_path": "Успешно экспортировано %s реестров в %s",
+ "commands.sparkweave.debug.dump_registries.success": "Реестр успешно экспортирован %s",
+ "commands.sparkweave.debug.dump_registries.success_path": "Реестр успешно экспортирован с %s на %s.",
+ "commands.sparkweave.debug.dump_tags.multi_success": "Теги успешно экспортированы для %s реестров.",
+ "commands.sparkweave.debug.dump_tags.multi_success_path": "Теги для %s реестров успешно экспортированы в %s",
+ "commands.sparkweave.debug.dump_tags.success": "Теги для реестра успешно экспортированы %s",
+ "commands.sparkweave.debug.dump_tags.success_path": "Теги реестра с %s по %s успешно экспортированы.",
+ "commands.sparkweave.error.io_exception": "Произошла ошибка ввода-вывода при выполнении команды: %s"
+}

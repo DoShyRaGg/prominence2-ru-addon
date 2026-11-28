@@ -1,0 +1,15 @@
+{
+ "hexcasting.category.casting": "Шестигранное литье",
+ "hexcasting.entry.interop.gravity": "Гравитационный чейнджер",
+ "hexcasting.entry.interop.pehkui": "Пекуи",
+ "hexcasting.page.101.14.link_text": "Гоблинский удар",
+ "hexcasting.page.creative_items.debug_media.title": "отладочный носитель",
+ "hexcasting.page.vectors.11.link_text": "3синий1коричневый",
+ "item.hexcasting.creative_unlocker.mod_name": "Порчи",
+ "itemGroup.hexcasting.hexcasting": "Шестигранное литье",
+ "matcher.hexcasting.pattern.example": "<ne,qaq><e,aa><ne,qaq><e,wa><e,wqaawdd><e,aawaawaa>",
+ "text.autoconfig.hexcasting.category.client": "Клиент",
+ "text.autoconfig.hexcasting.category.common": "Обычный",
+ "text.autoconfig.hexcasting.category.server": "Сервер",
+ "text.autoconfig.hexcasting.title": "Конфигурация шестнадцатеричного вещания"
+}

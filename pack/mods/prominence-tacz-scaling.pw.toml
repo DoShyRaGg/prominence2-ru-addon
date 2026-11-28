@@ -1,0 +1,8 @@
+name = "Prominence: TACZ RPG Scaling"
+filename = "prominence-tacz-scaling-1.7.0.jar"
+side = "both"
+
+[download]
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.0.0/prominence-tacz-scaling-1.7.0.jar"
+hash-format = "sha512"
+hash = "09abb9f0be05e96ed9be35abe81c15a7f712ad75cb8fcf9f097a1b47d70163188c68bc56b802e3464f73c11dd1a68afea979e84447d6eee2db8b0a132bc6b27f"

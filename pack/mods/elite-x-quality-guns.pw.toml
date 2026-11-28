@@ -1,0 +1,13 @@
+name = "Elite X Quality Guns (TACZ)"
+filename = "Elite X Quality Guns Fabric Final v6.1 - 1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/X4uLYuhT/versions/C78q5ET6/Elite%20X%20Quality%20Guns%20Fabric%20Final%20v6.1%20-%201.20.1.jar"
+hash-format = "sha512"
+hash = "db0b1bbfb6a52865cc0a6188a34d162fe8504a4eb9473fc3539e883cfc03f6630d977c509553e37c827369892fcb455063467a864829488cfbd7778af85dfe73"
+
+[update]
+[update.modrinth]
+mod-id = "X4uLYuhT"
+version = "C78q5ET6"

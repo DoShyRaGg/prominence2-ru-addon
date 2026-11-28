@@ -1,0 +1,17 @@
+{
+ "name": "Седло дракона",
+ "icon": "adventurez:dragon_saddle",
+ "category": "adventurez:item_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "item": "adventurez:dragon_saddle",
+   "link_recipe": true,
+   "text": "Седло дракона делается из кожи орка. Когда дракон подрастёт, его можно надеть ему на спину"
+  },
+  {
+   "type": "crafting",
+   "recipe": "adventurez:dragon_saddle"
+  }
+ ]
+}

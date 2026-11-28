@@ -1,0 +1,26 @@
+{
+ "name": "Призыватель",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Призыватель появляется внезапно, когда его не ждёшь, — но только во время грозы есть шанс его увидеть. Он владеет разными заклинаниями, которые могут вас удивить, а во время боя призывает стражей"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:summoner"
+  },
+  {
+   "type": "text",
+   "title": "Скелет-авангард",
+   "text": "Авангард защищает своего призывателя и атакует врагов. Может парировать атаки щитом"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:skeleton_vanguard"
+  }
+ ]
+}

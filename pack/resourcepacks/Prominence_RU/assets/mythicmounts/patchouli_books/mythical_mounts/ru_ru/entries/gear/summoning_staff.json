@@ -1,0 +1,17 @@
+{
+ "name": "Посох призыва",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Предмет, позволяющий переместить скакуна к игроку.$(br2)Связав посох со скакуном (ПКМ по скакуну), его можно мгновенно призвать к всаднику.$(br2)Радиус действия посоха большой, но призыв не сработает, если скакун слишком далеко."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "mythicmounts:summoning_staff"
+  }
+ ],
+ "sortnum": 3
+}

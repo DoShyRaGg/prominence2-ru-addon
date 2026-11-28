@@ -1,0 +1,18 @@
+{
+ "name": "Очищение от перегрева",
+ "icon": "minecraft:blaze_powder",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Cleanse Overheating",
+   "text": "Снимает перегрев с выбранного существа. $(br2)Если мастерства заклинателя не хватит, чтобы снять проклятие, есть шанс сделать только хуже."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:remove_overheating"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 3
+}

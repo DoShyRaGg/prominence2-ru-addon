@@ -1,0 +1,23 @@
+{
+ "text.configuration.error.character_value_empty": "Поле символов не может быть пустым!",
+ "text.configuration.error.nan": "Значение «%s» не является допустимым числом!",
+ "text.configuration.error.num_bounds": "Значение '%s' не из интервала <%s;%s>!",
+ "text.configuration.error.pattern_mismatch": "Значение '%s' не соответствует шаблону \\%s\\!",
+ "text.configuration.screen.color.alpha": "Альфа: %s",
+ "text.configuration.screen.color.blue": "Синий: %s",
+ "text.configuration.screen.color.green": "Зеленый: %s",
+ "text.configuration.screen.color.red": "Красный: %s",
+ "text.configuration.screen.color_dialog": "Выберите цвет",
+ "text.configuration.screen.dialog.cancel": "Отмена",
+ "text.configuration.screen.dialog.confirm": "Подтвердить",
+ "text.configuration.screen.select_config": "Выберите конфигурацию",
+ "text.configuration.value.add_element": "Добавить элемент",
+ "text.configuration.value.back": "Назад",
+ "text.configuration.value.edit": "Редактировать",
+ "text.configuration.value.false": "Ложь",
+ "text.configuration.value.revert.changes": "Откат изменений",
+ "text.configuration.value.revert.changes.dialog": "Вы уверены, что хотите отменить внесенные изменения?",
+ "text.configuration.value.revert.default": "Использовать конфигурацию по умолчанию",
+ "text.configuration.value.revert.default.dialog": "Вы уверены, что хотите сбросить конфигурацию обратно к значениям по умолчанию?",
+ "text.configuration.value.true": "Правда"
+}

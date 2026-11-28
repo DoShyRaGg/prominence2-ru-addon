@@ -1,0 +1,17 @@
+{
+ "name": "Лес",
+ "icon": "minecraft:oak_sapling",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Forest",
+   "text": "Создаёт вокруг круга лес из того саженца, который бросили в круг во время обряда."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:forest"
+  }
+ ],
+ "read_by_default": true
+}

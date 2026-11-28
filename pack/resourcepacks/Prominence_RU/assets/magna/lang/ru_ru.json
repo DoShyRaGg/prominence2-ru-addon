@@ -1,0 +1,13 @@
+{
+ "enchantment.magna.gigantism_curse": "Проклятие гигантизма",
+ "enchantment.magna.gigantism_curse_desc": "Увеличивает радиус разрушения молотом ценой скорости добычи.",
+ "text.autoconfig.magna.category.default": "Общее",
+ "text.autoconfig.magna.option.breakSingleBlockWhenSneaking": "Следует ли отключать только один блок, когда игрок крадется.",
+ "text.autoconfig.magna.option.disableExtendedHitboxWhileSneaking": "Следует ли отключать расширенные хитбоксы, когда игрок крадется.",
+ "text.autoconfig.magna.option.enableAllBlockBreakingAnimation": "Должна ли при разрыве блока отображаться анимация на всех блоках.",
+ "text.autoconfig.magna.option.enableExtendedHitbox": "Должны ли быть включены расширенные хитбоксы для соответствующих инструментов.",
+ "text.autoconfig.magna.option.fullBlockShapes": "Должны ли неполные блоки (лестницы, плиты) быть представлены полным кубом в расширенных хитбоксах.",
+ "text.autoconfig.magna.option.highlightAirBlocks": "Должен ли расширенный хитбокс отображать воздушные блоки (или другие блоки без хитбоксов).",
+ "text.autoconfig.magna.option.individualBlockOutlines": "Должен ли каждый блок в расширенном хитбоксе отображать свой контур отдельно.",
+ "text.autoconfig.magna.title": "Конфигурация Магны"
+}

@@ -1,0 +1,37 @@
+{
+ "name": "Чайник",
+ "icon": "enchanted:kettle",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чайник, как и ведьмин котёл, — устройство для варки, в основном для настоев, но не только. $(br2)Чайнику для работы нужны сила алтаря и достаточный источник тепла.$(br2)Если силы или тепла не хватает, варево испортится, и его нужно убрать, прежде чем снова пользоваться чайником."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:kettle[type=2,facing=east]",
+     "1": "minecraft:campfire[lit=true]",
+     "f": "minecraft:cobblestone_wall"
+    },
+    "pattern": [
+     [
+      "f0f"
+     ],
+     [
+      "f1f"
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:kettle",
+   "text": "Чтобы сварить зелье или настой, наполните чайник водой и бросьте в него нужные предметы в нужном порядке. Готовое варево набирается пустыми бутылочками."
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

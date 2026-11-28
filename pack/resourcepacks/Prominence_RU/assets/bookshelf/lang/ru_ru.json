@@ -1,0 +1,6 @@
+{
+ "argument.bookshelf.unknown_value": "Значение '%s' неизвестно.",
+ "commands.bookshelf.loot_tables": "Обнаружено %d недостающих таблиц добычи для %s.",
+ "commands.bookshelf.loot_tables.wildcard": "Обнаружено %d недостающих таблиц добычи для всех модов.",
+ "text.bookshelf.ticks": "Тиков: %s"
+}

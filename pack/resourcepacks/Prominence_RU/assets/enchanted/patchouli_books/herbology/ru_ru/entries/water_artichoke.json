@@ -1,0 +1,29 @@
+{
+ "name": "Водяной артишок",
+ "icon": "enchanted:textures/item/water_artichoke.png",
+ "category": "enchanted:common_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Этот подвид обычного артишока растёт только на стоячей воде. В отличие от зелёного собрата, считается несъедобным.$(br2)Это растение утоляет голод, но опустошает желудок.$(br2)$(br)$(bold)Добыча:$()$(br)Выпадает из высокой травы"
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:water_artichoke[age=4]"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,17 @@
+{
+ "name": "Проведение обрядов",
+ "icon": "enchanted:textures/block/glyph_gold.png",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чтобы провести обряд, сначала нужно начертить правильные меловые круги. В обрядах используются три вида мела: ритуальный, адский и мел Иномирья; круги чертятся вокруг центрального знака, нарисованного золотым мелом.$(br2)Каждому обряду нужно достаточно силы алтаря и фокусирующие предметы — это показано на схеме."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:charging_stone"
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

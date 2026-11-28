@@ -1,0 +1,2122 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_create_addons"
+	group: "49D52BD6447C5CC0"
+	icon: "create_enchantment_industry:blaze_enchanter"
+	id: "4A2C8BEEE61E724E"
+	images: [ ]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["05BFBACBB2337231"]
+			description: [
+				"{prominence.quest.b81779b82ec2}"
+				""
+				"{prominence.quest.acdbfe25d325}"
+			]
+			icon: "create:wrench"
+			id: "12F55CA76ED7A86D"
+			rewards: [
+				{
+					id: "6293C9A1A44EF555"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{prominence.quest.910dcb0313a4}"
+			tasks: [
+				{
+					id: "6CEBCBC37655B420"
+					title: "{prominence.quest.634efc070195}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.fbdb47fd83f3}"
+			x: 0.015d
+			y: 5.45d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: ["{prominence.quest.fe921a90aee2}"]
+			icon: "creategoggles:goggle_iron_helmet"
+			id: "4A617BD2609D1CDF"
+			rewards: [
+				{
+					id: "15E4B253D80665E1"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7CE85E51823B4758"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "creategoggles:goggle_leather_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_chainmail_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_iron_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_golden_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_diamond_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_netherite_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_turtle_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_diving_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_netherite_diving_helmet"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:goggle_cardboard_helmet"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.acaef310819b}"
+			x: 0.015d
+			y: 2.05d
+		}
+		{
+			dependencies: ["4A617BD2609D1CDF"]
+			description: ["{prominence.quest.e1fb37ce98c1}"]
+			hide_until_deps_visible: true
+			icon: "creategoggles:iron_backtank"
+			id: "46434730D69110D8"
+			rewards: [
+				{
+					id: "5098D140B1F5D36A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4E90CC34166DA6DD"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "creategoggles:leather_backtank"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:chainmail_backtank"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:iron_backtank"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:golden_backtank"
+								}
+								{
+									Count: 1b
+									id: "creategoggles:diamond_backtank"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c037a2a981f7}"
+			x: 0.015d
+			y: 0.5d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: ["{prominence.quest.55c375f6ff22}"]
+			icon: "interiors:red_chair"
+			id: "28B35E180D7248AB"
+			rewards: [
+				{
+					id: "4A2E250F789985F4"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "60EC8030C1AF20BD"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "interiors:seatwood_planks"
+								}
+								{
+									Count: 1b
+									id: "interiors:red_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:white_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:black_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:blue_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:brown_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:gray_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:green_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:yellow_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:orange_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:purple_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:cyan_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:lime_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:pink_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:magenta_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:light_blue_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:light_gray_chair"
+								}
+								{
+									Count: 1b
+									id: "interiors:kelp_chair"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.18f6198c66dc}"
+			x: 1.685d
+			y: 2.49d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: [
+				"{prominence.quest.db5bbb19a982}"
+				""
+				"{prominence.quest.7e6cc6c9984a}"
+			]
+			id: "32E7DCD6943F9BA1"
+			rewards: [
+				{
+					id: "4B292A4F2A758130"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4C84A77F873C62A2"
+					item: "createoreexcavation:vein_finder"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c93476a975b9}"
+			x: 3.245d
+			y: 4.38d
+		}
+		{
+			dependencies: ["32E7DCD6943F9BA1"]
+			description: ["{prominence.quest.11f33a4957a9}"]
+			hide_until_deps_visible: true
+			id: "6E15580CB8F25851"
+			rewards: [
+				{
+					id: "593DFADB75E5A2D0"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "436A1256D03698F8"
+					item: "createoreexcavation:vein_atlas"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2f9ef30e4ebf}"
+			x: 4.375d
+			y: 3.31d
+		}
+		{
+			dependencies: ["32E7DCD6943F9BA1"]
+			description: [
+				"{prominence.quest.6bb8d592b2a0}"
+				""
+				"{prominence.quest.3dce4064209d}"
+			]
+			hide_until_deps_visible: true
+			icon: "createoreexcavation:drilling_machine"
+			id: "65CE07AE859F7711"
+			rewards: [
+				{
+					id: "30421B0255BEA8DE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3EBABC9C5E2D91D9"
+					item: "createoreexcavation:drill"
+					type: "item"
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1A29940A779B7773"
+					item: "createoreexcavation:drilling_machine"
+					type: "item"
+				}
+				{
+					id: "73D5491179FFF28D"
+					item: "createoreexcavation:drill"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c185646ec02c}"
+			x: 4.785d
+			y: 4.55d
+		}
+		{
+			dependencies: ["65CE07AE859F7711"]
+			description: ["{prominence.quest.289ef5764399}"]
+			hide_until_deps_visible: true
+			id: "5E596B9F4FDEE1D5"
+			rewards: [
+				{
+					id: "3CC1A2AB84056833"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6DCD4E27D2F66A27"
+					item: "createoreexcavation:extractor"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6690aa62f59d}"
+			x: 6.255d
+			y: 4.06d
+		}
+		{
+			dependencies: ["65CE07AE859F7711"]
+			description: ["{prominence.quest.e3e55a4b541d}"]
+			hide_until_deps_visible: true
+			id: "267316D91BA00752"
+			rewards: [
+				{
+					id: "78CC35CA1E0F1646"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6FF42BD05D795249"
+					item: "createoreexcavation:diamond_drill"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.050cd81cea93}"
+			x: 6.105d
+			y: 5.35d
+		}
+		{
+			dependencies: ["267316D91BA00752"]
+			description: ["{prominence.quest.4f13aef124de}"]
+			hide_until_deps_visible: true
+			id: "2CDF25FE0CA962D9"
+			rewards: [
+				{
+					id: "6287D29FE2D93EB6"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1295E0960AF5DFA4"
+					item: "createoreexcavation:netherite_drill"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.1dff85af9cea}"
+			x: 7.435d
+			y: 6.15d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: [
+				"{prominence.quest.b8ab6ff96f0d}"
+				""
+				"{prominence.quest.4f1b83a94c53}"
+			]
+			id: "229BEC0E690FF205"
+			rewards: [
+				{
+					id: "1EFC5D4DD15AC847"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "25725DDB96BF2607"
+					item: "farmersdelight:iron_knife"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "27770947A885B8AB"
+					item: "sliceanddice:slicer"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.dbd333354452}"
+			x: 2.875d
+			y: 7.28d
+		}
+		{
+			dependencies: ["229BEC0E690FF205"]
+			description: ["{prominence.quest.b1e6415db894}"]
+			hide_until_deps_visible: true
+			id: "5D8C979935554C3C"
+			rewards: [
+				{
+					id: "62D07F36BF2FBF44"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "69AF739C76F52371"
+					item: "sliceanddice:sprinkler"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.94590fe2eade}"
+			x: 4.185d
+			y: 8.12d
+		}
+		{
+			dependencies: ["5D8C979935554C3C"]
+			description: ["{prominence.quest.c19f249b08ff}"]
+			hide_until_deps_visible: true
+			id: "46102E94DE05C169"
+			rewards: [
+				{
+					id: "5218B5AE883F2D65"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1457CB7554721523"
+					item: "sliceanddice:fertilizer_bucket"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bcdb04303c39}"
+			x: 5.485d
+			y: 8.95d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: ["{prominence.quest.1f4e3f6dc687}"]
+			icon: "create_enchantment_industry:mechanical_grindstone"
+			id: "7B779F15B694D212"
+			rewards: [
+				{
+					id: "112E944EDDD7C7B7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 8
+					id: "3646A97C7D65FDD5"
+					item: "minecraft:book"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5A298D7583A94154"
+					item: "create_enchantment_industry:mechanical_grindstone"
+					type: "item"
+				}
+				{
+					id: "6E38A36055EFA1E5"
+					item: "create_enchantment_industry:grindstone_drain"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.fa9c5585250c}"
+			x: 0.385d
+			y: 8.83d
+		}
+		{
+			dependencies: ["7B779F15B694D212"]
+			description: ["{prominence.quest.0b27443a07d5}"]
+			hide_until_deps_visible: true
+			icon: "create_enchantment_industry:experience_bucket"
+			id: "47998DE217B5048E"
+			rewards: [
+				{
+					id: "70582817D2ED122F"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "37159E94118437F1"
+					item: "create_enchantment_industry:experience_hatch"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.84c525558ed9}"
+			x: 0.565d
+			y: 10.37d
+		}
+		{
+			dependencies: ["47998DE217B5048E"]
+			description: [
+				"{prominence.quest.27f5d88ffc7f}"
+				""
+				"{prominence.quest.7ed2dae53de4}"
+			]
+			hide_until_deps_visible: true
+			id: "566B08B285CDC115"
+			rewards: [
+				{
+					id: "45AB1CE68DD66B44"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7119F7DEEF1B102A"
+					item: "create_enchantment_industry:blaze_enchanter"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7b68bdb01e42}"
+			x: 0.735d
+			y: 11.91d
+		}
+		{
+			dependencies: ["566B08B285CDC115"]
+			description: ["{prominence.quest.525c2d64abde}"]
+			hide_until_deps_visible: true
+			id: "24C3D58331CEF9E1"
+			rewards: [
+				{
+					id: "67A168DC45E785B2"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "56DFC1FEBF7202E0"
+					item: "create_enchantment_industry:blaze_forger"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f9b6d23106a4}"
+			x: 1.535d
+			y: 13.24d
+		}
+		{
+			dependencies: ["566B08B285CDC115"]
+			description: ["{prominence.quest.565a8d0924f2}"]
+			hide_until_deps_visible: true
+			id: "176B36C831C67F92"
+			rewards: [
+				{
+					id: "6D25B7852D1D5976"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "647ADE7D5AA98E0A"
+					item: "create_enchantment_industry:printer"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.37fe93164a9c}"
+			x: 0.245d
+			y: 13.38d
+		}
+		{
+			dependencies: ["24C3D58331CEF9E1"]
+			description: [
+				"{prominence.quest.a97e6426e5bc}"
+				""
+				"{prominence.quest.c8a2f81610c4}"
+			]
+			hide_until_deps_visible: true
+			id: "5F360DABB2735965"
+			rewards: [
+				{
+					id: "288B60C7BD7968A3"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4C98F351463B439D"
+					item: "create_enchantment_industry:super_experience_nugget"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2a6028061e8d}"
+			x: 2.335d
+			y: 14.56d
+		}
+		{
+			dependencies: [
+				"12F55CA76ED7A86D"
+				"566B08B285CDC115"
+			]
+			description: ["{prominence.quest.b575fb091937}"]
+			id: "4A5AC18C70D3E1FE"
+			rewards: [
+				{
+					id: "561D8FC33F590F0B"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5C19BA69F58D28C6"
+					item: "create_enchantment_industry:brass_bookshelf"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.06f4177314e1}"
+			x: -2.625d
+			y: 7.6d
+		}
+		{
+			dependencies: ["4A5AC18C70D3E1FE"]
+			description: ["{prominence.quest.3b031cab3b1d}"]
+			hide_until_deps_visible: true
+			id: "63502030E43E6456"
+			rewards: [
+				{
+					id: "569F814D807CFEE4"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "02A625B56DB83656"
+					item: "create_enchantment_industry:infuser"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.642a6b06671d}"
+			x: -3.825d
+			y: 8.57d
+		}
+		{
+			dependencies: ["63502030E43E6456"]
+			description: ["{prominence.quest.356d4c15b541}"]
+			hide_until_deps_visible: true
+			id: "43854C0522F53B69"
+			rewards: [
+				{
+					id: "42787E712BDE9F5F"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5C77ABB9B050BC7F"
+					item: "create_enchantment_industry:gem_cutter"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c9a4c4ce193b}"
+			x: -5.025d
+			y: 9.55d
+		}
+		{
+			dependencies: ["43854C0522F53B69"]
+			description: ["{prominence.quest.5899bf07528e}"]
+			hide_until_deps_visible: true
+			id: "462F23B8161AEBFD"
+			rewards: [
+				{
+					id: "6858E1DC126DFB55"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "67EC42F5F5F3FF4F"
+					item: "create_enchantment_industry:affix_augmentor"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.34a080acbf24}"
+			x: -6.225d
+			y: 10.53d
+		}
+		{
+			dependencies: ["462F23B8161AEBFD"]
+			description: ["{prominence.quest.2598bd795b6e}"]
+			hide_until_deps_visible: true
+			id: "6C43C4F8BBA9B697"
+			rewards: [
+				{
+					id: "2BF84D3AEE2CD90A"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "36C4015C4655BF8D"
+					item: "create_enchantment_industry:blaze_composer"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0e6e94c2b231}"
+			x: -7.435d
+			y: 11.51d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: ["{prominence.quest.cc373dd75d1e}"]
+			id: "4DC952024E09FE50"
+			rewards: [
+				{
+					id: "2F6571CAF5AB3D9F"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1B89018141C0DB30"
+					item: "create_dragons_plus:fluid_hatch"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7d1a1e3f928e}"
+			x: -3.345d
+			y: 4.9d
+		}
+		{
+			dependencies: ["4DC952024E09FE50"]
+			description: ["{prominence.quest.2110714133b0}"]
+			hide_until_deps_visible: true
+			icon: "create_dragons_plus:red_dye_bucket"
+			id: "2CE256E6FF6A383F"
+			rewards: [
+				{
+					id: "2FFAE0392876997E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2DFEE83FBF28693D"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_dragons_plus:white_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:black_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:red_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:blue_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:green_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:yellow_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:orange_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:purple_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:cyan_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:lime_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:pink_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:magenta_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:brown_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:gray_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:light_blue_dye_bucket"
+								}
+								{
+									Count: 1b
+									id: "create_dragons_plus:light_gray_dye_bucket"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.61be0fcf233f}"
+			x: -4.865d
+			y: 4.65d
+		}
+		{
+			dependencies: ["2CE256E6FF6A383F"]
+			description: ["{prominence.quest.625d9a390564}"]
+			hide_until_deps_visible: true
+			id: "748DA4D13B7B4C36"
+			rewards: [
+				{
+					id: "5FB88315D4793DF0"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4351EC764197DC8C"
+					item: "create_dragons_plus:dragon_breath_bucket"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7d27738d36ff}"
+			x: -6.395d
+			y: 4.4d
+		}
+		{
+			dependencies: ["12F55CA76ED7A86D"]
+			description: [
+				"{prominence.quest.ff2284daf508}"
+				""
+				"{prominence.quest.5e6ab29b04f4}"
+				""
+				"{prominence.quest.f07319bcc25c}"
+			]
+			icon: "copycats:copycat_slope"
+			id: "5DBB39AAA1654EDF"
+			rewards: [
+				{
+					id: "597FC362A472E041"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 4
+					id: "77D98180EBE32C86"
+					item: "create:zinc_ingot"
+					type: "item"
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.f872d4816dff}"
+			tasks: [
+				{
+					id: "39DB5F141B0654A0"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "copycats:copycat_block"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_slope"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_stairs"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_beam"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_board"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_layer"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_slice"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_vertical_slope"
+								}
+								{
+									Count: 1b
+									id: "create:copycat_step"
+								}
+								{
+									Count: 1b
+									id: "create:copycat_panel"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.04f466bbc4e8}"
+			x: -2.095d
+			y: 2.79d
+		}
+		{
+			dependencies: ["5DBB39AAA1654EDF"]
+			description: ["{prominence.quest.9635f3c24e09}"]
+			hide_until_deps_visible: true
+			icon: "copycats:copycat_cogwheel"
+			id: "6F4AB6EBA5C86652"
+			rewards: [
+				{
+					id: "39D1BD06B7079BAB"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "504EA24BFCD638DB"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "copycats:copycat_cogwheel"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_large_cogwheel"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_shaft"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_fluid_pipe"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.8f093674dfda}"
+			x: -3.485d
+			y: 2.09d
+		}
+		{
+			dependencies: ["5DBB39AAA1654EDF"]
+			description: ["{prominence.quest.c206cb8ca5f6}"]
+			hide_until_deps_visible: true
+			icon: "copycats:copycat_sliding_door"
+			id: "711E6139E65EFB1D"
+			rewards: [
+				{
+					id: "135FD28D59CAC590"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "59BB537192180BE2"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "copycats:copycat_door"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_iron_door"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_trapdoor"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_iron_trapdoor"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_sliding_door"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_folding_door"
+								}
+								{
+									Count: 1b
+									id: "copycats:copycat_fence_gate"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5ffafeb59be0}"
+			x: -2.465d
+			y: 1.28d
+		}
+		{
+			dependencies: ["05BFBACBB2337231"]
+			description: [
+				"{prominence.quest.3d6017bb25f7}"
+				""
+				"{prominence.quest.0d6bf6b9054b}"
+			]
+			icon: "create_new_age:generator_coil"
+			id: "6202BD457A75D952"
+			rewards: [
+				{
+					id: "06E2CDD0EF12A9AA"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{prominence.quest.37d7625d5fd9}"
+			tasks: [
+				{
+					id: "3B761B48B5046A6F"
+					title: "{prominence.quest.0e3cca7a2107}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.e042901025f3}"
+			x: 0.283d
+			y: 24.985d
+		}
+		{
+			dependencies: ["6202BD457A75D952"]
+			description: [
+				"{prominence.quest.f1d65b9ce17c}"
+				""
+				"{prominence.quest.7c6f43852cf3}"
+			]
+			icon: "create_new_age:generator_coil"
+			id: "4BB74009282589BF"
+			rewards: [
+				{
+					id: "47722072871CC8C1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.69c0d7bc25f3}"
+			tasks: [
+				{
+					id: "3F1E93DFDF93B775"
+					item: "create_new_age:generator_coil"
+					type: "item"
+				}
+				{
+					id: "14FFC32252D8ED31"
+					item: "create_new_age:carbon_brushes"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.13a06803c7b8}"
+			x: 0.283d
+			y: 21.585d
+		}
+		{
+			dependencies: ["4BB74009282589BF"]
+			description: ["{prominence.quest.bbb1ea285006}"]
+			hide_until_deps_visible: true
+			icon: "create_new_age:magnetite_block"
+			id: "5EC8E6B2E5C24464"
+			rewards: [
+				{
+					id: "3463D7A998D58868"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "61F046872B56E327"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:magnetite_block"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:redstone_magnet"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:layered_magnet"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:fluxuated_magnetite"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:netherite_magnet"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bbc7f19e18c0}"
+			x: 0.283d
+			y: 20.035d
+		}
+		{
+			dependencies: ["5EC8E6B2E5C24464"]
+			description: [
+				"{prominence.quest.74d260fa792c}"
+				""
+				"{prominence.quest.b5a689e8bd7c}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "50D8ADEFAC150D0D"
+			rewards: [
+				{
+					id: "106FBD0DF9F137B4"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6D158584BC987CBA"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.a6c7e85d51ae}"
+			x: 0.283d
+			y: 18.485d
+		}
+		{
+			dependencies: [
+				"6202BD457A75D952"
+				"4BB74009282589BF"
+			]
+			description: [
+				"{prominence.quest.bc9ce8b2a7cb}"
+				""
+				"{prominence.quest.5588a2ba7997}"
+			]
+			icon: "create_new_age:copper_wire"
+			id: "398FA1578EE8A3F7"
+			rewards: [
+				{
+					id: "414549B0F391779A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.27d5a9a64c57}"
+			tasks: [
+				{
+					id: "1F32E2ABB8BD0AD9"
+					item: "create_new_age:electrical_connector"
+					type: "item"
+				}
+				{
+					id: "2260DA051FAFED6B"
+					item: "create_new_age:copper_wire"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d7b5df806b54}"
+			x: 3.292d
+			y: 23.415d
+		}
+		{
+			dependencies: [
+				"6202BD457A75D952"
+				"398FA1578EE8A3F7"
+			]
+			description: [
+				"{prominence.quest.2fed8d63b533}"
+				""
+				"{prominence.quest.dec96f3c5fb6}"
+			]
+			icon: "create_new_age:basic_motor"
+			id: "5676E11835943290"
+			rewards: [
+				{
+					id: "7E5664E0B252F6C1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.56697d13bdef}"
+			tasks: [
+				{
+					id: "7232B9F29F09956F"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:basic_motor"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:advanced_motor"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:reinforced_motor"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2eddd60251c8}"
+			x: 2.853d
+			y: 27.215d
+		}
+		{
+			dependencies: ["5676E11835943290"]
+			description: ["{prominence.quest.2a939b5709e3}"]
+			hide_until_deps_visible: true
+			icon: "create_new_age:basic_motor_extension"
+			id: "32DA9DCBB66E6BC4"
+			rewards: [
+				{
+					id: "19CAAA71501D2669"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "27BE13790088E6D8"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:basic_motor_extension"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:advanced_motor_extension"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6d37837b5e2b}"
+			x: 4.342d
+			y: 27.645d
+		}
+		{
+			dependencies: ["5676E11835943290"]
+			description: ["{prominence.quest.558d4f9b248d}"]
+			hide_until_deps_visible: true
+			icon: "create_new_age:basic_energiser"
+			id: "025622DCA9DF35EE"
+			rewards: [
+				{
+					id: "6A072239E28F3CA5"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5F0A7FDA01AE1A32"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:basic_energiser"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:advanced_energiser"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:reinforced_energiser"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.ef920bfb31ae}"
+			x: 3.483d
+			y: 28.625d
+		}
+		{
+			dependencies: ["025622DCA9DF35EE"]
+			description: ["{prominence.quest.90ea9aa87828}"]
+			hide_until_deps_visible: true
+			icon: "create_new_age:overcharged_iron"
+			id: "5D4D73DD58FA3F26"
+			rewards: [
+				{
+					id: "2A42716CF215C62A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2816EA52BBFB2AAB"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:overcharged_iron"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:overcharged_gold"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:overcharged_diamond"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a771b5232410}"
+			x: 4.123d
+			y: 30.045d
+		}
+		{
+			dependencies: ["6202BD457A75D952"]
+			description: ["{prominence.quest.a035ecd6a74e}"]
+			icon: "create_new_age:basic_solar_heating_plate"
+			id: "576838C5BB0BD5BD"
+			rewards: [
+				{
+					id: "6898FEFE1C30A367"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.402383d75f09}"
+			tasks: [
+				{
+					id: "1646D8185801F3B7"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:basic_solar_heating_plate"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:advanced_solar_heating_plate"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e9f4355d2855}"
+			x: -1.727d
+			y: 27.725d
+		}
+		{
+			dependencies: ["576838C5BB0BD5BD"]
+			description: ["{prominence.quest.58f3c7c24c53}"]
+			hide_until_deps_visible: true
+			id: "590F57647D6C29E4"
+			rewards: [
+				{
+					id: "312D50B99F122656"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "566EA9CCF36B5371"
+					item: "create_new_age:heater"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.854c2d970ce3}"
+			x: -2.647d
+			y: 28.975d
+		}
+		{
+			dependencies: ["590F57647D6C29E4"]
+			description: ["{prominence.quest.2cd3077dd6a4}"]
+			hide_until_deps_visible: true
+			icon: "create_new_age:thorium"
+			id: "4F0A4A46E0709754"
+			rewards: [
+				{
+					id: "123B80BF4C5E4509"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4BFCAB389135C346"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "create_new_age:thorium"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:thorium_ore"
+								}
+								{
+									Count: 1b
+									id: "create_new_age:radioactive_thorium"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.495f794a1c3d}"
+			x: -3.557d
+			y: 30.225d
+		}
+		{
+			dependencies: [
+				"6202BD457A75D952"
+				"4F0A4A46E0709754"
+			]
+			description: ["{prominence.quest.d4dfbd7ebcee}"]
+			icon: "create_new_age:reactor_rod"
+			id: "319CAA8B5817A0E3"
+			rewards: [
+				{
+					id: "01B12C7AF3EE4D02"
+					type: "xp"
+					xp: 400
+				}
+			]
+			shape: "pentagon"
+			size: 1.4d
+			subtitle: "{prominence.quest.2968df929221}"
+			tasks: [
+				{
+					id: "602234594B8B516C"
+					item: "create_new_age:reactor_rod"
+					type: "item"
+				}
+				{
+					id: "1F8F23319972CC49"
+					item: "create_new_age:reactor_fuel_acceptor"
+					type: "item"
+				}
+				{
+					id: "54424D69528B5AC2"
+					item: "create_new_age:reactor_heat_vent"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.8f36862c5a4b}"
+			x: -2.947d
+			y: 23.925d
+		}
+		{
+			dependencies: ["319CAA8B5817A0E3"]
+			description: [
+				"{prominence.quest.f0ccb6895aaa}"
+				""
+				"{prominence.quest.b5e2392a7440}"
+				""
+				"{prominence.quest.5200e6c8718c}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "2C407B72E169B538"
+			rewards: [
+				{
+					id: "3C6147C8592E30A7"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "79235C04ABE39B5C"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.be24332f9899}"
+			x: -4.418d
+			y: 23.445d
+		}
+		{
+			description: ["{prominence.quest.10528bbf644c}"]
+			icon: "createbigcannons:cannon_mount"
+			id: "5D43646D0733D10F"
+			rewards: [
+				{
+					id: "1A14C2B490B09306"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2F2FD275E0FA23F0"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.b4bef592022c}"
+			x: -0.07d
+			y: 42.825d
+		}
+		{
+			dependencies: ["5D43646D0733D10F"]
+			description: ["{prominence.quest.cc6ffbbb301c}"]
+			id: "1622C92A907CF62C"
+			rewards: [
+				{
+					id: "76094266DD2C34E0"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2C8D6C06DA14480C"
+					item: "createbigcannons:cast_iron_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a1be8df91749}"
+			x: -0.07d
+			y: 40.225d
+		}
+		{
+			dependencies: ["1622C92A907CF62C"]
+			description: ["{prominence.quest.346a9fb9e14b}"]
+			hide_until_deps_visible: true
+			id: "25EF54B4259DBC51"
+			rewards: [
+				{
+					id: "57FBB3CBA3FB352A"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "61369035C433D315"
+					item: "createbigcannons:cannon_mount"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.c3095e02736e}"
+			x: -0.07d
+			y: 38.725d
+		}
+		{
+			dependencies: ["25EF54B4259DBC51"]
+			description: ["{prominence.quest.7d22c509e5a4}"]
+			hide_until_deps_visible: true
+			icon: "createbigcannons:cast_iron_cannon_barrel"
+			id: "444A26A43E8FC78E"
+			rewards: [
+				{
+					id: "29AE75DB2A7B0478"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "21A135180C3B6CC8"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "createbigcannons:cast_iron_cannon_barrel"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:bronze_cannon_barrel"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:built_up_steel_cannon_barrel"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "75ABF96037C112D4"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "createbigcannons:cast_iron_sliding_breech"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:cast_iron_quickfiring_breech"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:bronze_quickfiring_breech"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6b116432a287}"
+			x: -0.07d
+			y: 37.225d
+		}
+		{
+			dependencies: ["444A26A43E8FC78E"]
+			description: ["{prominence.quest.55092606e8e9}"]
+			hide_until_deps_visible: true
+			icon: "createbigcannons:he_shell"
+			id: "2D1F1E06C7F05BD4"
+			rewards: [
+				{
+					id: "28DDF90290512B7B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "64D3A5F367A53E87"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "createbigcannons:he_shell"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:solid_shot"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:shrapnel_shell"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68FDC2A9BBB6B192"
+					item: "createbigcannons:powder_charge"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.1ef60fb0e3c9}"
+			x: -0.07d
+			y: 35.725d
+		}
+		{
+			dependencies: ["2D1F1E06C7F05BD4"]
+			description: ["{prominence.quest.661d98c31aca}"]
+			hide_until_deps_visible: true
+			id: "639F6DD37F311E3E"
+			rewards: [
+				{
+					id: "68F2D5D61C088F62"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "392B6F1AC573CECD"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "createbigcannons:cast_iron_autocannon_breech"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:bronze_autocannon_breech"
+								}
+								{
+									Count: 1b
+									id: "createbigcannons:steel_autocannon_breech"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.4c5b7cbfa5b1}"
+			x: -0.07d
+			y: 34.225d
+		}
+		{
+			dependencies: ["5D43646D0733D10F"]
+			description: ["{prominence.quest.0dd080c98435}"]
+			icon: "createdeco:brass_catwalk"
+			id: "162A1EFADEBCD8DC"
+			rewards: [
+				{
+					id: "4A7504040028B636"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "28B5EDB120A46CF1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "createdeco:andesite_catwalk"
+								}
+								{
+									Count: 1b
+									id: "createdeco:brass_catwalk"
+								}
+								{
+									Count: 1b
+									id: "createdeco:copper_catwalk"
+								}
+								{
+									Count: 1b
+									id: "createdeco:iron_catwalk"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.39608756e81a}"
+			x: 2.13d
+			y: 44.205d
+		}
+		{
+			dependencies: ["162A1EFADEBCD8DC"]
+			description: ["{prominence.quest.ca57ca3c0bc5}"]
+			hide_until_deps_visible: true
+			id: "73BEFD0FC757E5F7"
+			rewards: [
+				{
+					id: "6519DD91CB36E615"
+					type: "xp"
+					xp: 50
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "698C94C905A1CCB4"
+					item: "createdeco:industrial_iron_ingot"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e0bbd2016b9f}"
+			x: 3.4d
+			y: 45.005d
+		}
+		{
+			dependencies: ["5D43646D0733D10F"]
+			description: ["{prominence.quest.0ddb3b712e9a}"]
+			id: "3963FE7A20CB9EB0"
+			rewards: [
+				{
+					id: "1EEEE5130932E21F"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5CAC486FBB1984B1"
+					item: "computercraft:computer_normal"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2c4baf4aa491}"
+			x: -1.98d
+			y: 44.585d
+		}
+		{
+			dependencies: ["3963FE7A20CB9EB0"]
+			description: ["{prominence.quest.e2251f87cf19}"]
+			hide_until_deps_visible: true
+			id: "33B2E821D1C25724"
+			rewards: [
+				{
+					id: "2BB75A88BA52B1CD"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "60325CD30270A4C3"
+					item: "computercraft:turtle_normal"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.06deba5908b0}"
+			x: -2.58d
+			y: 45.965d
+		}
+		{
+			dependencies: ["3963FE7A20CB9EB0"]
+			description: ["{prominence.quest.3c0bcb011b12}"]
+			hide_until_deps_visible: true
+			id: "7207E469C5D90ECD"
+			rewards: [
+				{
+					id: "561CAE0DECF947A0"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "74897DDF5465ED48"
+					item: "computercraft:monitor_advanced"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d2986ac8cb6b}"
+			x: -3.4d
+			y: 45.075d
+		}
+	]
+	title: "{prominence.quest.2f4dc17081b6}"
+	autofocus_id: "12F55CA76ED7A86D"
+}

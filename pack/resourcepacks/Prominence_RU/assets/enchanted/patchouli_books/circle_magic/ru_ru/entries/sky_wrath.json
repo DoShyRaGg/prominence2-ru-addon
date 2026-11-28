@@ -1,0 +1,26 @@
+{
+ "name": "Гнев небес",
+ "icon": "minecraft:lightning_rod",
+ "category": "enchanted:world",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Sky's Wrath",
+   "text": "Вызывает сосредоточенную грозу вокруг круга. $(br2)Привязанный путевой камень позволяет направить молнии в то место."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:sky_wrath"
+  },
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Sky's Wrath",
+   "text": "Вызывает сосредоточенную грозу вокруг круга. $(br2)Привязанный или окроплённый кровью путевой камень позволяет направить молнии в то место."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:sky_wrath_charged"
+  }
+ ],
+ "read_by_default": true
+}

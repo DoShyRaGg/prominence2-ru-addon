@@ -1,0 +1,18 @@
+{
+ "block.createestrogen.centrifuge": "Центрифуга",
+ "block.createestrogen.moth_seat": "Сиденье из розового клёна",
+ "create.tooltip.speedRequirement.max": "Макс",
+ "createestrogen.ponder.basic.header": "Как использовать центрифугу",
+ "createestrogen.ponder.basic.text_1": "У центрифуги нет никакого инвентаря, вам нужно будет разместить вокруг нее контейнеры с жидкостью, чтобы она работала!",
+ "createestrogen.ponder.basic.text_2": "Вы можете вводить жидкости снизу",
+ "createestrogen.ponder.basic.text_3": "И выводить жидкости сверху",
+ "createestrogen.ponder.intro.header": "Требования к центрифуге",
+ "createestrogen.ponder.intro.text_1": "Для работы центрифуги необходима максимальная скорость (256 об/мин)!",
+ "createestrogen.recipe.centrifuging": "Центрифугирование",
+ "emi.category.createestrogen.centrifuging": "Центрифугирование",
+ "item.createestrogen.incomplete_estrogen_patches": "Незавершённый эстрогеновый пластырь",
+ "item.createestrogen.incomplete_uwu": "Незавершённый UwU",
+ "item.createestrogen.package": "Упаковка таблеток эстрогена",
+ "item.createestrogen.used_filter": "Использованный фильтр",
+ "itemGroup.createestrogen.createestrogen": "Создать: Эстроген"
+}

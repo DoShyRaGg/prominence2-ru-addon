@@ -1,0 +1,28 @@
+{
+ "name": "Чернокаменный голем",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Чернокаменный голем — самое смертоносное существо в мире Minecraft. Призванный на алтаре голема, он будет крушить ваш мир, пока не убьёт вас. Если вам всё же удастся его убить, он расколется надвое"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:blackstone_golem",
+   "scale": 0.8
+  },
+  {
+   "type": "text",
+   "title": "Мини-голем из чернокамня",
+   "text": "Мини-големы из чернокамня — остатки Чернокаменного голема, встречаются в базальтовых дельтах"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:mini_blackstone_golem",
+   "scale": 0.5
+  }
+ ]
+}

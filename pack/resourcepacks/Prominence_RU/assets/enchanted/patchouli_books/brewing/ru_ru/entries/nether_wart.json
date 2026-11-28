@@ -1,0 +1,16 @@
+{
+ "name": "Незерский нарост",
+ "icon": "minecraft:nether_wart",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Хоть это и дорого, незерский нарост можно синтезировать в котле, если ведьма не может найти его обычным путём.$(br2)Делать так не рекомендуется — дорого и неэффективно."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/nether_wart"
+  }
+ ],
+ "read_by_default": true
+}

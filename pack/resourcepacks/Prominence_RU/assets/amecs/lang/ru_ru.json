@@ -1,0 +1,5 @@
+{
+ "amecs.search.no_results": "Результаты не найдены",
+ "amecs.search.placeholder": "Поиск... (= — поиск по клавише, =%% — конфликты)",
+ "key.amecs.alternative_escape": "Escape (запасная клавиша)"
+}

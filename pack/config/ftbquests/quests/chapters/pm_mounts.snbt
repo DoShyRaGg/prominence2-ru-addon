@@ -1,0 +1,1814 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_mounts"
+	group: "3E586F2160161EEA"
+	icon: "mythicmounts:summoning_staff"
+	id: "134E3903144AB2E8"
+	images: [
+		{
+			height: 2.4d
+			image: "mythicmounts:textures/gui/book/griffon.png"
+			rotation: 0.0d
+			width: 2.4d
+			x: -5.66d
+			y: 1.2d
+		}
+		{
+			height: 1.6d
+			image: "mythicmounts:textures/block/firebird_mount_feather.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 6.06d
+			y: 14.16d
+		}
+	]
+	order_index: 7
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.71ef8af3ae76}"
+				""
+				"{prominence.quest.be8abdee56d7}"
+				""
+				"{prominence.quest.1d0d8ca7df3c}"
+			]
+			icon: "mythicmounts:summoning_staff"
+			id: "5BFC8536523CCD6E"
+			rewards: [
+				{
+					id: "374CE246504B8D1C"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "655BC816F059A855"
+					item: {
+						Count: 1
+						id: "patchouli:guide_book"
+						tag: {
+							"patchouli:book": "mythicmounts:mythical_mounts"
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.2d37390c4604}"
+			tasks: [
+				{
+					id: "3993B0D1D3E3EFAF"
+					title: "{prominence.quest.e9bfae59881a}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.9fd1bf69867e}"
+			x: -0.64d
+			y: 8.25d
+		}
+		{
+			dependencies: ["5BFC8536523CCD6E"]
+			description: [
+				"{prominence.quest.2f9585e634b9}"
+				""
+				"{prominence.quest.cf6c223c24d3}"
+				""
+				"{prominence.quest.358ec6f8031e}"
+				""
+				"{prominence.quest.a0f006f56980}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "4A6D435069DBF592"
+			rewards: [
+				{
+					id: "25D0C0414CB0206B"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.633619bfa32e}"
+			tasks: [
+				{
+					id: "533AEEA097069231"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.ac1392dda009}"
+			x: -0.64d
+			y: 4.3d
+		}
+		{
+			dependencies: ["4A6D435069DBF592"]
+			description: ["{prominence.quest.3500627a2ef1}"]
+			hide_until_deps_visible: true
+			icon: "minecraft:saddle"
+			id: "75EAABF619982C0A"
+			rewards: [
+				{
+					id: "25EF71E3DD46120C"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "610802EE41D18D0C"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.f6b14b399f4d}"
+			x: -0.64d
+			y: 2.75d
+		}
+		{
+			dependencies: ["75EAABF619982C0A"]
+			description: [
+				"{prominence.quest.a5e95e32d6a6}"
+				""
+				"{prominence.quest.8d70a1e2b8f6}"
+				""
+				"{prominence.quest.ac96c08f0a24}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "376F770C1D44C3EB"
+			rewards: [
+				{
+					id: "3A8EB091A5C94B47"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "57EB4530B05A4B78"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5a105467817d}"
+			x: -1.82d
+			y: 1.75d
+		}
+		{
+			dependencies: ["75EAABF619982C0A"]
+			description: ["{prominence.quest.4ed1370d3e9f}"]
+			hide_until_deps_visible: true
+			icon: "minecraft:iron_horse_armor"
+			id: "4817DF3C9C52407C"
+			rewards: [
+				{
+					id: "6C5DB8B53B4FF5B8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7B67F96E0428408F"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "minecraft:leather_horse_armor"
+								}
+								{
+									Count: 1b
+									id: "minecraft:iron_horse_armor"
+								}
+								{
+									Count: 1b
+									id: "minecraft:golden_horse_armor"
+								}
+								{
+									Count: 1b
+									id: "minecraft:diamond_horse_armor"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.803377d7138e}"
+			x: -0.64d
+			y: 1.2d
+		}
+		{
+			dependencies: ["75EAABF619982C0A"]
+			description: [
+				"{prominence.quest.49fff18257a9}"
+				""
+				"{prominence.quest.e09da9eba6fd}"
+			]
+			hide_until_deps_visible: true
+			icon: "minecraft:chest"
+			id: "46496E55ABF35F75"
+			rewards: [
+				{
+					id: "252889FB612E2AB8"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "715C59391D8E28B6"
+					item: "minecraft:chest"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.baaf81b3239f}"
+			x: 0.54d
+			y: 1.75d
+		}
+		{
+			dependencies: ["5BFC8536523CCD6E"]
+			description: [
+				"{prominence.quest.96d56b3ee52e}"
+				""
+				"{prominence.quest.725672548a2b}"
+				""
+				"{prominence.quest.fb373b650214}"
+			]
+			icon: "mythicmounts:summoning_staff"
+			id: "3DB52D339A6866A4"
+			rewards: [
+				{
+					id: "4CB5BAA3D0F63471"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.232296c133b8}"
+			tasks: [
+				{
+					id: "129D8700748C6718"
+					item: "mythicmounts:summoning_staff"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.e69276f014fd}"
+			x: 2.96d
+			y: 6.62d
+		}
+		{
+			dependencies: ["3DB52D339A6866A4"]
+			description: [
+				"{prominence.quest.5bcc67182657}"
+				""
+				"{prominence.quest.e78fae0b5368}"
+				""
+				"{prominence.quest.beceebd56f45}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "798AB3973CE7B287"
+			rewards: [
+				{
+					id: "7A651CD851AD3B95"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "448E0C0D2A963F34"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.3a379de5a0f1}"
+			x: 3.97d
+			y: 5.45d
+		}
+		{
+			dependencies: ["3DB52D339A6866A4"]
+			description: [
+				"{prominence.quest.11f0f91a024c}"
+				""
+				"{prominence.quest.5af437906688}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "3AA6C88A0CDBF2AE"
+			rewards: [
+				{
+					id: "61C4279AAFB4596A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "603BCF7FA71F03E8"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5ec85e47d767}"
+			x: 4.51d
+			y: 6.63d
+		}
+		{
+			dependencies: ["3AA6C88A0CDBF2AE"]
+			description: [
+				"{prominence.quest.e383bb7fdb83}"
+				""
+				"{prominence.quest.ef4d530e4c51}"
+				""
+				"{prominence.quest.7bc2f95433dc}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "5FA32E4CB4811FDF"
+			rewards: [
+				{
+					id: "390A3860C1702CAF"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3666A1A7422E320B"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.e98a8c7b3e18}"
+			x: 6.06d
+			y: 6.65d
+		}
+		{
+			dependencies: ["5BFC8536523CCD6E"]
+			description: ["{prominence.quest.2e471febbca0}"]
+			icon: "mythicmounts:direwolf_spawn_egg"
+			id: "3F6768EF266FCF91"
+			rewards: [
+				{
+					id: "24278A6A4179C99D"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.efd40e45c50a}"
+			tasks: [
+				{
+					id: "594DD057C4417D61"
+					title: "{prominence.quest.2d531cd64db9}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5c4f5000873c}"
+			x: 2.02d
+			y: 11.17d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.f7ce0aa7f2cc}"
+				""
+				"{prominence.quest.034fdcf96055}"
+				""
+				"{prominence.quest.ab166205b614}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:direwolf_spawn_egg"
+			id: "5799124CF8A1937D"
+			rewards: [
+				{
+					id: "4B7115DADDB9738B"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7E158D29173803E7"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.4c395ab7421a}"
+					to_observe: "mythicmounts:direwolf"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.d74e51b5857c}"
+			x: 3.18d
+			y: 9.66d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.be87f1b29011}"
+				""
+				"{prominence.quest.0c8435acd9d5}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:courierbird_spawn_egg"
+			id: "4A13B6E1E76BB2FF"
+			rewards: [
+				{
+					id: "34B41D6C0A4FCF87"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1CE29AC30F44BF1E"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.b7e8b56e2edd}"
+					to_observe: "mythicmounts:courierbird"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.6d5b4cf06801}"
+			x: 3.88d
+			y: 10.76d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.f0c3a873660b}"
+				""
+				"{prominence.quest.60eb548a2f5f}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:ridinglizard_spawn_egg"
+			id: "48CA62E06B72DC33"
+			rewards: [
+				{
+					id: "4C502C384000D38A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2AF5CE636483B54B"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.d3097e00231a}"
+					to_observe: "mythicmounts:ridinglizard"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.f327f053cc3f}"
+			x: 3.7d
+			y: 12.05d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.a84ec1ffdda2}"
+				""
+				"{prominence.quest.44d7276c7df8}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:acencia_spawn_egg"
+			id: "73F5146823D3D1A1"
+			rewards: [
+				{
+					id: "13219CD6358F815E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "58A813B87A0255DC"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.ae4ae8e2ed2d}"
+					to_observe: "mythicmounts:acencia"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.b5bb708bb7ae}"
+			x: 2.74d
+			y: 12.93d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.c82411ef9b05}"
+				""
+				"{prominence.quest.001ab2b892db}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:geckotoalizard_spawn_egg"
+			id: "4B00DB0C2AB86721"
+			rewards: [
+				{
+					id: "3F95A488D386390A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "42314902D6C3D297"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.df012b2360d7}"
+					to_observe: "mythicmounts:geckotoalizard"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.c224bc6839a9}"
+			x: 1.44d
+			y: 12.98d
+		}
+		{
+			dependencies: ["3F6768EF266FCF91"]
+			description: [
+				"{prominence.quest.f5afd2f36b1f}"
+				""
+				"{prominence.quest.8472589eea7d}"
+				""
+				"{prominence.quest.adb70f122910}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:nightmare_spawn_egg"
+			id: "61459D1789A5F151"
+			rewards: [
+				{
+					id: "6DF05472DCD85C2B"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6F2C722987CCFE6F"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.c28661bc72dd}"
+					to_observe: "mythicmounts:nightmare"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.045d1980c56e}"
+			x: 0.41d
+			y: 12.19d
+		}
+		{
+			dependencies: ["5BFC8536523CCD6E"]
+			description: ["{prominence.quest.261ddd55becd}"]
+			icon: "mythicmounts:griffon_spawn_egg"
+			id: "52762077675E8138"
+			rewards: [
+				{
+					id: "60AA37414A52F183"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.839eea3570e5}"
+			tasks: [
+				{
+					id: "3F71E51A1FF76027"
+					title: "{prominence.quest.e5f5306cd650}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.960407c5f650}"
+			x: -3.44d
+			y: 11.04d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.29f1b769eac8}"
+				""
+				"{prominence.quest.a189c243d8b2}"
+				""
+				"{prominence.quest.5bade21cf258}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:firebird_spawn_egg"
+			id: "650D511C5684AF4D"
+			rewards: [
+				{
+					id: "7FE894D9207FA5EF"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 2
+					id: "550DD83F71EBFFDE"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3BA4EF659DD19DDA"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.6723e4ce9ce5}"
+					to_observe: "mythicmounts:firebird"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.cd4fff0bdbbc}"
+			x: -1.89d
+			y: 12.13d
+		}
+		{
+			dependencies: ["650D511C5684AF4D"]
+			description: [
+				"{prominence.quest.a287729e7736}"
+				""
+				"{prominence.quest.4b7a011790a7}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:firebird_feather"
+			id: "22A28AD6D24AF469"
+			rewards: [
+				{
+					id: "6D1B7D9E0D0F37F0"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "77C794483277418C"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "mythicmounts:firebird_feather"
+								}
+								{
+									Count: 1b
+									id: "mythicmounts:firebird_feather2"
+								}
+								{
+									Count: 1b
+									id: "mythicmounts:firebird_feather3"
+								}
+								{
+									Count: 1b
+									id: "mythicmounts:firebird_feather4"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.232bd21a0255}"
+			x: -0.62d
+			y: 13.02d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.e13cf1c2310a}"
+				""
+				"{prominence.quest.9e9eeff2736f}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:griffon_spawn_egg"
+			id: "5B03DCEE3AFFD236"
+			rewards: [
+				{
+					id: "5ABF9FB1BF3929EF"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "37B635C25A8CCF9C"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.7800eb8da9c4}"
+					to_observe: "mythicmounts:griffon"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.a71154296130}"
+			x: -2.95d
+			y: 12.87d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.bedbd75234ba}"
+				""
+				"{prominence.quest.c9d7a36479ec}"
+				""
+				"{prominence.quest.7ba905418ac6}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:dragon_spawn_egg"
+			id: "7582E678C1EF0164"
+			rewards: [
+				{
+					id: "7181BC6F9EC9881B"
+					type: "xp"
+					xp: 400
+				}
+				{
+					count: 8
+					id: "75C4353768E4E795"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "5825A13B5C022063"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.b2ccbd8f6937}"
+					to_observe: "mythicmounts:dragon"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.f4b490a1a184}"
+			x: -4.25d
+			y: 12.76d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.73177f3b385c}"
+				""
+				"{prominence.quest.f53fc0aad46e}"
+				""
+				"{prominence.quest.15d1decb1b73}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:moth_spawn_egg"
+			id: "6C8A44CDA88C8763"
+			rewards: [
+				{
+					id: "2D4EB99A5A1BB995"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7D79A05945F86027"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.c116241660e3}"
+					to_observe: "mythicmounts:moth"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.63527541086b}"
+			x: -5.17d
+			y: 11.83d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.d66659433035}"
+				""
+				"{prominence.quest.b11bda86748b}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:colelytra_spawn_egg"
+			id: "5B74A5BBCB59F653"
+			rewards: [
+				{
+					id: "3663587151675E4E"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "51FDDA1E049C8119"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.8720f47ec4b4}"
+					to_observe: "mythicmounts:colelytra"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.d327ef8afef2}"
+			x: -5.28d
+			y: 10.54d
+		}
+		{
+			dependencies: ["52762077675E8138"]
+			description: [
+				"{prominence.quest.c75b96db6212}"
+				""
+				"{prominence.quest.be478f466c6a}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:netherbat_spawn_egg"
+			id: "7115FFAFFC5D75D4"
+			rewards: [
+				{
+					id: "1ECDCF77A0B5E1A3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2DCEC2E1340A251C"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.68dae4dacc12}"
+					to_observe: "mythicmounts:netherbat"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.38cb9258a671}"
+			x: -4.53d
+			y: 9.48d
+		}
+		{
+			dependencies: ["5BFC8536523CCD6E"]
+			description: ["{prominence.quest.e9d9bda1bbed}"]
+			icon: "mythicmounts:archelon_spawn_egg"
+			id: "318F720ED73B9EEE"
+			rewards: [
+				{
+					id: "6A14C7496F5EB69B"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.5167666ca91a}"
+			tasks: [
+				{
+					id: "13EC8674671D0023"
+					title: "{prominence.quest.27dbae182667}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.e3b84cdebc53}"
+			x: -4.11d
+			y: 6.37d
+		}
+		{
+			dependencies: ["318F720ED73B9EEE"]
+			description: [
+				"{prominence.quest.6268cd12143e}"
+				""
+				"{prominence.quest.5179296d65ea}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:archelon_spawn_egg"
+			id: "16936F9774AECCE9"
+			rewards: [
+				{
+					id: "1532523BE33AB7EC"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "68059EE0B4F18054"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.711208aa885e}"
+					to_observe: "mythicmounts:archelon"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.1b66d89e8723}"
+			x: -5.66d
+			y: 6.27d
+		}
+		{
+			dependencies: ["318F720ED73B9EEE"]
+			description: [
+				"{prominence.quest.6523c3c04d24}"
+				""
+				"{prominence.quest.a52693d54648}"
+				""
+				"{prominence.quest.f6e0d3811ef8}"
+			]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:nudibranch_spawn_egg"
+			id: "49D4B7048FBB5E0A"
+			rewards: [
+				{
+					id: "15593FDE4DD2F574"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4B1628D9C684F6CA"
+					observe_type: 5
+					timer: 0L
+					title: "{prominence.quest.26781b5aa7fc}"
+					to_observe: "mythicmounts:nudibranch"
+					type: "observation"
+				}
+			]
+			title: "{prominence.quest.632e75db2f1c}"
+			x: -5.04d
+			y: 5.12d
+		}
+		{
+			dependencies: [
+				"7582E678C1EF0164"
+				"650D511C5684AF4D"
+			]
+			description: ["{prominence.quest.a50a1b1ec987}"]
+			hide_until_deps_visible: true
+			icon: "mythicmounts:summoning_staff"
+			id: "1E5D7D03B05D1AEA"
+			rewards: [
+				{
+					id: "623DF430F1101B41"
+					type: "xp"
+					xp: 800
+				}
+				{
+					count: 4
+					id: "442F90A714D1FF7A"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "59ADF3D5E6B8966E"
+					title: "{prominence.quest.3d63ecc1a35d}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.c84b6f8db604}"
+			x: -4.91d
+			y: 14.16d
+		}
+		{
+			description: [
+				"{prominence.quest.1dae981e21df}"
+				""
+				"{prominence.quest.d84fd9361d25}"
+			]
+			icon: "immersive_aircraft:biplane"
+			id: "63F22AC01507C56F"
+			rewards: [
+				{
+					id: "7CA0552B0159D729"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.67f0e151d0c9}"
+			tasks: [
+				{
+					id: "4A469E220948B120"
+					title: "{prominence.quest.f6b1d97fa822}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.9baea270d21c}"
+			x: -1.252d
+			y: 29.04d
+		}
+		{
+			dependencies: ["63F22AC01507C56F"]
+			description: ["{prominence.quest.d94e9965f11e}"]
+			icon: "immersive_aircraft:hull"
+			id: "4331F378FE55B2D9"
+			rewards: [
+				{
+					id: "7CA7E2FBEC14D05E"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.047186d20af6}"
+			tasks: [
+				{
+					id: "277309E63B2C7B20"
+					item: "immersive_aircraft:hull"
+					type: "item"
+				}
+				{
+					id: "6E578DE3BC37FBD1"
+					item: "immersive_aircraft:sail"
+					type: "item"
+				}
+				{
+					id: "1858ADB3D04D9507"
+					item: "immersive_aircraft:propeller"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7d4b0d12ab09}"
+			x: -1.252d
+			y: 25.64d
+		}
+		{
+			dependencies: ["4331F378FE55B2D9"]
+			description: ["{prominence.quest.d8e3f08c754d}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:gyrodyne"
+			id: "1E5D48BC055F4AFB"
+			rewards: [
+				{
+					id: "30F3A5564599C217"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.b55e858b4048}"
+			tasks: [
+				{
+					id: "61DBF648AA00A614"
+					item: "immersive_aircraft:gyrodyne"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.01dc346229eb}"
+			x: -1.902d
+			y: 24.23d
+		}
+		{
+			dependencies: ["4331F378FE55B2D9"]
+			description: [
+				"{prominence.quest.141cb08a76bd}"
+				""
+				"{prominence.quest.4b02f656f22e}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:engine"
+			id: "66CA045E429ABA19"
+			rewards: [
+				{
+					id: "15781FE0B229CCD3"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.5b57c0061f21}"
+			tasks: [
+				{
+					id: "50CEA321CAD04D23"
+					item: "immersive_aircraft:boiler"
+					type: "item"
+				}
+				{
+					id: "526861473FE1F902"
+					item: "immersive_aircraft:engine"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.1e88c524b5d1}"
+			x: -0.602d
+			y: 24.23d
+		}
+		{
+			dependencies: ["66CA045E429ABA19"]
+			description: ["{prominence.quest.685b74598fc3}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:quadrocopter"
+			id: "6C61ABF8316A3556"
+			rewards: [
+				{
+					id: "7BB31CB67CF7C077"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "60F2DCF181A4E246"
+					item: "immersive_aircraft:quadrocopter"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.0b80cc78980d}"
+			x: -1.252d
+			y: 22.83d
+		}
+		{
+			dependencies: ["66CA045E429ABA19"]
+			description: ["{prominence.quest.34b20a4b26bb}"]
+			hide_until_deps_visible: true
+			icon: "create:mechanical_crafter"
+			id: "28D587CD18EA365F"
+			rewards: [
+				{
+					id: "1C5FADB64A3C55DC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.47069e83fcb6}"
+			tasks: [
+				{
+					count: 9L
+					id: "1D1766E6D3BF3D6D"
+					item: "create:mechanical_crafter"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.9a46bd4ab17b}"
+			x: 0.048d
+			y: 22.83d
+		}
+		{
+			dependencies: ["28D587CD18EA365F"]
+			description: ["{prominence.quest.11233c78c18d}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:biplane"
+			id: "10EE824B318176A5"
+			rewards: [
+				{
+					id: "5E04B097009BD072"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.fc704422b7a3}"
+			tasks: [
+				{
+					id: "163752F500064CF9"
+					item: "immersive_aircraft:biplane"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bcae50e4b7dd}"
+			x: 0.048d
+			y: 21.28d
+		}
+		{
+			dependencies: ["10EE824B318176A5"]
+			description: ["{prominence.quest.381ff82aac41}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:bamboo_hopper"
+			id: "127A2411845ADDB3"
+			rewards: [
+				{
+					id: "4805D75D67828660"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "72903FC71DF0FB94"
+					item: "immersive_aircraft:bamboo_hopper"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.adea28004316}"
+			x: -0.602d
+			y: 19.87d
+		}
+		{
+			dependencies: ["10EE824B318176A5"]
+			description: ["{prominence.quest.482c26c0d92c}"]
+			hide_until_deps_visible: true
+			icon: "man_of_many_planes:economy_plane"
+			id: "7C7F80B3CFD9BF56"
+			rewards: [
+				{
+					id: "5C00B687531C0E5C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.a6acba76e69f}"
+			tasks: [
+				{
+					id: "73ECBF52626F5D95"
+					item: "man_of_many_planes:economy_plane"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.bb7b44cc1e38}"
+			x: 0.698d
+			y: 19.87d
+		}
+		{
+			dependencies: ["7C7F80B3CFD9BF56"]
+			description: ["{prominence.quest.12c94d6dafdd}"]
+			hide_until_deps_visible: true
+			icon: "man_of_many_planes:scarlet_biplane"
+			id: "61E7ABEDF91C74AC"
+			rewards: [
+				{
+					id: "2E44A903D1E91210"
+					type: "xp"
+					xp: 300
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3B8F956A4A6940DC"
+					item: "man_of_many_planes:scarlet_biplane"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.896f3e85ed8b}"
+			x: 1.348d
+			y: 18.46d
+		}
+		{
+			dependencies: ["28D587CD18EA365F"]
+			description: ["{prominence.quest.b87662562d86}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:airship"
+			id: "69C88B46BCAD53DF"
+			rewards: [
+				{
+					id: "13A13D04B6621E5C"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.1c7c8fbbda0e}"
+			tasks: [
+				{
+					id: "5473469303F762DE"
+					item: "immersive_aircraft:airship"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.a7bdd8b3d4d5}"
+			x: 1.228d
+			y: 21.82d
+		}
+		{
+			dependencies: ["69C88B46BCAD53DF"]
+			description: ["{prominence.quest.4eb65a21a0c1}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:cargo_airship"
+			id: "6A2C0EEE65B19543"
+			rewards: [
+				{
+					id: "392D30452A6CC55D"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6E5CDDD603FE4E34"
+					item: "immersive_aircraft:cargo_airship"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3a01be14ee75}"
+			x: 2.408d
+			y: 20.82d
+		}
+		{
+			dependencies: ["6A2C0EEE65B19543"]
+			description: ["{prominence.quest.947c1b67147c}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:warship"
+			id: "51741C9B3A961456"
+			rewards: [
+				{
+					id: "321E0295821CB307"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.c5ae569b3a76}"
+			tasks: [
+				{
+					id: "52BD0F65CC30E5EB"
+					item: "immersive_aircraft:warship"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.efb7e3eb4fc8}"
+			x: 3.587d
+			y: 19.81d
+		}
+		{
+			dependencies: ["66CA045E429ABA19"]
+			description: ["{prominence.quest.d6b3085de2dd}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:gyroscope"
+			id: "79A9B03440611568"
+			rewards: [
+				{
+					id: "46B2422F3AD01A25"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "329CA6BDFAEC6CA3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "immersive_aircraft:gyroscope"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:enhanced_propeller"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:eco_engine"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:nether_engine"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:steel_boiler"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:industrial_gears"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:sturdy_pipes"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:hull_reinforcement"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:improved_landing_gear"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.98a59f5c88d3}"
+			x: 0.888d
+			y: 23.82d
+		}
+		{
+			dependencies: ["79A9B03440611568"]
+			description: [
+				"{prominence.quest.6b7e4be869a0}"
+				""
+				"{prominence.quest.8d8a2d608c79}"
+			]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:rotary_cannon"
+			id: "695B3CE852AA0F71"
+			rewards: [
+				{
+					id: "48B71F4DDC74F296"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "73174F104371ABA3"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "immersive_aircraft:rotary_cannon"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:bomb_bay"
+								}
+								{
+									Count: 1b
+									id: "immersive_aircraft:heavy_crossbow"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.9c7d2fb825aa}"
+			x: 2.388d
+			y: 23.4d
+		}
+		{
+			dependencies: ["63F22AC01507C56F"]
+			description: [
+				"{prominence.quest.c2c36e9dac25}"
+				""
+				"{prominence.quest.5e94a6bf02bc}"
+				""
+				"{prominence.quest.cd3245255443}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "68EF59ADCA2083AC"
+			rewards: [
+				{
+					id: "7EE201A7286F8D19"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4CA9EEAB3AB5378B"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.b2f3ecb50aa1}"
+			x: 1.698d
+			y: 30.73d
+		}
+		{
+			dependencies: ["63F22AC01507C56F"]
+			description: [
+				"{prominence.quest.417b7fba2e16}"
+				""
+				"{prominence.quest.a08ea9e54b61}"
+			]
+			icon: "smallships:dockyard"
+			id: "1AE37E999463CCA5"
+			rewards: [
+				{
+					id: "39672E7612751D81"
+					type: "xp"
+					xp: 150
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.2c1e4690a541}"
+			tasks: [
+				{
+					id: "376D3862002C8DAD"
+					item: "smallships:dockyard"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.3ce629138445}"
+			x: -2.662d
+			y: 32.13d
+		}
+		{
+			dependencies: ["1AE37E999463CCA5"]
+			description: [
+				"{prominence.quest.3a2701985790}"
+				""
+				"{prominence.quest.027197898029}"
+			]
+			hide_until_deps_visible: true
+			icon: "smallships:oak_cog"
+			id: "604E825F83B3C78F"
+			rewards: [
+				{
+					id: "549D5DA65C121647"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "78CB2BFB70D433AB"
+					title: "{prominence.quest.009b31ec6075}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.ebb6f0d77e03}"
+			x: -3.312d
+			y: 33.54d
+		}
+		{
+			dependencies: ["604E825F83B3C78F"]
+			description: [
+				"{prominence.quest.e60b987d368e}"
+				""
+				"{prominence.quest.7c75f2776ad0}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "57C1639913A03822"
+			rewards: [
+				{
+					id: "747074758B8DAFE8"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7140D1E5216EE388"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.718ff34dcdc0}"
+			x: -2.132d
+			y: 34.54d
+		}
+		{
+			dependencies: ["604E825F83B3C78F"]
+			description: [
+				"{prominence.quest.76d4062d3b73}"
+				""
+				"{prominence.quest.8913a696a6c8}"
+			]
+			hide_until_deps_visible: true
+			icon: "smallships:cannon"
+			id: "38047E8D40961288"
+			rewards: [
+				{
+					id: "43AFA612270A92B1"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.7e4721f4d48b}"
+			tasks: [
+				{
+					id: "4D6A8C1558E97F06"
+					item: "smallships:cannon"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "45250FEDEBA3F941"
+					item: "smallships:cannon_ball"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.d133d5198be4}"
+			x: -3.302d
+			y: 35.09d
+		}
+		{
+			dependencies: ["604E825F83B3C78F"]
+			description: ["{prominence.quest.4a5360319241}"]
+			hide_until_deps_visible: true
+			icon: "smallships:cotton_sails"
+			id: "790CF0C41FD08A1A"
+			rewards: [
+				{
+					id: "32B60162413D6A08"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "37E49DE447445A89"
+					item: "smallships:iron_scantlings"
+					type: "item"
+				}
+				{
+					id: "26E6D731F8AA6826"
+					item: "smallships:copper_plating"
+					type: "item"
+				}
+				{
+					id: "6E3AEE963069AA96"
+					item: "smallships:cotton_sails"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.b1f05e07e7fe}"
+			x: -4.492d
+			y: 34.55d
+		}
+		{
+			dependencies: ["604E825F83B3C78F"]
+			description: [
+				"{prominence.quest.2d844691ae4d}"
+				""
+				"{prominence.quest.891817f85b93}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "4D662EA35EB6EFC6"
+			rewards: [
+				{
+					id: "5E167846B8281B63"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "61A872CA9646B079"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.05e0696ea027}"
+			x: -4.842d
+			y: 33.3d
+		}
+		{
+			dependencies: [
+				"51741C9B3A961456"
+				"38047E8D40961288"
+			]
+			description: ["{prominence.quest.c0022dd865cd}"]
+			hide_until_deps_visible: true
+			icon: "immersive_aircraft:warship"
+			id: "35D12F7572C54322"
+			rewards: [
+				{
+					id: "7ABB43727F4BEF9E"
+					type: "xp"
+					xp: 800
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "6AA71371CCD00BDF"
+					title: "{prominence.quest.8a7b67992a9a}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.5a12f1e3d2c5}"
+			x: 4.768d
+			y: 18.81d
+		}
+	]
+	title: "{prominence.quest.0790827ceaf5}"
+	autofocus_id: "5BFC8536523CCD6E"
+}

@@ -1,0 +1,36 @@
+{
+ "name": "Ведьмин котёл",
+ "icon": "enchanted:witch_cauldron",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ведьмин котёл — улучшенный котёл для создания магических веществ и особых зелий (в разработке). $(br2)Котёл нужно поставить над источником тепла, чтобы он закипел; может потребоваться сила алтаря.$(br2)Если котлу не хватает тепла или силы, варево побуреет и испортится, его нужно будет убрать."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:witch_cauldron",
+     "1": "minecraft:campfire[lit=true]"
+    },
+    "pattern": [
+     [
+      " 0 "
+     ],
+     [
+      " 1 "
+     ]
+    ]
+   }
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:anointing_paste",
+   "text": "Используйте помазательную пасту на обычном котле, чтобы превратить его в ведьмин котёл.$(br2)Чтобы сварить зелье, наполните котёл водой и бросьте в него нужные предметы в нужном порядке."
+  }
+ ],
+ "read_by_default": false,
+ "priority": true
+}

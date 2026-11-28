@@ -1,0 +1,14 @@
+{
+ "gui.config.enabled": "Включено",
+ "gui.config.reset": "р",
+ "gui.content": "Содержание",
+ "gui.day": "д",
+ "gui.hour": "ч",
+ "gui.ingredient.latest": "Последние ингредиенты:",
+ "gui.minute": "м",
+ "gui.perm.add": "Добавить группу",
+ "gui.perm.open": "Открытые разрешения",
+ "gui.second": "с",
+ "minecraft.blocks": "Блоки",
+ "minecraft.blocks.counting": "%s Блок(и)"
+}

@@ -1,0 +1,7 @@
+{
+ "config.fallingleaves.spawn_breaking_leaves": "Выбросить несколько листьев, когда этот блок ударится или разложится?",
+ "text.autoconfig.fallingleaves.option.cherrySpawnRate": "Скорость появления вишневых лепестков",
+ "text.autoconfig.fallingleaves.option.cherrySpawnRate.@Tooltip": "Изменяет скорость появления лепестков ванильной вишни в 10% раз, т.е.",
+ "text.autoconfig.fallingleaves.option.snowflakeSpawnRate": "Скорость появления снежинок",
+ "text.autoconfig.fallingleaves.option.snowflakeSpawnRate.@Tooltip": "Сколько снежинок падает с заснеженных деревьев с течением времени"
+}

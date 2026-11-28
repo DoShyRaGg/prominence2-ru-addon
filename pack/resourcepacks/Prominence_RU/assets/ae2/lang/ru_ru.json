@@ -1,0 +1,20 @@
+{
+ "achievement.ae2.Root": "Прикладная энергетика",
+ "ae2.emi_integration.category_charger": "Зарядное устройство",
+ "ae2.emi_integration.category_condenser": "Конденсатор",
+ "ae2.emi_integration.category_entropy_manipulator": "Энтропийный манипулятор",
+ "ae2.emi_integration.category_inscriber": "Регистратор",
+ "ae2.guidebook.ContentFrom": "Контент из",
+ "block.ae2.crystal_resonance_generator": "Кристаллический резонансный генератор",
+ "dimension.ae2.spatial_storage": "Пространственное хранение",
+ "gui.ae2.CreativeTab": "Прикладная энергетика 2",
+ "gui.ae2.EnergyGenerationCapacity": "Генерирующая мощность: %s",
+ "gui.ae2.NoChannel": "Отсутствует канал",
+ "gui.ae2.OCTunnel": "Открытые компьютеры",
+ "gui.ae2.SearchTooltipToolTips": "Используйте # для поиска во всплывающих подсказках (#looting)",
+ "gui.tooltips.ae2.InscriberBufferHigh": "Сложите до 64",
+ "gui.tooltips.ae2.InscriberBufferLow": "Сложите до 4",
+ "gui.tooltips.ae2.InscriberBufferSize": "Размер стека входного слота",
+ "key.ae2.category": "Прикладная энергетика 2",
+ "waila.ae2.Suppressed": "Подавленный"
+}

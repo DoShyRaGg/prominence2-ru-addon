@@ -1,0 +1,12 @@
+{
+ "itemGroup.itemfilters.itemfilters": "Фильтры предметов",
+ "itemGroup.itemfilters.main": "Фильтры предметов",
+ "itemfilters.help_text.damage": "Item Damage\n▶ Может также включать операторы отношения, например. \"<10\" or \">=5\"\nи необязательно в процентах, например. «>50%»",
+ "itemfilters.help_text.filter": "Фильтр (Нажмите ПКМ по, чтобы очистить)",
+ "itemfilters.help_text.max_count": "Максимальный размер стека\n▶ Может также включать операторы отношения, например. \"<64\" or \">=16\"",
+ "itemfilters.help_text.nbt": "NBT String\n▶ например. { text:\"hello\", value: 1, active: true }",
+ "itemfilters.help_text.regex": "Регулярное выражение\nСоответствует идентификатору элемента\n▶ например. \"^minecraft:\" соответствует всем ванильным предметам.",
+ "itemfilters.help_text.variants": "Tab, колесо прокрутки, курсор вверх/вниз: настройка выделения\nEnter: выбор выделения",
+ "itemfilters.help_text.weak_nbt": "Слабая строка NBT\n▶ например. { text:\"hello\", value: 1, active: true }\n▶ Будут проверены только предоставленные поля NBT (любые другие поля в элементе игнорируются)",
+ "itemfilters.variants": "Варианты [%d]"
+}

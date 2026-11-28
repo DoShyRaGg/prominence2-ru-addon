@@ -1,0 +1,13 @@
+name = "Enhanced Celestials 2: Shader Support"
+filename = "Enhanced-Celestials-2-Shaders-Fabric-1.20.1-1.0.0.5.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/6cEnKtmZ/versions/8GeRLfKC/Enhanced-Celestials-2-Shaders-Fabric-1.20.1-1.0.0.5.jar"
+hash-format = "sha512"
+hash = "0cb3ade46d29d8585b334dbaaecf4a6b693baf378751736c3ce02c54a4d319c151eb21980f63c5f43a66aaf8f225fc5f4b5c6475cf83df6456564895cf7cbc03"
+
+[update]
+[update.modrinth]
+mod-id = "6cEnKtmZ"
+version = "8GeRLfKC"

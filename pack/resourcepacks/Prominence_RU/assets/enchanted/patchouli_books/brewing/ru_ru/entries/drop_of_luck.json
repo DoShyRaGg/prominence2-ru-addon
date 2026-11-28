@@ -1,0 +1,16 @@
+{
+ "name": "Капля удачи",
+ "icon": "enchanted:drop_of_luck",
+ "category": "enchanted:cauldron",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Капля удачи — жидкость, повышающая удачу выпившего; используется в обрядах и при создании магических предметов. Основное применение — в куколках и зельях."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/drop_of_luck"
+  }
+ ],
+ "read_by_default": true
+}

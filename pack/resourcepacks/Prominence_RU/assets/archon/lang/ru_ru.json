@@ -1,0 +1,21 @@
+{
+ "advancements.archon.root.title": "Архонт",
+ "category.archon.archon": "Архонт",
+ "enchantment.archon.reaping": "Жатва",
+ "enchantment.archon.reaping.desc": "Мобы роняют свои души после смерти",
+ "item.archon.soul": "Душа",
+ "item.archon.soul_tome": "Том души",
+ "item.archon.spell_tome": "Том заклинаний",
+ "itemGroup.archon.archon": "Архонт",
+ "summon.archon.archer": "Лучник",
+ "summon.archon.deathstrider": "Смертельный Страйдер",
+ "summon.archon.hound_pack": "Стая гончих",
+ "summon.archon.silver_swarm": "Серебряный рой",
+ "summon.archon.titan": "Титан",
+ "summon.archon.twin_knights": "Рыцари-близнецы",
+ "text.archon.current_summon": "Призыв: %s",
+ "text.archon.no_summons": "У этого персонала нет повестки!",
+ "text.archon.summon_none": "Призыв: Нет",
+ "text.archon.undead.power": "Сила души: %s",
+ "text.archon.undead.souls": "Души: %s"
+}

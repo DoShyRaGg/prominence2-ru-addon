@@ -1,0 +1,17 @@
+{
+ "name": "Мамонт",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Мамонты — дружелюбные мобы; некоторые говорят, что они вымерли. Разводятся травой и встречаются в очень холодных местах."
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:mammoth",
+   "scale": 0.8
+  }
+ ]
+}

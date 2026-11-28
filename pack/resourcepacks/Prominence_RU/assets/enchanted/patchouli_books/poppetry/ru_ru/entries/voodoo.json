@@ -1,0 +1,17 @@
+{
+ "name": "Вуду",
+ "icon": "enchanted:voodoo_poppet",
+ "category": "enchanted:infusing_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Куколка вуду, в отличие от большинства других, — изображение, передающее урон с куколки на цель."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/voodoo_poppet"
+  }
+ ],
+ "read_by_default": true,
+ "priority": false
+}

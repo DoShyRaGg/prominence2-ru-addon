@@ -1,0 +1,17 @@
+{
+ "name": "Святость",
+ "icon": "minecraft:feather",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Sanctity",
+   "text": "Не даёт монстрам войти в круг. $(br2)Барьер действенный, но отнюдь не непроницаемый: на большой скорости монстр может отскочить внутрь круга. $(br2)Требует дополнительно 3 силы за тик"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:sanctity"
+  }
+ ],
+ "read_by_default": true
+}

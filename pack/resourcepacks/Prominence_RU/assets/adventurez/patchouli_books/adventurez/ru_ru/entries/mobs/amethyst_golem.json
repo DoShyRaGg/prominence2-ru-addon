@@ -1,0 +1,17 @@
+{
+ "name": "Аметистовый голем",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Аметистовые големы обитают в жеодах и не любят людей: большинство думает лишь о выгоде, выкапывает аметисты и оставляет пустую бездушную дыру. Если ломать аметисты, голем приходит в ярость!"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:amethyst_golem",
+   "offset": 0.2
+  }
+ ]
+}

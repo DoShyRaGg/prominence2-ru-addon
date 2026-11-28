@@ -1,0 +1,21 @@
+{
+ "advancements.rpg_series.path_choose_archer.description": "Создайте Наставление лучника",
+ "advancements.rpg_series.path_choose_archer.title": "Путь лучника",
+ "advancements.rpg_series.spell_novice_archer.description": "Получите первый навык стрельбы",
+ "advancements.rpg_series.spell_novice_archer.title": "Смертельные выстрелы",
+ "effect.archers.entangling_roots.description": "Снижает скорость передвижения",
+ "effect.archers.hunters_mark.description": "Увеличивает урон из всех источников на 5%%",
+ "item.archers.aeternium_spear": "Этерниевое копьё",
+ "item.archers.crystal_longbow": "Хрустальный длинный лук",
+ "item.archers.crystal_shortbow": "Хрустальный короткий лук",
+ "item.archers.netherite_ranger_armor_chest": "Незеритовая туника следопыта",
+ "item.archers.netherite_ranger_armor_feet": "Незеритовые сапоги следопыта",
+ "item.archers.netherite_ranger_armor_head": "Незеритовый капюшон следопыта",
+ "item.archers.netherite_ranger_armor_legs": "Незеритовые поножи следопыта",
+ "item.archers.ruby_heavy_crossbow": "Рубиновый тяжёлый арбалет",
+ "item.archers.ruby_rapid_crossbow": "Рубиновый скорострельный арбалет",
+ "item.archers.ruby_spear": "Рубиновое копьё",
+ "itemGroup.archers.general": "Лучники",
+ "spell.archers.magic_arrow.description": "Выпускает магическую стрелу, пронзающую всех врагов на пути и наносящую каждому {damage} урона.",
+ "spell.archers.magic_arrow.name": "Магическая стрела"
+}

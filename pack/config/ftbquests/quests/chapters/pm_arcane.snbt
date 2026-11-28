@@ -1,0 +1,323 @@
+{
+	default_hide_dependency_lines: False
+	default_quest_shape: ""
+	filename: "pm_arcane"
+	group: "244F516C4853FD2F"
+	icon: "spectrum:paintbrush"
+	id: "1D7DA93B961CE3D7"
+	images: [ ]
+	order_index: 5
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["{prominence.quest.26c1230b6140}"]
+			icon: "spectrum:paintbrush"
+			id: "14055F23C9F93E71"
+			rewards: [
+				{
+					id: "688876A6900B0941"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "circle"
+			size: 2.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "13A151E4089A17F6"
+					title: "{prominence.quest.78e981599281}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.50841f76d15d}"
+			x: 0.41d
+			y: 4.6d
+		}
+		{
+			dependencies: ["14055F23C9F93E71"]
+			description: ["{prominence.quest.6c2a189b696e}"]
+			icon: "spectrum:topaz_shard"
+			id: "492AF7A62489E8BF"
+			rewards: [
+				{
+					id: "72BA198D9859C3CE"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "4A61FC9991598429"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "spectrum:topaz_shard"
+								}
+								{
+									Count: 1b
+									id: "spectrum:citrine_shard"
+								}
+								{
+									Count: 1b
+									id: "minecraft:amethyst_shard"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.7a94047ff3c1}"
+			x: 0.41d
+			y: 2.0d
+		}
+		{
+			dependencies: ["492AF7A62489E8BF"]
+			description: ["{prominence.quest.c37ecac98697}"]
+			hide_until_deps_visible: true
+			id: "63A7322C7CBED71E"
+			rewards: [
+				{
+					id: "694F98163FF00692"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3253C7E9CB41CDFB"
+					item: "spectrum:paintbrush"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.4e5eaed0ddb2}"
+			x: 0.41d
+			y: 0.5d
+		}
+		{
+			dependencies: ["14055F23C9F93E71"]
+			description: ["{prominence.quest.6726b7135d25}"]
+			icon: "hexcasting:staff/oak"
+			id: "71C02CA99044BB51"
+			rewards: [
+				{
+					id: "143A09B303A86A26"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "16DBB874CC778AD1"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "hexcasting:staff/oak"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/spruce"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/birch"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/jungle"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/acacia"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/dark_oak"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/mangrove"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/cherry"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/crimson"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/warped"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/bamboo"
+								}
+								{
+									Count: 1b
+									id: "hexcasting:staff/edified"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.ee228d1c916c}"
+			x: 2.83d
+			y: 5.56d
+		}
+		{
+			dependencies: ["71C02CA99044BB51"]
+			description: ["{prominence.quest.e6f0fc7fbd04}"]
+			hide_until_deps_visible: true
+			id: "487F5EE96A2C445C"
+			rewards: [
+				{
+					id: "511CFA8EC3E629EE"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1CE890D06FF7EBED"
+					item: "hexcasting:charged_amethyst"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.006432ea7532}"
+			x: 4.22d
+			y: 6.11d
+		}
+		{
+			dependencies: ["14055F23C9F93E71"]
+			description: ["{prominence.quest.0ae97ee11158}"]
+			id: "1BBA872B31C1B66A"
+			rewards: [
+				{
+					id: "19AFE84C58BC3182"
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "3A1DFC1BA029DC49"
+					item: "arcanuscontinuum:compendium_arcanus"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.61dff7886f94}"
+			x: -1.74d
+			y: 6.06d
+		}
+		{
+			dependencies: ["1BBA872B31C1B66A"]
+			description: ["{prominence.quest.d5993ff11b8e}"]
+			hide_until_deps_visible: true
+			icon: "arcanuscontinuum:wooden_staff"
+			id: "401FA07D70606BC6"
+			rewards: [
+				{
+					id: "3824492FA118361D"
+					type: "xp"
+					xp: 100
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7B50D093078C4FF4"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "arcanuscontinuum:wooden_staff"
+								}
+								{
+									Count: 1b
+									id: "arcanuscontinuum:crystal_staff"
+								}
+								{
+									Count: 1b
+									id: "arcanuscontinuum:divination_staff"
+								}
+								{
+									Count: 1b
+									id: "arcanuscontinuum:crescent_staff"
+								}
+								{
+									Count: 1b
+									id: "arcanuscontinuum:ancient_staff"
+								}
+								{
+									Count: 1b
+									id: "arcanuscontinuum:mind_staff"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.6f8f8946c1bb}"
+			x: -2.98d
+			y: 6.9d
+		}
+		{
+			dependencies: ["401FA07D70606BC6"]
+			description: ["{prominence.quest.82f731bb86f3}"]
+			hide_until_deps_visible: true
+			id: "7C4F39B951EE7025"
+			rewards: [
+				{
+					id: "59FB7E4F605952FC"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7F27AE9E41124F03"
+					item: "arcanuscontinuum:arcane_workbench"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.8454a7aaa602}"
+			x: -4.22d
+			y: 7.75d
+		}
+	]
+	title: "{prominence.quest.da2883c3659b}"
+	autofocus_id: "14055F23C9F93E71"
+}

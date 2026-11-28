@@ -1,0 +1,16 @@
+{
+ "name": "Мел Иномирья",
+ "icon": "enchanted:otherwhere_chalk",
+ "category": "enchanted:performing_rites",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Мел Иномирья — насыщенный фиолетовый мел для обрядов, связанных с телепортацией и перемещением или с Эндом."
+  },
+  {
+   "type": "enchanted:cauldron_recipe",
+   "recipe": "enchanted:witch_cauldron/otherwhere_chalk"
+  }
+ ],
+ "read_by_default": true
+}

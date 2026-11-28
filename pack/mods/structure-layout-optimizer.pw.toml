@@ -1,0 +1,13 @@
+name = "Structure Layout Optimizer"
+filename = "structure_layout_optimizer-fabric-1.0.12.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ayPU0OHc/versions/HFbfsv2C/structure_layout_optimizer-fabric-1.0.12.jar"
+hash-format = "sha512"
+hash = "e2bdeb0d3e43001c1ee478113770fc2174b0c46d9ecbe7520bb2dcaf478d50e32dd75b45cf2afc4abdf92805a0b3b609d818f4b2898b853a07d65b92482cfae4"
+
+[update]
+[update.modrinth]
+mod-id = "ayPU0OHc"
+version = "HFbfsv2C"

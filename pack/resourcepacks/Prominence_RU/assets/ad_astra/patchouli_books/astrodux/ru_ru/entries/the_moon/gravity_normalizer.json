@@ -1,0 +1,19 @@
+{
+  "name": "Генератор гравитации",
+  "icon": "ad_astra:gravity_normalizer",
+  "sortnum": 3,
+  "category": "ad_astra:the_moon",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "title": "Генератор гравитации",
+      "item": "ad_astra:gravity_normalizer",
+      "text": "Генератор гравитации создаёт искусственную гравитацию в герметичном помещении — так же, как распылитель кислорода создаёт там атмосферу. Ползунком задаётся нужная гравитация — от 0 до 2 g. Генератор потребляет немало энергии, поэтому не ставьте его, если постройке он не нужен."
+    },
+    {
+      "type": "patchouli:crafting",
+      "title": "Рецепт генератора гравитации",
+      "recipe": "ad_astra:gravity_normalizer"
+    }
+  ]
+}

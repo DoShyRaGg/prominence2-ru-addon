@@ -1,0 +1,13 @@
+{
+ "name": "Снаряжение для верховой езды",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:gear",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Чтобы как следует ездить на скакуне, на него нужно надеть седло.$(br2)Поводки тоже позволяют вести и привязывать скакунов.$(br2)Привязанные летающие скакуны не взлетят."
+  }
+ ],
+ "sortnum": 0
+}

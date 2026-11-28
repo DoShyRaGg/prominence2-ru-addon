@@ -1,0 +1,11 @@
+{
+ "yacl3.config.windy:config.category.general": "Общее",
+ "yacl3.config.windy:config.minimumWindHeight": "Минимальная высота ветра",
+ "yacl3.config.windy:config.minimumWindHeight.desc": "Минимальная высота, на которой появляются частицы ветра.\n\nПо умолчанию: 83",
+ "yacl3.config.windy:config.spawnWind": "Ветер",
+ "yacl3.config.windy:config.spawnWind.desc": "Могут ли в мире появляться частицы ветра.\n\nПо умолчанию: §aДа",
+ "yacl3.config.windy:config.windFrequency": "Частота ветра",
+ "yacl3.config.windy:config.windFrequency.desc": "Как часто появляются частицы ветра.\n\nПо умолчанию: 1.0%",
+ "yacl3.config.windy:config.windMustSeeSky": "Ветер только под открытым небом",
+ "yacl3.config.windy:config.windMustSeeSky.desc": "Появляются ли частицы ветра только там, где видно небо.\n\nПо умолчанию: §aДа"
+}

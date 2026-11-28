@@ -1,0 +1,47 @@
+{
+ "name": "Архелон",
+ "icon": "mythicmounts:textures/gui/book/dash.png",
+ "category": "mythicmounts:creatures",
+ "read_by_default": true,
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Эти древние морские черепахи бороздили глубины первозданных морей в поисках беспозвоночных, богатых кальцием.$(br2)Их панцири невероятно прочны — защитный пережиток тех дней, когда им приходилось противостоять гигантским морским хищникам древних океанов."
+  },
+  {
+   "type": "patchouli:entity",
+   "entity": "mythicmounts:archelon",
+   "title": "Архелон",
+   "text": "$(o)Примечание автора: победитель первого опроса мобов на Patreon, предложил $(l)@Zura!",
+   "scale": 0.65,
+   "offset": 0,
+   "rotate": true,
+   "border": true
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Habitats",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Taming Items",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Food",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Breeding Items",
+   "entity_id": "mythicmounts:archelon"
+  },
+  {
+   "type": "mythicmounts:server_page",
+   "page_title": "Base Stats",
+   "entity_id": "mythicmounts:archelon"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+name = "Create Immersive Aircrafts - Recipes"
+filename = "Create Immersive Aircrafts Datapack 1.20.1 - 3.0.zip"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vjsMczDe/versions/8EgrMmM9/Create%20Immersive%20Aircrafts%20Datapack%201.20.1%20-%203.0.zip"
+hash-format = "sha512"
+hash = "c306dfbe415a57b289ac7e6eb654de7a95ee4633aaf55e5b9e885e9ee2cf81b67792cf80abb99461461157a0791d7790724a3812c7f92e698a755eed5d052f26"
+
+[update]
+[update.modrinth]
+mod-id = "vjsMczDe"
+version = "8EgrMmM9"

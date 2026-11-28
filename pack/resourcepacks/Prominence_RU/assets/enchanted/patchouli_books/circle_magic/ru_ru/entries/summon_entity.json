@@ -1,0 +1,17 @@
+{
+ "name": "Призыв существа",
+ "icon": "minecraft:ender_eye",
+ "category": "enchanted:transposition",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Summon Entity",
+   "text": "Призывает существо по меченому образцу, телепортируя его в круг. На охотников на ведьм высокий шанс неудачи. $(br2)Непрогруженных или исчезнувших существ призвать нельзя."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:summon_entity"
+  }
+ ],
+ "read_by_default": true
+}

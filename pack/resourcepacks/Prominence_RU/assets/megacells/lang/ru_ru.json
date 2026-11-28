@@ -1,0 +1,15 @@
+{
+ "gui.megacells.ModName": "МЕГА-ячейки",
+ "item.megacells.mana_storage_cell_16m": "16M МЕГА-ячейка хранения маны",
+ "item.megacells.mana_storage_cell_1m": "1M МЕГА-ячейка хранения маны",
+ "item.megacells.mana_storage_cell_256m": "256M МЕГА-ячейка хранения маны",
+ "item.megacells.mana_storage_cell_4m": "4M МЕГА-ячейка хранения маны",
+ "item.megacells.mana_storage_cell_64m": "64M МЕГА-ячейка хранения маны",
+ "item.megacells.mega_mana_cell_housing": "Корпус МЕГА-ячейки маны",
+ "item.megacells.portable_mana_cell_16m": "16M портативная ячейка маны",
+ "item.megacells.portable_mana_cell_1m": "1M портативная ячейка маны",
+ "item.megacells.portable_mana_cell_256m": "256M портативная ячейка маны",
+ "item.megacells.portable_mana_cell_4m": "4M портативная ячейка маны",
+ "item.megacells.portable_mana_cell_64m": "64M портативная ячейка маны",
+ "text.autoconfig.megacells.title": "МЕГА-ячейки"
+}

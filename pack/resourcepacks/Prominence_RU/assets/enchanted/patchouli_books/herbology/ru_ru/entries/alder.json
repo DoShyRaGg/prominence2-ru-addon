@@ -1,0 +1,29 @@
+{
+ "name": "Ольха",
+ "icon": "enchanted:textures/block/alder_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Ольха (род Alnus) — однодомное дерево, распространённое в северной умеренной зоне; считается, что она кровоточит при рубке, ведь её белая древесина может краснеть.$(br2)Считается, что это дерево и приносит несчастье, и отгоняет негатив.$(br2)$(bold)Добыча:$()$(br)Мутирует из небольших растений."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:alder_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

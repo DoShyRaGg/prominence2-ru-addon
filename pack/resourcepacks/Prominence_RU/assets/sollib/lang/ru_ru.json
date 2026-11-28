@@ -1,0 +1,8 @@
+{
+ "gui.sollib.badge": "Сол",
+ "gui.sollib.config.configs": "Конфиги",
+ "gui.sollib.config.open": "Открыть",
+ "gui.sollib.config.reload": "Перезагрузить",
+ "gui.sollib.config.reset": "Сбросить",
+ "gui.sollib.config.save": "Сохранить"
+}

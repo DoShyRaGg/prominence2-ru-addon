@@ -1,0 +1,67 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Ore Harvester -> Config",
+	"Enable Ore Harvester": {
+		"//": "Whether Ore Harvester is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"oreHarvestWithoutSneak": {
+		"//": "If enabled, ore harvesting works when not holding the sneak button. If disabled it's reversed, and only works when sneaking.",
+		"value": false
+	},
+	"dropOresAtFirstBrokenBlock": {
+		"//": "Whether all ore drops in a mined vein should drop at the first broken block's position.",
+		"value": true
+	},
+	"enableFuzzyOreSearch": {
+		"//": "With fuzzy search enabled, it uses a block's raw name to determine whether it's an ore block. Improves compatibility with other mods that have not set a block tag, but does create a small chance of a false positive.",
+		"value": false
+	},
+	"oreBlockWhitelist": {
+		"//": "A comma separated list of block ids that are harvested as ore veins too, also when they're not detected as an ore. Use * as a wildcard. An id without a namespace matches blocks of every mod. For example 'minecraft:glowstone,create:*crimsite'. Applies after rejoining the world.",
+		"value": "ad_astra:deepslate_calorite_ore,ad_astra:deepslate_desh_ore,ad_astra:deepslate_ice_shard_ore,ad_astra:deepslate_ostrum_ore,ad_astra:glacio_coal_ore,ad_astra:glacio_copper_ore,ad_astra:glacio_ice_shard_ore,ad_astra:glacio_iron_ore,ad_astra:glacio_lapis_ore,ad_astra:mars_diamond_ore,ad_astra:mars_ice_shard_ore,ad_astra:mars_iron_ore,ad_astra:mars_ostrum_ore,ad_astra:mercury_iron_ore,ad_astra:moon_cheese_ore,ad_astra:moon_desh_ore,ad_astra:moon_ice_shard_ore,ad_astra:moon_iron_ore,ad_astra:venus_calorite_ore,ad_astra:venus_coal_ore,ad_astra:venus_diamond_ore,ad_astra:venus_gold_ore,betterend:ender_ore,betternether:cincinnasite_ore,betternether:nether_lapis_ore,betternether:nether_redstone_ore,betternether:nether_ruby_ore,create:deepslate_zinc_ore,create:zinc_ore,create_new_age:thorium_ore,croptopia:salt_ore,eldritch_end:etyr_ore,expandeddelight:deepslate_salt_ore,expandeddelight:salt_ore,modern_industrialization:antimony_ore,modern_industrialization:bauxite_ore,modern_industrialization:deepslate_antimony_ore,modern_industrialization:deepslate_bauxite_ore,modern_industrialization:deepslate_iridium_ore,modern_industrialization:deepslate_lead_ore,modern_industrialization:deepslate_lignite_coal_ore,modern_industrialization:deepslate_monazite_ore,modern_industrialization:deepslate_nickel_ore,modern_industrialization:deepslate_salt_ore,modern_industrialization:deepslate_tin_ore,modern_industrialization:deepslate_tungsten_ore,modern_industrialization:deepslate_uranium_ore,modern_industrialization:iridium_ore,modern_industrialization:lead_ore,modern_industrialization:lignite_coal_ore,modern_industrialization:monazite_ore,modern_industrialization:nickel_ore,modern_industrialization:platinum_ore,modern_industrialization:quartz_ore,modern_industrialization:salt_ore,modern_industrialization:tin_ore,modern_industrialization:titanium_ore,modern_industrialization:tungsten_ore,modern_industrialization:uranium_ore,mythicupgrades:ametrine_ore,mythicupgrades:aquamarine_ore,mythicupgrades:deepslate_aquamarine_ore,mythicupgrades:deepslate_peridot_ore,mythicupgrades:deepslate_topaz_ore,mythicupgrades:jade_ore,mythicupgrades:necoium_ore,mythicupgrades:peridot_ore,mythicupgrades:ruby_ore,mythicupgrades:sapphire_ore,mythicupgrades:topaz_ore,powah:deepslate_uraninite_ore,powah:deepslate_uraninite_ore_dense,powah:deepslate_uraninite_ore_poor,powah:uraninite_ore,powah:uraninite_ore_dense,powah:uraninite_ore_poor,soulsweapons:moonstone_ore,soulsweapons:moonstone_ore_deepslate,soulsweapons:verglas_ore,soulsweapons:verglas_ore_deepslate,techreborn:bauxite_ore,techreborn:cinnabar_ore,techreborn:deepslate_bauxite_ore,techreborn:deepslate_galena_ore,techreborn:deepslate_iridium_ore,techreborn:deepslate_lead_ore,techreborn:deepslate_peridot_ore,techreborn:deepslate_ruby_ore,techreborn:deepslate_sapphire_ore,techreborn:deepslate_sheldonite_ore,techreborn:deepslate_silver_ore,techreborn:deepslate_sodalite_ore,techreborn:deepslate_tin_ore,techreborn:deepslate_tungsten_ore,techreborn:galena_ore,techreborn:iridium_ore,techreborn:lead_ore,techreborn:peridot_ore,techreborn:pyrite_ore,techreborn:ruby_ore,techreborn:sapphire_ore,techreborn:sheldonite_ore,techreborn:silver_ore,techreborn:sodalite_ore,techreborn:sphalerite_ore,techreborn:tin_ore,techreborn:tungsten_ore,things:deepslate_gleaming_ore,things:gleaming_ore,things:radiant_ore,deeperdarker:gloomslate_coal_ore,deeperdarker:gloomslate_copper_ore,deeperdarker:gloomslate_diamond_ore,deeperdarker:gloomslate_emerald_ore,deeperdarker:gloomslate_gold_ore,deeperdarker:gloomslate_iron_ore,deeperdarker:gloomslate_lapis_ore,deeperdarker:gloomslate_redstone_ore,deeperdarker:sculk_stone_coal_ore,deeperdarker:sculk_stone_copper_ore,deeperdarker:sculk_stone_diamond_ore,deeperdarker:sculk_stone_emerald_ore,deeperdarker:sculk_stone_gold_ore,deeperdarker:sculk_stone_iron_ore,deeperdarker:sculk_stone_lapis_ore,deeperdarker:sculk_stone_redstone_ore"
+	},
+	"oreBlockBlacklist": {
+		"//": "A comma separated list of block ids that are never harvested as ore veins, also when they're detected as an ore. Same format as oreBlockWhitelist, for example 'minecraft:ancient_debris,*redstone_ore'. Applies after rejoining the world.",
+		"value": ""
+	},
+	"pickaxeWhitelist": {
+		"//": "A comma separated list of item ids that can harvest ore veins too, for modded tools that are not detected as a pickaxe, like paxels and multitools. A listed tool still needs to be able to mine the ore. Use * as a wildcard. An id without a namespace matches items of every mod. Applies after rejoining the world.",
+		"value": "easy_emerald:*_paxel,piercingpaxels:*_paxel,randomisfits:*_hammer,randomisfits:*_multitool,tetra:modular_double"
+	},
+	"pickaxeBlacklist": {
+		"//": "A comma separated list of pickaxe ids that can't harvest ore veins. Use * as a wildcard.",
+		"value": ""
+	},
+	"maxOresPerVein": {
+		"//": "The maximum amount of ore blocks that are harvested at once in a single vein, including the broken block. min: 1, max: 10,000",
+		"value": 1000
+	},
+	"triggerBlockBreakEventPerHarvestedOre": {
+		"//": "If enabled, every harvested ore in a vein triggers a block break event, as if broken by hand. This lets other mods see each ore, like skill mods that give experience for mining or claim mods that protect an area. An ore is skipped when another mod cancels its event.",
+		"value": true
+	},
+	"loseDurabilityPerHarvestedOre": {
+		"//": "If enabled, for every ore harvested, the held pickaxe loses durability.",
+		"value": true
+	},
+	"loseDurabilityModifier": {
+		"//": "Here you can set how much durability harvesting an ore vein should take from the pickaxe. For example if set to 0.1, this means that every 10 ore take 1 durability. min: 0.001, max: 1",
+		"value": 0.01
+	},
+	"increaseExhaustionPerHarvestedOre": {
+		"//": "If enabled, players' exhaustion level increases 0.005 per harvested ore (Minecraft's default per broken block) * increaseExhaustionModifier.",
+		"value": true
+	},
+	"increaseExhaustionModifier": {
+		"//": "This determines how much exhaustion should be added to the player per harvested ore. By default 0.005 * 1.0. min: 0.001, max: 1",
+		"value": 0.2
+	},
+	"increaseHarvestingTimePerOre": {
+		"//": "If enabled, harvesting time will increase per existing ore in a vein. The amount is determined by 'increasedHarvestingTimePerOreModifier'.",
+		"value": true
+	},
+	"increasedHarvestingTimePerOreModifier": {
+		"//": "How much longer it takes to harvest an ore vein with 'increaseHarvestingTimePerOre' enabled. The actual speed is: newSpeed = originalSpeed / (1 + (logCount * increasedHarvestingTimePerOreModifier)). min: 0.01, max: 10",
+		"value": 0.2
+	}
+}

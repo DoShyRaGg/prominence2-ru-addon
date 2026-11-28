@@ -1,0 +1,11 @@
+{
+ "block.quartzelv.quartz_elevator": "Кварцевый лифт",
+ "block.quartzelv.smooth_quartz_elevator": "Лифт из гладкого кварца",
+ "itemGroup.quartzelv.quartz_elevator": "Кварцевый лифт",
+ "text.autoconfig.quartzelv.option.displayParticles": "Отображение частиц",
+ "text.autoconfig.quartzelv.option.isPlayerOnly": "Только игрок",
+ "text.autoconfig.quartzelv.option.mixTypes": "Перемещение между различными типами лифтов",
+ "text.autoconfig.quartzelv.option.quartzElevatorDistance": "Максимальное расстояние кварцевого лифта",
+ "text.autoconfig.quartzelv.option.smoothQuartzElevatorDistance": "Максимальное расстояние гладкого кварцевого лифта",
+ "text.autoconfig.quartzelv.title": "Кварцевый лифт"
+}

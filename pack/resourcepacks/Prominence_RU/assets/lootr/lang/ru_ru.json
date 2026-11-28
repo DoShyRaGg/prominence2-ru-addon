@@ -1,0 +1,3 @@
+{
+ "lootr.commands.usage": "/lootr barrel | barrel <таблица_добычи> | chest | chest <таблица_добычи> | cart | cart <таблица_добычи> | shulker | shulker <таблица_добычи> | convert | custom <id> | refresh | decay"
+}

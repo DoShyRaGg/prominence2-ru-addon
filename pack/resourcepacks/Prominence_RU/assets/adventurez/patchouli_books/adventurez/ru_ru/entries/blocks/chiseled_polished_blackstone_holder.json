@@ -1,0 +1,19 @@
+{
+ "name": "Держатель из резного полированного чернокамня",
+ "icon": "adventurez:chiseled_polished_blackstone_holder",
+ "category": "adventurez:block_category",
+ "pages": [
+  {
+   "type": "spotlight",
+   "title": "Держатель из резного полированного чернокамня",
+   "item": "adventurez:chiseled_polished_blackstone_holder",
+   "link_recipe": true,
+   "text": "Может удерживать осколок позолоченного чернокамня. Нужен для призыва Чернокаменного голема."
+  },
+  {
+   "type": "stonecutting",
+   "title": "Камнерез",
+   "recipe": "adventurez:chiseled_polished_blackstone_holder"
+  }
+ ]
+}

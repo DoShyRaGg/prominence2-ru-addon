@@ -1,0 +1,28 @@
+{
+ "name": "Некромант",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Тёмный некромант обосновался в крепостях Незера. Он освоил тёмную магию и призывает иссушенных марионеток для защиты от врагов"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:necromancer",
+   "offset": 0.2
+  },
+  {
+   "type": "text",
+   "title": "Иссушенная марионетка",
+   "text": "Иссушенной марионеткой управляет её хозяин; она накладывает на врагов иссушение. Убейте хозяина, чтобы сломить её волю"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:wither_puppet",
+   "scale": 1.1
+  }
+ ]
+}

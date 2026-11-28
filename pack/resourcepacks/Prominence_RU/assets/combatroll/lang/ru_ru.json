@@ -1,0 +1,9 @@
+{
+ "combatroll.mod_name": "Боевой бросок",
+ "enchantment.combatroll.longfooted": "Длинный шаг",
+ "text.autoconfig.combatroll.option.client.keybindingLabelPosition": "Положение метки привязки клавиш",
+ "text.autoconfig.combatroll.option.client.showHUDInCreative": "Показать стрелку в творческом режиме",
+ "text.autoconfig.combatroll.option.client.showKeybinding": "Показать привязку клавиш в HUD",
+ "text.autoconfig.combatroll.option.client.showWhenFull": "Показывать стрелку, когда она заполнена",
+ "text.autoconfig.combatroll.title": "Боевой бросок"
+}

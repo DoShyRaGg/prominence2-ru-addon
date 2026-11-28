@@ -1,0 +1,13 @@
+name = "[TaCZ] Relics & Antiques"
+filename = "antiques_gunpack_v0.2.3.1_fix.zip"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "24a008c5a063ca997899c8fbada07191337d3f72"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8686207
+project-id = 1215254

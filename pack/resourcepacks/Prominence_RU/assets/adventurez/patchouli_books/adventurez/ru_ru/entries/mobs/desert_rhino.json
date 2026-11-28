@@ -1,0 +1,17 @@
+{
+ "name": "Пустынный носорог",
+ "icon": "adventurez:blackstone_golem_heart",
+ "category": "adventurez:mob_category",
+ "pages": [
+  {
+   "type": "text",
+   "text": "Пустынного носорога можно встретить в пустыне и у пустынных колодцев. Он агрессивен и побежит к вам, чтобы ударить рогом!"
+  },
+  {
+   "type": "entity",
+   "name": "Витрина",
+   "entity": "adventurez:desert_rhino",
+   "scale": 0.6
+  }
+ ]
+}

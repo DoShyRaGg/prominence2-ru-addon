@@ -1,0 +1,4 @@
+{
+ "commands.config.getwithtype": "Конфигурация для %s типа %s найдена в %s",
+ "commands.config.noconfig": "Конфиг для %s типа %s не найден"
+}

@@ -1,0 +1,16 @@
+{
+ "name": "Зелье уродства",
+ "icon": "enchanted:brew_of_the_grotesque",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Это зелье делает выпившего неузнаваемо уродливым, и ближайшие мобы к нему не подходят. $(br2)Кроме того, служит основой для большинства проклятий."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_the_grotesque"
+  }
+ ],
+ "read_by_default": true
+}

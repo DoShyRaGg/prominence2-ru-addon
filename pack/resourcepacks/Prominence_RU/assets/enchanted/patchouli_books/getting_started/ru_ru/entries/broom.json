@@ -1,0 +1,16 @@
+{
+ "name": "Метла",
+ "icon": "enchanted:broom",
+ "category": "enchanted:tools",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Метлой можно быстро смести мел, не тратя время на стирание."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:broom"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,10 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "prominence.anvil.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "mixins": ["RepairCostMixin"],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

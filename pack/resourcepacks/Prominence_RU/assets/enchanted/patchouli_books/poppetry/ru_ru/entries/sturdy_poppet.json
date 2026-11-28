@@ -1,0 +1,17 @@
+{
+ "name": "Прочные куколки",
+ "icon": "enchanted:sturdy_poppet",
+ "category": "enchanted:creating_poppets",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Прочная куколка — улучшенная версия, которую можно использовать дважды. Её можно использовать в прялке вместо обычной куколки.$(br2)Прочные куколки никогда не срабатывают впустую."
+  },
+  {
+   "type": "enchanted:spinning_wheel_recipe",
+   "recipe": "enchanted:spinning/sturdy_poppet"
+  }
+ ],
+ "read_by_default": false,
+ "priority": false
+}

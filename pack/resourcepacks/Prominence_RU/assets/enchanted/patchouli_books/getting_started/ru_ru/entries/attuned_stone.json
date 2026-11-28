@@ -1,0 +1,16 @@
+{
+ "name": "Настроенный камень",
+ "icon": "enchanted:attuned_stone",
+ "category": "enchanted:crafting_materials",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Настроенный камень — алмаз, изменённый для большего магического сродства. Его можно зарядить и использовать как переносной запас силы алтаря, чтобы колдовать магию кругов без алтаря; также он нужен для многих магических инструментов."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:attuned_stone"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,1102 @@
+{
+	autofocus_id: "50B2248FFAD44073"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "odds_and_ends"
+	group: "170A3A84B9870F64"
+	icon: "supplementaries:jar"
+	id: "6CEC6A82C5A22F24"
+	images: [
+		{
+			height: 1.6d
+			image: "supplementaries:textures/item/rope.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: -6.43d
+			y: -6.41d
+		}
+		{
+			height: 1.6d
+			image: "supplementaries:textures/item/bomb.png"
+			rotation: 0.0d
+			width: 1.6d
+			x: 7.38d
+			y: 6.43d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.355a084f2d86}"
+				""
+				"{prominence.quest.fb21ec63ccbc}"
+				""
+				"{prominence.quest.b355c3ca6eb1}"
+			]
+			icon: "supplementaries:jar"
+			id: "50B2248FFAD44073"
+			rewards: [{
+				id: "4DF1EF4326C43899"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.54fa3f960ab4}"
+			tasks: [{
+				id: "0CDB536AF882871C"
+				title: "{prominence.quest.24783ede2d4c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.768bc8fe83e2}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: [
+				"{prominence.quest.c76ce7fbb74e}"
+				""
+				"{prominence.quest.c5fddbe94869}"
+				""
+				"{prominence.quest.3cc711b3eccd}"
+			]
+			id: "57096D91E456D731"
+			rewards: [{
+				id: "46955CE9DCD8DCD9"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.15afdac842ff}"
+			tasks: [{
+				id: "10550DBE0A732CF0"
+				item: "supplementaries:jar"
+				type: "item"
+			}]
+			title: "{prominence.quest.9e1d7e32872e}"
+			x: 0.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["57096D91E456D731"]
+			description: ["{prominence.quest.5d029b744504}"]
+			hide_until_deps_visible: true
+			id: "46FA10A902F02008"
+			rewards: [{
+				id: "25188A298660D51E"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "25D485D2BBDE5F5F"
+				item: "supplementaries:sack"
+				type: "item"
+			}]
+			title: "{prominence.quest.3f2a09929a97}"
+			x: -1.49d
+			y: -5.42d
+		}
+		{
+			dependencies: ["46FA10A902F02008"]
+			description: ["{prominence.quest.2f62a0e81876}"]
+			hide_until_deps_visible: true
+			id: "7002E1589E909202"
+			rewards: [{
+				id: "5FE9262D057B76D3"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "6E98A420F73D14CB"
+				item: "supplementaries:safe"
+				type: "item"
+			}]
+			title: "{prominence.quest.c6eea0560cd6}"
+			x: -2.99d
+			y: -5.83d
+		}
+		{
+			dependencies: ["7002E1589E909202"]
+			description: ["{prominence.quest.825ef8b7fcbe}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:key"
+			id: "6C90E48205897A6C"
+			rewards: [{
+				id: "315F418B3BAC91E2"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "2A172025EFD87283"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:key"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:lock_block"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.5d6283b5bf77}"
+			x: -4.48d
+			y: -6.25d
+		}
+		{
+			dependencies: ["57096D91E456D731"]
+			description: ["{prominence.quest.be78a57fcbae}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:item_shelf"
+			id: "7133CF5C02D8A831"
+			rewards: [{
+				id: "3182359E35902916"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "7ACFB7C94358CEAF"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:item_shelf"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:pedestal"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:hat_stand"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:notice_board"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.9131ac50c974}"
+			x: -0.65d
+			y: -6.41d
+		}
+		{
+			dependencies: ["57096D91E456D731"]
+			description: ["{prominence.quest.e11803e34b53}"]
+			hide_until_deps_visible: true
+			id: "32329A043E5D77E2"
+			rewards: [{
+				id: "79A73A05CA3E16AC"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "459292C0668DA8E4"
+				item: "supplementaries:cage"
+				type: "item"
+			}]
+			title: "{prominence.quest.0fe051e1fb44}"
+			x: 0.65d
+			y: -6.41d
+		}
+		{
+			dependencies: ["57096D91E456D731"]
+			description: ["{prominence.quest.27d7f1a5189b}"]
+			hide_until_deps_visible: true
+			id: "70A5297B783085BB"
+			rewards: [{
+				id: "5BECD5199C4EF8FC"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "16874224DE480D3D"
+				item: "supplementaries:lunch_basket"
+				type: "item"
+			}]
+			title: "{prominence.quest.d76f8d502729}"
+			x: 1.49d
+			y: -5.42d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: [
+				"{prominence.quest.a85403797f93}"
+				""
+				"{prominence.quest.03423a1ac382}"
+			]
+			id: "0EB2006295AE8EF3"
+			rewards: [{
+				id: "28AEF2CDAE295A4C"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.6cf97c1f408e}"
+			tasks: [{
+				id: "524899A576DECBE4"
+				item: "supplementaries:rope"
+				type: "item"
+			}]
+			title: "{prominence.quest.2cec0aecf3f5}"
+			x: 3.94d
+			y: -3.07d
+		}
+		{
+			dependencies: ["0EB2006295AE8EF3"]
+			description: [
+				"{prominence.quest.e7b8330c6f92}"
+				""
+				"{prominence.quest.2ace4b66c660}"
+			]
+			hide_until_deps_visible: true
+			id: "62F9B04D6C461559"
+			rewards: [{
+				id: "26A3E6D2231615B2"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "6C43FDF63F8DC98B"
+				item: "supplementaries:pulley_block"
+				type: "item"
+			}]
+			title: "{prominence.quest.ba41903d01ed}"
+			x: 4.65d
+			y: -4.45d
+		}
+		{
+			dependencies: ["62F9B04D6C461559"]
+			description: ["{prominence.quest.5f7d121c63a6}"]
+			hide_until_deps_visible: true
+			id: "2675B8C3FC79A9DE"
+			rewards: [{
+				id: "1F3644085770D18F"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "384D23741286C359"
+				item: "supplementaries:crank"
+				type: "item"
+			}]
+			title: "{prominence.quest.25cabb1442cd}"
+			x: 5.36d
+			y: -5.83d
+		}
+		{
+			dependencies: ["0EB2006295AE8EF3"]
+			description: ["{prominence.quest.4667c5d19b05}"]
+			hide_until_deps_visible: true
+			id: "26FEABFC19AD77A7"
+			rewards: [{
+				id: "7393C039B901DFB4"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "248BEE3612F35414"
+				item: {
+					Count: 1
+					id: "supplementaries:rope_arrow"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.1d7ec258e2ba}"
+			x: 5.45d
+			y: -3.43d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: [
+				"{prominence.quest.810abfd7e137}"
+				""
+				"{prominence.quest.b8b78789fb56}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "66836B1656121962"
+			rewards: [{
+				id: "33D9C39ADB56F74C"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.fad3fe4df395}"
+			tasks: [{
+				id: "25587C86CBEFBA5E"
+				title: "{prominence.quest.a0bfb8e59e6c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.d24b7eade772}"
+			x: 4.75d
+			y: 1.55d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.9507a65559e3}"]
+			hide_until_deps_visible: true
+			id: "4FDCC3DCA754F14E"
+			rewards: [{
+				id: "280B43A01421F116"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "2E32E6B6DB41EB83"
+				item: "supplementaries:faucet"
+				type: "item"
+			}]
+			title: "{prominence.quest.152662ed1592}"
+			x: 5.12d
+			y: -1.06d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.9295a2165911}"]
+			hide_until_deps_visible: true
+			id: "24320D253DC20915"
+			rewards: [{
+				id: "579CD7BF75C05EB3"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "5CB04C002A6A39D3"
+				item: "supplementaries:turn_table"
+				type: "item"
+			}]
+			title: "{prominence.quest.672d9e1f8b66}"
+			x: 6.33d
+			y: -0.56d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.3fea6ba201ac}"]
+			hide_until_deps_visible: true
+			id: "52CBF81F79DFBD26"
+			rewards: [{
+				id: "4F1D0C7C79EBAD7D"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "3EE9B7A613103F3C"
+				item: "supplementaries:hourglass"
+				type: "item"
+			}]
+			title: "{prominence.quest.07f484e89e3e}"
+			x: 7.14d
+			y: 0.45d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.9b71f8b38a76}"]
+			hide_until_deps_visible: true
+			id: "44F9F0F48EFE5539"
+			rewards: [{
+				id: "2BADD37F9EF64729"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "5E8ED35E52944B34"
+				item: "supplementaries:crystal_display"
+				type: "item"
+			}]
+			title: "{prominence.quest.a92745ef7624}"
+			x: 7.38d
+			y: 1.73d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.d434700c89db}"]
+			hide_until_deps_visible: true
+			id: "6D90670B9C1D77D4"
+			rewards: [{
+				id: "2C6097F26F9FA6FC"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "103D489230117AAF"
+				item: "supplementaries:bellows"
+				type: "item"
+			}]
+			title: "{prominence.quest.c8243b04edca}"
+			x: 6.98d
+			y: 2.96d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: [
+				"{prominence.quest.defafbed6c58}"
+				""
+				"{prominence.quest.98e8f1ddd40e}"
+			]
+			hide_until_deps_visible: true
+			id: "6245A8D5F8F9C8D4"
+			rewards: [{
+				id: "633FE31C5D861BA5"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "7E50B9EA0BAEA53C"
+				item: "supplementaries:spring_launcher"
+				type: "item"
+			}]
+			title: "{prominence.quest.7ec9ef53162f}"
+			x: 6.03d
+			y: 3.85d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.fc61500922ad}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:wind_vane"
+			id: "1E53CA0627C9CC74"
+			rewards: [{
+				id: "1E5960F945E38467"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "7AB59AC91072974D"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:wind_vane"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:clock_block"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.902f749ade7c}"
+			x: 4.78d
+			y: 4.19d
+		}
+		{
+			dependencies: ["66836B1656121962"]
+			description: ["{prominence.quest.947747cf711e}"]
+			hide_until_deps_visible: true
+			id: "63A71EA435D6E741"
+			rewards: [{
+				id: "33045D7AF6B80A64"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "171088B301E7825D"
+				item: "supplementaries:speaker_block"
+				type: "item"
+			}]
+			title: "{prominence.quest.8a83f7099a3b}"
+			x: 3.51d
+			y: 3.88d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: ["{prominence.quest.3b2797752952}"]
+			id: "4F13F9413DD033FD"
+			rewards: [{
+				id: "3205646F48F4EB13"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.ace7ba53c099}"
+			tasks: [{
+				id: "1D07ACD2E236EAF1"
+				item: {
+					Count: 1
+					id: "supplementaries:slingshot"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.30909053d227}"
+			x: 0.94d
+			y: 4.91d
+		}
+		{
+			dependencies: ["4F13F9413DD033FD"]
+			description: ["{prominence.quest.d48a4f4be0ca}"]
+			hide_until_deps_visible: true
+			id: "37BBC8D5A5343C40"
+			rewards: [{
+				id: "4571F8E58075080D"
+				type: "xp"
+				xp: 100
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "62B7EED3BC46B56B"
+				item: "supplementaries:quiver"
+				type: "item"
+			}]
+			title: "{prominence.quest.52ba0c5e7026}"
+			x: 2.4d
+			y: 4.38d
+		}
+		{
+			dependencies: ["4F13F9413DD033FD"]
+			description: ["{prominence.quest.412cfd020a46}"]
+			hide_until_deps_visible: true
+			id: "72145D66B104A1B8"
+			rewards: [{
+				id: "1EA54F4C2FA492D8"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "511AF092E2746B6F"
+				item: {
+					Count: 1
+					id: "supplementaries:flute"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.14df6ecbe5be}"
+			x: 2.29d
+			y: 5.68d
+		}
+		{
+			dependencies: ["4F13F9413DD033FD"]
+			description: ["{prominence.quest.3e5fa28adfb7}"]
+			hide_until_deps_visible: true
+			id: "44D1C6E3256EF4AB"
+			rewards: [{
+				id: "17DF3A4EA991D499"
+				type: "xp"
+				xp: 75
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "3DB7D8B688D6D5DF"
+				item: "supplementaries:soap"
+				type: "item"
+			}]
+			title: "{prominence.quest.c740969b60b7}"
+			x: 1.23d
+			y: 6.43d
+		}
+		{
+			dependencies: ["4F13F9413DD033FD"]
+			description: ["{prominence.quest.d91f7dcd5041}"]
+			hide_until_deps_visible: true
+			id: "75E2620FAD25A53C"
+			rewards: [{
+				id: "510F01985A630EB0"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "2074322676275A29"
+				item: {
+					Count: 1
+					id: "supplementaries:wrench"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.d0e410ca11db}"
+			x: -0.03d
+			y: 6.12d
+		}
+		{
+			dependencies: ["4F13F9413DD033FD"]
+			description: ["{prominence.quest.e9e7f0c2eb39}"]
+			hide_until_deps_visible: true
+			id: "2D3969F784862DBB"
+			rewards: [{
+				id: "26F59F49C71BD325"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "599914088236393E"
+				item: "supplementaries:altimeter"
+				type: "item"
+			}]
+			title: "{prominence.quest.91c270a7cc8a}"
+			x: -0.61d
+			y: 4.96d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: [
+				"{prominence.quest.31c1e24b8eba}"
+				""
+				"{prominence.quest.440d1269d514}"
+			]
+			icon: "supplementaries:bomb"
+			id: "7B4A9161F53B560D"
+			rewards: [{
+				id: "29B0D5B52672A483"
+				type: "xp"
+				xp: 100
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.257ad113493f}"
+			tasks: [{
+				id: "42CFAAB8965D0D2C"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:bomb"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:bomb_blue"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:bomb_spiky"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.08aad0703883}"
+			x: -2.94d
+			y: 4.04d
+		}
+		{
+			dependencies: ["7B4A9161F53B560D"]
+			description: [
+				"{prominence.quest.93c045d7c1ce}"
+				""
+				"{prominence.quest.56206dbc39ad}"
+			]
+			hide_until_deps_visible: true
+			id: "30C85EE7B0A1615B"
+			rewards: [{
+				id: "57E20356D15FB80A"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "5DC6C3700C22143C"
+				item: "supplementaries:cannon"
+				type: "item"
+			}]
+			title: "{prominence.quest.f297a7234b8d}"
+			x: -3.24d
+			y: 5.57d
+		}
+		{
+			dependencies: ["7B4A9161F53B560D"]
+			description: ["{prominence.quest.725b45e153a4}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:confetti_popper"
+			id: "6362A048474766B4"
+			rewards: [{
+				id: "16208957167CEF2F"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "65828B218CC2E225"
+				item: "supplementaries:confetti_popper"
+				type: "item"
+			}]
+			title: "{prominence.quest.091d1783325f}"
+			x: -4.29d
+			y: 4.8d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: ["{prominence.quest.a9d2fb336bdd}"]
+			icon: "supplementaries:globe"
+			id: "51087DD8C83E3EEB"
+			rewards: [{
+				id: "71D42112A8EB6418"
+				type: "xp"
+				xp: 75
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.08e063b9508e}"
+			tasks: [{
+				id: "6CC19934D0A511D6"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:flag_red"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:globe"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:sign_post_oak"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:flower_box"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:candle_holder"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:doormat"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.b7ed4794cc19}"
+			x: -4.93d
+			y: 0.83d
+		}
+		{
+			dependencies: ["51087DD8C83E3EEB"]
+			description: ["{prominence.quest.ca3bac50c824}"]
+			hide_until_deps_visible: true
+			id: "5886D4FEDC41A51A"
+			rewards: [{
+				id: "75AB3BC82E5EA139"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "1E233DA14714D491"
+				item: "supplementaries:blackboard"
+				type: "item"
+			}]
+			title: "{prominence.quest.2e4f1bd27441}"
+			x: -5.1d
+			y: 2.37d
+		}
+		{
+			dependencies: ["51087DD8C83E3EEB"]
+			description: ["{prominence.quest.653daeefc688}"]
+			hide_until_deps_visible: true
+			id: "6D6393EC001E72FC"
+			rewards: [{
+				id: "1521F4AC2E64A4C5"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "5F1785FF7E64C5FB"
+				item: "supplementaries:planter"
+				type: "item"
+			}]
+			title: "{prominence.quest.b3ab0325b2ea}"
+			x: -6.21d
+			y: 1.7d
+		}
+		{
+			dependencies: ["51087DD8C83E3EEB"]
+			description: ["{prominence.quest.a468994d6755}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:present"
+			id: "56A19649033A6F42"
+			rewards: [{
+				id: "454CC85B5BAF0C3A"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "12440F746F28C437"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:present"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:trapped_present"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.3b76429df6a7}"
+			x: -6.43d
+			y: 0.42d
+		}
+		{
+			dependencies: ["51087DD8C83E3EEB"]
+			description: ["{prominence.quest.036a9a335491}"]
+			hide_until_deps_visible: true
+			icon: "supplementaries:urn"
+			id: "2F0F0C175DD34280"
+			rewards: [{
+				id: "20238FA0828CA421"
+				type: "xp"
+				xp: 50
+			}]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "427C83E24C46954F"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "supplementaries:urn"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:ash"
+							}
+							{
+								Count: 1b
+								id: "supplementaries:antique_ink"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "{prominence.quest.eec670067ac4}"
+			x: -5.59d
+			y: -0.58d
+		}
+		{
+			dependencies: ["50B2248FFAD44073"]
+			description: ["{prominence.quest.b3e65795980e}"]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "66E54286ADA60759"
+			rewards: [{
+				id: "2922EFFE99D079BA"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.1594cb5f9968}"
+			tasks: [{
+				id: "6D500FA63AB8ED42"
+				title: "{prominence.quest.a0bfb8e59e6c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.4f8d68e3fd33}"
+			x: -3.94d
+			y: -3.07d
+		}
+		{
+			dependencies: ["66E54286ADA60759"]
+			description: ["{prominence.quest.191aafda5940}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "34CD315DD6CB7588"
+			rewards: [{
+				id: "17728723FC242E08"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "3B3E7E8ED1A5DC4F"
+				title: "{prominence.quest.a0bfb8e59e6c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.e71863b7be6d}"
+			x: -5.46d
+			y: -2.76d
+		}
+		{
+			dependencies: ["66E54286ADA60759"]
+			description: ["{prominence.quest.c65d6c750d94}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "3D71CDCEED572209"
+			rewards: [{
+				id: "79EAC50FE88B7658"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "73E2A14FD6F4EAA1"
+				title: "{prominence.quest.a0bfb8e59e6c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.9d1b8f065cc5}"
+			x: -5.17d
+			y: -4.03d
+		}
+		{
+			dependencies: ["66E54286ADA60759"]
+			description: [
+				"{prominence.quest.f880841f6946}"
+				"{prominence.quest.da703a2d801e}"
+				"{prominence.quest.77df4b13b5a7}"
+				"{prominence.quest.f086b4761705}"
+				"{prominence.quest.1e6c109a9f81}"
+				"{prominence.quest.b52de8fb29b2}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "60C5BDB64A1D8E5D"
+			rewards: [{
+				id: "6C2E971CD1F8AD5D"
+				type: "xp"
+				xp: 25
+			}]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [{
+				id: "6C69A9E3AA3358C5"
+				title: "{prominence.quest.a0bfb8e59e6c}"
+				type: "checkmark"
+			}]
+			title: "{prominence.quest.2c380bc52668}"
+			x: -4.01d
+			y: -4.62d
+		}
+	]
+	title: "{prominence.quest.96b26aed8003}"
+}

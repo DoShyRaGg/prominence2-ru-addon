@@ -1,0 +1,758 @@
+{
+	autofocus_id: "41DE77A3C972C144"
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "firearms"
+	group: "5EA21B61C2E147CB"
+	icon: {
+		Count: 1
+		id: "tacz:modern_kinetic_gun"
+		tag: {
+			GunId: "hamster:colt1873"
+		}
+	}
+	id: "45C232039B28FCA4"
+	images: [ ]
+	order_index: 8
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"{prominence.quest.047b59abe76b}"
+				""
+				"{prominence.quest.456988b7db4a}"
+				""
+				"{prominence.quest.7f323b81650e}"
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "hamster:colt1873"
+				}
+			}
+			id: "41DE77A3C972C144"
+			rewards: [
+				{
+					id: "5FC0804AFB4295A5"
+					type: "xp"
+					xp: 50
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "{prominence.quest.d90883362a17}"
+			tasks: [
+				{
+					id: "712F6F09B428DC24"
+					title: "{prominence.quest.1d15ecae76f4}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.095b822f3b52}"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["41DE77A3C972C144"]
+			description: [
+				"{prominence.quest.ef9c38ebbbe1}"
+				""
+				"{prominence.quest.389b343692c1}"
+			]
+			icon: "tacz:gun_smith_table"
+			id: "7B7779442E1AA6D2"
+			rewards: [
+				{
+					id: "59B96A0F953B3DEF"
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.813299afb83d}"
+			tasks: [
+				{
+					id: "295F9C77FF09651D"
+					item: "tacz:gun_smith_table"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2c2d533abcc8}"
+			x: -0.0d
+			y: -3.4d
+		}
+		{
+			dependencies: ["41DE77A3C972C144"]
+			description: [
+				"{prominence.quest.856c1c810a9b}"
+				""
+				"{prominence.quest.f7a73a829109}"
+				""
+				"{prominence.quest.617214c4028a}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "2D367CDB2610FF9B"
+			rewards: [
+				{
+					id: "4B13EFB733004C11"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "7E8BC5B894D85864"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.2eeec4e73a7c}"
+			x: 2.97d
+			y: 1.66d
+		}
+		{
+			dependencies: ["41DE77A3C972C144"]
+			description: [
+				"{prominence.quest.ef1ecd2bde5f}"
+				""
+				"{prominence.quest.d3b37fd55bc1}"
+				""
+				"{prominence.quest.6286156f2a45}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "7FCE5516A8394E57"
+			rewards: [
+				{
+					id: "5DA94EF02997A835"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "1CFA7A177E3D8684"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.2ab5d34a439e}"
+			x: 0.0d
+			y: 3.4d
+		}
+		{
+			dependencies: ["7FCE5516A8394E57"]
+			description: [
+				"{prominence.quest.1ad219d067e2}"
+				""
+				"{prominence.quest.8ef7d473be05}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "30B5C91DD7082785"
+			rewards: [
+				{
+					id: "32E8C21B0E939CD0"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "circle"
+			size: 0.85d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "65C3584636D5B4A3"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.e5bff57b0afc}"
+			x: 0.0d
+			y: 4.95d
+		}
+		{
+			dependencies: ["41DE77A3C972C144"]
+			description: [
+				"{prominence.quest.d47b92d87228}"
+				""
+				"{prominence.quest.6370e342e041}"
+				""
+				"{prominence.quest.4595eb36e783}"
+				""
+				"{prominence.quest.f0cc668ab48a}"
+			]
+			icon: {
+				Count: 1
+				id: "ftbquests:custom_icon"
+				tag: {
+					Icon: "ftblibrary:icons/info_gray"
+				}
+			}
+			id: "2D7E6417B413B82B"
+			rewards: [
+				{
+					id: "49BE949A83AB7A97"
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "diamond"
+			size: 1.4d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "742B398B112BA13E"
+					title: "{prominence.quest.a0bfb8e59e6c}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.20a0f62e40bc}"
+			x: -2.97d
+			y: 1.66d
+		}
+		{
+			dependencies: ["7B7779442E1AA6D2"]
+			description: [
+				"{prominence.quest.3577404aac65}"
+				""
+				"{prominence.quest.f8a711014cfb}"
+			]
+			hide_until_deps_visible: true
+			icon: "tacz:ammo"
+			id: "5DCA219E25F4AA59"
+			rewards: [
+				{
+					id: "547B1B23F20E1A85"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.601d3a1a4b0e}"
+			tasks: [
+				{
+					id: "5DAC041FA531DD71"
+					item: "tacz:ammo"
+					match_nbt: false
+					title: "{prominence.quest.1e46b0059fad}"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.db9c1c03e176}"
+			x: -1.53d
+			y: -3.15d
+		}
+		{
+			dependencies: ["5DCA219E25F4AA59"]
+			description: ["{prominence.quest.cb5fda371784}"]
+			hide_until_deps_visible: true
+			icon: "tacz:ammo_box"
+			id: "5941FEB7519CF258"
+			rewards: [
+				{
+					id: "3BA763E0B6D7CDB4"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2A3DEF0F4CDE030C"
+					item: "tacz:ammo_box"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.8e54b6b9d393}"
+			x: -2.82d
+			y: -2.29d
+		}
+		{
+			dependencies: ["7B7779442E1AA6D2"]
+			description: ["{prominence.quest.bb499fa59ca3}"]
+			hide_until_deps_visible: true
+			icon: "tacz:attachment"
+			id: "5261A66DE3FFED4F"
+			rewards: [
+				{
+					id: "3C12F6EEF9444C87"
+					type: "xp"
+					xp: 75
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.66c63baaac9a}"
+			tasks: [
+				{
+					id: "69C443941D13E84C"
+					item: "tacz:attachment"
+					match_nbt: false
+					title: "{prominence.quest.3cff08a0bdec}"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.2e3a2b4d058b}"
+			x: -1.18d
+			y: -4.4d
+		}
+		{
+			dependencies: ["7B7779442E1AA6D2"]
+			description: ["{prominence.quest.39f996ab230c}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "antiques:gew71"
+				}
+			}
+			id: "44574050E42F5616"
+			rewards: [
+				{
+					id: "26B59338BFBFFD4C"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.393f6f060308}"
+			tasks: [
+				{
+					id: "2939A05792D21583"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "antiques:gew71"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.5a13faf67ad9}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.6b62f99cff5a}"
+			x: -0.0d
+			y: -4.95d
+		}
+		{
+			dependencies: ["44574050E42F5616"]
+			description: ["{prominence.quest.f4b1db4f4e2a}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "hamster:colt1873"
+				}
+			}
+			id: "6F80EFD0E4BC0BAB"
+			rewards: [
+				{
+					id: "7C139CFDD78275C8"
+					type: "xp"
+					xp: 150
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.c9a1bcafd882}"
+			tasks: [
+				{
+					id: "2977EBCE9AB67B8A"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "hamster:colt1873"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.4ad53f974e6a}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.a401177c3e6c}"
+			x: -0.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["6F80EFD0E4BC0BAB"]
+			description: ["{prominence.quest.ef73977a6176}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "hamster:madsen"
+				}
+			}
+			id: "3258C3D0BEA6CD55"
+			rewards: [
+				{
+					id: "2D9C43946BCB4EC5"
+					type: "xp"
+					xp: 250
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "2C7DC00F5B5146BE"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "hamster:madsen"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.3266145d194e}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.f59de83febd6}"
+			x: -0.0d
+			y: -8.05d
+		}
+		{
+			dependencies: ["7B7779442E1AA6D2"]
+			description: ["{prominence.quest.019e3cd5fbbc}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "tacz:ak47"
+				}
+			}
+			id: "35D57410CE3851E2"
+			rewards: [
+				{
+					id: "367EFF4E5D077A6C"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.cad9186ffcab}"
+			tasks: [
+				{
+					id: "555D95B49EC80BD6"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "tacz:ak47"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.b9b496de9455}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.a8b2d2d904fa}"
+			x: 1.18d
+			y: -4.4d
+		}
+		{
+			dependencies: ["7B7779442E1AA6D2"]
+			description: [
+				"{prominence.quest.96bdb5a6ebc4}"
+				""
+				"{prominence.quest.fd108495bf43}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:workbench_b"
+				tag: {
+					BlockId: "zeta:terminal"
+				}
+			}
+			id: "5A8EC1F19FD8A6FF"
+			rewards: [
+				{
+					id: "22103925C3958195"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.11a1b0f1c81e}"
+			tasks: [
+				{
+					id: "4E89E669022EC538"
+					item: {
+						Count: 1
+						id: "tacz:workbench_b"
+						tag: {
+							BlockId: "zeta:terminal"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.960e8d4bb379}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.03b0d636e210}"
+			x: 1.53d
+			y: -3.15d
+		}
+		{
+			dependencies: ["5A8EC1F19FD8A6FF"]
+			description: [
+				"{prominence.quest.92219a1a2b1d}"
+				""
+				"{prominence.quest.eb76a9689cb3}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "zeta:p4"
+				}
+			}
+			id: "10B487400E2809D3"
+			rewards: [
+				{
+					id: "2EA9DBD7C49411DE"
+					type: "xp"
+					xp: 250
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					count: 6
+					id: "306B069F4098603C"
+					item: "ad_astra:desh_ingot"
+					type: "item"
+				}
+				{
+					id: "18AEE7AF5BDBB3BB"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "zeta:p4"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.d218b5858091}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.a90f9dae145f}"
+			x: 3.06d
+			y: -2.91d
+		}
+		{
+			dependencies: ["10B487400E2809D3"]
+			description: ["{prominence.quest.abd862360038}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "zeta:br_14"
+				}
+			}
+			id: "1BABFCB04735C461"
+			rewards: [
+				{
+					id: "1E4EE8046A30BB71"
+					type: "xp"
+					xp: 400
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					count: 8
+					id: "46A71F7FE12B9B73"
+					item: "ad_astra:ostrum_ingot"
+					type: "item"
+				}
+				{
+					id: "71593A589BC3370A"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "zeta:br_14"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.122ecbd07384}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.660e6e7cddc0}"
+			x: 4.59d
+			y: -2.66d
+		}
+		{
+			dependencies: ["1BABFCB04735C461"]
+			description: [
+				"{prominence.quest.90811803c862}"
+				""
+				"{prominence.quest.c94b62d5e42a}"
+			]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "zeta:las98"
+				}
+			}
+			id: "1A73BC94A3DBF5E9"
+			rewards: [
+				{
+					id: "2CF56D113A52AB89"
+					type: "xp"
+					xp: 600
+				}
+			]
+			shape: "pentagon"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					count: 10
+					id: "561BDAEBA89E6CBC"
+					item: "ad_astra:calorite_ingot"
+					type: "item"
+				}
+				{
+					id: "7D49A885F5A21EE8"
+					item: {
+						Count: 1
+						id: "tacz:modern_kinetic_gun"
+						tag: {
+							GunId: "zeta:las98"
+						}
+					}
+					match_nbt: true
+					title: "{prominence.quest.021de531b6e5}"
+					type: "item"
+					weak_nbt_match: true
+				}
+			]
+			title: "{prominence.quest.43fb31704454}"
+			x: 6.12d
+			y: -2.41d
+		}
+		{
+			dependencies: ["5DCA219E25F4AA59"]
+			description: [
+				"{prominence.quest.874b3cad8599}"
+				""
+				"{prominence.quest.d5da92ce6d9b}"
+			]
+			hide_until_deps_visible: true
+			icon: "create:mechanical_press"
+			id: "5F49B066A288F965"
+			rewards: [
+				{
+					id: "2CBC812302D54CD6"
+					type: "xp"
+					xp: 200
+				}
+			]
+			size: 1.0d
+			subtitle: "{prominence.quest.584bf06182e9}"
+			tasks: [
+				{
+					id: "56B69CC1921071D1"
+					item: "create:mechanical_press"
+					type: "item"
+				}
+				{
+					id: "492BB657DFD4D10F"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "{prominence.quest.5f67fa92e153}"
+			x: -3.02d
+			y: -3.57d
+		}
+		{
+			dependencies: [
+				"1A73BC94A3DBF5E9"
+				"3258C3D0BEA6CD55"
+			]
+			description: ["{prominence.quest.9411c2af56d4}"]
+			hide_until_deps_visible: true
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunId: "zeta:m1000"
+				}
+			}
+			id: "4D8B6B425DB0E20E"
+			rewards: [
+				{
+					id: "2D875271E2A1B982"
+					type: "xp"
+					xp: 1000
+				}
+			]
+			shape: "gear"
+			size: 1.0d
+			subtitle: "{prominence.quest.955003135088}"
+			tasks: [
+				{
+					id: "75E0ABD5CB2EFD91"
+					title: "{prominence.quest.caa25a7b5f9f}"
+					type: "checkmark"
+				}
+			]
+			title: "{prominence.quest.3a90217c242c}"
+			x: 7.65d
+			y: -2.16d
+		}
+	]
+	title: "{prominence.quest.fa9d9b767451}"
+}

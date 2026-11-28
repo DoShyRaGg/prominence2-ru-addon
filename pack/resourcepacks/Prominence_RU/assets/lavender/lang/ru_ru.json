@@ -1,0 +1,113 @@
+{
+ "item.lavender.dynamic_book": "Книга",
+ "text.lavender.book.back": [
+  "Назад\n",
+  {
+   "color": "gray",
+   "text": "Shift+клик — на главную"
+  }
+ ],
+ "text.lavender.book.bookmark.add": "Добавить закладку",
+ "text.lavender.book.bookmark.remove_hint": {
+  "color": "dark_gray",
+  "text": "Shift+клик — удалить"
+ },
+ "text.lavender.book.click_to_open": {
+  "color": "dark_gray",
+  "text": "Нажмите, чтобы открыть: "
+ },
+ "text.lavender.book.next": [
+  "Следующая страница\n",
+  {
+   "color": "gray",
+   "text": "↑ Прокрутка вверх"
+  }
+ ],
+ "text.lavender.book.previous": [
+  "Предыдущая страница\n",
+  {
+   "color": "gray",
+   "text": "↓ Прокрутка вниз"
+  }
+ ],
+ "text.lavender.book.reload": "Перезагрузить",
+ "text.lavender.book.unlock_progress": [
+  {
+   "color": "dark_gray",
+   "font": "minecraft:uniform",
+   "text": "Открыто: "
+  },
+  {
+   "index": 0
+  },
+  {
+   "text": "/"
+  },
+  {
+   "index": 1
+  }
+ ],
+ "text.lavender.categories": "Категории",
+ "text.lavender.entry.locked": {
+  "color": "gray",
+  "font": "minecraft:uniform",
+  "text": "Закрыто"
+ },
+ "text.lavender.entry_hud.click_to_view": {
+  "color": "gray",
+  "text": "Нажмите, чтобы открыть"
+ },
+ "text.lavender.entry_hud.sneak_to_view": {
+  "color": "gray",
+  "text": "Присядьте, чтобы открыть"
+ },
+ "text.lavender.entry_tooltip": [
+  {
+   "color": "dark_gray",
+   "text": "Удерживайте "
+  },
+  {
+   "color": "gold",
+   "text": "Alt "
+  }
+ ],
+ "text.lavender.index": "Индекс",
+ "text.lavender.index_category": "Все записи",
+ "text.lavender.index_category.title": "Записи",
+ "text.lavender.invalid_internal_link": [
+  {
+   "color": "red",
+   "text": "Неверная внутренняя ссылка: "
+  },
+  {
+   "color": "gray",
+   "index": 0
+  }
+ ],
+ "text.lavender.keybind_tooltip": [
+  {
+   "text": "Клавиша:\n "
+  },
+  {
+   "color": "gray",
+   "index": 0
+  },
+  {
+   "color": "dark_gray",
+   "text": " > "
+  },
+  {
+   "color": "gray",
+   "index": 1
+  }
+ ],
+ "text.lavender.locked_internal_link": {
+  "color": "gray",
+  "text": "Закрыто"
+ },
+ "text.lavender.structure_component.all_layers_tooltip": "Все слои",
+ "text.lavender.structure_component.hide_hint": "❌ Нажмите, чтобы скрыть",
+ "text.lavender.structure_component.layer_tooltip": "Слой: %d",
+ "text.lavender.structure_component.place_hint": "⚓ Нажмите, чтобы разместить",
+ "text.lavender.structure_hud.completion": "%s: %s / %s"
+}

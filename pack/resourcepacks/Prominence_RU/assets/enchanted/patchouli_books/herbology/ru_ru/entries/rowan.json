@@ -1,0 +1,29 @@
+{
+ "name": "Рябина",
+ "icon": "enchanted:textures/block/rowan_sapling.png",
+ "category": "enchanted:mutated_plants",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Рябина — небольшое листопадное дерево из Европы — находит много применений в колдовстве и оккультизме.$(br2)Магическое сродство рябины редко встречается у других деревьев; считается, что она защищает от злых существ.$(br2)$(bold)Добыча:$()$(br)Мутирует из небольших растений."
+  },
+  {
+   "type": "patchouli:multiblock",
+   "enable_visualize": false,
+   "multiblock": {
+    "mapping": {
+     "0": "enchanted:rowan_sapling"
+    },
+    "pattern": [
+     [
+      "0"
+     ],
+     [
+      " "
+     ]
+    ]
+   }
+  }
+ ],
+ "read_by_default": true
+}

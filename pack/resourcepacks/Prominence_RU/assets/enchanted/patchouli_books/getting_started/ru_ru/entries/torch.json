@@ -1,0 +1,16 @@
+{
+ "name": "Улучшения факелов",
+ "icon": "enchanted:candelabra",
+ "category": "enchanted:altars",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "На алтарь можно поставить одно улучшение из категории факелов. Их бонусы:$(br2)$(bold)Факел$() +0.5x восстановление$(br)$(bold)Свеча$() +1x восстановление$(br)$(bold)Канделябр$() +2x восстановление"
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:candelabra"
+  }
+ ],
+ "read_by_default": true
+}

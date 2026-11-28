@@ -1,0 +1,17 @@
+{
+ "name": "Наполнение метлы",
+ "icon": "enchanted:enchanted_broomstick",
+ "category": "enchanted:infusion",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Broom Infusion",
+   "text": "Наделяет обычную метлу силой полёта, чтобы ведьма или колдун могли на ней летать.$(br2)Управление по умолчанию: WASD, Пробел/Левый Ctrl и C/V."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:infusion_broom"
+  }
+ ],
+ "read_by_default": true
+}

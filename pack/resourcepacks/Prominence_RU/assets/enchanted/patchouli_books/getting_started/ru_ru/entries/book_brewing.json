@@ -1,0 +1,17 @@
+{
+ "name": "Колдовство: Зельеварение",
+ "icon": "patchouli:textures/item/book_purple.png",
+ "category": "enchanted:additional_resources",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Зельеварение — важнейший навык любой ведьмы или колдуна, но слишком обширный для этой книги. См. книгу «Колдовство: Зельеварение», как показано в рецепте."
+  },
+  {
+   "type": "patchouli:crafting",
+   "recipe": "enchanted:book_brewing"
+  }
+ ],
+ "read_by_default": false,
+ "sortnum": 2
+}

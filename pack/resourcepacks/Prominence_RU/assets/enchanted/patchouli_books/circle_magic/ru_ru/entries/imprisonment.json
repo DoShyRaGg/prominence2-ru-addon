@@ -1,0 +1,17 @@
+{
+ "name": "Заточение",
+ "icon": "minecraft:iron_bars",
+ "category": "enchanted:creature",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Imprisonment",
+   "text": "Не даёт монстрам покинуть круг. $(br2)Барьер действенный, но отнюдь не непроницаемый: на большой скорости или телепортацией монстр может сбежать. $(br2)Требует дополнительно 3 силы за тик"
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:imprisonment"
+  }
+ ],
+ "read_by_default": true
+}

@@ -1,0 +1,18 @@
+{
+ "name": "Проклятие перегрева",
+ "icon": "minecraft:blaze_powder",
+ "category": "enchanted:curses",
+ "pages": [
+  {
+   "type": "enchanted:rite_description",
+   "rite_name": "Curse of Overheating",
+   "text": "Проклятый периодически перегревается и загорается в жарких биомах."
+  },
+  {
+   "type": "enchanted:rite_requirements",
+   "rite": "enchanted:curse_overheating"
+  }
+ ],
+ "read_by_default": true,
+ "sortnum": 2
+}

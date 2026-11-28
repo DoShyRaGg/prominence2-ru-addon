@@ -1,0 +1,16 @@
+{
+ "gui.veinmining.config.blocks.description": "Определяет блоки, пригодные для добычи, на основе предустановленной опции или настроенного списка.",
+ "gui.veinmining.config.blocks.name": "Блоки для добычи жил",
+ "gui.veinmining.config.enableEnchantmentNotifications.description": "Если эта опция включена, инструкции о том, как добывать жилы, появятся над горячей панелью при переключении на зачарованные предметы.",
+ "gui.veinmining.config.enableEnchantmentNotifications.name": "Уведомления о чарах",
+ "gui.veinmining.config.enableEnchantmentTooltips.description": "Если эта функция включена, инструкции о том, как добывать жилы, будут отображаться во всплывающей подсказке зачарованных предметов.",
+ "gui.veinmining.config.enableEnchantmentTooltips.name": "Подсказки по зачарованию",
+ "gui.veinmining.config.enableEnchantmentWarnings.description": "Если этот параметр включен, пользователям будут отправлены предупреждения о неправильном использовании чар.",
+ "gui.veinmining.config.enableEnchantmentWarnings.name": "Предупреждения о зачаровании",
+ "tutorial.veinmining.enchantment.crouching": "Присядьте, чтобы добыть всю жилу.",
+ "tutorial.veinmining.enchantment.key": "Удерживайте %s, чтобы добыть всю жилу.",
+ "tutorial.veinmining.enchantment.no_key": "Клавиша «Жилокопа» не назначена: задайте её в настройках управления.",
+ "tutorial.veinmining.enchantment.standing": "Присядьте, чтобы копать по одному блоку.",
+ "tutorial.veinmining.key.no_configuration": "В текущих настройках «Жилокоп» не использует клавишу.",
+ "tutorial.veinmining.key.no_enchantment": "Чтобы добывать жилы целиком, нужен инструмент с зачарованием §3«Жилокоп»§f."
+}

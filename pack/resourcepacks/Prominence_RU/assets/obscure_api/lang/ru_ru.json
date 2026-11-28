@@ -1,0 +1,16 @@
+{
+ "effect.obscure_api.fury.desc": "Каждый уровень увеличивает силу классовых способностей на 10%.",
+ "effect.obscure_api.fury.description": "Каждый уровень увеличивает силу классовых способностей на 10%.",
+ "effect.obscure_api.knowledge.desc": "Показывает скрытую информацию о некоторых предметах в подсказках.",
+ "effect.obscure_api.knowledge.description": "Показывает скрытую информацию о некоторых предметах в подсказках.",
+ "effect.obscure_api.rush.desc": "Каждый уровень сокращает перезарядку классовых способностей на 10%.",
+ "effect.obscure_api.rush.description": "Каждый уровень сокращает перезарядку классовых способностей на 10%.",
+ "enchantment.obscure_api.distance.desc": "Увеличивает радиус орбиты снаряда.",
+ "enchantment.obscure_api.distance.description": "Увеличивает радиус орбиты снаряда.",
+ "enchantment.obscure_api.fast_spin.desc": "Увеличивает скорость полёта снаряда.",
+ "enchantment.obscure_api.fast_spin.description": "Увеличивает скорость полёта снаряда.",
+ "enchantment.obscure_api.mirror.desc": "Удваивает снаряд, но каждая копия наносит лишь 50% урона.",
+ "enchantment.obscure_api.mirror.description": "Удваивает снаряд, но каждая копия наносит лишь 50% урона.",
+ "obscure_api.ability.cost.exp": "§f(# опыта§f)",
+ "obscure_api.ability.cost.level": "§f(# ур.§f)"
+}

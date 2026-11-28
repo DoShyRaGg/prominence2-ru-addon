@@ -1,0 +1,16 @@
+{
+ "name": "Зелье прорастания",
+ "icon": "enchanted:brew_of_sprouting",
+ "category": "enchanted:kettle",
+ "pages": [
+  {
+   "type": "patchouli:text",
+   "text": "Если бросить это зелье, там, где оно упадёт, из земли вырастет ветвь."
+  },
+  {
+   "type": "enchanted:kettle_recipe",
+   "recipe": "enchanted:kettle/brew_of_sprouting"
+  }
+ ],
+ "read_by_default": true
+}
