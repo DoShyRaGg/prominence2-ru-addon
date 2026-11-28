@@ -1,62 +1,66 @@
-# Что аддон меняет относительно оригинальной Prominence II 4.1.9
+# What the addon changes compared to the original Prominence II 4.1.9
 
-Короткий обзор. Точные списки — в [MODS.md](../MODS.md) (моды) и в данных скрипта установки
-(`pack/prominence-addon/`: `patches.json` — какие значения настроек меняются, `remove-list.json` — какие моды убираются).
+**English** | [Русский](CHANGES.ru.md)
 
-## Наши моды
+A short overview. The exact lists are in [MODS.md](../MODS.md) (mods) and in the install script's data
+(`pack/prominence-addon/`: `patches.json` — which setting values change, `remove-list.json` — which mods are removed).
 
-| Мод | Что делает |
+## Our mods
+
+| Mod | What it does |
 |---|---|
-| Prominence: Performance & Stability Fixes | исправления, найденные профилированием (spark): трафарет буфера кадра для TaCZ (DH не просвечивает сквозь стены), пропуск лишних копий глубины Satin при шейдерах, кэши для FancyMenu и рецептов (быстрее открываются инвентарь и верстак), модели ModernFix без устаревания кэша, бесплатная перековка Tierify и др. |
-| Prominence: Smooth Frames | против фризов: приоритеты потоков, перестройка чанков в фоне при смене подсезона Serene Seasons, кэши погоды и частиц, нижняя граница рабочего набора памяти Windows после сворачивания; записывает долгие кадры в `logs/prominence_freezes.log` |
-| Prominence: TACZ RPG Scaling | урон огнестрела TaCZ растёт с атрибутом дальнего урона; атрибуты для 7 деревьев огнестрела; оружие и патроны в сундуках структур; чистка ганпаков при загрузке (скрыть `zeta_g` и второй пак Helldivers, вкладки LR Tactical, починка lang-файлов) |
-| Prominence: Tooltips | эффекты материалов отделки в подсказке; зажмите W на зачарованном предмете — точные числа зачарований |
-| Prominence: Trims | лишние материалы отделки убраны из крафта (All The Trims добавляет все предметы), красивым декоративным материалам — свои эффекты |
-| Prominence: Anvil prior-work cap | штраф наковальни за прошлые работы не выше 15 уровней |
-| Prominence: Iris DH Projection Fix | LOD Distant Horizons не «уплывают» при покачивании камеры и анимациях TaCZ с шейдерами |
-| Prominence: Year-round Scarred Night | событие Scarred Night (Spellblades X Prominence) доступно круглый год |
+| Prominence: Performance & Stability Fixes | fixes found by profiling (spark): framebuffer stencil for TaCZ (Distant Horizons no longer shows through walls), no extra Satin depth copies with shaders, caches for FancyMenu and recipes (inventory and crafting table open faster), ModernFix models without cache expiry, free Tierify reforging and more |
+| Prominence: Smooth Frames | against stutters: thread priorities, background chunk rebuilds on a Serene Seasons sub-season change, weather and particle caches, a floor for the Windows working set after minimizing; records long frames to `logs/prominence_freezes.log` |
+| Prominence: TACZ RPG Scaling | TaCZ firearm damage grows with the ranged damage attribute; attributes for 7 firearms skill trees; guns and ammo in structure chests; gun pack cleaning at load time (hides `zeta_g` and the second Helldivers pack, LR Tactical tabs, repairs lang files) |
+| Prominence: Tooltips | armor trim material effects in the tooltip; hold W over an enchanted item to see exact enchantment numbers |
+| Prominence: Trims | useless trim materials removed from crafting (All The Trims adds every item), pretty decorative materials get effects of their own |
+| Prominence: Anvil prior-work cap | the anvil's prior-work penalty stays at 15 levels or less |
+| Prominence: Iris DH Projection Fix | Distant Horizons LODs no longer drift with view bobbing and TaCZ animations under shaders |
+| Prominence: Year-round Scarred Night | the Scarred Night event (Spellblades X Prominence) works all year |
 
-## Добавленные и убранные моды
+## Added and removed mods
 
-Около сотни модов: Distant Horizons, Spectrum, TaCZ с Tweaks и Elite X, Deeper and Darker, FTB Quests/Chunks, C2ME, Tectonic, Create-аддоны, корабли и самолёты, звук и частицы и т.д.
-Девять модов базовой сборки убраны или заменены (конфликты с C2ME, замена на Inventory Profiles Next, старая версия fzzy_config и др.).
-Полный список с причинами — в [MODS.md](../MODS.md).
+About a hundred mods: Distant Horizons, Spectrum, TaCZ with Tweaks and Elite X, Deeper and Darker, FTB Quests/Chunks, C2ME, Tectonic, Create add-ons, ships and planes, sound and particles and more.
+Nine mods of the base pack are removed or replaced (conflicts with C2ME, replaced by Inventory Profiles Next, an old fzzy_config and others).
+The full list with reasons is in [MODS.md](../MODS.md).
 
-## Перевод
+## Translation
 
-Русский перевод модов, квестов, деревьев навыков, меню, книг Patchouli и гайдов AE2/ExtendedAE/Lavender, достижений и книг в структурах.
-Как он сделан — в [resourcepack/README.md](../resourcepack/README.md).
+Russian translation of the mods, quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures.
+How it was made: [resourcepack/README.md](../resourcepack/README.md).
 
-## Квесты и деревья навыков
+## Quests and skill trees
 
-- 11 своих глав квестов: огнестрел, магия, атлас, бестиарий, аддоны Create, снаряжение, кухня, живой мир, ездовые животные, инструменты, разное.
-- 7 деревьев навыков огнестрела (пистолеты, ПП, дробовики, винтовки, снайперские, пулемёты, гранатомёты). Опыт идёт только от убийств оружием своего класса.
+- 11 quest chapters of our own: firearms, magic, atlas, bestiary, Create add-ons, gear, kitchen, living world, mounts, tools, odds and ends.
+- 7 firearms skill trees (pistols, SMGs, shotguns, rifles, snipers, machine guns, launchers). Experience comes only from kills with a gun of that class.
 
-## Датапаки
+## Datapacks
 
-| Датапак | Что |
+| Datapack | What |
 |---|---|
-| Prominence_alloy_ores | больше руд для мультиблочной плавильни Alloy Forgery |
-| Prominence_content_compat | совместимость добавленных модов, жилы Create Ore Excavation вдвое чаще |
-| Prominence_tacz_balance (+ локальный `…_local`, собирается у игрока) | рецепты оружейного стола TaCZ под экономику сборки, металлы Ad Astra для Helldivers, патроны через Create |
-| Prominence_tacz_loot | оружие своей эпохи в сундуках структур |
-| Prominence_qol_recipes, _qol_compat, _seasons_compat, _quest_tags, _atlas_tags, _tierify_extra | рецепты, теги, сезоны урожая, теги Tierify |
-| Prominence_RU_advancements, Prominence_RU_data | переводы достижений и описаний книг |
-| Create Immersive Aircrafts (чужой, с Modrinth) | рецепты самолётов через Create |
+| Prominence_alloy_ores | more ores for the Alloy Forgery multiblock forge |
+| Prominence_content_compat | compatibility of the added mods, Create Ore Excavation veins twice as frequent |
+| Prominence_tacz_balance (+ the local `…_local`, built on the player's machine) | TaCZ gun smith recipes fitted to the pack's economy, Ad Astra metals for Helldivers, ammo via Create |
+| Prominence_tacz_loot | period guns in structure chests |
+| Prominence_qol_recipes, _qol_compat, _seasons_compat, _quest_tags, _atlas_tags, _tierify_extra | recipes, tags, crop seasons, Tierify tags |
+| Prominence_RU_advancements, Prominence_RU_data | translations of advancements and book descriptions |
+| Create Immersive Aircrafts (third-party, from Modrinth) | aircraft recipes via Create |
 
-## Настройки
+## Settings
 
-Скрипт меняет только отдельные значения и только если вы их не меняли сами:
-- каналы AE2 ×4;
-- исключение размытия для экранов TaCZ;
-- масштаб мобов в новых измерениях;
+The script changes only single values, and only if you haven't changed them yourself:
+- AE2 channels ×4;
+- blur exclusion for TaCZ screens;
+- mob scaling in the new dimensions;
 - EMF LOD 12;
-- шаги только у игроков;
-- без фонового профайлера spark;
-- без кругов на воде;
-- карта Xaero без смешивания биомов и клеймов OPAC (клеймы в FTB Chunks);
-- опыт сохраняется при смерти;
-- уровни добычи Zenith для новых измерений;
-- конфликтующие клавиши.
+- footsteps only for players;
+- no spark background profiler;
+- no water circles;
+- Xaero map without biome blending and OPAC claims (claims are in FTB Chunks);
+- experience kept on death;
+- Zenith loot tiers for the new dimensions;
+- conflicting key bindings.
 
-Рекомендации, которые скрипт не меняет, — в README.
+Settings of the added mods (Distant Horizons, C2ME, Tectonic, Serene Seasons, Subtle Effects and others) come as our files; packwiz does not overwrite them once they exist, so your own changes stay.
+
+Recommendations the script doesn't apply are in the README.

@@ -1,10 +1,12 @@
-# Моды и файлы аддона
+# Mods and files of the addon
 
-Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.1.9](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era); её моды сюда не входят.
+**English** | [Русский](MODS.ru.md)
 
-## Наши моды
+Generated from the packwiz metadata (`python scripts/gen_mods_md.py`). The base is the original [Prominence II: Hasturian Era 4.1.9](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era); its own mods are not listed here.
 
-| Мод | Файл | Сторона |
+## Our mods
+
+| Mod | File | Side |
 |---|---|---|
 | Prominence: Anvil prior-work cap | `prominence-anvil-1.0.0.jar` | client |
 | Prominence: Iris DH Projection Fix | `prominence-iris-dh-fix-1.0.0.jar` | client |
@@ -15,13 +17,13 @@
 | Prominence: Tooltips | `prominence-tooltips-1.0.0.jar` | client |
 | Prominence: Trims | `prominence-trims-1.0.0.jar` | both |
 
-Исходники — `mods-src/`, файлы — в Releases.
+Sources in `mods-src/`, files in Releases.
 
-## Добавленные моды
+## Added mods
 
-81 шт.
+81 in total.
 
-| Мод | Файл | Источник |
+| Mod | File | Source |
 |---|---|---|
 | [Advanced Backups](https://modrinth.com/project/Jrmoreqs) | `AdvancedBackups-fabric-1.20-3.7.1.jar` | Modrinth |
 | [AE2 Things](https://modrinth.com/project/veunMwU3) | `AE2Things-1.3.2.jar` | Modrinth |
@@ -105,11 +107,11 @@
 | [Weather Glass](https://www.curseforge.com/projects/1757481) | `weatherglass-0.6.2-1.20.1-fabric.jar` | CurseForge |
 | [Windy](https://modrinth.com/project/EwYg6C78) | `windy-1.1.1+1.20-fabric.jar` | Modrinth |
 
-## Добавленные библиотеки
+## Added libraries
 
-17 шт.
+17 in total.
 
-| Мод | Файл | Источник |
+| Mod | File | Source |
 |---|---|---|
 | [Biolith](https://modrinth.com/project/iGEl6Crx) | `biolith-1.0.0-beta.3.jar` | Modrinth |
 | [CorgiLib](https://modrinth.com/project/ziOp6EO8) | `Corgilib-Fabric-1.20.1-4.0.3.6.jar` | Modrinth |
@@ -129,61 +131,61 @@
 | [Ritchie's Projectile Library](https://modrinth.com/project/B3pb093D) | `ritchiesprojectilelib-2.1.1+mc.1.20.1-fabric.jar` | Modrinth |
 | [Sparkweave Engine](https://modrinth.com/project/nf68xfAw) | `sparkweave-0.8.8.jar` | Modrinth |
 
-## Обновлённые
+## Updated
 
-| Мод | Версия | Источник |
+| Mod | Version | Source |
 |---|---|---|
 | [Fzzy Config](https://modrinth.com/project/hYykXjDp) | 0.7.0 → 0.7.7 | Modrinth |
 
-Старый jar базовой сборки скрипт установки переносит в `mods-disabled/`.
+The install script moves the base pack's old jar into `mods-disabled/`.
 
-## Убранные из базовой сборки
+## Removed from the base pack
 
-Скрипт установки переносит их jar в `mods-disabled/` (не удаляет).
+The install script moves their jars into `mods-disabled/` (nothing is deleted).
 
-| modid | Почему |
+| modid | Why |
 |---|---|
-| `skinlayers3d` | 3D Skin Layers: ~0,5% кадра, от него ничего не зависит |
-| `chunky` | Chunky: нужен только для прегенерации; конфликт Distant Horizons + C2ME |
-| `inventorysorter` | Inventory Sorter: заменён Inventory Profiles Next |
-| `ktnilcks` | Item Locks: заменён Inventory Profiles Next |
-| `nightconfigfixes` | Night Config Fixes: несовместим с C2ME |
-| `betterbeds` | Better Beds: кровати рисует Enhanced Block Entities |
-| `thermoo` | Thermoo: остаток без зависящих модов, ломал Dynamic Resource Bars |
-| `unsafe-world-random-access-detector` | конфликт с C2ME |
-| `fzzy_config` | старая 0.7.0 из сборки; 0.7.7 ставит packwiz |
+| `skinlayers3d` | 3D Skin Layers: ~0.5% of a frame, nothing depends on it |
+| `chunky` | Chunky: only needed for pre-generation; conflicts with Distant Horizons + C2ME |
+| `inventorysorter` | Inventory Sorter: replaced by Inventory Profiles Next |
+| `ktnilcks` | Item Locks: replaced by Inventory Profiles Next |
+| `nightconfigfixes` | Night Config Fixes: incompatible with C2ME |
+| `betterbeds` | Better Beds: beds are drawn by Enhanced Block Entities |
+| `thermoo` | Thermoo: leftover with no dependent mods, broke Dynamic Resource Bars |
+| `unsafe-world-random-access-detector` | conflicts with C2ME |
+| `fzzy_config` | the old 0.7.0 of the base pack; packwiz installs 0.7.7 |
 
-## Ганпаки TaCZ
+## TaCZ gun packs
 
-| Что | Файл | Источник |
+| What | File | Source |
 |---|---|---|
 | [[TaCZ] Relics & Antiques](https://www.curseforge.com/projects/1215254) | `antiques_gunpack_v0.2.3.1_fix.zip` | CurseForge |
 | [[TaCZ]Helldivers:Escalation of freedom](https://www.curseforge.com/projects/1091118) | `[eof]helldivers_gun_pack.zip` | CurseForge |
 
-## Шейдеры
+## Shaders
 
-| Что | Файл | Источник |
+| What | File | Source |
 |---|---|---|
 | [Bliss Shaders](https://modrinth.com/project/ZvMtQlho) | `Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip` | Modrinth |
 | [Photon Shaders](https://modrinth.com/project/lLqFfGNs) | `photon_v1.4.zip` | Modrinth |
 | [Solas Shader](https://modrinth.com/project/EpQFjzrQ) | `Solas Shader V3.9.zip` | Modrinth |
 
-## Чужие датапаки
+## Third-party datapacks
 
-| Что | Файл | Источник |
+| What | File | Source |
 |---|---|---|
 | [Create Immersive Aircrafts - Recipes](https://modrinth.com/project/vjsMczDe) | `Create Immersive Aircrafts Datapack 1.20.1 - 3.0.zip` | Modrinth |
 
-## Чужие ресурс-паки
+## Third-party resource packs
 
-| Что | Файл | Источник |
+| What | File | Source |
 |---|---|---|
 | [Create Immersive Aircrafts](https://modrinth.com/project/u2gFNctb) | `Create Immersive Aircrafts Resource Pack 1.20.1 - 3.0.zip` | Modrinth |
 
-## Скачать вручную
+## Manual downloads
 
-Автор исключил эти файлы из API CurseForge, поэтому packwiz не может их скачать. Скачайте файл со страницы и положите в указанную папку игры.
+Their authors excluded these files from the CurseForge API, so packwiz cannot download them. Download the file from its page and put it into the given folder of the game.
 
-| Что | Файл | Папка | Ссылка |
+| What | File | Folder | Link |
 |---|---|---|---|
-| [TacZ] Gunpowder Revolution: Great War gunpack | `GunpowderRevolution_gunpack v1.5.4hf1_1.zip` | `tacz/` | [страница файла](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257) |
+| [TacZ] Gunpowder Revolution: Great War gunpack | `GunpowderRevolution_gunpack v1.5.4hf1_1.zip` | `tacz/` | [file page](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257) |

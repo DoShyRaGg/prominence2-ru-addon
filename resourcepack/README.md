@@ -1,29 +1,31 @@
-# Перевод
+# Translation
 
-Собранный ресурс-пак — `pack/resourcepacks/Prominence_RU/` (папкой, чтобы переводы были видны в истории; его раздаёт packwiz).
-В нём только наши файлы:
-- `ru_ru.json` для ~350 модов;
-- переведённые страницы книг (Patchouli, гайд AE2/ExtendedAE, Lavender);
-- ключи квестов (`prominence_quests`), деревьев навыков и меню (`prominence_addon`);
-- `en_us.json` только для наших собственных глав квестов.
+**English** | [Русский](README.ru.md)
 
-Английский текст квестов и меню Prominence в пак не входит. Его берёт у игрока скрипт установки и кладёт в локальный `Prominence_RU_local`.
-Туда же скрипт кладёт картинки, собранные из чужих текстур: иконки деревьев огнестрела (из встроенного ганпака TaCZ; ассеты TaCZ под CC BY-NC-ND 4.0, производные распространять нельзя) и картинку горна для квеста Alloy Forgery (текстуры Minecraft и Alloy Forgery).
+The built resource pack is `pack/resourcepacks/Prominence_RU/` (kept as a folder so the translation is visible in the history; packwiz serves it).
+It holds only our files:
+- `ru_ru.json` for ~350 mods;
+- translated book pages (Patchouli, the AE2/ExtendedAE guide, Lavender);
+- keys for the quests (`prominence_quests`), skill trees and menus (`prominence_addon`);
+- `en_us.json` only for our own quest chapters.
 
-`tools/` — инструменты перевода: сбор строк, машинный перевод с ручной правкой, сборка пака, генераторы глав квестов и т.д. (см. `tools/README.md`). Их запускают из папки `minecraft` переведённого инстанса.
+Prominence's English quest and menu text is not in the pack. The install script takes it from the player's own files and puts it into the local `Prominence_RU_local`.
+The script also puts there the pictures made from other people's textures: the firearms skill tree icons (from TaCZ's built-in gun pack; TaCZ assets are CC BY-NC-ND 4.0, derived files may not be shared) and the forge picture for the Alloy Forgery quest (Minecraft and Alloy Forgery textures).
 
-⚠ `tools/mt.py` (машинный перевод) обращается к **неофициальному** эндпоинту Google Translate (`translate.googleapis.com`, `client=gtx`). Это не публичный API: он может в любой момент перестать работать или начать отказывать в запросах. Готовые переводы уже лежат в паке, `mt.py` нужен только для новых строк.
+`tools/` — translation tools: collecting strings, machine translation with fixes, building the pack, quest chapter generators and so on (see `tools/README.md`). They run from the `minecraft` folder of a translated instance.
 
-## Как сделан перевод
+⚠ `tools/mt.py` (machine translation) calls an **unofficial** Google Translate endpoint (`translate.googleapis.com`, `client=gtx`). It is not a public API: it may stop working or start refusing requests at any time. The finished translations are already in the pack; `mt.py` is only needed for new strings.
 
-Машинный перевод и перевод с помощью ИИ. Полной вычитки не было: ошибки исправлялись по ходу игры на сборке, поэтому то, что встречается в игре часто (квесты, интерфейс, основные моды), выверено лучше, чем редкие моды. Нашли кривую строку — откройте issue.
+## How the translation was made
 
-| Источник | Что | Строк в lang |
+Machine translation and translation with AI assistance. There was no full proofreading: mistakes were fixed while playing the pack, so what the game shows often (quests, interface, the main mods) is checked better than rarely seen mods. Found a broken line? Open an issue.
+
+| Source | What | Lang strings |
 |---|---|---|
-| `cl_*.json` | перевод с помощью ИИ: квесты, деревья навыков, меню, книги, интерфейсы модов | ≈ 16 300 |
-| `mt_cache.json` (`tools/mt.py`) | **машинный перевод** (Google Translate, неофициальный эндпоинт) с автоматическими правками | ≈ 18 900 |
-| после правок `build.py` | машинный или ИИ-перевод, изменённый автоматически (сокращения, числа, термины) | ≈ 1 700 |
+| `cl_*.json` | translation with AI assistance: quests, skill trees, menus, books, mod interfaces | ≈ 16,300 |
+| `mt_cache.json` (`tools/mt.py`) | **machine translation** (Google Translate, unofficial endpoint) with automatic fixes | ≈ 18,900 |
+| after `build.py` fixes | machine or AI translation changed automatically (abbreviations, numbers, terms) | ≈ 1,700 |
 
-Рабочие словари (`cl_*.json`, `mt_cache.json`) в репозиторий не входят, в паке — готовый результат.
+The working dictionaries (`cl_*.json`, `mt_cache.json`) are not in the repository; the pack holds the finished result.
 
-Переводы неофициальные. Если автор мода против перевода, откройте issue в этом репозитории (вкладка Issues) — уберу.
+The translations are unofficial. If you are the author of a mod and object to its translation, open an issue in this repository (Issues tab) and it will be removed.

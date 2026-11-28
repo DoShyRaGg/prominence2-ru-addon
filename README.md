@@ -1,118 +1,122 @@
-# Prominence II: Hasturian Era — неофициальный аддон (русский перевод и доработки)
+# Prominence II: Hasturian Era — unofficial addon (Russian translation and fixes)
 
-Аддон ставится **поверх** оригинальной сборки Prominence II: Hasturian Era 4.1.9
+**English** | [Русский](README.ru.md)
+
+The addon installs **on top of** the original Prominence II: Hasturian Era 4.1.9 modpack
 ([CurseForge](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era), [Modrinth](https://modrinth.com/modpack/prominence-2-fabric))
-в [Prism Launcher](https://prismlauncher.org/). Он добавляет:
-- русский перевод модов, квестов, деревьев навыков, меню и книг;
-- 8 своих модов: оптимизация и стабильность, баланс огнестрела TaCZ, подсказки, эффекты отделки брони;
-- около сотни модов с Modrinth и CurseForge (их список — в [MODS.md](MODS.md));
-- главы квестов, деревья навыков огнестрела и датапаки.
+in [Prism Launcher](https://prismlauncher.org/). It adds:
+- a Russian translation of the mods, quests, skill trees, menus and books;
+- 8 mods of our own: performance and stability fixes, TaCZ firearms balance, tooltips, armor trim effects;
+- about a hundred mods from Modrinth and CurseForge (see [MODS.md](MODS.md));
+- quest chapters, firearms skill trees and datapacks.
 
-**Сама сборка Prominence II и чужие моды в репозитории не лежат.** Моды скачивает [packwiz](https://packwiz.infra.link/) с Modrinth и CurseForge, настройки оригинала меняет скрипт на вашем компьютере. В репозитории нет ни одного файла Prominence.
+**Prominence II itself and third-party mods are not in this repository.** [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge, and a script on your computer changes the original pack's settings. There is not a single Prominence file in the repository.
 
-**Как сделан перевод.** Машинный перевод и перевод с помощью ИИ. Полной вычитки не было: ошибки исправлялись по ходу игры на сборке, поэтому то, что встречается в игре часто (квесты, интерфейс, основные моды), выверено лучше, чем редкие моды. Нашли кривую строку — откройте [issue](../../issues). Из 36 818 строк lang-файлов около 18 900 — машинный перевод (Google Translate через `resourcepack/tools/mt.py`, с автоматическими правками), около 16 300 — перевод с помощью ИИ (`cl_*.json`), около 1 700 — тот или другой после автоматической правки.
+**Language.** The addon is made for playing in Russian. Most of it (our mods, performance fixes, added mods, settings, balance) works in any game language, but some texts are replaced with Russian whatever language the game uses: loading-screen tips, books in structures, NPC dialogue and mini-boss names, a few Patchouli book descriptions and the AE2 / Lavender guide pages. A language-aware mode is planned for the next version.
 
-Это неофициальный проект, авторы Prominence II к нему отношения не имеют. **Переводы неофициальные: если автор мода против перевода, откройте [issue](../../issues) в этом репозитории — уберу.**
+**How the translation was made.** Machine translation and translation with AI assistance. There was no full proofreading: mistakes were fixed while playing the pack, so what the game shows often (quests, interface, the main mods) is checked better than rarely seen mods. Found a broken line? Open an [issue](../../issues). Of the 36,818 lang strings about 18,900 are machine translation (Google Translate via `resourcepack/tools/mt.py`, with automatic fixes), about 16,300 are translation with AI assistance (`cl_*.json`), and about 1,700 are either of them after automatic fixes.
 
-## Требования
+This is an unofficial project; the authors of Prominence II have nothing to do with it. **The translations are unofficial: if you are the author of a mod and object to its translation, open an [issue](../../issues) and it will be removed.**
 
-- Prism Launcher 8 или новее.
+## Requirements
+
+- Prism Launcher 8 or newer.
 - Prominence II: Hasturian Era **4.1.9** (Minecraft 1.20.1, Fabric Loader 0.20.1).
-- **Java 17 — минимальная поддерживаемая.** Для Minecraft 1.20.1 Prism ставит её сам, ничего настраивать не нужно. Аддон и наши моды работают на ней.
-- **Рекомендуется Java 21 со сборщиком мусора ZGC** — заметно меньше подвисаний на большой сборке. Как включить (Edit Instance → Settings → Java):
-  1. Java installation: выберите Java 21. Если её нет — кнопка загрузки Java в Prism (Temurin или Microsoft OpenJDK 21).
-  2. Отметьте пропуск проверки совместимости Java (*Skip Java compatibility checks*): Prism считает, что для 1.20.1 нужна Java 17.
-  3. JVM arguments: `-XX:+UseZGC -XX:+ZGenerational`. По желанию добавьте `-XX:ReservedCodeCacheSize=1024M -XX:NmethodSweepActivity=1`: после долгой паузы игра не будет минуту «прогреваться».
-  4. Memory: минимум и максимум одинаковые, по таблице ниже.
-- Память для игры (Prism → Instance → Settings → Java → Memory). Размер зависит от ОЗУ компьютера:
+- **Java 17 is the minimum supported.** Prism installs it by itself for Minecraft 1.20.1, nothing to set up. The addon and our mods run on it.
+- **Recommended: Java 21 with the ZGC garbage collector** — noticeably fewer stutters in a pack this big. How to turn it on (Edit Instance → Settings → Java):
+  1. Java installation: pick Java 21. If you don't have it, use Prism's Java download button (Temurin or Microsoft OpenJDK 21).
+  2. Tick *Skip Java compatibility checks*: Prism thinks 1.20.1 needs Java 17.
+  3. JVM arguments: `-XX:+UseZGC -XX:+ZGenerational`. Optionally add `-XX:ReservedCodeCacheSize=1024M -XX:NmethodSweepActivity=1` so the game doesn't spend a minute "warming up" after a long pause.
+  4. Memory: the same minimum and maximum, from the table below.
+- Memory for the game (Prism → Instance → Settings → Java → Memory) depends on your computer's RAM:
 
-  | ОЗУ компьютера | Выделить игре (Max) |
+  | Computer RAM | Give the game (Max) |
   |---|---|
-  | 8 ГБ | не рекомендуется; если очень нужно — 6 ГБ, без шейдеров и Distant Horizons |
-  | 16 ГБ | 8–10 ГБ |
-  | 24 ГБ | 10–12 ГБ |
-  | 32 ГБ и больше | 12–16 ГБ |
+  | 8 GB | not recommended; if you must, 6 GB without shaders and Distant Horizons |
+  | 16 GB | 8–10 GB |
+  | 24 GB | 10–12 GB |
+  | 32 GB or more | 12–16 GB |
 
-  Оставляйте Windows хотя бы 6–8 ГБ, иначе после сворачивания игра будет подтормаживать.
+  Leave Windows at least 6–8 GB, otherwise the game stutters after being minimized.
 
-## Установка
+## Installation
 
-1. **Поставьте Prominence II 4.1.9** в Prism: Add Instance → CurseForge или Modrinth → «Prominence II: Hasturian Era», версия **4.1.9**. Запустите один раз до главного меню и закройте.
-   - Для версии с Modrinth моды FTB (Quests, Library, Teams, XMod) вручную ставить не нужно: аддон поставит их сам.
-2. **Откройте папку игры:** правый клик по инстансу → Folder. Это папка `minecraft` (или `.minecraft`) внутри инстанса.
-3. **Положите туда два файла:**
-   - `prominence-addon.jar` — из [Releases](../../releases) этого репозитория;
-   - `packwiz-installer-bootstrap.jar` — из [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
-4. **Пропишите команду перед запуском:** Edit Instance → Settings → Custom commands → поставьте галочку и в поле **Pre-launch command** впишите:
+1. **Install Prominence II 4.1.9** in Prism: Add Instance → CurseForge or Modrinth → "Prominence II: Hasturian Era", version **4.1.9**. Start it once to the main menu and close it.
+   - With the Modrinth version you don't need to install the FTB mods (Quests, Library, Teams, XMod) by hand: the addon installs them.
+2. **Open the game folder:** right-click the instance → Folder. That is the `minecraft` (or `.minecraft`) folder inside the instance.
+3. **Put two files there:**
+   - `prominence-addon.jar` — from the [Releases](../../releases) of this repository;
+   - `packwiz-installer-bootstrap.jar` — from [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
+4. **Set the pre-launch command:** Edit Instance → Settings → Custom commands → tick the box and enter in **Pre-launch command**:
 
    ```
    "$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar"
    ```
 
-5. **Скачайте вручную** файлы из раздела [«Скачать вручную»](MODS.md#скачать-вручную). Сейчас это один ганпак: автор запретил его загрузку сторонними программами. Положите его в папку `tacz/` внутри папки игры. Без него игра работает, просто не будет пушек Первой мировой.
-6. **Запустите игру.** Первый запуск дольше обычного: скачается около 100 модов (1–2 ГБ), и скрипт переведёт квесты и настройки. Отчёт — в `logs/prominence-addon.log`.
-7. **В игре выберите русский язык,** если он не включился сам: Настройки → Язык.
+5. **Download by hand** the files from [Manual downloads](MODS.md#manual-downloads). Right now that is one gun pack whose author does not allow downloads by other programs. Put it into the `tacz/` folder inside the game folder. The game works without it, there just won't be the World War I guns.
+6. **Start the game.** The first start takes longer than usual: about 100 mods (1–2 GB) are downloaded and the script translates the quests and settings. Report: `logs/prominence-addon.log`.
+7. **Pick Russian in the game** if it isn't on yet: Options → Language.
 
-Если что-то пойдёт не так (нет интернета, сбой загрузки, ошибка скрипта), игра всё равно запустится. В этот раз — без обновления аддона, причина будет в логе.
+If anything goes wrong (no internet, a failed download, a script error), the game still starts — without updating the addon this time; the reason is in the log.
 
-## Что скрипт меняет у вас
+## What the script changes on your computer
 
-`prominence-addon.jar` перед каждым запуском:
-1. Обновляет файлы аддона через packwiz.
-2. Переносит в `mods-disabled/` моды, которые аддон заменяет или убирает (список и причины — в [MODS.md](MODS.md)). Он ничего не удаляет и трогает только моды из списка.
-3. Переводит квесты, деревья навыков и меню: английская строка заменяется ссылкой на перевод. Английский текст остаётся: для квестов и меню — в локальном ресурс-паке `Prominence_RU_local`, для деревьев навыков — прямо в файле как запасной вариант.
-4. Меняет отдельные значения настроек, а не файлы целиком: каналы AE2, дальность LOD моделей и т.д. **Если вы сами поменяли такое значение, скрипт его не трогает** и пишет об этом в лог.
-5. Собирает из файлов ваших модов локальные датапаки: русские книги в структурах и лут-таблицах (`Prominence_RU_local`) и баланс рецептов оружейного стола TaCZ (`Prominence_tacz_balance_local`). В репозитории лежат только наши числа, а не чужие рецепты.
-6. Рисует картинки, которые нельзя распространять готовыми, потому что они сделаны из чужих текстур: иконки деревьев огнестрела (из TaCZ) и картинку горна для квеста. Они кладутся в локальный ресурс-пак `Prominence_RU_local`.
+Before every start `prominence-addon.jar`:
+1. Updates the addon files with packwiz.
+2. Moves the mods the addon replaces or removes into `mods-disabled/` (list and reasons in [MODS.md](MODS.md)). It deletes nothing and touches only the mods on the list.
+3. Translates quests, skill trees and menus: an English string is replaced with a reference to its translation. The English text stays: for quests and menus in the local resource pack `Prominence_RU_local`, for skill trees right in the file as the fallback.
+4. Changes single setting values, not whole files: AE2 channels, entity model LOD distance and so on. **If you changed such a value yourself, the script leaves it alone** and writes that to the log.
+5. Builds local datapacks from your own mod files: Russian books in structures and loot tables (`Prominence_RU_local`) and the TaCZ gun smith recipe balance (`Prominence_tacz_balance_local`). The repository holds only our numbers, not other people's recipes.
+6. Draws the pictures that cannot be shared ready-made because they are made from other people's textures: the firearms skill tree icons (from TaCZ) and the forge picture for a quest. They go into the local resource pack `Prominence_RU_local`.
 
-Каждый изменяемый файл до первой правки копируется в `prominence-addon/backup/`. Повторно уже сделанное не применяется, состояние хранится в `prominence-addon/state.json`.
+Every file it changes is copied to `prominence-addon/backup/` before the first change. Nothing is applied twice; the state is kept in `prominence-addon/state.json`.
 
-## Обновление
+## Updating
 
-- **Аддон** обновляется сам при запуске игры.
-- **Не нажимайте «Обновить» (Update) в Prism на этой сборке.** Обновление Prominence перезапишет настройки и квесты, и аддон может разойтись с новой версией. Новые версии Prominence аддон поддерживает отдельным выпуском.
-- Если вы всё-таки обновили или переустановили Prominence, один раз примените аддон заново: запустите с командой
-  `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar" --reapply`, потом верните обычную команду.
+- **The addon** updates itself when the game starts.
+- **Don't press Update in Prism for this pack.** Updating Prominence overwrites settings and quests, and the addon may no longer match the new version. New Prominence versions get their own addon release.
+- If you did update or reinstall Prominence, apply the addon once more: start with the command
+  `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar" --reapply`, then put the normal command back.
 
-## Откат
+## Rolling back
 
-Поставьте в Pre-launch command одну из команд, запустите игру один раз, потом уберите команду.
+Put one of these into the Pre-launch command, start the game once, then remove the command.
 
-| Команда | Что делает |
+| Command | What it does |
 |---|---|
-| `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar" --rollback` | возвращает файлы из `prominence-addon/backup/` и моды из `mods-disabled/`, удаляет локальные паки; аддон выключен до `--enable` |
-| `... --uninstall` | то же + переносит все файлы, поставленные packwiz, в `prominence-addon/uninstalled/` |
-| `... --enable` | включает аддон после отката |
-| `... --status` | пишет состояние в лог |
+| `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar" --rollback` | restores files from `prominence-addon/backup/` and mods from `mods-disabled/`, deletes the local packs; the addon stays off until `--enable` |
+| `... --uninstall` | the same + moves every file packwiz installed into `prominence-addon/uninstalled/` |
+| `... --enable` | turns the addon on again after a rollback |
+| `... --status` | writes the state to the log |
 
-Те же команды можно запустить из терминала в папке игры: `java -jar prominence-addon.jar --rollback`.
+You can also run them from a terminal in the game folder: `java -jar prominence-addon.jar --rollback`.
 
-## Рекомендации (по желанию, скрипт их не меняет)
+## Recommendations (optional, the script doesn't change these)
 
-| Что | Где | Совет |
+| What | Where | Advice |
 |---|---|---|
-| Язык | Настройки → Язык | Русский; Language Reload оставит английский запасным |
-| Шейдер | Настройки → Видео → Пакеты шейдеров | Solas 3.9 (аддон ставит Solas, Photon и Bliss, их настройки уже лежат рядом) |
-| Память | Prism → Settings → Java | по таблице выше |
-| Счётчик FPS | Sodium Extra → Extra Settings → Show FPS | по вкусу |
-| Громкость ударов Simply Swords | `config/simplyswords/general.toml`, `weaponImpactSoundsVolume` | 0.8 вместо 0.3 |
-| Терминал AE2 | в игре, кнопка размера терминала | средний |
-| Обновление чанков | Sodium → Performance → Defer chunk updates | выключить на сильном процессоре, если чанки догружаются с задержкой |
+| Language | Options → Language | Russian; Language Reload keeps English as the fallback |
+| Shader | Options → Video → Shader Packs | Solas 3.9 (the addon installs Solas, Photon and Bliss with their settings) |
+| Memory | Prism → Settings → Java | see the table above |
+| FPS counter | Sodium Extra → Extra Settings → Show FPS | to taste |
+| Simply Swords hit volume | `config/simplyswords/general.toml`, `weaponImpactSoundsVolume` | 0.8 instead of 0.3 |
+| AE2 terminal | in game, terminal size button | medium |
+| Chunk updates | Sodium → Performance → Defer chunk updates | turn off on a fast CPU if chunks appear late |
 
-## Для разработчиков
+## For developers
 
-- `mods-src/` — исходники наших модов. Сборка: `set PROMINENCE_MC=<папка minecraft инстанса с сборкой и аддоном>` и `python build.py` в папке мода. Jar появятся в `build/libs/`.
-- `scripts/addon-tool/` — запускатель и ядро скрипта установки (Java 17, без зависимостей). Сборка: `python scripts/build_tools.py`.
-- `scripts/gen_addon_data.py` — собирает из переведённого инстанса и оригинального `.mrpack` данные ядра: патчи настроек, словари книг, ключи деревьев и меню. Текста Prominence в выходе нет, только хэши английских строк.
-- `scripts/release_entries.py --owner … --repo …` — записи packwiz для jar из Releases; `scripts/gen_mods_md.py` — MODS.md.
-- `resourcepack/tools/` — инструменты перевода; `datapacks/tools/` — генераторы датапаков и баланса TaCZ.
-- `pack/` — пак packwiz; собранный перевод — в `pack/resourcepacks/Prominence_RU/`, датапаки — в `pack/config/paxi/datapacks/`.
-- `docs/CHANGES.md` — что аддон меняет относительно оригинала.
+- `mods-src/` — sources of our mods. Build: `set PROMINENCE_MC=<minecraft folder of an instance with the pack and the addon>` and `python build.py` in the mod's folder. The jars land in `build/libs/` (reproducible: same sources, same bytes).
+- `scripts/addon-tool/` — the launcher and the core of the install script (Java 17, no dependencies). Build: `python scripts/build_tools.py`.
+- `scripts/gen_addon_data.py` — builds the core's data from a translated instance and the original `.mrpack`: setting patches, book dictionaries, skill tree and menu keys. No Prominence text in the output, only hashes of English strings.
+- `scripts/gen_tacz_balance_patches.py` — the TaCZ recipe balance as numbers; `scripts/release_entries.py` — packwiz entries for the jars in Releases; `scripts/gen_mods_md.py` — MODS.md and MODS.ru.md.
+- `resourcepack/tools/` — translation tools; `datapacks/tools/` — datapack and TaCZ balance generators.
+- `pack/` — the packwiz pack; the built translation is in `pack/resourcepacks/Prominence_RU/`, datapacks in `pack/config/paxi/datapacks/`.
+- `docs/CHANGES.md` — what the addon changes compared to the original.
 
-## Лицензия
+## License
 
-См. [LICENSE](LICENSE). Там две части:
-- **MIT** — только наш код и собственный контент: моды из `mods-src/`, скрипт установки, скрипты и генераторы, документация, наши главы квестов и деревья навыков, лорные книги, картинки.
-- **Переводы** (lang-файлы, страницы книг, достижения, тексты в датапаках и словарях аддона) — **не под MIT**. Это неофициальные переводы, права на оригинальные тексты принадлежат авторам Prominence II и модов. По просьбе автора перевод будет убран.
+See [LICENSE](LICENSE). It has two parts:
+- **MIT** — only our code and our own content: the mods in `mods-src/`, the install script, scripts and generators, documentation, our quest chapters and skill trees, lore books, pictures.
+- **Translations** (lang files, book pages, advancements, texts in datapacks and in the addon's dictionaries) — **not MIT**. They are unofficial translations; the rights to the original texts belong to the authors of Prominence II and of the mods. A translation is removed at its author's request.
 
-Prominence II, моды, ганпаки и шейдеры принадлежат их авторам и скачиваются с их страниц под их лицензиями.
+Prominence II, the mods, gun packs and shaders belong to their authors and are downloaded from their own pages under their own licenses.

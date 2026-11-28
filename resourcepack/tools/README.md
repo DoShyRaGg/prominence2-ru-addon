@@ -1,47 +1,49 @@
-# Инструменты перевода и генераторы глав
+# Translation tools and chapter generators
 
-Инструменты сопровождающего. Игроку они не нужны: готовый перевод уже лежит в `pack/resourcepacks/Prominence_RU/`, а скрипт установки применяет его сам.
+**English** | [Русский](README.ru.md)
 
-Как запускать: из папки `minecraft` инстанса с Prominence II 4.1.9 и установленным аддоном, например
-`python -X utf8 <путь к репо>/resourcepack/tools/leftovers.py`. Скрипты читают моды и конфиги этого инстанса.
+Maintainer tools. Players don't need them: the finished translation is already in `pack/resourcepacks/Prominence_RU/`, and the install script applies it by itself.
 
-Скрипты писались для работы внутри инстанса: часть из них по-прежнему пишет результаты в `ru_translation_tools/…` и `prominence_patches/…` относительно папки `minecraft` (старое расположение этих инструментов).
+How to run: from the `minecraft` folder of an instance with Prominence II 4.1.9 and the addon installed, for example
+`python -X utf8 <path to the repo>/resourcepack/tools/leftovers.py`. The scripts read that instance's mods and configs.
 
-**Рабочих данных в репозитории нет.** Это словари переводов `cl_*.json` (перевод с помощью ИИ), кэш машинного перевода `mt_cache.json` (`mt.py`), списки строк `scan.json`/`todo.json`, черновики книг. Скрипты, которым они нужны, без них остановятся с ошибкой.
+The scripts were written to run inside the instance: some still write their results to `ru_translation_tools/…` and `prominence_patches/…` relative to the `minecraft` folder (where these tools used to live).
 
-⚠ `mt.py` обращается к **неофициальному** эндпоинту Google Translate (`translate.googleapis.com`, `client=gtx`). Это не публичный API: он может перестать работать или начать отказывать в запросах.
+**The working data is not in the repository.** That is the translation dictionaries `cl_*.json` (translation with AI assistance), the machine translation cache `mt_cache.json` (`mt.py`), the string lists `scan.json`/`todo.json`, book drafts. Scripts that need them stop with an error without them.
 
-## Перевод модов
+⚠ `mt.py` calls an **unofficial** Google Translate endpoint (`translate.googleapis.com`, `client=gtx`). It is not a public API: it may stop working or start refusing requests.
 
-| Скрипт | Что делает | Нужно |
+## Mod translation
+
+| Script | What it does | Needs |
 |---|---|---|
-| `scan.py`, `scan2.py` | собирают английские строки модов и паков, которых нет в русском → `todo.json` | jar модов, ресурс-паки |
-| `mt.py` | **машинный перевод** `todo.json` (с кэшем) | сеть |
-| `mt_qa.py` | ищет вероятные ошибки машинного перевода | `mt_cache.json` |
-| `patterns.py`, `glossary.py`, `worldnames.py` | имена блоков по шаблонам, словарь терминов, непереведённые биомы и измерения | jar модов |
-| `chunks.py` | режет большие списки строк на части для перевода и собирает обратно в `cl_*.json` | — |
-| `build.py` | собирает ресурс-пак: `cl_*.json` важнее машинного перевода, плюс автоматические правки | `cl_*.json`, `mt_cache.json`, `todo.json` |
-| `leftovers.py` | что в паке осталось английским | — |
-| `scan_literal.py`, `scan_loot.py` | непереводимый текст в конфигах, датапаках, луте | — |
+| `scan.py`, `scan2.py` | collect the English strings of mods and packs that have no Russian → `todo.json` | mod jars, resource packs |
+| `mt.py` | **machine translation** of `todo.json` (cached) | network |
+| `mt_qa.py` | finds likely machine translation mistakes | `mt_cache.json` |
+| `patterns.py`, `glossary.py`, `worldnames.py` | block names by pattern, term glossary, untranslated biomes and dimensions | mod jars |
+| `chunks.py` | splits big string lists into parts for translation and merges them back into `cl_*.json` | — |
+| `build.py` | builds the resource pack: `cl_*.json` wins over machine translation, plus automatic fixes | `cl_*.json`, `mt_cache.json`, `todo.json` |
+| `leftovers.py` | what the pack still leaves in English | — |
+| `scan_literal.py`, `scan_loot.py` | untranslatable text in configs, datapacks, loot | — |
 
-## Книги, гайды, достижения, данные
+## Books, guides, advancements, data
 
-| Скрипт | Что делает |
+| Script | What it does |
 |---|---|
-| `books.py` | русские копии книг Patchouli (в ресурс-паке) |
-| `guides.py` | русские страницы гайдов AE2 / ExtendedAE / Lavender |
-| `advancements.py` | достижения с ключами перевода → датапак `Prominence_RU_advancements` |
-| `datafix.py` | тексты в данных модов (описания книг, диалоги, мини-боссы) → `Prominence_RU_data` |
-| `lore_books.py` | русские и лорные книги в структурах и луте (`mcfont.py` — разбивка текста по страницам). В аддоне их собирает у игрока скрипт установки |
-| `quest_images.py` | картинка горна для квеста (в аддоне её рисует скрипт установки) |
+| `books.py` | Russian copies of Patchouli books (in the resource pack) |
+| `guides.py` | Russian pages of the AE2 / ExtendedAE / Lavender guides |
+| `advancements.py` | advancements with translation keys → the `Prominence_RU_advancements` datapack |
+| `datafix.py` | texts in mod data (book descriptions, dialogue, mini-bosses) → `Prominence_RU_data` |
+| `lore_books.py` | Russian and lore books in structures and loot (`mcfont.py` splits text into book pages). In the addon the install script builds them on the player's machine |
+| `quest_images.py` | the forge picture for a quest (in the addon the install script draws it) |
 
-## Квесты, навыки, меню
+## Quests, skills, menus
 
-| Скрипт | Что делает |
+| Script | What it does |
 |---|---|
-| `new_quests.py`, `craft_quests.py`, `adventure_quests.py`, `bestiary_quests.py`, `content_quests.py`, `mod_guides.py`, `tacz_quests.py`, `vehicles_quests.py`, `wiki_quests.py` | генераторы наших глав квестов (`quest_lib.py` — общие функции: стабильные id, пары EN→RU, SNBT) |
-| `merge_chapters.py` | собирает маленькие сгенерированные главы в тематические |
-| `quests.py` | текст квестов → `{ключ перевода}`; тот же алгоритм у игрока выполняет скрипт установки |
-| `skills.py`, `fancymenu.py`, `enable.py` | прямой перевод деревьев навыков и меню, включение пака в `options.txt` — прежний способ для своей установки; в аддоне это делает скрипт установки (ключи вместо замены текста) |
-| `recipes_pack.py`, `qol_compat_pack.py`, `seasons_pack.py` | датапаки с QoL-рецептами, совместимостью Right Click Harvest и сезонами урожая |
-| `nbtio.py`, `snbt.py` | чтение и запись NBT/SNBT |
+| `new_quests.py`, `craft_quests.py`, `adventure_quests.py`, `bestiary_quests.py`, `content_quests.py`, `mod_guides.py`, `tacz_quests.py`, `vehicles_quests.py`, `wiki_quests.py` | generators of our quest chapters (`quest_lib.py` — shared helpers: stable ids, EN→RU pairs, SNBT) |
+| `merge_chapters.py` | folds small generated chapters into themed ones |
+| `quests.py` | quest text → `{translation key}`; the install script runs the same algorithm on the player's machine |
+| `skills.py`, `fancymenu.py`, `enable.py` | direct translation of skill trees and menus, turning the pack on in `options.txt` — the old way for the maintainer's own install; in the addon the install script does it (keys instead of replacing text) |
+| `recipes_pack.py`, `qol_compat_pack.py`, `seasons_pack.py` | datapacks with QoL recipes, Right Click Harvest compatibility and crop seasons |
+| `nbtio.py`, `snbt.py` | reading and writing NBT/SNBT |
