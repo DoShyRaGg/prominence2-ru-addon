@@ -60,6 +60,10 @@ and a script on your computer adjusts the original pack's files (quests, menus, 
 
 **How the translation was made.** Machine translation and translation with AI assistance. There was no full proofreading: mistakes were fixed while playing the pack, so what the game shows often (quests, interface, the main mods) is checked better than rarely seen mods. Found a broken line? Open an [issue](../../issues). Of the 36,818 lang strings about 18,900 are machine translation (Google Translate via `resourcepack/tools/mt.py`, with automatic fixes), about 16,300 are translation with AI assistance (`cl_*.json`), and about 1,700 are either of them after automatic fixes.
 
+<p><img src="docs/images/method_en.svg" width="100%" alt="How the translation and the addon are made: 8 slides"></p>
+
+*The slides change by themselves every 9 seconds (8 slides); they are built by `scripts/gen_slides.py`.*
+
 This is an unofficial project; the authors of Prominence II have nothing to do with it. **The translations are unofficial: if you are the author of a mod and object to its translation, open an [issue](../../issues) and it will be removed.**
 
 ## Requirements
