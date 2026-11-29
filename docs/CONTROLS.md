@@ -226,4 +226,6 @@ Many keys carry several actions that never fire together: one works only with a 
 | Nano/Quantum Suit Helmet - Toggle Night Vision | N | F8 | N = skill tree screen |
 | Open Ender Pouch | G | F4 | G = gun fire mode / aircraft dismount |
 
+On laptops F4–F9 may need the Fn key (Fn+F6 and so on).
+
 The other ★ keys are the author's layout (TaCZ keys off V/R/H/O/T, Xaero map on M instead of FTB, quests on L, roll on Left Alt, aircraft and ship controls).

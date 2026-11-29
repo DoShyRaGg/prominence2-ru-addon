@@ -136,6 +136,7 @@ T = {
                    'where a screen, a skill or a roll fired together with an item or armour action:'),
         'cols': '| Key | Action | Mod |\n|---|---|---|',
         'fixcols': '| Action | Was | Now | Clashed with |\n|---|---|---|---|',
+        'fn': 'On laptops F4–F9 may need the Fn key (Fn+F6 and so on).',
         'author': 'The other ★ keys are the author\'s layout (TaCZ keys off V/R/H/O/T, Xaero map on M instead of FTB, '
                   'quests on L, roll on Left Alt, aircraft and ship controls).',
         'other': '[Русская версия](CONTROLS.ru.md)',
@@ -158,6 +159,7 @@ T = {
                    'настоящие столкновения, где окно, навык или перекат срабатывали вместе с действием предмета или брони:'),
         'cols': '| Клавиша | Действие | Мод |\n|---|---|---|',
         'fixcols': '| Действие | Было | Стало | Мешало |\n|---|---|---|---|',
+        'fn': 'На ноутбуках F4–F9 могут требовать Fn (Fn+F6 и т.д.).',
         'author': 'Остальные ★ — раскладка автора (клавиши TaCZ убраны с V/R/H/O/T, карта Xaero на M вместо FTB, квесты '
                   'на L, перекат на левый Alt, управление самолётами и кораблями).',
         'other': '[English version](CONTROLS.md)',
@@ -234,7 +236,7 @@ def write(lang):
             why = e['why'][len('conflict: '):]
             out.append(f'| {name(k, lang)} | {keyname(e["from"], lang)} | {keyname(e["to"], lang)} | '
                        f'{CLASH_RU.get(why, why) if lang == "ru" else why} |')
-    out += ['', t['author'], '']
+    out += ['', t['fn'], '', t['author'], '']
     fn = os.path.join(ROOT, 'docs', 'CONTROLS.ru.md' if lang == 'ru' else 'CONTROLS.md')
     with open(fn, 'w', encoding='utf-8', newline='\n') as f:
         f.write('\n'.join(out))
