@@ -1,6 +1,7 @@
 package prominence.taczscaling;
 
 import net.fabricmc.api.ModInitializer;
+import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
 import net.minecraft.class_3222;
 
@@ -15,6 +16,8 @@ public final class GunsInit implements ModInitializer {
         SkillsCompat.register(); // prominence:gun_<class> item-stack tests for the trees' experience
         SkillsDas.check(); // gun trees out of Simply Skills mob scaling (SkillsDasMixin)
         LootInjector.register(); // period guns in structure chests (data/prominence_tacz/loot_injections, tacz_loot.py)
+        ServerLifecycleEvents.SERVER_STARTING.register(server -> GunClasses.clear()); // a new world may have other gun packs
+        ServerLifecycleEvents.END_DATA_PACK_RELOAD.register((server, resources, ok) -> GunClasses.clear()); // /reload
         ServerTickEvents.END_SERVER_TICK.register(server -> {
             if (++ticks % 10 != 0) {
                 return;

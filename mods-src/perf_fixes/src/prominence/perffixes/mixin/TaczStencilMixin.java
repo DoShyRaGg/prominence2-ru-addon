@@ -6,6 +6,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
+import prominence.perffixes.PerfLog;
 
 import java.lang.reflect.Method;
 
@@ -25,12 +26,12 @@ public abstract class TaczStencilMixin {
             Method enabled = fb.getClass().getMethod("tacz$isStencilEnabled");
             if (!(Boolean) enabled.invoke(fb)) {
                 fb.getClass().getMethod("tacz$enableStencil").invoke(fb);
-                System.out.println("[prominence_perf_fixes] main framebuffer stencil enabled at startup (TACZ)");
+                PerfLog.LOG.info("main framebuffer stencil enabled at startup (TACZ)");
             }
         } catch (NoSuchMethodException e) {
             // TACZ not installed
         } catch (Throwable t) {
-            System.out.println("[prominence_perf_fixes] could not enable TACZ stencil early: " + t);
+            PerfLog.LOG.warn("could not enable TACZ stencil early: {}", t.toString());
         }
     }
 }

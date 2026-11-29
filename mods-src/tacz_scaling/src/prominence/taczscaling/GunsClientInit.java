@@ -4,6 +4,7 @@ import com.tacz.guns.api.item.IGun;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.item.v1.ItemTooltipCallback;
+import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.minecraft.class_124;
 import net.minecraft.class_2561;
 import net.minecraft.class_2960;
@@ -18,6 +19,7 @@ public final class GunsClientInit implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        ClientPlayConnectionEvents.JOIN.register((handler, sender, client) -> GunClasses.clear()); // the server's gun packs
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             class_746 p = client.field_1724; // player
             if (p != null && ++ticks % 10 == 0) {

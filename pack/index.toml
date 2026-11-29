@@ -699,42 +699,42 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-anvil.pw.toml"
-hash = "64c731a5455e9771058254076915cd89618cab3a3bf2c375366182041dc66cf5"
+hash = "ee58e420b3d633fb4001761eaa97ef021a5db47990dd753242282b223744fe39"
 metafile = true
 
 [[files]]
 file = "mods/prominence-iris-dh-fix.pw.toml"
-hash = "002e896278b631ccc58954f385768448acfe85b498f9f573221c19add549158b"
+hash = "473b0e4b3cf635a85e0f5e36dfe367c71e648e16e0d0a9947f02e0b5eeb22ba5"
 metafile = true
 
 [[files]]
 file = "mods/prominence-perf-fixes.pw.toml"
-hash = "3cebbdeefa6d0dbc68507e005f6c1116516de34c8cfa0a88837eaf853a2ddc10"
+hash = "a6c016f45aa38f24d267ef6df131d411c054a69ff88511a2b7fe3351fd6cec3d"
 metafile = true
 
 [[files]]
 file = "mods/prominence-seasonal-unlock.pw.toml"
-hash = "b9e2059a0d8efd572a3c2cac4501f61df84611142e58ea92c3a689a2453881e4"
+hash = "f201a8341cd357b293776748d5d26f7e7ccb6bd3c9eba2538288b13fce495a7b"
 metafile = true
 
 [[files]]
 file = "mods/prominence-smooth.pw.toml"
-hash = "8f07a4478c2ffb13bdfcc432e30c04fd3f4ebca6d7db3542a7167aa80e4030ea"
+hash = "3355aba18f078af67dd0dcf4235fc9a827bced1684674985f2de2eca427a66c7"
 metafile = true
 
 [[files]]
 file = "mods/prominence-tacz-scaling.pw.toml"
-hash = "177e9f852efe0fd21340a39fa34e6fa6a4c4f086cc5a91dc3db72aa9e32ad717"
+hash = "027b8fb524edfbea295bcbc8e74e1e334b920f3a15711225d464d7bbbb1155e5"
 metafile = true
 
 [[files]]
 file = "mods/prominence-tooltips.pw.toml"
-hash = "b46a325e8c33195e75c4266e3a88376ca511e0e29ca51798587cf118955374ca"
+hash = "211f21411c51c5ac8aa7ddbd0201927557365481662e467161a0117d72bc1801"
 metafile = true
 
 [[files]]
 file = "mods/prominence-trims.pw.toml"
-hash = "b15741448ae459f3e984274192ba3cbb9eef5ccf8dc1ca5ce38068f9725afdf8"
+hash = "6d3dd7af2256eb3ef661280e3672d00d52caec82b05d3def418cda9a7412703d"
 metafile = true
 
 [[files]]
@@ -899,7 +899,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "877c27dc67c30963ddc29f3479abc111a98117a91e27160ecb9c702dbb67ab01"
+hash = "5f5b7111246bd114a9767f28093e581bb72f9a095ba16f71f7a118667f0c5327"
 metafile = true
 
 [[files]]

@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "id": "prominence_anvil",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Prominence: Anvil prior-work cap",
   "description": "Caps the anvil prior-work penalty (item RepairCost) at 15 levels (config/prominence_anvil.json). Vanilla doubles it on every anvil use and stops at 'Too Expensive!'; Zenith removes that stop, so much-repaired gear cost 64-130 levels to repair. Marked client-only like the other Prominence patches (stays out of Just Enough Structures' loot index fingerprint); works in single player, where the integrated server runs in the client.",
   "authors": ["Prominence patches"],
   "license": "MIT",
   "environment": "client",
+  "entrypoints": {"main": ["prominence.anvil.AnvilMod"]},
   "mixins": ["prominence_anvil.mixins.json"],
   "depends": {
     "fabricloader": ">=0.15.0",

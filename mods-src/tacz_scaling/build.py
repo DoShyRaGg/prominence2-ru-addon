@@ -54,7 +54,9 @@ cp = [
     TACZ,
 ]
 cp += nested(TACZ, ('',), tmp)
-cp += nested(newest(os.path.join(MC, 'mods', 'fabric-api-*.jar')), ('fabric-api-base', 'fabric-lifecycle-events-v1', 'fabric-item-api-v1', 'fabric-loot-api-v2'), tmp)
+cp += nested(newest(os.path.join(MC, 'mods', 'fabric-api-*.jar')), ('fabric-api-base', 'fabric-lifecycle-events-v1', 'fabric-item-api-v1', 'fabric-loot-api-v2', 'fabric-networking-api-v1'), tmp)
+# MixinExtras (@WrapMethod) ships inside Fabric Loader 0.20.1 as jar-in-jar
+cp += nested(newest(os.path.join(LIBS, 'net', 'fabricmc', 'fabric-loader', '*', '*.jar')), ('mixinextras-fabric',), tmp)
 srcs = glob.glob(os.path.join(HERE, 'src', '**', '*.java'), recursive=True)
 
 def _zput(z, path, arc):

@@ -3,6 +3,6 @@ filename = "prominence-trims-1.0.0.jar"
 side = "both"
 
 [download]
-url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.1/prominence-trims-1.0.0.jar"
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.2/prominence-trims-1.0.0.jar"
 hash-format = "sha512"
 hash = "090dbc8d5074518eed99597b2e235f9a3554bb132fb51eb77029c1867536c0d2dba0629444aa04aebac92df995567bf06c868b9c5c117f78e299c6d0215cb5d9"

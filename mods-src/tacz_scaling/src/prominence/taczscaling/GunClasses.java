@@ -18,6 +18,14 @@ public final class GunClasses {
     private GunClasses() {
     }
 
+    /**
+     * Forget the cached classes. A gun pack can change between worlds, servers and /reload (a gun's "type" with it),
+     * so GunsInit clears this on a data pack reload and on server start, GunsClientInit on joining a server.
+     */
+    public static void clear() {
+        CACHE.clear();
+    }
+
     public static String of(class_2960 gunId) {
         if (gunId == null) {
             return GunAttrs.ALL_GUNS;
