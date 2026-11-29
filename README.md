@@ -7,18 +7,27 @@ An addon for the **Prominence II: Hasturian Era 4.1.9** modpack
 in [Prism Launcher](https://prismlauncher.org/). It translates **the whole pack** into Russian — every mod, not only the quests and the interface —
 and adds performance fixes, about a hundred mods and new content.
 
+## Install in 4 steps
+
+1. In [Prism Launcher](https://prismlauncher.org/) 9.0+, install **Prominence II: Hasturian Era 4.1.9** (Add Instance → Modrinth or CurseForge), start it once to the main menu, close it.
+2. Put two files into the instance's game folder (right-click the instance → Folder): `prominence-addon.jar` from [Releases](../../releases) and `packwiz-installer-bootstrap.jar` from [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
+3. Edit Instance → Settings → Custom commands → tick the box, **Pre-launch command**: `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar"`
+4. Start the game. The first start downloads about 100 mods (1–2 GB) and takes longer. For Russian: Options → Language.
+
+Optional: the World War I gun pack [Gunpowder Revolution](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257) has to be downloaded by hand into the `tacz/` folder. Step-by-step details are in [Installation](#installation).
+
 ## What the addon does
 
 **Russian for every mod in the pack, including the ones that had no Russian at all.**
-With the addon the pack has 321 mods that show text in the game:
+With the addon the pack has 366 mods that show text in the game:
 
 | Mods | Before the addon | What the addon did |
 |---|---|---|
-| 115 | no Russian at all | translated from scratch |
-| 88 | Russian with gaps | missing strings added |
-| 117 | full Russian of their own | kept |
+| 143 | no Russian at all | translated from scratch |
+| 132 | Russian with gaps | missing strings added |
+| 91 | full Russian of their own | kept |
 
-After the addon 99.9% of the mods' 84,268 strings show in Russian. Mod names stay in English.
+After the addon 99.9% of the mods' 84,475 strings show in Russian. Mod names stay in English. (Counted by `resourcepack/tools/count_mods.py`: mod jars with an English lang file, compared with their own Russian and the addon's.)
 
 The same goes for everything else the pack shows:
 - quests: every chapter of the original pack and 11 chapters of our own (4,489 strings);
@@ -53,10 +62,10 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 
 ## Requirements
 
-- Prism Launcher 8 or newer.
+- Prism Launcher **9.0 or newer** (since 9.0 Prism downloads the right Java by itself; tested on 11.1).
 - Prominence II: Hasturian Era **4.1.9** (Minecraft 1.20.1, Fabric Loader 0.20.1).
-- **Java 17 is the minimum supported.** Prism installs it by itself for Minecraft 1.20.1, nothing to set up. The addon and our mods run on it.
-- **Recommended: Java 21 with the ZGC garbage collector** — noticeably fewer stutters in a pack this big (how to turn it on — below).
+- **Java:** everything works on Java 17, which Prism installs by itself; Java 21 with the ZGC garbage collector gives fewer stutters — how to switch is below.
+- **Shaders:** the addon downloads Solas, Photon and Bliss from their Modrinth pages and adds our settings files for them; the shaders themselves are not in this repository.
 - Memory for the game (Prism → Edit Instance → Settings → Java → Memory), the same minimum and maximum:
 
   | Computer RAM | Give the game |
@@ -88,7 +97,7 @@ Edit Instance → Settings → Java:
 **The first start and the first 15–20 minutes in a new world are slow for everyone. That's normal.**
 Java loads thousands of classes for the first time; the world is generated as you move (nothing is pregenerated); Distant Horizons builds its distant terrain (LODs) from scratch; some mods build their indexes once. It settles after that, and most of it can be done in advance with Chunky (below).
 
-| | Budget (doubtful) | Mid — tested | High-end |
+| | Budget (estimate, not measured) | Mid — tested | High-end (estimate, not measured) |
 |---|---|---|---|
 | Example hardware | 6-core CPU, GTX 1660 / RX 6600 class, 16 GB RAM | i7-13700H, RTX 4060 Laptop 8 GB, 32 GB RAM | 8+ core desktop CPU, RTX 4070 class or better, 32 GB+ RAM |
 | Memory for the game (Min = Max) | 8 GB | 16 GB | 16 GB |
@@ -126,6 +135,9 @@ Chunky together with Distant Horizons and C2ME crashes the world on load, so Dis
 
 ## Installation
 
+<details>
+<summary><b>Step by step</b> (the same 4 steps as at the top, with details)</summary>
+
 1. **Install Prominence II 4.1.9** in Prism: Add Instance → CurseForge or Modrinth → "Prominence II: Hasturian Era", version **4.1.9**. Start it once to the main menu and close it.
    - With the Modrinth version you don't need to install the FTB mods (Quests, Library, Teams, XMod) by hand: the addon installs them.
 2. **Open the game folder:** right-click the instance → Folder. That is the `minecraft` (or `.minecraft`) folder inside the instance.
@@ -138,11 +150,13 @@ Chunky together with Distant Horizons and C2ME crashes the world on load, so Dis
    "$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar"
    ```
 
-5. **Download by hand** the files from [Manual downloads](MODS.md#manual-downloads). Right now that is one gun pack whose author does not allow downloads by other programs. Put it into the `tacz/` folder inside the game folder. The game works without it, there just won't be the World War I guns.
+5. **Download by hand (optional):** the gun pack **[TacZ] Gunpowder Revolution: Great War** — [file page on CurseForge](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257), file `GunpowderRevolution_gunpack v1.5.4hf1_1.zip`. Its author does not allow downloads by other programs, so packwiz can't fetch it. Put the zip as is into the `tacz/` folder inside the game folder. The game works without it, there just won't be the World War I guns (their recipes and loot are already in the addon).
 6. **Start the game.** The first start takes longer than usual: about 100 mods (1–2 GB) are downloaded and the script translates the quests and settings. Report: `logs/prominence-addon.log`.
 7. **Pick Russian in the game** if it isn't on yet: Options → Language.
 
 If anything goes wrong (no internet, a failed download, a script error), the game still starts — without updating the addon this time; the reason is in the log.
+
+</details>
 
 <details>
 <summary><b>What the script changes on your computer</b></summary>
@@ -188,7 +202,7 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 | What | Where | Advice |
 |---|---|---|
 | Language | Options → Language | Russian; Language Reload keeps English as the fallback |
-| Shader | Options → Video → Shader Packs | Solas 3.9 (the addon installs Solas, Photon and Bliss with their settings) |
+| Shader | Options → Video → Shader Packs | Solas 3.9 (Solas, Photon and Bliss come from Modrinth, with our settings files) |
 | Memory | Prism → Settings → Java | see the table in Requirements |
 | FPS counter | Sodium Extra → Extra Settings → Show FPS | to taste |
 | Simply Swords hit volume | `config/simplyswords/general.toml`, `weaponImpactSoundsVolume` | 0.8 instead of 0.3 |
