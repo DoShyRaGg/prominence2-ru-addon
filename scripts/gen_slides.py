@@ -1,12 +1,14 @@
-"""gen_slides.py: docs/images/method_{en,ru}.svg - an animated SVG "slider" (GitHub runs no scripts in a README, but it
-shows SVG animation) about how the translation and the addon are made. Each slide stays SEC seconds, loops forever.
+"""gen_slides.py: the 8 slides about how the translation and the addon are made, as static SVG files
+docs/images/method/{en,ru}_N.svg (800x600, large text for phones), and the slide block in README.md / README.ru.md
+between <!-- slides:start --> and <!-- slides:end --> (one <details> per slide: a manual "slider"; GitHub runs
+no scripts in a README).
   python scripts/gen_slides.py"""
 import os
 from xml.sax.saxutils import escape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(HERE, '..', 'docs', 'images')
-W, H, SEC = 960, 460, 9
+W, H = 800, 600
 FONT = "'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
 BG, CARD, FG, DIM, ACC, ACC2 = '#0f1117', '#1a1d27', '#e8e8ee', '#9aa0b4', '#f0a640', '#6cc4ff'
 
@@ -111,12 +113,12 @@ S = {
     ],
 }
 ARCH = {
-    'ru': [('Оригинальный Prominence II', 'исходный .mrpack'), ('Переведённая установка автора', 'перевод, квесты, настройки, контент'),
+    'ru': [('Оригинальный Prominence II', 'исходный .mrpack'), ('Установка автора', 'перевод, квесты, настройки, контент'),
            ('gen_addon_data.py', 'сравнение, различия, патчи'),
            [('patches.json', 'правки настроек'), ('data_i18n.json', 'тексты данных по md5'),
             ('Prominence_RU', 'ru_ru.json всех модов'), ('свой контент', 'квесты, навыки, книги')],
            ('packwiz → ядро аддона у игрока', 'применяет поверх его копии сборки')],
-    'en': [('Original Prominence II', 'the source .mrpack'), ("The author's translated install", 'translation, quests, settings, content'),
+    'en': [('Original Prominence II', 'the source .mrpack'), ("The author's install",'translation, quests, settings, content'),
            ('gen_addon_data.py', 'compare, extract differences, patches'),
            [('patches.json', 'setting changes'), ('data_i18n.json', 'data texts by md5'),
             ('Prominence_RU', 'ru_ru.json of every mod'), ('our content', 'quests, skills, books')],
@@ -125,55 +127,97 @@ ARCH = {
 
 
 def box(x, y, w, h, t, sub, accent=False):
-    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{CARD}" stroke="{ACC if accent else "#2c3142"}"/>'
-            f'<text x="{x + w / 2}" y="{y + 24}" text-anchor="middle" font-size="17" font-weight="700" fill="{FG}">{escape(t)}</text>'
-            f'<text x="{x + w / 2}" y="{y + 44}" text-anchor="middle" font-size="13" fill="{DIM}">{escape(sub)}</text>')
+    return (f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="{CARD}" stroke="{ACC if accent else "#2c3142"}" stroke-width="2"/>'
+            f'<text x="{x + w / 2}" y="{y + 30}" text-anchor="middle" font-size="22" font-weight="700" fill="{FG}">{escape(t)}</text>'
+            f'<text x="{x + w / 2}" y="{y + 54}" text-anchor="middle" font-size="16" fill="{DIM}">{escape(sub)}</text>')
+
+
+def arrow(y):
+    return f'<text x="{W / 2}" y="{y}" text-anchor="middle" font-size="26" fill="{DIM}">↓</text>'
 
 
 def arch(lang):
     a = ARCH[lang]
-    out = [box(60, 78, 390, 56, *a[0]), f'<text x="480" y="113" text-anchor="middle" font-size="26" fill="{DIM}">+</text>',
-           box(510, 78, 390, 56, *a[1]), f'<text x="480" y="160" text-anchor="middle" font-size="22" fill="{DIM}">↓</text>',
-           box(280, 170, 400, 56, *a[2], accent=True), f'<text x="480" y="252" text-anchor="middle" font-size="22" fill="{DIM}">↓</text>']
+    out = [box(30, 96, 355, 70, *a[0]), f'<text x="{W / 2}" y="140" text-anchor="middle" font-size="30" fill="{DIM}">+</text>',
+           box(415, 96, 355, 70, *a[1]), arrow(200), box(170, 210, 460, 70, *a[2], accent=True), arrow(314)]
     for i, (t, sub) in enumerate(a[3]):
-        out.append(box(30 + i * 228, 262, 216, 56, t, sub))
-    out += [f'<text x="480" y="344" text-anchor="middle" font-size="22" fill="{DIM}">↓</text>', box(230, 354, 500, 56, *a[4], accent=True)]
+        out.append(box(30 + (i % 2) * 385, 320 + (i // 2) * 76, 355, 66, t, sub))
+    out += [arrow(488), box(120, 496, 560, 66, *a[4], accent=True)]
     return ''.join(out)
 
 
+def paragraphs(lines):
+    """the data lines -> (kind, text): '§' bullet, '   ' continues the previous item, '' a gap, else plain"""
+    out = []
+    for ln in lines:
+        if not ln:
+            out.append(('gap', ''))
+        elif ln.startswith('   ') and out and out[-1][0] != 'gap':
+            out[-1] = (out[-1][0], out[-1][1] + ' ' + ln.strip())
+        elif ln.startswith('§'):
+            out.append(('bullet', ln[1:]))
+        elif out and out[-1][0] == 'plain':
+            out[-1] = ('plain', out[-1][1] + ' ' + ln)  # a plain paragraph split over data lines
+        else:
+            out.append(('plain', ln))
+    return out
+
+
+def wrap(text, width):
+    rows, cur = [], ''
+    for w in text.split(' '):
+        if cur and len(cur) + 1 + len(w) > width:
+            rows.append(cur)
+            cur = w
+        else:
+            cur = (cur + ' ' + w) if cur else w
+    return rows + ([cur] if cur else [])
+
+
 def slide(lang, i, n, title, kind, lines):
-    g = [f'<g class="s" style="animation-delay:{i * SEC}s">',
-         f'<text x="40" y="52" font-size="26" font-weight="700" fill="{ACC}">{escape(title)}</text>']
+    g = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">',
+         f'<rect width="{W}" height="{H}" fill="{BG}"/>',
+         f'<text x="30" y="60" font-size="34" font-weight="700" fill="{ACC}">{escape(title)}</text>']
     if kind == 'arch':
         g.append(arch(lang))
     else:
-        y = 104
-        for ln in lines:
-            if ln:
-                bullet = ln.startswith('§')
-                txt = ln[1:] if bullet else ln
-                x = 40
-                if bullet:
-                    g.append(f'<circle cx="{x + 6}" cy="{y - 6}" r="4" fill="{ACC2}"/>')
-                    x += 20
-                g.append(f'<text x="{x}" y="{y}" font-size="18" fill="{FG if not txt.startswith("   ") else DIM}" '
-                         f'xml:space="preserve">{escape(txt)}</text>')
-            y += 44 if ln else 22
-    for k in range(n):  # progress dots
-        g.append(f'<circle cx="{W / 2 - (n - 1) * 11 + k * 22}" cy="{H - 22}" r="5" fill="{ACC if k == i else "#3a3f52"}"/>')
-    g.append(f'<text x="{W - 30}" y="{H - 16}" text-anchor="end" font-size="13" fill="{DIM}">{i + 1} / {n}</text></g>')
+        y = 112
+        for k, text in paragraphs(lines):
+            if k == 'gap':
+                y += 14
+                continue
+            x = 52 if k == 'bullet' else 30
+            if k == 'bullet':
+                g.append(f'<circle cx="36" cy="{y - 8}" r="5" fill="{ACC2}"/>')
+            for row in wrap(text, 50 if k == 'bullet' else 52):
+                g.append(f'<text x="{x}" y="{y}" font-size="25" fill="{FG}">{escape(row)}</text>')
+                y += 34
+            y += 8
+        if y > H - 40:
+            print(f'  !! {lang} slide {i + 1} overflows ({y}px)')
+    for k in range(n):
+        g.append(f'<circle cx="{W / 2 - (n - 1) * 12 + k * 24}" cy="{H - 18}" r="6" fill="{ACC if k == i else "#3a3f52"}"/>')
+    g.append(f'<text x="{W - 24}" y="{H - 12}" text-anchor="end" font-size="16" fill="{DIM}">{i + 1} / {n}</text></svg>\n')
     return ''.join(g)
 
 
+README = {'en': ('README.md', 'How the translation and the addon are made — 8 slides', 'open one by one; click a slide to see it full size'),
+          'ru': ('README.ru.md', 'Как сделаны перевод и аддон — 8 слайдов', 'открывайте по одному; нажмите на слайд, чтобы открыть его целиком')}
+os.makedirs(os.path.join(OUT, 'method'), exist_ok=True)
 for lang, slides in S.items():
     n = len(slides)
-    win = 100 / n
-    css = (f'.s{{opacity:0;animation:show {n * SEC}s linear infinite}}'
-           f'@keyframes show{{0%{{opacity:0}}{win * 0.06:.2f}%{{opacity:1}}{win * 0.94:.2f}%{{opacity:1}}{win:.2f}%{{opacity:0}}100%{{opacity:0}}}}')
-    body = ''.join(slide(lang, i, n, *s) for i, s in enumerate(slides))
-    svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">'
-           f'<style>{css}</style><rect width="{W}" height="{H}" rx="14" fill="{BG}"/>{body}</svg>\n')
-    p = os.path.join(OUT, f'method_{lang}.svg')
-    with open(p, 'w', encoding='utf-8', newline='\n') as f:
-        f.write(svg)
-    print(p, n, 'slides', len(svg), 'bytes')
+    block = [f'<!-- slides:start (scripts/gen_slides.py) -->', '<details open>',
+             f'<summary><b>{README[lang][1]}</b> ({README[lang][2]})</summary>', '']
+    for i, s in enumerate(slides):
+        rel = f'docs/images/method/{lang}_{i + 1}.svg'
+        with open(os.path.join(HERE, '..', rel), 'w', encoding='utf-8', newline='\n') as f:
+            f.write(slide(lang, i, n, *s))
+        block += [f'<details{" open" if i == 0 else ""}><summary>{i + 1}. {escape(s[0])}</summary>', '',
+                  f'<a href="{rel}"><img src="{rel}" width="100%" alt="{escape(s[0])}"></a>', '', '</details>']
+    block += ['', '</details>', '<!-- slides:end -->']
+    p = os.path.join(HERE, '..', README[lang][0])
+    t = open(p, encoding='utf-8').read()
+    a, b = t.index('<!-- slides:start'), t.index('<!-- slides:end -->') + len('<!-- slides:end -->')
+    with open(p, 'w', encoding='utf-8', newline='') as f:
+        f.write(t[:a] + '\n'.join(block) + t[b:])
+    print(lang, n, 'slides ->', README[lang][0])

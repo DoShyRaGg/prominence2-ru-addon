@@ -60,9 +60,53 @@
 
 **Как сделан перевод.** Машинный перевод и перевод с помощью ИИ. Полной вычитки не было: ошибки исправлялись по ходу игры на сборке, поэтому то, что встречается в игре часто (квесты, интерфейс, основные моды), выверено лучше, чем редкие моды. Нашли кривую строку — откройте [issue](../../issues). Из 36 818 строк lang-файлов около 18 900 — машинный перевод (Google Translate через `resourcepack/tools/mt.py`, с автоматическими правками), около 16 300 — перевод с помощью ИИ (`cl_*.json`), около 1 700 — тот или другой после автоматической правки.
 
-<p><img src="docs/images/method_ru.svg" width="100%" alt="Как сделаны перевод и аддон: 8 слайдов"></p>
+<!-- slides:start (scripts/gen_slides.py) -->
+<details open>
+<summary><b>Как сделаны перевод и аддон — 8 слайдов</b> (открывайте по одному; нажмите на слайд, чтобы открыть его целиком)</summary>
 
-*Слайды листаются сами, каждые 9 секунд (всего 8); их собирает `scripts/gen_slides.py`.*
+<details open><summary>1. Как сделан перевод</summary>
+
+<a href="docs/images/method/ru_1.svg"><img src="docs/images/method/ru_1.svg" width="100%" alt="Как сделан перевод"></a>
+
+</details>
+<details><summary>2. Архитектура генерации</summary>
+
+<a href="docs/images/method/ru_2.svg"><img src="docs/images/method/ru_2.svg" width="100%" alt="Архитектура генерации"></a>
+
+</details>
+<details><summary>3. Откуда строки перевода</summary>
+
+<a href="docs/images/method/ru_3.svg"><img src="docs/images/method/ru_3.svg" width="100%" alt="Откуда строки перевода"></a>
+
+</details>
+<details><summary>4. Не только lang-файлы</summary>
+
+<a href="docs/images/method/ru_4.svg"><img src="docs/images/method/ru_4.svg" width="100%" alt="Не только lang-файлы"></a>
+
+</details>
+<details><summary>5. Проверки качества</summary>
+
+<a href="docs/images/method/ru_5.svg"><img src="docs/images/method/ru_5.svg" width="100%" alt="Проверки качества"></a>
+
+</details>
+<details><summary>6. Бережно к установке игрока</summary>
+
+<a href="docs/images/method/ru_6.svg"><img src="docs/images/method/ru_6.svg" width="100%" alt="Бережно к установке игрока"></a>
+
+</details>
+<details><summary>7. Воспроизводимая сборка</summary>
+
+<a href="docs/images/method/ru_7.svg"><img src="docs/images/method/ru_7.svg" width="100%" alt="Воспроизводимая сборка"></a>
+
+</details>
+<details><summary>8. Нашли кривую строку?</summary>
+
+<a href="docs/images/method/ru_8.svg"><img src="docs/images/method/ru_8.svg" width="100%" alt="Нашли кривую строку?"></a>
+
+</details>
+
+</details>
+<!-- slides:end -->
 
 Это неофициальный проект, авторы Prominence II к нему отношения не имеют. **Переводы неофициальные: если автор мода против перевода, откройте [issue](../../issues) в этом репозитории — уберу.**
 

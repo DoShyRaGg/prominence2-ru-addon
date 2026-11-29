@@ -60,9 +60,53 @@ and a script on your computer adjusts the original pack's files (quests, menus, 
 
 **How the translation was made.** Machine translation and translation with AI assistance. There was no full proofreading: mistakes were fixed while playing the pack, so what the game shows often (quests, interface, the main mods) is checked better than rarely seen mods. Found a broken line? Open an [issue](../../issues). Of the 36,818 lang strings about 18,900 are machine translation (Google Translate via `resourcepack/tools/mt.py`, with automatic fixes), about 16,300 are translation with AI assistance (`cl_*.json`), and about 1,700 are either of them after automatic fixes.
 
-<p><img src="docs/images/method_en.svg" width="100%" alt="How the translation and the addon are made: 8 slides"></p>
+<!-- slides:start (scripts/gen_slides.py) -->
+<details open>
+<summary><b>How the translation and the addon are made — 8 slides</b> (open one by one; click a slide to see it full size)</summary>
 
-*The slides change by themselves every 9 seconds (8 slides); they are built by `scripts/gen_slides.py`.*
+<details open><summary>1. How the translation is made</summary>
+
+<a href="docs/images/method/en_1.svg"><img src="docs/images/method/en_1.svg" width="100%" alt="How the translation is made"></a>
+
+</details>
+<details><summary>2. How the data is generated</summary>
+
+<a href="docs/images/method/en_2.svg"><img src="docs/images/method/en_2.svg" width="100%" alt="How the data is generated"></a>
+
+</details>
+<details><summary>3. Where the strings come from</summary>
+
+<a href="docs/images/method/en_3.svg"><img src="docs/images/method/en_3.svg" width="100%" alt="Where the strings come from"></a>
+
+</details>
+<details><summary>4. Not only lang files</summary>
+
+<a href="docs/images/method/en_4.svg"><img src="docs/images/method/en_4.svg" width="100%" alt="Not only lang files"></a>
+
+</details>
+<details><summary>5. Quality checks</summary>
+
+<a href="docs/images/method/en_5.svg"><img src="docs/images/method/en_5.svg" width="100%" alt="Quality checks"></a>
+
+</details>
+<details><summary>6. Careful with the player's install</summary>
+
+<a href="docs/images/method/en_6.svg"><img src="docs/images/method/en_6.svg" width="100%" alt="Careful with the player's install"></a>
+
+</details>
+<details><summary>7. Reproducible builds</summary>
+
+<a href="docs/images/method/en_7.svg"><img src="docs/images/method/en_7.svg" width="100%" alt="Reproducible builds"></a>
+
+</details>
+<details><summary>8. Found a broken line?</summary>
+
+<a href="docs/images/method/en_8.svg"><img src="docs/images/method/en_8.svg" width="100%" alt="Found a broken line?"></a>
+
+</details>
+
+</details>
+<!-- slides:end -->
 
 This is an unofficial project; the authors of Prominence II have nothing to do with it. **The translations are unofficial: if you are the author of a mod and object to its translation, open an [issue](../../issues) and it will be removed.**
 
