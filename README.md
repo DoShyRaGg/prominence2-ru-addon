@@ -29,6 +29,8 @@ With the addon the pack has 366 mods that show text in the game:
 
 After the addon 99.9% of the mods' 84,475 strings show in Russian. Mod names stay in English. (Counted by `resourcepack/tools/count_mods.py`: mod jars with an English lang file, compared with their own Russian and the addon's.)
 
+<p><img src="docs/images/quest_ru.jpg" width="32%" alt="A quest in Russian"> <img src="docs/images/skills_ru.jpg" width="32%" alt="Firearms skill tree in Russian"> <img src="docs/images/guide_ru.jpg" width="32%" alt="AE2 guide page in Russian"></p>
+
 The same goes for everything else the pack shows:
 - quests: every chapter of the original pack and 11 chapters of our own (4,489 strings);
 - skill trees, the main menu and the welcome screen, loading-screen tips;
