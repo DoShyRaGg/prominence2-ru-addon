@@ -17,7 +17,8 @@ import java.util.stream.Stream;
  * lang file becomes a translatable reference; everything else stays as it is.
  * - skills: "text" -> {"translate": "prominence.skill.<md5>", "fallback": "text"} (English kept in the file)
  * - FancyMenu: value -> {"placeholder":"local","values":{"key":"prominence.menu.<md5>"}}, English into the local en_us
- * - FancyMenu tips.txt: whole lines replaced by Russian (data_i18n.json "tips"), FancyMenu reads that file raw
+ * - FancyMenu tips.txt: whole lines replaced by Russian (data_i18n.json "tips") only when the game is in Russian
+ *   (options.txt lang); in any other language the English original comes back from the backup. FancyMenu reads it raw
  */
 final class Texts {
     private Texts() {
@@ -104,6 +105,10 @@ final class Texts {
             return;
         }
         int matched = 0, left = 0, tipHit = 0, tipLeft = 0, changed = 0, already = 0, tipRu = 0;
+        // tips.txt is read raw by FancyMenu (randomtext placeholder), so it can't follow the language by itself: Russian
+        // lines only when the game is in Russian, otherwise the English original from our backup
+        boolean russian = c.gameRussian();
+        String tipsMode = russian ? "Russian" : "English";
         List<Path> files;
         try (Stream<Path> s = Files.walk(dir)) {
             files = s.filter(p -> p.toString().endsWith(".txt")).sorted().toList();
@@ -113,6 +118,12 @@ final class Texts {
             boolean isTips = rel.endsWith("assets/tips.txt");
             if (!isTips && !rel.contains("/customization/") && !rel.endsWith("custom_gui_screens.txt")) continue;
             String text = Ctx.readText(f);
+            if (isTips && !russian) {
+                if (CYR.matcher(text).find()) {
+                    tipsMode = c.restoreOriginal(f) ? "English (original restored from the backup)" : "English, but no backup to restore it from";
+                }
+                continue;
+            }
             String[] lines = text.split("\n", -1);
             boolean dirty = false;
             for (int i = 0; i < lines.length; i++) {
@@ -154,7 +165,7 @@ final class Texts {
             }
         }
         c.log("FancyMenu: " + changed + " files changed; this run " + matched + " texts matched by hash, already translated before: "
-                + already + ", without a translation (stay English): " + left + "; tips: " + tipHit + " replaced this run, " + tipRu
+                + already + ", without a translation (stay English): " + left + "; tips (" + tipsMode + "): " + tipHit + " replaced this run, " + tipRu
                 + " already Russian, " + tipLeft + " stay English");
     }
 

@@ -146,6 +146,40 @@ public final class Ctx {
         written.put(rel, sha1(out));
     }
 
+    /**
+     * Put back the original a file had before our first change (from prominence-addon/backup/). Used when a change is
+     * language-dependent and the game is not in Russian. Returns false when there is no backup.
+     */
+    public boolean restoreOriginal(Path p) throws IOException {
+        String rel = rel(p);
+        Path bak = backupDir.resolve(rel);
+        if (!Files.exists(bak)) return false;
+        byte[] orig = Files.readAllBytes(bak);
+        Files.write(p, orig);
+        section("written").put(rel, sha1(orig));
+        return true;
+    }
+
+    /**
+     * Is the game in Russian? The language from options.txt ("lang:ru_ru"); without options.txt (first start), the one
+     * the pack's default options (yosbr) will apply; otherwise English.
+     */
+    public boolean gameRussian() {
+        for (String f : new String[]{"options.txt", "config/yosbr/options.txt"}) {
+            Path p = mc.resolve(f);
+            if (!Files.exists(p)) continue;
+            try {
+                for (String ln : Files.readAllLines(p, StandardCharsets.UTF_8)) {
+                    if (ln.startsWith("lang:")) return ln.substring(5).trim().toLowerCase().startsWith("ru");
+                }
+            } catch (IOException e) {
+                error("reading " + f, e);
+            }
+            return false;   // options.txt without a lang line: the game default, English
+        }
+        return false;
+    }
+
     // ------------------------------------------------------------------ mods
     private static final Pattern ID = Pattern.compile("\"id\"\\s*:\\s*\"([^\"]+)\"");
 

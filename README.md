@@ -41,6 +41,8 @@ Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md)
 **How it is installed.** Prominence II itself and third-party mods are not in this repository. [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge,
 and a script on your computer adjusts the original pack's files (quests, menus, settings). Every change is backed up and can be rolled back. There is not a single Prominence file in the repository.
 
+**Servers.** The addon is made and tested for single player. It does **not** support the official Prominence II servers (the mod list differs from the original pack, so you can't join them with it) and has no servers of its own. A separate lighter version — only the Russian translation and the optimizations, compatible with the original pack — is planned.
+
 ## Language and translation quality
 
 **Language.** The addon is made for playing in Russian. Most of it (our mods, performance fixes, added mods, settings, balance) works in any game language, but some texts are replaced with Russian whatever language the game uses: loading-screen tips, books in structures, NPC dialogue and mini-boss names, a few Patchouli book descriptions and the AE2 / Lavender guide pages. A language-aware mode is planned for the next version.
@@ -64,7 +66,7 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
   | 24 GB | 12 GB |
   | 32 GB or more | 16 GB |
 
-  With 8 GB the game runs, but without headroom: on the test computer the heap stayed 86–91% full the whole time (details in the hardware guide below).
+  With 8 GB the game runs, but without headroom: on the test computer the heap stayed 85–91% full the whole time (details in the hardware guide below).
 
 <details>
 <summary><b>How to switch to Java 21 with ZGC</b></summary>
@@ -100,15 +102,17 @@ Java loads thousands of classes for the first time; the world is generated as yo
 
 Where: memory — Prism → Edit Instance → Settings → Java; shader — Options → Video Settings → Shader Packs; Distant Horizons — the DH button in Video Settings → LOD distance; GGTU — Mod Menu → GGTU → Render scale.
 
-**What was measured on the test laptop:**
-- **16 GB, Java 21 + ZGC, Solas + Distant Horizons 192, an explored world, a 4-hour session:** the heap held 10–13.5 GB; about 230 frames per hour over 70 ms; 29 server stalls over 0.25 s in the whole session, the longest 2.2 s.
-- **8 GB, Java 17 as Prism sets it (G1, no flags), Solas + Distant Horizons 192, a fresh install and a brand-new world, flying in creative, 28 minutes:**
-  - memory: the heap stayed 86–91% full, the garbage collector ran about once a second (1,794 pauses, 33 s in total, the longest 0.34 s) — that's a constant small stutter, but garbage collection caused under 3 s of the long freezes;
-  - first run: chunk generation 35 s of server stalls (the longest single one 19 s), first-time class loading 24 s — these don't come back in an explored world;
-  - the rest: mob pathfinding 82 s and mob spawning 22 s of server stalls; 37–48 FPS in the overworld and 16–24 FPS in the Nether's Kingdom of Vaaz;
-  - in total the game took 14–16 GB of RAM with an 8 GB heap: shaders, Distant Horizons and mods use memory outside the heap as well.
+**What was measured on the test laptop** (from the addon's freeze log; "long frame" = over 70 ms, "server stall" = a game tick over 0.25 s):
+- **16 GB, Java 21 + ZGC, Solas + Distant Horizons 192, the author's explored world, two sessions of 2 and 4.4 hours:**
+  - the first 5 minutes after entering the world: 244–361 long frames and 8–13 server stalls (Java loading classes, chunks and LODs loading, the heap filling up) — this repeats a little on every start;
+  - after that: 2.6–4.4 long frames a minute, mostly single 0.1–0.8 s hitches; 14–21 server stalls in the whole session, the longest 0.8 s; garbage collection behind about 5 s of long frames in 4 hours.
+- **8 GB, Java 17 as Prism sets it (G1, no flags), Solas + Distant Horizons 192, a fresh install, a brand-new world, flying over new land in creative, 28 minutes.** This is a first run, not steady play, so it can't be compared one-to-one with the line above:
+  - memory: the heap stayed 85–91% full and the garbage collector ran about once a second (70 pauses a minute, the longest 0.34 s) — a constant small stutter, but garbage collection was behind only about 3 s of the long freezes;
+  - the big freezes were first-run work and flying: chunk generation 35 s of server stalls (one of them 19 s), first-time class loading 24 s, mob pathfinding 82 s (68 stalls, up to 7 s) and mob spawning 22 s over freshly generated land;
+  - the computer had only 2–4 GB of RAM left: with an 8 GB heap the game took 14–16 GB in total (shaders, Distant Horizons and mods also use memory outside the heap) and other programs were open;
+  - 37–48 FPS in the overworld and 16–24 FPS in the Nether's Kingdom of Vaaz (on the screenshots).
 
-So 8 GB works but leaves no room, and on a 16 GB computer shaders and Distant Horizons are better off.
+So: 8 GB works but leaves no room; give the game 16 GB if the computer has 32 GB, and keep enough RAM free for Windows and other programs.
 
 **Pregenerate the world with Chunky** (optional, once, 15–30 minutes). Chunky generates the terrain around spawn in advance, so the game doesn't do it while you play, and Distant Horizons then builds its LODs from real terrain.
 Chunky together with Distant Horizons and C2ME crashes the world on load, so Distant Horizons has to be out of the game while Chunky runs:
