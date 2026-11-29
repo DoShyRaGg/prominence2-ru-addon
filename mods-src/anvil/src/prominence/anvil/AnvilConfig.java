@@ -47,9 +47,9 @@ public final class AnvilConfig {
                         + LocalDateTime.now().format(DateTimeFormatter.ofPattern("yyyyMMdd-HHmmss")));
                 try {
                     Files.copy(path, broken, StandardCopyOption.REPLACE_EXISTING);
-                    LOG.warn("config/prominence_anvil.json is not readable ({}); kept it as {} and wrote the defaults", e.toString(), broken.getFileName());
+                    LOG.warn("[prominence_anvil] config/prominence_anvil.json is not readable ({}); kept it as {} and wrote the defaults", e.toString(), broken.getFileName());
                 } catch (Exception copyFailed) {
-                    LOG.error("config/prominence_anvil.json is not readable ({}) and could not be copied aside ({}); left it as it is, defaults used",
+                    LOG.error("[prominence_anvil] config/prominence_anvil.json is not readable ({}) and could not be copied aside ({}); left it as it is, defaults used",
                             e.toString(), copyFailed.toString());
                     maxPriorWorkPenalty = value;
                     return;
@@ -65,8 +65,8 @@ public final class AnvilConfig {
             o.addProperty("maxPriorWorkPenalty", value);
             Files.writeString(path, new GsonBuilder().setPrettyPrinting().create().toJson(o));
         } catch (Exception e) {
-            LOG.error("could not write config/prominence_anvil.json: {}", e.toString());
+            LOG.error("[prominence_anvil] could not write config/prominence_anvil.json: {}", e.toString());
         }
-        LOG.info("prior-work penalty cap: {}", value < 0 ? "vanilla" : value + " levels");
+        LOG.info("[prominence_anvil] prior-work penalty cap: {}", value < 0 ? "vanilla" : value + " levels");
     }
 }

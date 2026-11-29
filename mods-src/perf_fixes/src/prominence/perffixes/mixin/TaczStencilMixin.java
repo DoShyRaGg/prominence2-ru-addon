@@ -26,12 +26,12 @@ public abstract class TaczStencilMixin {
             Method enabled = fb.getClass().getMethod("tacz$isStencilEnabled");
             if (!(Boolean) enabled.invoke(fb)) {
                 fb.getClass().getMethod("tacz$enableStencil").invoke(fb);
-                PerfLog.LOG.info("main framebuffer stencil enabled at startup (TACZ)");
+                PerfLog.LOG.info("[prominence_perf_fixes] main framebuffer stencil enabled at startup (TACZ)");
             }
         } catch (NoSuchMethodException e) {
             // TACZ not installed
         } catch (Throwable t) {
-            PerfLog.LOG.warn("could not enable TACZ stencil early: {}", t.toString());
+            PerfLog.LOG.warn("[prominence_perf_fixes] could not enable TACZ stencil early: {}", t.toString());
         }
     }
 }

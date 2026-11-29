@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.2/prominence-anvil-1.0.1.jar"
 hash-format = "sha512"
-hash = "412471cff1ed1d4817d23d9155dc691272c88b9eb3ff85b4ce79c0a1cdf2ded13c948c7ffb37a6c32e50bb7ae14af6486804bc8f8310d8770f7774b3bfb75936"
+hash = "639f76d14ea9db669f6f21fc4fa6b1454c3b90d4b9f6cfd2b4adae52a2d5abfb068ce2152247abd65ca9409a61f5ff2451c9437aacd10c73a3d0e7b7ca42e96d"

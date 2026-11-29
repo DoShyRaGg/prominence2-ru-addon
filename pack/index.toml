@@ -699,7 +699,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-anvil.pw.toml"
-hash = "ee58e420b3d633fb4001761eaa97ef021a5db47990dd753242282b223744fe39"
+hash = "c32e0e1de65465f3662724e3c73e6e1e989b000b1733c14fb7459e4881e2bec0"
 metafile = true
 
 [[files]]
@@ -709,7 +709,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-perf-fixes.pw.toml"
-hash = "a6c016f45aa38f24d267ef6df131d411c054a69ff88511a2b7fe3351fd6cec3d"
+hash = "b2e46953c620386708f27ba53be11e4333b48f58316bf05185dcb975ef72e6e1"
 metafile = true
 
 [[files]]

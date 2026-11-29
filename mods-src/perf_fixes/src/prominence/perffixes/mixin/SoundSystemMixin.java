@@ -34,7 +34,7 @@ public abstract class SoundSystemMixin {
             prominence$total++;
             long now = System.currentTimeMillis();
             if (now - prominence$lastLog >= PROMINENCE$LOG_EVERY_MS) {
-                PerfLog.LOG.warn("skipped a sound tick: a mod changed the sound list from another thread ({} more since the last line, {} in total)",
+                PerfLog.LOG.warn("[prominence_perf_fixes] skipped a sound tick: a mod changed the sound list from another thread ({} more since the last line, {} in total)",
                         prominence$unlogged, prominence$total);
                 prominence$lastLog = now;
                 prominence$unlogged = 0;
