@@ -48,6 +48,7 @@ public final class Core {
                 case "--reapply" -> {
                     c.state.remove("patches");
                     c.state.remove("packsEnabled");
+                    c.state.remove("keys");
                     c.state.remove("localDataInputs");
                     c.state.remove("disabled");
                     c.log("reapply: patch records cleared, applying now");
@@ -108,6 +109,7 @@ public final class Core {
             Files.writeString(c.addon.resolve("en_harvest.json"), Json.write(en));
             Steps.writeLocalLang(c, en);
         });
+        step(c, "keys", () -> Keys.run(c));
         step(c, "resource packs", () -> Steps.packs(c, List.of("file/Prominence_RU", "file/Prominence_RU_local")));
         c.log("done");
     }

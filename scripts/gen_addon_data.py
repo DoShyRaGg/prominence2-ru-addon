@@ -119,6 +119,8 @@ for rel in ('config/yosbr/options.txt',):
     a, b = kv(orig_text(rel)), kv(mine_text(rel))
     ops = []
     for k in list(a) + [k for k in b if k not in a]:
+        if k.startswith('key_'):
+            continue  # key bindings: scripts/gen_keys.py -> keys.json (the yosbr file never reaches existing players)
         if a.get(k) != b.get(k):
             nv = b.get(k)
             for x, y in RENAME:

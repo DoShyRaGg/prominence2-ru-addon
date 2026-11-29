@@ -5,4 +5,4 @@ side = "client"
 [download]
 url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.2/addon-core.jar"
 hash-format = "sha512"
-hash = "f2d97cead8c16978ae2aff427f432dfc991e24a67735188ad7455fbba450bca45f946212869a19606ce679b8cdd6d45a89aecd1789e9acde2e3110ca9d4fa58f"
+hash = "14b0b9945193c8cf39c3bfb829270bb46580b91af891eb23cf1a2e7614847dd46513f15c13b8836ff3138670142caf04e34beab713e5056c82ea74db6ad48537"

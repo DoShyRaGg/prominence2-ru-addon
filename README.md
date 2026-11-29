@@ -36,7 +36,7 @@ The same goes for everything else the pack shows:
 7 firearms skill trees, TaCZ recipes fitted to the pack's economy, more ores for the Alloy Forgery, QoL recipes.
 A few settings changed where needed (AE2 channels ×4, experience kept on death, conflicting key bindings and others).
 
-Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md) — every added and removed mod, where it comes from and why.
+Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md) — every added and removed mod, where it comes from and why; [docs/CONTROLS.md](docs/CONTROLS.md) — all key bindings, grouped by mechanic.
 
 **How it is installed.** Prominence II itself and third-party mods are not in this repository. [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge,
 and a script on your computer adjusts the original pack's files (quests, menus, settings). Every change is backed up and can be rolled back. There is not a single Prominence file in the repository.
@@ -154,6 +154,7 @@ Before every start `prominence-addon.jar`:
 4. Changes single setting values, not whole files: AE2 channels, entity model LOD distance and so on. **If you changed such a value yourself, the script leaves it alone** and writes that to the log.
 5. Builds local datapacks from your own mod files: Russian books in structures and loot tables (`Prominence_RU_local`) and the TaCZ gun smith recipe balance (`Prominence_tacz_balance_local`). The repository holds only our numbers, not other people's recipes.
 6. Draws the pictures that cannot be shared ready-made because they are made from other people's textures: the firearms skill tree icons (from TaCZ) and the forge picture for a quest. They go into the local resource pack `Prominence_RU_local`.
+7. Sets key bindings once (the layout and the conflict fixes are in [docs/CONTROLS.md](docs/CONTROLS.md)), only where you still have the pack default. **Keys you rebound yourself are left alone**; every change is written to the log.
 
 Every file it changes is copied to `prominence-addon/backup/` before the first change. Nothing is applied twice; the state is kept in `prominence-addon/state.json`.
 
@@ -205,6 +206,7 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 - `scripts/gen_tacz_balance_patches.py` — the TaCZ recipe balance as numbers; `scripts/release_entries.py --tag vX.Y.Z` — packwiz entries for the jars in Releases; `scripts/gen_mods_md.py` — MODS.md and MODS.ru.md.
 - `resourcepack/tools/` — translation tools (`modnames.py` and `propernames.py` check mod and proper names); `datapacks/tools/` — datapack and TaCZ balance generators.
 - `pack/` — the packwiz pack; the built translation is in `pack/resourcepacks/Prominence_RU/`, datapacks in `pack/config/paxi/datapacks/`.
+- `scripts/gen_keys.py` — the key preset (`pack/prominence-addon/keys.json`): the author's layout plus conflict fixes; `scripts/gen_controls.py` — docs/CONTROLS.md and CONTROLS.ru.md from it.
 - `docs/CHANGES.md` — what the addon changes compared to the original.
 
 </details>
