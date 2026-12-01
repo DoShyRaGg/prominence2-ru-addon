@@ -1,0 +1,20 @@
+{
+  "name": "Эффект добычи",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/mine_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 304,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_4",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 7 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ломает блок, в который направлен. Цепочка расширяет, какие блоки можно сломать, — до уровня 4 (обсидиан)."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/mine_effect.png"
+      ]
+    }
+  ]
+}

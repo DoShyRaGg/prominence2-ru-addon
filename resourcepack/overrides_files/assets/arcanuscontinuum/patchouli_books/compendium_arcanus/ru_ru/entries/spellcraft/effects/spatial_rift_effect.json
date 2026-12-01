@@ -1,0 +1,20 @@
+{
+  "name": "Эффект пространственного разлома",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/spatial_rift_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 308,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 10 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Открывает разлом в карманное измерение, который затягивает существ. Цепочка увеличивает радиус затягивания."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/spatial_rift_effect.png"
+      ]
+    }
+  ]
+}

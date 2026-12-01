@@ -1,0 +1,20 @@
+{
+  "name": "Эффект некромантии",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/necromancy_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 107,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Призывает нежить, которая сражается за заклинателя. Цепочка призывает больше нежити, но слабее."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/necromancy_effect.png"
+      ]
+    }
+  ]
+}

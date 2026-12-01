@@ -1,0 +1,20 @@
+{
+  "name": "Форма взрыва",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/explosion_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 9,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +25%$(br)Модификатор силы: +0%$(br)Перезарядка: 3 с$(br2)Описание:$(br)Мощный выброс энергии в виде взрыва: задевает существ и блоки вокруг заклинателя, но не его самого."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/explosion_shape.png"
+      ]
+    }
+  ]
+}

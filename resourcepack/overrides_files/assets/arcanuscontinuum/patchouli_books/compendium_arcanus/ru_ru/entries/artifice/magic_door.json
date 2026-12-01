@@ -1,0 +1,17 @@
+{
+  "name": "Волшебная дверь",
+  "icon": "arcanuscontinuum:magic_door",
+  "category": "arcanuscontinuum:artifice",
+  "advancement": "arcanuscontinuum:arcane/a_magical_crystal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Волшебные двери — неотъемлемая часть культуры волшебников. Многие украшают ими дома: они дают чуть больше защиты от незваных гостей.$(br2)Чтобы дверь открылась, нужно произнести волшебное слово или фразу. Впрочем, многие волшебники для смеха делают паролем просто «пожалуйста»."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arcanuscontinuum:magic_door",
+      "text": "Чтобы сменить волшебное слово своей двери, нажмите на неё Красться + $(k:key.use), держа в руке подписанную бирку."
+    }
+  ]
+}

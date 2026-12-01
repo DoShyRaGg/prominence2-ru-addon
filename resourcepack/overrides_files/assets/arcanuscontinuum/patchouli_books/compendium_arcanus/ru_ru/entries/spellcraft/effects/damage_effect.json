@@ -1,0 +1,20 @@
+{
+  "name": "Эффект урона",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/damage_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 100,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 4 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Наносит цели немного урона. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/damage_effect.png"
+      ]
+    }
+  ]
+}

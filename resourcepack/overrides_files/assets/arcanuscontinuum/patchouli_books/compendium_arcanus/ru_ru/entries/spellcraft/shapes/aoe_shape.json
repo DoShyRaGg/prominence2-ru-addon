@@ -1,0 +1,20 @@
+{
+  "name": "Форма области",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/aoe_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 11,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +300%$(br)Модификатор силы: +0%$(br)Перезарядка: 3 с$(br2)Описание:$(br)Создаёт большое магическое поле, которое трижды применяет свои эффекты и следующую форму цепочки, а потом рассеивается."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/aoe_shape.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Эффект щита маны",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/mana_shield_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 205,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_10",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Создаёт вокруг цели магический щит, который защищает от атак снаружи. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/mana_shield_effect.png"
+      ]
+    }
+  ]
+}

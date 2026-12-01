@@ -1,0 +1,20 @@
+{
+  "name": "Эффект иссушения",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/withering_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 106,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 6,5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго накладывает на цель иссушение. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/withering_effect.png"
+      ]
+    }
+  ]
+}

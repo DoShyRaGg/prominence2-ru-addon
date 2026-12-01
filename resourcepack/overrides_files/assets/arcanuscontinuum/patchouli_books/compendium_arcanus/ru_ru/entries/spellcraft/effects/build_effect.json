@@ -1,0 +1,20 @@
+{
+  "name": "Эффект постройки",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/build_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 400,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_7",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ставит магический блок, который со временем исчезает. Выручит, когда срочно нужно что-то построить! Цепочка продлевает срок блока."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/build_effect.png"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,284 @@
+{
+ "_about": "Hand decisions build.py applies last (issue #9). One group per reason. Keys: why, optional lang (\"en_us\": the English quest fallback, prominence_quests only), set {namespace: {key: text}}. build.py reports a value equal to what the build already gives as stale: remove those.",
+ "groups": [
+  {
+   "why": "Elite X Quality Guns: attachments and ammo in Russian (v1.1.1); build.py keeps every *.name of the gun packs as the author wrote it, which is right only for the guns themselves",
+   "set": {
+    "elitex": {
+     "elitex.ammo.dmr_rifles_ammo.name": "Патроны для марксманских винтовок",
+     "elitex.ammo.kar98k_ammo.name": "Патроны для Kar98k",
+     "elitex.ammo.origin_electric_staff_ammo.name": "Заряды для Electric Staff",
+     "elitex.ammo.origin_fire_staff_ammo.name": "Заряды для Fire Staff",
+     "elitex.ammo.origin_ice_staff_ammo.name": "Заряды для Ice Staff",
+     "elitex.ammo.origin_wind_staff_ammo.name": "Заряды для Wind Staff",
+     "elitex.ammo.ray_gun_mk2_ammo.name": "Заряды для Ray Gun Mark II",
+     "elitex.ammo.raygun_ammo.name": "Заряды для Ray Gun",
+     "elitex.ammo.rifles_ammo.name": "Винтовочные патроны",
+     "elitex.ammo.sp_ammo.name": "Патроны для Springfield",
+     "elitex.ammo.trs_bull_ammo.name": ".454 Casull для Raging Bull",
+     "elitex.ammo.waffe_ammo.name": "Заряды для Wonder Waffe",
+     "elitex.attachment.2x_green_dot_sight.name": "Коллиматор 2x с зелёной точкой",
+     "elitex.attachment.angled_grip.name": "Угловая рукоять",
+     "elitex.attachment.compensator.name": "Компенсатор",
+     "elitex.attachment.elite_reflex_sight.name": "Коллиматор Elite",
+     "elitex.attachment.elite_smg_suppressor.name": "Глушитель Elite",
+     "elitex.attachment.hybrid_sight.name": "Гибридный прицел",
+     "elitex.attachment.kobra_sight.name": "Коллиматор «Кобра»",
+     "elitex.attachment.pistol_suppressor.name": "Пистолетный глушитель",
+     "elitex.attachment.sassy_suppressor.name": "Глушитель для M100 Sassy DMR",
+     "elitex.attachment.shotgun_suppressor.name": "Глушитель для дробовика",
+     "elitex.attachment.skeleton_grip.name": "Скелетная рукоять"
+    }
+   }
+  },
+  {
+   "why": "Arcanus: Continuum spell terms matched to the hand-translated Compendium Arcanus book (resourcepack/overrides_files, v1.1.1)",
+   "set": {
+    "arcanuscontinuum": {
+     "arcanuscontinuum.spell_component.arcanuscontinuum.aggressorb_shape": "Форма «Агрессорб»",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.aoe_shape": "Форма области",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.bolt_shape": "Форма заряда",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.bouncy_effect": "Эффект прыгучести",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.build_effect": "Эффект постройки",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.counter_shape": "Форма контрудара",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.discombobulate_effect": "Эффект замешательства",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.dispel_effect": "Эффект развеивания",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.electric_effect": "Эффект электричества",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.enlarge_effect": "Эффект увеличения",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.entangled_orb_shape": "Форма связанных сфер",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.feather_effect": "Эффект пёрышка",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.float_effect": "Эффект парения",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.fortify_effect": "Эффект укрепления",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.haste_effect": "Эффект спешки",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.heal_effect": "Эффект исцеления",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.ice_effect": "Эффект льда",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.lob_shape": "Форма навесного броска",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.mine_effect": "Эффект добычи",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.power_effect": "Эффект энергии",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.push_effect": "Эффект отталкивания",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.self_shape": "Форма «На себя»",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.shrink_effect": "Эффект уменьшения",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.smite_shape": "Форма кары",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.stockpile_effect": "Эффект накопления",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.temporal_dilation_effect": "Эффект замедления времени",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.touch_shape": "Форма касания",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.warding_effect": "Эффект оберега",
+     "arcanuscontinuum.spell_component.arcanuscontinuum.withering_effect": "Эффект иссушения",
+     "attribute.name.generic.arcanuscontinuum.burnout_regen": "Восстановление после выгорания",
+     "attribute.name.generic.arcanuscontinuum.mana_lock": "Блокировка маны",
+     "attribute.name.generic.arcanuscontinuum.max_mana": "Макс. мана",
+     "command.arcanuscontinuum.wizard_level.set.success": "Уровень волшебника %s теперь %s",
+     "config.arcanuscontinuum.aggressorbShapeProperties": "Форма «Агрессорб»",
+     "config.arcanuscontinuum.aoeShapeProperties": "Форма области",
+     "config.arcanuscontinuum.boltShapeProperties": "Форма заряда",
+     "config.arcanuscontinuum.bouncyEffectProperties": "Эффект прыгучести",
+     "config.arcanuscontinuum.buildEffectProperties": "Эффект постройки",
+     "config.arcanuscontinuum.coolDown": "Перезарядка (нужен перезапуск)",
+     "config.arcanuscontinuum.counterShapeProperties": "Форма контрудара",
+     "config.arcanuscontinuum.discombobulateEffectProperties": "Эффект замешательства",
+     "config.arcanuscontinuum.dispelEffectProperties": "Эффект развеивания",
+     "config.arcanuscontinuum.electricEffectProperties": "Эффект электричества",
+     "config.arcanuscontinuum.enlargeEffectProperties": "Эффект увеличения",
+     "config.arcanuscontinuum.entangledOrbShapeProperties": "Форма связанных сфер",
+     "config.arcanuscontinuum.featherEffectProperties": "Эффект пёрышка",
+     "config.arcanuscontinuum.floatEffectProperties": "Эффект парения",
+     "config.arcanuscontinuum.fortifyEffectProperties": "Эффект укрепления",
+     "config.arcanuscontinuum.hasteEffectProperties": "Эффект спешки",
+     "config.arcanuscontinuum.healEffectProperties": "Эффект исцеления",
+     "config.arcanuscontinuum.iceEffectProperties": "Эффект льда",
+     "config.arcanuscontinuum.lobShapeProperties": "Форма навесного броска",
+     "config.arcanuscontinuum.mana_pool": "Запас маны",
+     "config.arcanuscontinuum.mineEffectProperties": "Эффект добычи",
+     "config.arcanuscontinuum.potencyModifier": "Модификатор силы (нужен перезапуск)",
+     "config.arcanuscontinuum.powerEffectProperties": "Эффект энергии",
+     "config.arcanuscontinuum.pushEffectProperties": "Эффект отталкивания",
+     "config.arcanuscontinuum.selfShapeProperties": "Форма «На себя»",
+     "config.arcanuscontinuum.shrinkEffectProperties": "Эффект уменьшения",
+     "config.arcanuscontinuum.smiteShapeProperties": "Форма кары",
+     "config.arcanuscontinuum.stockpileEffectProperties": "Эффект накопления",
+     "config.arcanuscontinuum.temporalDilationEffectProperties": "Эффект замедления времени",
+     "config.arcanuscontinuum.touchShapeProperties": "Форма касания",
+     "config.arcanuscontinuum.wardingEffectProperties": "Эффект оберега",
+     "config.arcanuscontinuum.witheringEffectProperties": "Эффект иссушения",
+     "effect.arcanuscontinuum.bouncy": "Прыгучесть",
+     "effect.arcanuscontinuum.discombobulate": "Замешательство",
+     "effect.arcanuscontinuum.enlarge": "Увеличение",
+     "effect.arcanuscontinuum.float": "Парение",
+     "effect.arcanuscontinuum.fortify": "Укрепление",
+     "effect.arcanuscontinuum.mana_lock": "Блокировка маны",
+     "effect.arcanuscontinuum.shrink": "Уменьшение",
+     "effect.arcanuscontinuum.stockpile": "Накопление",
+     "enchantment.arcanuscontinuum.mana_pool": "Запас маны",
+     "item.arcanuscontinuum.wizard_boots": "Сапоги волшебника",
+     "item.arcanuscontinuum.wizard_hat": "Шляпа волшебника",
+     "item.arcanuscontinuum.wizard_pants": "Штаны волшебника",
+     "item.arcanuscontinuum.wizard_robes": "Мантия волшебника",
+     "spell_book.arcanuscontinuum.cool_down": "Перезарядка",
+     "spell_book.arcanuscontinuum.potency_modifier": "Модификатор силы",
+     "spell_book.arcanuscontinuum.weight.heavy": "Тяжёлый",
+     "spell_book.arcanuscontinuum.weight.light": "Лёгкий",
+     "spell_book.arcanuscontinuum.weight.very_heavy": "Очень тяжёлый",
+     "spell_book.arcanuscontinuum.weight.very_light": "Очень лёгкий",
+     "staff.arcanuscontinuum.secondary_color": "Цвет древка",
+     "tag.enchantment.arcanuscontinuum.mana_pool_compatible_with": "Чары, совместимые с «Запасом маны»",
+     "tag.item.arcanuscontinuum.wizard_armor": "Одежда волшебника",
+     "tag.worldgen.biome.arcanuscontinuum.has_structure.wizard_tower": "Есть башня волшебника"
+    }
+   }
+  },
+  {
+   "why": "brand and site names stay in Latin: Discord, Modrinth, YouTube, Mojang... (v1.1.1)",
+   "set": {
+    "alloy_forgery": {
+     "itemGroup.alloy_forgery.alloy_forgery.button.discord": "Discord",
+     "itemGroup.alloy_forgery.alloy_forgery.button.modrinth": "Modrinth"
+    },
+    "bclib": {
+     "title.link.bclib.discord": "Discord"
+    },
+    "distanthorizons": {
+     "distanthorizons.config.client.advanced.autoUpdater.updateBranch.@tooltip": "Откуда скачать последнее обновление.\n\nАвто: загружаются стабильные или ночные сборки на основе текущего jar-файла.\nСтабильная: Стабильная сборка с Modrinth.\nNightly: ночные сборки из Gitlab."
+    },
+    "jamlib": {
+     "text.jamlib.renamed_2.5": "Modrinth"
+    },
+    "mes": {
+     "mes.kofi": "Ko-fi",
+     "mes.modrinth": "Modrinth"
+    },
+    "midnightlib": {
+     "midnightlib.modrinth": "Modrinth"
+    },
+    "minecraft": {
+     "painting.minecraft.earth.author": "Mojang",
+     "painting.minecraft.fire.author": "Mojang",
+     "painting.minecraft.water.author": "Mojang",
+     "painting.minecraft.wind.author": "Mojang",
+     "painting.minecraft.wither.author": "Mojang"
+    },
+    "modmenu": {
+     "modmenu.discord": "Discord",
+     "modmenu.modrinth": "Modrinth",
+     "modmenu.patreon": "Patreon",
+     "modmenu.reddit": "Reddit",
+     "modmenu.twitch": "Twitch",
+     "modmenu.youtube": "YouTube"
+    },
+    "mvs": {
+     "mvs.kofi": "Ko-fi",
+     "mvs.modrinth": "Modrinth"
+    },
+    "numismatic-overhaul": {
+     "itemGroup.numismatic-overhaul.main.button.discord": "Discord",
+     "itemGroup.numismatic-overhaul.main.button.modrinth": "Modrinth"
+    },
+    "spawnanimations": {
+     "modmenu.modrinth": "Modrinth",
+     "modmenu.youtube": "YouTube"
+    },
+    "spectrum": {
+     "book.spectrum.guidebook.intro.page3.link_text": "Discord Spectrum"
+    },
+    "twigs": {
+     "mod.twigs.contact.discord": "Discord"
+    }
+   }
+  },
+  {
+   "why": "proper names fixed by hand (propernames.py report, v1.1.1): Кораблелом, грибок, Радин из Сайд-Рейла, Увво, Лунная завеса, Супер-Земля",
+   "set": {
+    "adventurez": {
+     "entity.adventurez.brown_fungus": "Коричневый грибок",
+     "entity.adventurez.red_fungus": "Красный грибок",
+     "item.adventurez.spawn_brown_fungus": "Яйцо призыва коричневого грибка",
+     "item.adventurez.spawn_red_fungus": "Яйцо призыва красного грибка"
+    },
+    "aquamirae": {
+     "entity.aquamirae.shipbreaker": "Кораблелом"
+    },
+    "prominence_quests": {
+     "prominence.quest.03b0d636e210": "§bТерминал Супер-Земли",
+     "prominence.quest.960e8d4bb379": "Беспроводной терминал Супер-Земли"
+    },
+    "prominent": {
+     "dialogue.radin.tutorial.sub": "говорит Радин из Сайд-Рейла",
+     "entity.prominent.radin": "Радин из Сайд-Рейла",
+     "npc.vaaz.extra_serkonid.28.name": "Увво",
+     "npc.vaaz.training_room.1.name": "Радин из Сайд-Рейла",
+     "npc.vaaz.training_room.1_2.name": "Радин из Сайд-Рейла"
+    },
+    "soulsweapons": {
+     "entity.soulsweapons.moonveil_horizontal": "Горизонтальная волна Лунной завесы",
+     "entity.soulsweapons.moonveil_vertical": "Вертикальная волна Лунной завесы",
+     "subtitles.soulsweapons.moonveil_horizontal": "Высвобождается горизонтальная волна Лунной завесы",
+     "subtitles.soulsweapons.moonveil_vertical": "Высвобождается вертикальная волна Лунной завесы"
+    },
+    "zeta": {
+     "zeta.block.terminal.name": "Беспроводной терминал Супер-Земли",
+     "zeta.gun.br_14.desc": "§eСупер-Земля салютует каждому десантнику, стоящему насмерть перед лицом уничтожения.",
+     "zeta.gun.m105.desc": "За Супер-Землююююююю!"
+    }
+   }
+  },
+  {
+   "why": "linter follow-ups by hand (lint_ru.py, 2026-12-01): Latin unit kE of Modern Industrialization, mixed alphabets in a word, full-width dot, argument order, a colour code in a title, \"из\" in a byte counter",
+   "set": {
+    "barteringstation": {
+     "container.barteringstation.bartering_station": "Бартерная станция"
+    },
+    "ftblibrary": {
+     "ftblibrary.mb": "%d мВ из %s"
+    },
+    "minecraft": {
+     "leawind_third_person.button.sync_to_aiming_mode.desc": "Синхронизируйте настройки из режима прицеливания.",
+     "leawind_third_person.button.sync_to_normal_mode.desc": "Синхронизируйте настройки из обычного режима."
+    },
+    "promenade": {
+     "text.autoconfig.promenade.option.biomes.carnelian_treeway_weight": "Вес генерации сердоликового леса"
+    },
+    "prominence_quests": {
+     "prominence.quest.6da552e46663": "30 kE и 30 лома на единицу материи UU",
+     "prominence.quest.b84cad952811": "Вырабатывает 262 kE за удар молнии. Поставьте сверху железные заборы — чем больше, тем выше шанс, что молния ударит в стержень.",
+     "prominence.quest.f13e20697b50": "БЕЗГРАНИЧНАЯ МОЩЬ! Ну или почти. \n\nС термоядерным реактором можно вырабатывать 16 kE/т или делать ещё немного того самого труднодобываемого иридия."
+    },
+    "soulsweapons": {
+     "tooltip.soulsweapons.final_wounds.3": "Для целей с макс. здоровьем выше %2$d шанс снижен до %1$s",
+     "tooltip.soulsweapons.final_wounds.5": "Для целей с макс. здоровьем выше %2$d шанс снижен до %1$s"
+    }
+   }
+  },
+  {
+   "why": "menu labels shortened so they are not cut off",
+   "set": {
+    "modpack-update-checker": {
+     "button.modpack-update-checker.changelog-button.update-available": "Есть обновление"
+    }
+   }
+  },
+  {
+   "why": "perf-fixes PatchouliOrdinalMixin: Patchouli editions in the Russian number form (\"3-е издание\"); the key does not exist in Patchouli",
+   "set": {
+    "patchouli": {
+     "patchouli.gui.lexicon.edition_str": "%s-е издание"
+    }
+   }
+  },
+  {
+   "why": "issue #8: note on the two Gunpowder Revolution quests (also written by scripts/gen_lang_mode.py step 6)",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.23f28fb2e801": "§cНужен необязательный ганпак Gunpowder Revolution: его скачивают вручную, см. README аддона."
+    }
+   }
+  },
+  {
+   "why": "issue #8: note on the two Gunpowder Revolution quests (also written by scripts/gen_lang_mode.py step 6)",
+   "lang": "en_us",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.23f28fb2e801": "§cNeeds the optional Gunpowder Revolution gun pack: download it by hand, see the addon README."
+    }
+   }
+  }
+ ]
+}

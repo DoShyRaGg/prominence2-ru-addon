@@ -1,0 +1,20 @@
+{
+  "name": "Эффект медного проклятия",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/copper_curse_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 109,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_8",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Предметы, которые подбирает цель, случайно превращаются в необработанную медь. Молоко не помогает, но сон сокращает действие на 20 минут. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/copper_curse_effect.png"
+      ]
+    }
+  ]
+}

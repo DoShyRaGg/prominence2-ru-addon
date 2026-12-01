@@ -1,0 +1,20 @@
+{
+  "name": "Эффект пёрышка",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/feather_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 405,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_8",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Цель медленно опускается на землю и не получает урона от падения. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/feather_effect.png"
+      ]
+    }
+  ]
+}

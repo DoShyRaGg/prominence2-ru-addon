@@ -1,0 +1,18 @@
+{
+  "name": "Башня волшебника",
+  "icon": "arcanuscontinuum:magic_door",
+  "category": "arcanuscontinuum:structures",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "По миру разбросаны высокие башни. В них живут опытные волшебники, которые помогут вам самому стать волшебником! Только учтите: с вами не заговорят, пока вы не одеты подобающе!$(br2)А ещё в башнях полно ценной добычи — если сумеете утащить её незаметно для хозяина!"
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/wizard_tower.png"
+      ]
+    }
+  ]
+}

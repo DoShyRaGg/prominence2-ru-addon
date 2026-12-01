@@ -1,0 +1,20 @@
+{
+  "name": "Эффект парения",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/float_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 406,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_5",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 10 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Цель медленно парит в воздухе, пока не получит урон или пока эффект не снимут. Цепочка ничего не даёт."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/float_effect.png"
+      ]
+    }
+  ]
+}

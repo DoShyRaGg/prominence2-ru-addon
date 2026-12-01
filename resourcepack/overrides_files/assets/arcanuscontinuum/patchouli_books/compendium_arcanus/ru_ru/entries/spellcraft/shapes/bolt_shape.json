@@ -1,0 +1,20 @@
+{
+  "name": "Форма заряда",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/bolt_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 6,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_5",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: средний$(br)Стоимость: 0 маны$(br)Множитель маны: +0%$(br)Модификатор силы: +0%$(br)Перезарядка: 1,25 с$(br2)Описание:$(br)Выпускает заряды магической энергии на короткое расстояние; они сами наводятся на ближайшую цель."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/bolt_shape.png"
+      ]
+    }
+  ]
+}
