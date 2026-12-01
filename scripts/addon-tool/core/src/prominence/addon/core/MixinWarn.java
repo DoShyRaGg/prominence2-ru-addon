@@ -11,8 +11,8 @@ import java.util.Map;
 /**
  * Our mods whose mixins used to be required (a mismatch crashed the game at start) are optional now; when one does not
  * apply, the mod writes logs/prominence_mixins_<modid>.json at the game start (MixinReport in the mod). On the next
- * launch this step puts every such mixin into prominence-addon.log and shows the player one window per mod version and
- * set of missing mixins, so a feature that quietly stopped working (firearm damage scaling, the DH seam fix) is noticed.
+ * launch this step puts every such mixin into prominence-addon.log and shows the player one window (in the system
+ * language: Russian for ru, else English) per mod version and set of missing mixins, so a feature that quietly stopped working (firearm damage scaling, the DH seam fix) is noticed.
  */
 final class MixinWarn {
     private MixinWarn() {
@@ -24,6 +24,8 @@ final class MixinWarn {
         if (!Files.isDirectory(logs)) return;
         Map<String, Object> warned = c.section("mixinWarned");
         List<String> lines = new ArrayList<>();
+        // the window speaks the system language (Russian for ru, else English), not the addon's language mode
+        boolean ru = java.util.Locale.getDefault().getLanguage().equals("ru");
         try (DirectoryStream<Path> ds = Files.newDirectoryStream(logs, "prominence_mixins_*.json")) {
             for (Path p : ds) {
                 Map<String, Object> r;
@@ -45,7 +47,7 @@ final class MixinWarn {
                     c.log("MIXIN NOT APPLIED in " + mod + " " + ver + ": " + m.get("mixin") + " -> " + m.get("effect")
                             + " (target " + m.get("target") + ", report " + r.get("time") + ")");
                     key.append(' ').append(m.get("mixin"));
-                    lines.add("• " + mod + " " + ver + ": " + (c.russian ? m.getOrDefault("effect_ru", m.get("effect")) : m.get("effect")));
+                    lines.add("• " + mod + " " + ver + ": " + (ru ? m.getOrDefault("effect_ru", m.get("effect")) : m.get("effect")));
                 }
                 if (warned.containsKey(key.toString())) {
                     lines.removeIf(l -> l.startsWith("• " + mod + " " + ver + ":"));
@@ -55,7 +57,7 @@ final class MixinWarn {
             }
         }
         if (lines.isEmpty()) return;
-        String text = c.russian
+        String text = ru
                 ? "Часть исправлений аддона Prominence II не применилась: вероятно, обновился мод, к которому они цепляются.\n\n"
                 + String.join("\n", lines) + "\n\nИгра работает, но это не исправлено. Подробности — logs/prominence-addon.log;"
                 + "\nсообщите об этом в issues репозитория аддона. Это окно больше не появится для этой версии."
