@@ -1,3 +1,5 @@
+[![Build](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml/badge.svg?branch=main)](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml) [![CodeFactor](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon/badge/main?style=flat-square)](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon)
+
 # Prominence II: Hasturian Era — русский перевод и доработки (неофициальный аддон)
 
 [English](README.md) | **Русский**
