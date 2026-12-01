@@ -22,10 +22,23 @@ The scripts were written to run inside the instance: some still write their resu
 | `mt_qa.py` | finds likely machine translation mistakes | `mt_cache.json` |
 | `patterns.py`, `glossary.py`, `worldnames.py` | block names by pattern, term glossary, untranslated biomes and dimensions | mod jars |
 | `chunks.py` | splits big string lists into parts for translation and merges them back into `cl_*.json` | — |
-| `build.py` | builds the resource pack: `cl_*.json` wins over machine translation, plus automatic fixes | `cl_*.json`, `mt_cache.json`, `todo.json` |
+| `build.py` | builds the resource pack: `cl_*.json` wins over machine translation, automatic fixes, English mod names (`modnames.py`), then the hand decisions of `resourcepack/overrides.json` and `overrides_files/`. `build.py out.zip` makes the zip for an instance; `build.py --pack <repo>/pack/resourcepacks` writes the repository's pack folders exactly as committed (see below) | `cl_*.json`, `mt_cache.json`, `todo.json`, mod jars |
 | `leftovers.py` | what the pack still leaves in English | — |
-| `modnames.py` | puts English mod names back where the translation turned them into Russian words (creative tabs, key binding categories, config titles) | mod jars |
+| `modnames.py` | puts English mod names back where the translation turned them into Russian words (creative tabs, key binding categories, config titles); `build.py` runs it on every build, by hand it only reports | mod jars |
 | `scan_literal.py`, `scan_loot.py` | untranslatable text in configs, datapacks, loot | — |
+
+## Rebuilding the pack
+
+The committed `pack/resourcepacks/Prominence_RU/` and `Prominence_RU_guides/` come from one command, run from the `minecraft` folder of the translated instance:
+
+```
+set RU_TOOLS_DATA=<instance>/minecraft/ru_translation_tools
+python -X utf8 <repo>/resourcepack/tools/build.py --pack <repo>/pack/resourcepacks
+```
+
+On the current data it prints `0 files written, 0 removed` and `git status` stays clean. What it leaves to others: `assets/prominence_addon/lang/` (written by `scripts/gen_addon_data.py` and `gen_lang_mode.py`); quest pictures are not in the repository (the core draws them from the player's jars), and the English quest fallback keeps only the keys of our chapters.
+
+**Hand fixes go into `resourcepack/overrides.json`, never straight into the pack**: one group per reason (`why`), `set: {namespace: {key: text}}`, `"lang": "en_us"` for the English quest fallback. Whole files translated by hand go into `resourcepack/overrides_files/` under their path in the pack. `build.py` applies both last and reports overrides that the build already gives on its own (stale: remove them). CI (`scripts/check_overrides.py`) checks that every override and every file of `overrides_files/` is in the committed pack as is; the full rebuild needs the instance and is run locally.
 
 ## Books, guides, advancements, data
 
