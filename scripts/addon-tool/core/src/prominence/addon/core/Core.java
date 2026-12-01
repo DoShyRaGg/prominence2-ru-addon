@@ -50,6 +50,7 @@ public final class Core {
                     c.state.remove("packsEnabled");
                     c.state.remove("keys");
                     c.state.remove("localDataInputs");
+                    c.state.remove("languagePacks");
                     c.state.remove("disabled");
                     c.log("reapply: patch records cleared, applying now");
                     apply(c);
@@ -76,6 +77,14 @@ public final class Core {
             return;
         }
         c.state.put("core", VERSION);
+        step(c, "settings", () -> {
+            Settings s = Settings.load(c);
+            c.russian = s.russian;
+            String mode = s.russian ? "russian" : "english";
+            Object prev = c.state.put("languageMode", mode);
+            c.log("language: Russian-only parts " + (s.russian ? "ON" : "OFF") + " (" + s.why + "; " + Settings.FILE + ")"
+                    + (prev != null && !prev.equals(mode) ? " — changed since the last launch (was " + prev + "): switching them now" : ""));
+        });
         step(c, "remove-list", () -> Steps.removeList(c));
         Set<String> ruQuest = keys(c, "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json");
         Set<String> ruAddon = keys(c, "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json");
@@ -94,7 +103,7 @@ public final class Core {
         step(c, "FancyMenu", () -> Texts.fancyMenu(c, ruAddon, en, (Map<String, Object>) dataF.getOrDefault("tips", Map.of())));
         step(c, "config patches", () -> Steps.patches(c, "configs"));
         step(c, "books/data", () -> {
-            if (dataF.containsKey("targets")) new LocalData(c).run(dataF);
+            if (dataF.containsKey("targets")) new LocalData(c, en).run(dataF);
         });
         step(c, "TaCZ recipe balance", () -> {
             Path b = c.addon.resolve("tacz_balance.json");
@@ -111,6 +120,7 @@ public final class Core {
         });
         step(c, "keys", () -> Keys.run(c));
         step(c, "resource packs", () -> Steps.packs(c, List.of("file/Prominence_RU", "file/Prominence_RU_local")));
+        step(c, "Russian guides pack", () -> Steps.languagePack(c, "file/Prominence_RU_guides", "file/Prominence_RU"));
         c.log("done");
     }
 
