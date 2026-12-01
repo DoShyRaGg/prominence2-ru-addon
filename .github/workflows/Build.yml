@@ -1,6 +1,6 @@
 # CI: everything that can be checked without a game instance.
 # - lint_ru.py on the Russian pack (without --mc: the checks that need the English of the mod jars are skipped)
-# - python syntax of all scripts
+# - python syntax of all scripts, JSON syntax of every .json file
 # - build of the addon tools (scripts/build_tools.py: launcher + core, no dependencies)
 # - packwiz hashes (scripts/check_pack.py: pack.toml -> index.toml -> every file, unindexed files, metafiles)
 #   + the built core against the released one (warning only)
@@ -41,6 +41,9 @@ jobs:
 
       - name: Python syntax
         run: python -m compileall -q scripts resourcepack/tools datapacks mods-src > /dev/null
+
+      - name: JSON syntax
+        run: python -c "import glob, json; [json.load(open(f, encoding='utf-8')) for f in glob.glob('**/*.json', recursive=True)]"
 
       - name: Translation linter
         run: python -X utf8 resourcepack/tools/lint_ru.py --report lint_report.txt
