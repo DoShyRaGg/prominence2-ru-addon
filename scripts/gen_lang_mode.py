@@ -13,6 +13,9 @@
    their own resource pack Prominence_RU_guides, which the core turns on only in the Russian mode.
 4. The yosbr default "lang:ru_ru" is no longer set: that kv op is marked "retire" (the core puts en_us back where it
    set ru_ru itself).
+5. Our firearms skill trees (Russian only) -> {"translate": key, "fallback": English} (scripts/guns_en.json).
+6. Issue #8: firearms chapter icons without the manual Gunpowder Revolution gun pack (Antiques revolver, gunpowder
+   icons and a note on the two quests that need that pack).
 Afterwards: `packwiz refresh` in pack/.
 """
 import hashlib, json, os, re, shutil, sys, zipfile
@@ -227,6 +230,41 @@ json.dump(dict(sorted(ru_lang.items())), open(ru_lang_path, 'w', encoding='utf-8
 report['firearms trees: strings to keys this run'] = conv.n
 if missing:
     raise SystemExit('firearms trees: no English for ' + repr(missing[:5]))
+
+# ---------------------------------------------------------------- 6. issue #8: firearms quests without Gunpowder Revolution
+# That gun pack is a manual download (excluded from the CurseForge API). The chapter and its first quest show a gun of
+# the always-installed Antiques pack; the two quests about Gunpowder Revolution itself get a gunpowder icon and a note.
+CH = os.path.join(PACK, 'config', 'ftbquests', 'quests', 'chapters', 'firearms.snbt')
+QL = os.path.join(RUPACK, 'assets', 'prominence_quests', 'lang')
+NOTE_EN = '§cNeeds the optional Gunpowder Revolution gun pack: download it by hand, see the addon README.'
+NOTE_RU = '§cНужен необязательный ганпак Gunpowder Revolution: его скачивают вручную, см. README аддона.'
+note_key = 'prominence.quest.' + md5(NOTE_EN)
+ch = open(CH, encoding='utf-8').read()
+before = ch
+GUN = '\t{ind}icon: {{\n\t{ind}\tCount: 1\n\t{ind}\tid: "tacz:modern_kinetic_gun"\n\t{ind}\ttag: {{\n\t{ind}\t\tGunId: "{gun}"\n\t{ind}\t}}\n\t{ind}}}\n'
+# the chapter icon (one tab) and the first quest's icon (three tabs)
+for ind in ('', '\t\t'):
+    ch = ch.replace(GUN.format(ind=ind, gun='hamster:colt1873'), GUN.format(ind=ind, gun='antiques:reichs79'), 1)
+for qid, desc_key in (('6F80EFD0E4BC0BAB', 'f4b1db4f4e2a'), ('3258C3D0BEA6CD55', 'ef73977a6176')):
+    i = ch.index(f'id: "{qid}"')
+    s = ch.rindex('\t\t{\n', 0, i)
+    e = ch.index('\n\t\t}', i)
+    block = ch[s:e]
+    nb = block.replace(f'description: ["{{prominence.quest.{desc_key}}}"]',
+                       f'description: [\n\t\t\t\t"{{prominence.quest.{desc_key}}}"\n\t\t\t\t""\n\t\t\t\t"{{{note_key}}}"\n\t\t\t]')
+    nb = re.sub(r'(\n\t\t\ticon: \{\n\t\t\t\tCount: 1\n\t\t\t\tid: )"tacz:modern_kinetic_gun"\n\t\t\t\ttag: \{\n\t\t\t\t\tGunId: "hamster:[a-z0-9_]+"\n\t\t\t\t\}\n',
+                r'\1"minecraft:gunpowder"\n', nb)
+    ch = ch[:s] + nb + ch[e:]
+if ch != before:
+    open(CH, 'w', encoding='utf-8', newline='\n').write(ch)
+for lang, text in (('en_us', NOTE_EN), ('ru_ru', NOTE_RU)):
+    p = os.path.join(QL, lang + '.json')
+    j = load(p)
+    if j.get(note_key) != text:
+        j[note_key] = text
+        json.dump(dict(sorted(j.items())), open(p, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+report['#8 firearms quests changed'] = ch != before
+report['#8 hamster guns left in the chapter (only quest tasks)'] = ch.count('GunId: "hamster:')
 
 for k, v in report.items():
     print(f'{k}: {v}')

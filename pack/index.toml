@@ -12,7 +12,7 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapters/firearms.snbt"
-hash = "2146d7c4d12a577e1c68d6fe60e1684e579d1898db6338e3c3dfcf047557ffb3"
+hash = "617ccafdc3bdf9de0c2f12edce6a68981e57d74bdc3c35179ea866f90e6aa890"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/odds_and_ends.snbt"
@@ -3176,11 +3176,11 @@ hash = "4898370304bb474a7564069321bcffa9c6d3eace8f4269ad1763926339a665ae"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
-hash = "2a4d9cda1edd89738bc87964b03f5b1fd9bc6cba2e3fe34f4a59da1ecd69d793"
+hash = "d2ed8302830d58f88afdd2b417708fd30f218fbf61974c5379033aec39597437"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "74cee9f4bbf0db009e70f07528e11bb3bad293e22b513f1fa4bc3e44069e7ded"
+hash = "08e4228df2c2914920cb2986cb19d16f5e081f67cb1f5d4dbc9d7d47a0bdfde4"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
