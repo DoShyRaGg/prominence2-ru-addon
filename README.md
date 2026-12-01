@@ -12,7 +12,7 @@ and adds performance fixes, about a hundred mods and new content.
 ## Install in 2 steps
 
 1. In [Prism Launcher](https://prismlauncher.org/) 9.0+, install **Prominence II: Hasturian Era 4.1.9** (Add Instance → Modrinth or CurseForge), start it once to the main menu, then **close Prism**.
-2. Download `prominence-addon.jar` from [Releases](../../releases) and open it with a double click: pick the instance and press **Install**.
+2. Download `prominence-addon.jar` from [Releases](../../releases) and open it with a double click in Explorer (not through Prism's Import): pick the instance and press **Install**.
 
 Then start the game. The first start downloads about 100 mods (1–2 GB) and takes longer. For Russian: Options → Language, then restart the game once.
 
@@ -224,6 +224,8 @@ Chunky together with Distant Horizons and C2ME crashes the world on load, so Dis
    - Pick the Prominence II instance and press **Install**. The installer copies itself into the instance's game folder and sets the pre-launch command (Edit Instance → Settings → Custom commands). The instance's settings before that are saved as `instance.cfg.prominence-backup`.
    - Prism must be closed: it keeps the instance settings in memory and would write the old ones back. The window checks it.
    - An instance that is not 4.1.9, or one with its own pre-launch command, gets a warning first; an own command comes back when the addon is removed.
+   - Open the jar from Explorer, not through Prism: Prism's Import takes only modpacks. The window is dark, English or Russian by the system language, with an RU / EN switch.
+   - **An old Java opens jars** (often Java 8): the installer finds a Java 17 or newer on its own (Prism's, `JAVA_HOME`, the usual install folders) and restarts with it. If there is none at all, a window says where to get one (Prism: Settings → Java → Download Java, or adoptium.net).
    - **A double click opens nothing** (or opens an archive program): no Java is registered for `.jar` files. Put `install-prominence-addon.bat` from the same release next to the jar and run it: it finds Java 17 or newer (the one Prism downloaded or is set to use, then `JAVA_HOME`, then `PATH`) and opens the window with it. Windows may warn about an unknown publisher: More info → Run anyway. The file is short and readable in Notepad.
 3. **Download by hand (optional):** the gun pack **[TacZ] Gunpowder Revolution: Great War** — [file page on CurseForge](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257), file `GunpowderRevolution_gunpack v1.5.4hf1_1.zip`. Its author forbids downloads by third-party programs, so packwiz cannot fetch it. Put the zip as is into the `tacz/` folder inside the game folder; the installer's buttons open the page and that folder. The game works without it, there are just no World War I guns (their recipes and loot are already in the addon).
 4. **Start the game.** The first start takes longer than usual: about 100 mods (1–2 GB) are downloaded and the script translates the quests and settings. Report: `logs/prominence-addon.log`.
@@ -306,7 +308,7 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 <summary><b>For developers</b></summary>
 
 - `mods-src/` — sources of our mods. Build: `set PROMINENCE_MC=<minecraft folder of an instance with the pack and the addon>` and `python build.py` in the mod's folder (JDK 21; the `JAVAC` variable points to its `javac`). The jars land in `build/libs/` (reproducible: same sources, same bytes).
-- `scripts/addon-tool/` — the launcher (also the installer window on a double click: `Installer.java`, `Prism.java`; without a window `--list`, `--install=<instance>`, `--remove=<instance>`), `install-prominence-addon.bat` and the core of the install script (Java 17, no dependencies). Build: `python scripts/build_tools.py`; the core takes its version from `pack/pack.toml`.
+- `scripts/addon-tool/` — the launcher (entry `launcher/boot/Boot.java` built for Java 8: finds a Java 17+ and restarts with it; also the installer window on a double click: `Installer.java`, `InstallerWindow.java` on FlatLaf, `Prism.java`; without a window `--list`, `--install=<instance>`, `--remove=<instance>`), `install-prominence-addon.bat` and the core of the install script (Java 17, no dependencies). Build: `python scripts/build_tools.py`; the core takes its version from `pack/pack.toml`.
 - `scripts/gen_addon_data.py` — builds the core's data from a translated instance and the original `.mrpack`: setting patches, book dictionaries, skill tree and menu keys. No Prominence text in the output, only hashes of English strings.
 - `scripts/gen_tacz_balance_patches.py` — the TaCZ recipe balance as numbers; `scripts/release_entries.py --tag vX.Y.Z` — packwiz entries for the jars in Releases; `scripts/gen_mods_md.py` — MODS.md and MODS.ru.md.
 - `resourcepack/tools/` — translation tools (`modnames.py` and `propernames.py` check mod and proper names); `datapacks/tools/` — datapack and TaCZ balance generators.
@@ -335,4 +337,4 @@ See [LICENSE](LICENSE). It has two parts:
 
 Prominence II, the mods, gun packs and shaders belong to their authors and are downloaded from their own pages under their own licenses.
 
-`prominence-addon.jar` carries the official [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap) 0.0.3 unchanged (MIT; inside it minimal-json, MIT, and Apache Commons CLI, Apache 2.0); the notices are in the jar, `META-INF/THIRD_PARTY_NOTICES.txt`.
+`prominence-addon.jar` carries, unchanged, the official [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap) 0.0.3 (MIT; inside it minimal-json, MIT, and Apache Commons CLI, Apache 2.0) and the classes of [FlatLaf](https://www.formdev.com/flatlaf/) 3.8 (Apache 2.0, the installer window's look); the notices and the Apache license text are in the jar, `META-INF/THIRD_PARTY_NOTICES.txt` and `META-INF/licenses/`.

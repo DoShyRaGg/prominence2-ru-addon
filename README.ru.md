@@ -12,7 +12,7 @@
 ## Установка за 2 шага
 
 1. В [Prism Launcher](https://prismlauncher.org/) 9.0+ поставьте **Prominence II: Hasturian Era 4.1.9** (Add Instance → Modrinth или CurseForge), запустите один раз до главного меню и **закройте Prism**.
-2. Скачайте `prominence-addon.jar` из [Releases](../../releases) и откройте его двойным щелчком: выберите инстанс и нажмите **«Установить»**.
+2. Скачайте `prominence-addon.jar` из [Releases](../../releases) и откройте его двойным щелчком в Проводнике (не через «Импорт» в Prism): выберите инстанс и нажмите **«Установить»**.
 
 Потом запустите игру. Первый запуск скачивает около 100 модов (1–2 ГБ) и идёт дольше. Если язык не русский: Настройки → Язык, потом перезапустите игру один раз.
 
@@ -224,6 +224,8 @@ Chunky вместе с Distant Horizons и C2ME роняет мир при за�
    - Выберите инстанс Prominence II и нажмите **«Установить»**. Установщик скопирует себя в папку игры инстанса и пропишет команду перед запуском (Edit Instance → Settings → Custom commands). Прежние настройки инстанса сохраняются в `instance.cfg.prominence-backup`.
    - Prism должен быть закрыт: он держит настройки инстанса в памяти и записал бы старые обратно. Окно это проверяет.
    - Если версия инстанса не 4.1.9 или у него уже есть своя команда перед запуском, сначала будет предупреждение; своя команда вернётся при удалении аддона.
+   - Открывайте jar из Проводника, а не через Prism: «Импорт» в Prism принимает только сборки. Окно тёмное, язык — как в системе, есть переключатель RU / EN.
+   - **Jar открывает старая Java** (часто Java 8): установщик сам найдёт Java 17 или новее (от Prism, `JAVA_HOME`, обычные папки установки) и перезапустится ею. Если её нет совсем, окно подскажет, где взять (Prism: Настройки → Java → Скачать Java, или adoptium.net).
    - **Двойной щелчок ничего не открывает** (или открывается архиватор): в системе не назначена Java для файлов `.jar`. Положите рядом с jar файл `install-prominence-addon.bat` из того же релиза и запустите его: он найдёт Java 17 или новее (ту, что скачал или использует Prism, потом `JAVA_HOME`, потом `PATH`) и откроет окно ею. Windows может предупредить о неизвестном издателе: «Подробнее» → «Выполнить в любом случае». Файл короткий, его можно прочитать в Блокноте.
 3. **Скачайте вручную (по желанию)** ганпак **[TacZ] Gunpowder Revolution: Great War** — [страница файла на CurseForge](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257), файл `GunpowderRevolution_gunpack v1.5.4hf1_1.zip`. Автор запретил его загрузку сторонними программами, поэтому packwiz его не скачает. Положите zip как есть в папку `tacz/` внутри папки игры; кнопки установщика открывают и страницу, и эту папку. Без него игра работает, просто не будет пушек Первой мировой (рецепты и лут для них в аддоне уже есть).
 4. **Запустите игру.** Первый запуск дольше обычного: скачается около 100 модов (1–2 ГБ), и скрипт переведёт квесты и настройки. Отчёт — в `logs/prominence-addon.log`.
@@ -306,7 +308,7 @@ Chunky вместе с Distant Horizons и C2ME роняет мир при за�
 <summary><b>Для разработчиков</b></summary>
 
 - `mods-src/` — исходники наших модов. Сборка: `set PROMINENCE_MC=<папка minecraft инстанса с сборкой и аддоном>` и `python build.py` в папке мода (JDK 21; переменная `JAVAC` указывает на его `javac`). Jar появятся в `build/libs/` (воспроизводимо: те же исходники — те же байты).
-- `scripts/addon-tool/` — запускатель (он же окно установщика по двойному щелчку: `Installer.java`, `Prism.java`; без окна `--list`, `--install=<инстанс>`, `--remove=<инстанс>`), `install-prominence-addon.bat` и ядро скрипта установки (Java 17, без зависимостей). Сборка: `python scripts/build_tools.py`; версию ядро берёт из `pack/pack.toml`.
+- `scripts/addon-tool/` — запускатель (вход `launcher/boot/Boot.java` собран под Java 8: находит Java 17+ и перезапускается ею; он же окно установщика по двойному щелчку: `Installer.java`, `InstallerWindow.java` на FlatLaf, `Prism.java`; без окна `--list`, `--install=<инстанс>`, `--remove=<инстанс>`), `install-prominence-addon.bat` и ядро скрипта установки (Java 17, без зависимостей). Сборка: `python scripts/build_tools.py`; версию ядро берёт из `pack/pack.toml`.
 - `scripts/gen_addon_data.py` — собирает из переведённого инстанса и оригинального `.mrpack` данные ядра: патчи настроек, словари книг, ключи деревьев и меню. Текста Prominence в выходе нет, только хэши английских строк.
 - `scripts/gen_tacz_balance_patches.py` — баланс рецептов TaCZ числами; `scripts/release_entries.py --tag vX.Y.Z` — записи packwiz для jar из Releases; `scripts/gen_mods_md.py` — MODS.md и MODS.ru.md.
 - `resourcepack/tools/` — инструменты перевода (`modnames.py` и `propernames.py` проверяют названия модов и имена собственные); `datapacks/tools/` — генераторы датапаков и баланса TaCZ.
@@ -335,4 +337,4 @@ Chunky вместе с Distant Horizons и C2ME роняет мир при за�
 
 Prominence II, моды, ганпаки и шейдеры принадлежат их авторам и скачиваются с их страниц под их лицензиями.
 
-Внутри `prominence-addon.jar` без изменений лежит официальный [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap) 0.0.3 (MIT; в нём minimal-json, MIT, и Apache Commons CLI, Apache 2.0); уведомления — в самом jar, `META-INF/THIRD_PARTY_NOTICES.txt`.
+Внутри `prominence-addon.jar` без изменений лежат официальный [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap) 0.0.3 (MIT; в нём minimal-json, MIT, и Apache Commons CLI, Apache 2.0) и классы [FlatLaf](https://www.formdev.com/flatlaf/) 3.8 (Apache 2.0, вид окна установщика); уведомления и текст лицензии Apache — в самом jar, `META-INF/THIRD_PARTY_NOTICES.txt` и `META-INF/licenses/`.
