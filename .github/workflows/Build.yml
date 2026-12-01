@@ -22,6 +22,12 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Pull requests to main come only from dev
+        if: github.event_name == 'pull_request' && github.base_ref == 'main' && github.head_ref != 'dev'
+        run: |
+          echo "::error::main accepts pull requests only from dev (this one is from '${{ github.head_ref }}')"
+          exit 1
+
       - uses: actions/checkout@v4
 
       - uses: actions/setup-python@v5
