@@ -30,6 +30,12 @@ MODNAME_KEY = re.compile(r'\.mod_integration\.[^.]+\.name$|\.integration\.[^.]+\
 # FancyMenu texts are escaped on purpose ('%' -> '%%'): the placeholder rule does not apply to them
 PH_SKIP = [('prominence_addon', re.compile(r'^prominence\.menu\.'))]
 UNTR_SKIP_KEY = re.compile(r'modmenu|mod_?name|\.author|credits|\.url|command|\.version|\.license|\.id$', re.I)
+# whitelist for 'untr': names kept in English on purpose, 'namespace:key' regexes
+UNTR_ALLOW = [
+    r'^elitex:elitex\.(gun|ammo)\.[^.]+\.name$',  # Elite X gun and ammo names (real-world models)
+    r'^simplyswords:simplyswords\.(gem_powers|unique_effects)\.[^.]+$',  # Simply Swords gem powers and unique abilities
+]
+UNTR_ALLOW = re.compile('|'.join(UNTR_ALLOW))
 TEXT_FIELDS = {'name', 'title', 'text', 'description', 'subtitle', 'landing_text', 'header', 'entry_text'}
 ERRORS = {'roman', 'glue-ph', 'ph', 'modname'}
 
@@ -83,7 +89,7 @@ def check_string(ns, key, v, e, lang_file):
     if lang_file and MODNAME_KEY.search(key) and R.HAS_CYR.search(v):
         note('modname', ns, key, f'{v} (English: {e})' if isinstance(e, str) else v)
     if (lang_file and R.looks_untranslated(v) and not UNTR_SKIP_KEY.search(key) and not MODNAME_KEY.search(key)
-            and v.strip().lower() not in mod_names):
+            and v.strip().lower() not in mod_names and not UNTR_ALLOW.search(f'{ns}:{key}')):
         note('untr', ns, key, v[:80])
     if not FIX:
         return v
