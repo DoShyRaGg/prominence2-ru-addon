@@ -275,6 +275,10 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 - `scripts/gen_keys.py` — the key preset (`pack/prominence-addon/keys.json`): the author's layout plus conflict fixes; `scripts/gen_controls.py` — docs/CONTROLS.md and CONTROLS.ru.md from it.
 - `docs/CHANGES.md` — what the addon changes compared to the original.
 
+**Security**
+
+- Found a vulnerability in the launcher, the core, auto-update, packwiz hashes or our mods? Report it privately, not in a public issue: see [SECURITY.md](SECURITY.md).
+
 **Branches, CI and releases**
 
 - All work goes to `dev`. `main` is protected: no direct pushes (admins too), no force pushes or deletion; changes come only through a pull request from `dev` (the CI fails a PR from any other branch), and the PR can be merged only when the **Build** check is green and the branch is up to date with `main`.
