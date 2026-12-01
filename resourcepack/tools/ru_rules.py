@@ -125,6 +125,15 @@ def looks_untranslated(s):
     return EN_WORDS.search(t) is not None
 
 
+HEX_CYR = str.maketrans('АВСЕаес', 'ABCEaec')  # Cyrillic look-alikes of hex digits
+HEX_COLOR = re.compile(r'#[0-9A-Fa-fАВСЕаес]{6}(?![^\W_])')
+
+
+def fix_hex(s):
+    """MT writes a colour "#00AAAA" with Cyrillic А: the game cannot parse it"""
+    return HEX_COLOR.sub(lambda m: m.group(0).translate(HEX_CYR), s)
+
+
 def autofix(s, key=''):
     """the safe fixes, in the order lint_ru.py --fix applies them"""
-    return fix_glue(fix_roman(s, key)) if isinstance(s, str) else s
+    return fix_glue(fix_roman(fix_hex(s), key)) if isinstance(s, str) else s
