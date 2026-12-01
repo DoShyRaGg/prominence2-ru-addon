@@ -1,7 +1,7 @@
 {
  "despawntweaks.configuration.Structures": "Структуры",
  "despawntweaks.configuration.StructuresMods": "СтруктурыМоды",
- "despawntweaks.configuration.allowEquipmentDrops": "РазрешитьEquipmentDrops",
- "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": "разрешитьMobsSpawnedBySpawnersToDespawn",
- "despawntweaks.configuration.enableLetMeDespawnOptimization": "включитьLetMeDespawnOptimization"
+ "despawntweaks.configuration.allowEquipmentDrops": "Разрешить выпадение снаряжения",
+ "despawntweaks.configuration.allowMobsSpawnedBySpawnersToDespawn": "Разрешить деспавн мобов из спавнеров",
+ "despawntweaks.configuration.enableLetMeDespawnOptimization": "Включить оптимизацию Let Me Despawn"
 }

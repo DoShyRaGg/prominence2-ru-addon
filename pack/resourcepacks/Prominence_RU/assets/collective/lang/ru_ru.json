@@ -73,7 +73,7 @@
  "collective.areas.gui.unnamedarea": "Безымянный район",
  "collective.areas.message.areasignpositions": "Расположение знаков местности вокруг вас:",
  "collective.areas.message.areasignsaround": "Вокруг вас нет указателей местности.",
- "collective.areas.message.signlocation": "%1$sв x=%2$s, y=%3$s, z=%4$s. (%5$s блоков)",
+ "collective.areas.message.signlocation": "%1$s в x=%2$s, y=%3$s, z=%4$s. (%5$s блоков)",
  "collective.beautifiedchatserver.message.addsplayertorank": "Добавляет игрока в ранг.",
  "collective.beautifiedchatserver.message.createsrank": "Создаёт ранг с цветом в чате или меняет его цвет.",
  "collective.beautifiedchatserver.message.listitem": "- %1$s = %2$s",

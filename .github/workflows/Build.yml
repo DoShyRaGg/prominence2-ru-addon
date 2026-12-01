@@ -1,31 +1,64 @@
+# CI: everything that can be checked without a game instance.
+# - lint_ru.py on the Russian pack (without --mc: the checks that need the English of the mod jars are skipped)
+# - python syntax of all scripts, JSON syntax of every .json file
+# - build of the addon tools (scripts/build_tools.py: launcher + core, no dependencies)
+# - packwiz hashes (scripts/check_pack.py: pack.toml -> index.toml -> every file, unindexed files, metafiles)
+#   + the built core against the released one (warning only)
+# mods-src/ is NOT built here: each mod compiles against the Fabric-remapped Minecraft jar and ~20 mod jars of the
+# original pack (CurseForge, some excluded from its API), which only exist in an instance (PROMINENCE_MC).
 name: Build
 
 on:
   push:
-    branches: [ main ]
+    branches: [dev, main]
   pull_request:
-    branches: [ main ]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   build:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Java 17
-        uses: actions/setup-java@v4
-        with:
-          java-version: '17'
-          distribution: 'temurin'
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: Validate Python and JSON
+      - name: Pull requests to main come only from dev
+        if: github.event_name == 'pull_request' && github.base_ref == 'main' && github.head_ref != 'dev'
         run: |
-          python -m compileall -q .
-          python -c "import glob, json; [json.load(open(f, encoding='utf-8')) for f in glob.glob('**/*.json', recursive=True)]"
+          echo "::error::main accepts pull requests only from dev (this one is from '${{ github.head_ref }}')"
+          exit 1
+
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Python syntax
+        run: python -m compileall -q scripts resourcepack/tools datapacks mods-src > /dev/null
+
+      - name: JSON syntax
+        run: python -c "import glob, json; [json.load(open(f, encoding='utf-8')) for f in glob.glob('**/*.json', recursive=True)]"
+
+      - name: Translation linter
+        run: python -X utf8 resourcepack/tools/lint_ru.py --report lint_report.txt
+
+      - name: Build addon tools
+        run: python scripts/build_tools.py
+
+      - name: Packwiz hashes
+        run: python scripts/check_pack.py --core build/libs/addon-core.jar
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-${{ github.sha }}
+          path: |
+            build/libs/*.jar
+            lint_report.txt
+          if-no-files-found: ignore

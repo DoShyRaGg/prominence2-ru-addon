@@ -40,7 +40,7 @@ S = {
             '§modnames.py — названия модов остаются английскими',
             '   (Alloy Forgery, а не «Подделка сплава»).',
             '§propernames.py — имена собственные одинаковы во всех модах и квестах.',
-            '§Проверка % в строках меню и квестов (иначе в игре «Format error»).',
+            '§lint_ru.py — римские цифры кириллицей, «%sслово», плейсхолдеры и % против английского (иначе «Format error»).',
             '§count_mods.py — цифры покрытия пересчитываются, а не пишутся вручную.',
             '§Перед каждым релизом — запуск до меню на русском и на английском.']),
         ('Бережно к установке игрока', None, [
@@ -89,7 +89,7 @@ S = {
             '§modnames.py — mod names stay in English',
             '   (Alloy Forgery, not a literal Russian "alloy forgery").',
             '§propernames.py — proper names are the same in every mod and quest.',
-            '§% checks in menu and quest strings (otherwise the game shows "Format error").',
+            '§lint_ru.py — Cyrillic Roman numerals, "%sword" glue, placeholders and % vs English (else "Format error").',
             '§count_mods.py — coverage numbers are recounted, not written by hand.',
             '§Before every release: a start to the main menu in Russian and in English.']),
         ('Careful with the player\'s install', None, [

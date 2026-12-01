@@ -2,8 +2,11 @@
 import json, re, os, sys, time, urllib.request, urllib.parse, random
 from concurrent.futures import ThreadPoolExecutor
 S = os.path.dirname(os.path.abspath(__file__))
-SRC = sys.argv[1] if len(sys.argv) > 1 else S + '/todo.json'
-CACHE = S + '/mt_cache.json'
+D = os.environ.get('RU_TOOLS_DATA', S)  # working data (cl_*.json, mt_cache.json, todo.json...): the instance's ru_translation_tools or here
+sys.path.insert(0, S)
+import ru_rules  # noqa: E402  the safe fixes lint_ru.py checks for (Cyrillic Roman numerals, "%sслово")
+SRC = sys.argv[1] if len(sys.argv) > 1 else D + '/todo.json'
+CACHE = D + '/mt_cache.json'
 PH = re.compile(r'(%(?:\d+\$)?[-#+ 0,(]*\d*(?:\.\d+)?[sdfxXcbeEgGoh%]|[§&][0-9a-fk-orA-FK-OR]|\{[^{}]*\}|<[^<>]*>|\\n|\n|\$\([^)]*\)|\[[^\[\]]*\])')
 
 cache = json.load(open(CACHE, encoding='utf-8')) if os.path.exists(CACHE) else {}
@@ -52,7 +55,7 @@ def run_batch(items):
         res.update(run_batch(items[:h])); res.update(run_batch(items[h:]))
         return res
     for (src, _, toks), p in zip(items, parts):
-        res[src] = unmask(p, toks)
+        res[src] = ru_rules.autofix(unmask(p, toks))
     return res
 
 def main():

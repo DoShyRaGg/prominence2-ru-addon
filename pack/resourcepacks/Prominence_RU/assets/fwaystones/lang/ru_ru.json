@@ -14,7 +14,7 @@
  "fwaystones.scroll.infinite_tooltip.arg_color": "#FFFF55",
  "fwaystones.scroll.tooltip.arg_color": "#FFFF55",
  "fwaystones.void_totem.tooltip.arg_color": "#FFFF55",
- "fwaystones.waystone_tooltip.name.arg_color": "#00АААА",
+ "fwaystones.waystone_tooltip.name.arg_color": "#00AAAA",
  "itemGroup.fwaystones.fwaystones": "Путевые камни",
  "text.config.fwaystones/config.option.worldgen.unbreakable_generated_waystones": "Должны ли сгенерированные Путевые камни быть неразрушимыми?",
  "text.config.fwaystones/config.option.worldgen.village_waystone_weight": "Вес путевого камня в деревне (игнорируется при min/max)"

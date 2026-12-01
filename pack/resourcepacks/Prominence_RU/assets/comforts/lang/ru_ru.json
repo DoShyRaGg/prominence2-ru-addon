@@ -17,7 +17,7 @@
  "gui.comforts.config.hammocksStopPhantoms.name": "Гамаки останавливают призраков",
  "gui.comforts.config.nightWakeTimeOffset.description": "Количество времени (в тиках), которое можно добавить или удалить из нового времени после сна в течение дня.",
  "gui.comforts.config.nightWakeTimeOffset.name": "Смещение времени пробуждения день/ночь",
- "gui.comforts.config.restMultiplier.description": "Если для ограниченияSleeping установлено значение true, это значение будет определять продолжительность времени ожидания (большие числа засыпают раньше).",
+ "gui.comforts.config.restMultiplier.description": "Если для restrictSleeping установлено значение true, это значение будет определять продолжительность времени ожидания (большие числа засыпают раньше).",
  "gui.comforts.config.restMultiplier.name": "Множитель сонливости",
  "gui.comforts.config.restrictSleeping.description": "Если эта функция включена, игроки не могут снова заснуть в течение некоторого времени после сна.",
  "gui.comforts.config.restrictSleeping.name": "Ограничить последовательный сон",

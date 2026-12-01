@@ -273,6 +273,13 @@ Chunky вместе с Distant Horizons и C2ME роняет мир при за�
 - `scripts/gen_keys.py` — пресет клавиш (`pack/prominence-addon/keys.json`): раскладка автора плюс разбор конфликтов; `scripts/gen_controls.py` — по нему docs/CONTROLS.md и CONTROLS.ru.md.
 - `docs/CHANGES.ru.md` — что аддон меняет относительно оригинала.
 
+**Ветки, CI и релизы**
+
+- Вся работа идёт в `dev`. `main` защищена: прямые пуши запрещены (и администраторам), force-push и удаление тоже; изменения попадают только через pull request из `dev` (CI падает на PR из любой другой ветки), и слить PR можно только при зелёной проверке **Build** и ветке, актуальной относительно `main`.
+- CI (`.github/workflows/Build.yml`, на каждый пуш в `dev`/`main` и на PR): `resourcepack/tools/lint_ru.py` без инстанса, синтаксис всех Python-скриптов, `python scripts/build_tools.py` и `python scripts/check_pack.py` (packwiz: `pack.toml` → `index.toml` → каждый файл, файлы вне индекса, метафайлы; собранное ядро против выпущенного — предупреждением). `mods-src/` в CI не собирается: нужен переименованный jar Minecraft и jar модов из инстанса; собирайте локально (см. выше).
+- То же локально перед пушем: `python -X utf8 resourcepack/tools/lint_ru.py` и `python scripts/check_pack.py` (после любого изменения в `pack/` — `packwiz refresh` в `pack/`).
+- Релиз: в `dev` поднять версию в `pack/pack.toml`, собрать jar, `python scripts/release_entries.py --tag vX.Y.Z`, выпустить **pre-release** `vX.Y.Z` с jar, проверить меню на обоих языках → PR `dev` → `main`, дождаться зелёного CI, слить → перенести тег на слитый коммит и снять отметку pre-release → `git checkout dev && git merge --ff-only origin/main`, чтобы `dev` содержала коммит слияния.
+
 </details>
 
 ## Лицензия
