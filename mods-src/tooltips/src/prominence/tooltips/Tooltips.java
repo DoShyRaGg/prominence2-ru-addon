@@ -29,6 +29,7 @@ public final class Tooltips implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        FrontTooltip.register();
         ItemTooltipCallback.EVENT.register((stack, context, lines) -> {
             if (stack.method_7960()) {
                 return;
