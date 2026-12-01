@@ -39,22 +39,16 @@ The same goes for everything else the pack shows:
 - 13 Patchouli books and about 180 pages of the AE2, ExtendedAE and Lavender guides;
 - advancements, books found in structures, NPC dialogue and mini-boss names.
 
-**Performance and fixes.** 8 mods of our own, written for this pack after profiling it:
-- fewer stutters and freezes (thread priorities, caches, memory after the game is minimized), a log of long frames;
-- Distant Horizons no longer shows through walls or drifts with shaders and TaCZ; the inventory and crafting table open faster;
-- TaCZ firearms damage grows with the ranged damage attribute; guns and ammo turn up in structure chests;
-- armor trim effects and exact enchantment numbers in tooltips, a cap on the anvil's prior-work penalty, Scarred Night all year round.
-
-**Content.** About a hundred added mods (Distant Horizons, TaCZ with gun packs, Deeper and Darker, Spectrum, Create add-ons, ships and planes, sound and particles…), 9 removed or replaced.
-7 firearms skill trees, TaCZ recipes fitted to the pack's economy, more ores for the Alloy Forgery, QoL recipes.
+**Mods the addon adds.** About a hundred mods that are **not in the original Prominence II** ([MODS.md](MODS.md) lists each one, where it comes from and why): Distant Horizons (distant terrain), TaCZ with gun packs (firearms), Serene Seasons, Deeper and Darker, Spectrum, Create add-ons, ships and planes, sound and particle mods… 9 mods of the original are removed or replaced.
+On top of them: 7 firearms skill trees, TaCZ recipes fitted to the pack's economy, more ores for the Alloy Forgery, QoL recipes.
 A few settings changed where needed (AE2 channels ×4, experience kept on death, conflicting key bindings and others).
 
-Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md) — every added and removed mod, where it comes from and why; [docs/CONTROLS.md](docs/CONTROLS.md) — all key bindings, grouped by mechanic.
+**Performance and fixes.** 8 mods of our own, written for this pack after profiling it. Every fix with its measured cost is in [docs/FIXES.md](docs/FIXES.md), in two groups:
+- **for mods of the original Prominence II** (they help even without the added mods): the crafting grid no longer lags (Polymorph), shader packs no longer pay for a useless depth copy (Satin inside Blur, 15–17 % of the frame), no 2-second save on every pause, inventories open without 0.1–0.9 s hitches (ModernFix), a faster world join (EMI search), no 12 minutes of lag after a mod change (Just Enough Structures), fewer stutters overall (thread priorities, class warm-up, memory after a long pause) and a few crashes (AdventureZ, sound);
+- **for the mods the addon adds:** Distant Horizons no longer shows through walls with TaCZ and shaders, Serene Seasons, Particle Rain and Ore Harvester stutters;
+- **our own features:** TaCZ firearms damage grows with the ranged damage attribute and guns and ammo turn up in structure chests (for the added TaCZ); armor trim effects and exact enchantment numbers in tooltips, a cap on the anvil's prior-work penalty, Scarred Night all year round; a log of long frames.
 
-**How it is installed.** Prominence II itself and third-party mods are not in this repository. [packwiz](https://packwiz.infra.link/) downloads the mods from Modrinth and CurseForge,
-and a script on your computer adjusts the original pack's files (quests, menus, settings). Every change is backed up and can be rolled back. There is not a single Prominence file in the repository.
-
-**Servers.** The addon is made and tested for single player. It does **not** support the official Prominence II servers (the mod list differs from the original pack, so you can't join them with it) and has no servers of its own. A separate lighter version — only the Russian translation and the optimizations, compatible with the original pack — is planned.
+Details: [docs/CHANGES.md](docs/CHANGES.md) — what changes; [MODS.md](MODS.md) — every added and removed mod, where it comes from and why; [docs/FIXES.md](docs/FIXES.md) — every performance fix and what it cost; [docs/CONTROLS.md](docs/CONTROLS.md) — all key bindings, grouped by mechanic.
 
 ## Language and translation quality
 
