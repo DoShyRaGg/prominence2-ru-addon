@@ -700,7 +700,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-iris-dh-fix.pw.toml"
-hash = "473b0e4b3cf635a85e0f5e36dfe367c71e648e16e0d0a9947f02e0b5eeb22ba5"
+hash = "8dd8e1d175d01ca9936ebcc907dc5db3583c9f02cdc70983b350220da6ba5f25"
 metafile = true
 
 [[files]]
@@ -720,7 +720,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-tacz-scaling.pw.toml"
-hash = "027b8fb524edfbea295bcbc8e74e1e334b920f3a15711225d464d7bbbb1155e5"
+hash = "91f25967ae3f4c8553d1af3f15d22d407dc77e5f7ed583c9a0b5b7b5813a6aa6"
 metafile = true
 
 [[files]]
@@ -895,7 +895,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "ebf63948cee955783e7279f5c9f9f643318f019331f1ddcfb961f4da3af74394"
+hash = "923f751a469d2da9c09f5362469ce816f78088d59ff0930fb8bad0642fe93cb9"
 metafile = true
 
 [[files]]
