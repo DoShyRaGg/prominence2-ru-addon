@@ -281,6 +281,6 @@
  "item.minecells.throwing_knife.description": "Накладывает кровотечение",
  "item.minecells.transposition_core": "Ядро перемещения",
  "options.minecells.screenshake": "Дрожание экрана Mine Cells",
- "options.minecells.screenshake.tooltip": "Измените глобальную интенсивность событий дрожания экрана, добавленных Mine Cells.\nОтдельные события можно настроить в файле minecells-client.json5.\n0% dотключает все дрожания экрана Mine Cells.",
+ "options.minecells.screenshake.tooltip": "Измените глобальную интенсивность событий дрожания экрана, добавленных Mine Cells.\nОтдельные события можно настроить в файле minecells-client.json5.\n0% отключает все дрожания экрана Mine Cells.",
  "toast.minecells.recipe_unlocked": "Новый рецепт Cell Crafter:"
 }
