@@ -2,7 +2,10 @@
   "unlocked_by_default": true,
   "exclusive_root": false,
   "spent_points_limit": 8,
-  "title": "Гранатомёты",
+  "title": {
+    "translate": "prominence.guns.5003713616ce",
+    "fallback": "Grenade Launchers"
+  },
   "icon": {
     "type": "texture",
     "data": {

@@ -2753,6 +2753,144 @@
 "modid": "zenith",
 "path": "data/zenith/minibosses/the_nether/withering_archer.json",
 "kind": "json"
+},
+{
+"modid": "adventurez",
+"path": "data/adventurez/patchouli_books/adventurez/book.json",
+"kind": "json",
+"keys": {
+"86fcc1fb10b8": "prominence.book.adventurez.adventurez.landing_text",
+"d0d4d59e8220": "prominence.book.adventurez.adventurez.subtitle"
 }
-]
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/brewing/book.json",
+"kind": "json",
+"keys": {
+"9be92b880070": "prominence.book.enchanted.brewing.name",
+"5056f94f5ab0": "prominence.book.enchanted.brewing.landing_text"
+}
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/circle_magic/book.json",
+"kind": "json",
+"keys": {
+"f166bb9c4d93": "prominence.book.enchanted.circle_magic.name",
+"5c34297e9c82": "prominence.book.enchanted.circle_magic.landing_text"
+}
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/extraction/book.json",
+"kind": "json",
+"keys": {
+"26694546bb02": "prominence.book.enchanted.extraction.name",
+"403b87ee4dfd": "prominence.book.enchanted.extraction.landing_text"
+}
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/getting_started/book.json",
+"kind": "json",
+"keys": {
+"e62196cc59aa": "prominence.book.enchanted.getting_started.name",
+"279a6d7f9dd3": "prominence.book.enchanted.getting_started.landing_text"
+}
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/herbology/book.json",
+"kind": "json",
+"keys": {
+"cd542234f1b2": "prominence.book.enchanted.herbology.name",
+"281420bdc04b": "prominence.book.enchanted.herbology.landing_text",
+"ed8d02cd3c42": "prominence.book.enchanted.herbology.subtitle"
+}
+},
+{
+"modid": "enchanted",
+"path": "data/enchanted/patchouli_books/poppetry/book.json",
+"kind": "json",
+"keys": {
+"b8b14486c24b": "prominence.book.enchanted.poppetry.name",
+"c0e6dc1b1030": "prominence.book.enchanted.poppetry.landing_text"
+}
+},
+{
+"modid": "mythicmounts",
+"path": "data/mythicmounts/patchouli_books/mythical_mounts/book.json",
+"kind": "json",
+"keys": {
+"30db2b097301": "prominence.book.mythicmounts.mythical_mounts.name",
+"ee34ce267b59": "prominence.book.mythicmounts.mythical_mounts.landing_text"
+}
+}
+],
+"lore_en": {
+"0c6c3a7c8aa0": "{\"text\": \"At this stage there seems to be no hope left. Even the maggots think they are already dead.\\n\\nWe have separated the family from the rest of the village and quarantined them in their own homes. I pray for their health.\"}",
+"131788dda201": "The very",
+"19393cdcb52e": "{\"text\": \"It is advised to begin this ritual only at night, for ### ###### ## #####\\n#### #### ## ##### #######.\\n\\n(the following pages are lost)\"}",
+"1e56332e9668": "{\"text\": \"...\\nWhere is He? I must find Him. He will know what to do. Of course He will...\"}",
+"1f0bc0111114": "{\"text\": \"Forgive me for what I am about to do. The villagers are infected. They will turn into mindless creatures that kill everything in their path. I must prevent it... Who, if not me? ...\\n... all the children, all my friends... they will have to die... I must save them! I must save the others...\"}",
+"29f2451e8d5b": "{\"text\": \"Day 108:\\nI write these lines with trembling hands, and a chill grips my heart. His decision is final, and although everything in me resists... I swore obedience.\\n\\nDeath will cleanse the world!\"}",
+"3c08c1283151": "{\"text\": \"All the graves around the house have been dug up. The tracks on the ground show that corpses and skeletons were dragged to the house.\\nWhy would these creatures burn skeletons?\\nBy day the house stands quietly in the woods, and nothing betrays that anyone lives in it.\"}",
+"40a70ee0856b": "to see",
+"4265906468ce": "It is done.\n\nIt corrupted His soul and nearly corrupted mine. All those innocent lives we took... all those poor people. Whatever evil we thought we were fighting... it took hold of our minds and bodies. We became the very evil",
+"43162679c6c6": "we wanted to destroy...!",
+"487e791bbb0c": "The Arrival",
+"4918380a8298": "He takes the staff and sighs with relief. He turns and looks me in the eye. His gaze gnaws into my mind.\nOne...\nTwo...\nWhen I open my eyes again, He is gone.\nBut I can feel His",
+"49891aa63aa5": "To you who may read this: stay away from this cursed land.\n\nThere is only sorrow and grief here.",
+"4c0649ac980d": "thought of it sickens me.\n\nMy misdeeds can no longer be undone. And I think there is little life left in me. The curse has taken its toll. And I accept the consequences.\n\n ",
+"4efa23e35721": "Tome of Rituals",
+"562e06e4d547": "{\"text\": \"Robert looked at me.\\nI am next...\"}",
+"5a1dd4140024": "Day 132:\n\nVillage after village. Everyone who has ever heard of the first victims of the corruption. Every last one. We save them all. MORE!\n\nHe drives us on. No rest, no sleep. Time... how much of it is left? Can it be stopped?",
+"5b60bb0e2709": "{\"text\": \"### ###### ## #####\\n##### ## #### ##.\\n\\nThe fragments of the great staff ## ######\\n#### are needed as well.\\n\\nTo begin the ritual, pour the blood into ### ##### while the fragments of the staff lie nearby.\"}",
+"6017c9e325f0": "{\"text\": \"Day 162:\\nThey came at night: they broke down the doors of our houses and dragged us out into the dark. They were our neighbours... our friends and family. I could not believe what He had done to them.\"}",
+"65f6df43d860": "deep for you to notice. But HE knows!",
+"669c7fbe9088": "Notes Nr. 63",
+"6783a3e82c5f": "{\"text\": \"moaning in pain, lie in the streets among their dead family and friends. Even the iron golems seem to have changed.\\n\\nI do not know what to do... I am completely lost. All these poor innocent villagers...\\n \"}",
+"6930d9af93aa": "The Spreading 2",
+"6baeb6a5632b": "{\"text\": \"Day 102:\\nFinally! After many days in holes in the ground with nothing to eat but seeds, we found a village. The villagers seemed glad to see new faces, and we celebrated all night under the protection of the golems. Even He seemed to enjoy it.\"}",
+"70662a3e934a": "I sealed His soul in stone. And yet... His corruption seeped into the ground and stained the stones dark grey. Cracks appeared, and the enslaved souls of our innocent victims seep out of them.",
+"709dd2459585": "I broke the staff into three pieces and hid them in the places of our greatest shame. In the ruined homes of our friends, whom we swore to protect when they needed us most... And instead we turned against them. We slaughtered them, thinking WE WERE PROTECTING THEM!",
+"76104a0401ce": "And I could not save Him. It was too late. The corruption reached His heart and turned my master, my friend... into this THING!\n\nThere was no other way. My mind cleared, the fog lifted, only for a moment, but it was enough",
+"77716ff1fa2d": "He kneels by their corpses with a bone dagger in His hand. He collects their sick blood in a glass flask.\nThen He pours it over the bone staff that one of the monsters carries behind Him. A blinding light bursts from the staff's eye sockets, lighting up the slaughter around us.",
+"7a61498d18f5": "He took the bones of the cleansed and made a staff of them. I do not understand what power it holds... it breaks the will of those who resist Him. Torments their minds. Twists their bodies, turning them into monsters. And all of it in the name of protecting this world.",
+"816b2b1dd10a": "{\"text\": \"Day 108: O great creator of the world... I have woken from a deep sleep. The world is deep, and deeper than the day had thought.\\n\\nMy foreboding came true. The quarantine did not help. The plague has seized the village. People,\"}",
+"83aa8d4b7cec": "{\"text\": \"I hope we will stay\"}",
+"8fd24be3a362": "{\"text\": \"someone finds out what is going on here.\"}",
+"944583e64fd0": "{\"text\": \"to move on.\"}",
+"94e0666828f8": "The First Omen",
+"9905b0ee8526": "{\"text\": \"Day 106: The days have flown by in the blink of an eye. The everyday life of this village and its steady pace have been a blessing for my weary bones. With Him it is the opposite: every day He grows more tense and short-tempered. I think it will soon be time\"}",
+"9c2c556eb4ff": "The Spreading 3",
+"9eae5db122a1": "A curse so strong that no creature can resist it.",
+"9f1758744f0b": "To contain His madness and stop it from spreading, I lifted",
+"a1c6a611621e": "{\"text\": \"They will find me... black, withered skeletons...\\nHe is--\\n           \\\\\\n             \\\\\\n\"}",
+"a3ab879f6ca4": "this unholy place out of the world onto an island high in the sky, far from any life it could cast its greedy eye on.\n\nWith every seal of confinement I laid on His prison, I became more and more",
+"aab79decfa63": "presence.",
+"b0a44a68fca6": "{\"text\": \"Day 108: There will be no funeral today. Overnight the dead villager's family showed the same signs. First the skin turns an unhealthy colour. Their sunken faces make them look like walking corpses. Within a few hours the whole body is covered in pustules and\"}",
+"b3203b4ec00c": "{\"text\": \"Day 107: This morning one of the villagers fell ill, and he got worse by the minute.\\nA festering rash covered his skin, and his eyes began to bleed. A few hours later he died. We will stay for the funeral. May he find peace.\"}",
+"b5d3a534be46": "Day 112:\nThe first test of my loyalty. At dusk He spotted the smoke of their camp. My mind still refuses to accept that these people are already doomed. Perhaps already touched by the corruption. We are their saviours, redeeming these lost souls.",
+"ba42bd105e1f": "The Consequence",
+"c0db2fee538b": "{\"text\": \"One man, his name was Robert, was the first to take my brother.\"}",
+"c1189f822ce3": "{\"text\": \"I heard the lever being pulled and the trapdoors opening. I could not raise my eyes. I just could not...\\n\\nThe men of my village are whispering. They want to attack the guards while they are distracted...\"}",
+"c62beb0f541a": "{\"text\": \"--  Wither Skeleton  --\\n--        Mill        --\\n\\nOn my travels I came across an old brick house with a large chimney at the back. I did not dare to go in and made camp in the nearby woods.\\nAt night I heard soul-rending screeching\"}",
+"c63ad1f554e2": "Roberts Diary",
+"c7a85d072f31": "I am ashamed. And something breaks inside me. As if chains were falling from my enslaved body. The fog lifts, and now I\nsee clearly. At least for a \\\n                 |\n                 |\n                /\n              /\n              |",
+"cca07c955f30": "The Spreading I",
+"d6de983ca1e4": "Day 140:\n\nBlood clouds my eyes. It runs from my hands onto the ground.\nWe broke their barricades with ease. The corruption had weakened their resistance. Not that they could have fought back. Not against us. Not against Him.",
+"d7b52d3b2c8f": "{\"text\": \"and\"}",
+"d9c4b042856f": "the madness we had given in to.\n\nWhile He rested, I took His staff and turned it against its own master. I... went against my lord. And with the last of my strength... I spoke the dark words He had taught me.",
+"de418b4c5201": "{\"text\": \"the clatter of bones from the house. Soon smoke poured from the chimney, and it smelled of rotting flesh and ash. I did not sleep a wink all night. Tomorrow I will take a closer look. I need to know what is going on there.\\n--\\n\\n \"}",
+"def4167b7610": "{\"text\": \"Ritual of Resurrection:\\n\\nTo bring a once living person back to life, one must collect a flask of blood of the recently slain. That life must be taken with a bone weapon, for only these tools hold the evil power ####### #########\"}",
+"dfd326136fba": "...or are we?\n\nNonsense! Who am I to question His orders?\n\nThese people must be cleansed!!",
+"e3f8f700417c": "{\"text\": \"open wounds.\"}",
+"e5cce613caf0": "What am I doing here? I must stop Him!\n...\nStop HIM? You will obey!\n...\nBut... aren't they innocent...?\n...\nInnocent? Look at them! The corruption runs deep. Too",
+"e9c32de55323": "{\"text\": \"here a while and recover. The last days were hard, and I do not want to sleep on the ground any more...\"}",
+"efc3beffa8d4": "{\"text\": \"The front door is locked.\\nTonight I will sneak in and uncover the dark secret of the furnace.\\n--\\n\\nThey saw me... huge black skeletons... they were in the woods!! They will find me. I must write this down so that\"}",
+"f70e19f952bd": "{\"text\": \"Who, if not me?\"}",
+"fa5f3f732f6b": "my old self. A stranger, and yet familiar."
+}
 }

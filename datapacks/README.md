@@ -14,7 +14,6 @@ They run from the `minecraft` folder of a translated instance and read that inst
 | Prominence_tierify_extra | `tools/tierify_extra.py` | 37 items in Tierify tags |
 | Prominence_qol_recipes, _qol_compat, _seasons_compat, _quest_tags, _atlas_tags | `../resourcepack/tools/` (`recipes_pack.py`, `qol_compat_pack.py`, `seasons_pack.py`, `quest_lib.py`) | recipes, tags, crop seasons |
 | Prominence_RU_advancements | `../resourcepack/tools/advancements.py` | advancements with translation keys |
-| Prominence_RU_data | `../resourcepack/tools/datafix.py` | 8 Patchouli book descriptions |
 
 Books in structures, NPC dialogue and mini-boss names are not files here: the install script builds them on the player's machine
 into `Prominence_RU_local.zip` from their own mod files (`scripts/gen_addon_data.py`, data section).

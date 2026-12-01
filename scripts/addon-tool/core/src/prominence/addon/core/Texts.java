@@ -106,8 +106,8 @@ final class Texts {
         }
         int matched = 0, left = 0, tipHit = 0, tipLeft = 0, changed = 0, already = 0, tipRu = 0;
         // tips.txt is read raw by FancyMenu (randomtext placeholder), so it can't follow the language by itself: Russian
-        // lines only when the game is in Russian, otherwise the English original from our backup
-        boolean russian = c.gameRussian();
+        // lines only in the Russian mode (config/prominence-addon.json), otherwise the English original from our backup
+        boolean russian = c.russian();
         String tipsMode = russian ? "Russian" : "English";
         List<Path> files;
         try (Stream<Path> s = Files.walk(dir)) {

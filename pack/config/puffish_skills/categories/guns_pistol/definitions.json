@@ -1,7 +1,13 @@
 {
   "root": {
-    "title": "§f凌 §eПистолетное дело",
-    "description": "§7Основы стрельбы из пистолета.\n \n§f凌 §2+5% §7к урону\n§f牢 §2-10% §7к времени прицеливания",
+    "title": {
+      "translate": "prominence.guns.71b482f32472",
+      "fallback": "§f凌 §eHandgun Basics"
+    },
+    "description": {
+      "translate": "prominence.guns.b2e9243815a8",
+      "fallback": "§7Pistol basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-10% §7aim time"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -36,8 +42,14 @@
     "size": 1.3
   },
   "b0_1": {
-    "title": "§f凌 §eТвёрдая кисть",
-    "description": "§7Ровный хват одной рукой.\n \n§f牢 §2-15% §7разброса",
+    "title": {
+      "translate": "prominence.guns.735a18dd2d1e",
+      "fallback": "§f凌 §eSteady Wrist"
+    },
+    "description": {
+      "translate": "prominence.guns.bde7949d58c9",
+      "fallback": "§7A steady one-handed grip.\n \n§f牢 §2-15% §7spread"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -63,8 +75,14 @@
     ]
   },
   "b0_2": {
-    "title": "§f鹿 §eТочный выстрел",
-    "description": "§7Пуля идёт туда, куда смотрит мушка.\n \n§f磊 §2+15% §7к урону в голову",
+    "title": {
+      "translate": "prominence.guns.fd365a6c1d6f",
+      "fallback": "§f鹿 §ePrecise Shot"
+    },
+    "description": {
+      "translate": "prominence.guns.2ec387bb9fa5",
+      "fallback": "§7The bullet goes where the front sight points.\n \n§f磊 §2+15% §7headshot damage"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -91,8 +109,14 @@
     "size": 1.2
   },
   "b0_f1": {
-    "title": "§e壟 §eДуэлянт",
-    "description": "§7Один точный выстрел решает дуэль. Темп стрельбы ниже.\n \n§f磊 §215% §7шанс критического выстрела (§f×1.5§7 урона)\n§f凌 §2+10% §7к урону по целям с полным здоровьем\n§f籠 §c-10% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.51eea0a6488c",
+      "fallback": "§e壟 §eDuelist"
+    },
+    "description": {
+      "translate": "prominence.guns.d463f837f485",
+      "fallback": "§7One precise shot settles the duel. Lower rate of fire.\n \n§f磊 §215% §7chance of a critical shot (§f×1.5§7 damage)\n§f凌 §2+10% §7damage to targets at full health\n§f籠 §c-10% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -135,8 +159,14 @@
     "size": 1.4
   },
   "b0_f2": {
-    "title": "§e壟 §eОхотник за головами",
-    "description": "§7Меткие убийства подпитывают охоту. Попадания не в голову слабее.\n \n§f鹿 §7Убийство в голову: §f+1 патрон§7 в магазин и §fСкорость I§7 на 4 с\n§f磊 §2+10% §7к урону в голову\n§f凌 §c-10% §7к урону при попадании не в голову",
+    "title": {
+      "translate": "prominence.guns.338ee1c4c26f",
+      "fallback": "§e壟 §eHeadhunter"
+    },
+    "description": {
+      "translate": "prominence.guns.39b903801ae7",
+      "fallback": "§7Precise kills feed the hunt. Hits other than headshots are weaker.\n \n§f鹿 §7Headshot kill: §f+1 round§7 in the magazine and §fSpeed I§7 for 4 s\n§f磊 §2+10% §7headshot damage\n§f凌 §c-10% §7damage on hits other than headshots"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -179,8 +209,14 @@
     "size": 1.4
   },
   "b1_1": {
-    "title": "§f凌 §eБыстрые руки",
-    "description": "§7Спуск будто нажимается сам.\n \n§f籠 §2+8% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.7483ab19c03b",
+      "fallback": "§f凌 §eQuick Hands"
+    },
+    "description": {
+      "translate": "prominence.guns.0acc31a7e31b",
+      "fallback": "§7The trigger almost pulls itself.\n \n§f籠 §2+8% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -206,8 +242,14 @@
     ]
   },
   "b1_2": {
-    "title": "§f鹿 §eОт бедра",
-    "description": "§7Не нужно целиться, чтобы попасть.\n \n§f牢 §2-25% §7разброса от бедра",
+    "title": {
+      "translate": "prominence.guns.c457620aae38",
+      "fallback": "§f鹿 §eFrom the Hip"
+    },
+    "description": {
+      "translate": "prominence.guns.90cd0c3a7855",
+      "fallback": "§7No need to aim to hit.\n \n§f牢 §2-25% §7hip-fire spread"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -234,8 +276,14 @@
     "size": 1.2
   },
   "b1_f1": {
-    "title": "§e壟 §eКовбой",
-    "description": "§7Веер выстрелов от бедра. Дальние цели даются хуже.\n \n§f籠 §2+15% §7к скорострельности\n§f牢 §2-25% §7разброса от бедра\n§f凌 §c-25% §7к дальности без потери урона",
+    "title": {
+      "translate": "prominence.guns.0ab3b581f303",
+      "fallback": "§e壟 §eCowboy"
+    },
+    "description": {
+      "translate": "prominence.guns.26efc5bf046d",
+      "fallback": "§7Fanning shots from the hip. Distant targets are harder.\n \n§f籠 §2+15% §7fire rate\n§f牢 §2-25% §7hip-fire spread\n§f凌 §c-25% §7range before damage falloff"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -278,8 +326,14 @@
     "size": 1.4
   },
   "b1_f2": {
-    "title": "§e壟 §eУличный боец",
-    "description": "§7Короткая дистанция — ваша стихия. Дальние цели почти не страдают.\n \n§f凌 §2+25% §7к урону по целям ближе 6 блоков\n§f牢 §2-30% §7отдачи\n§f凌 §c-25% §7к урону по целям дальше 30 блоков",
+    "title": {
+      "translate": "prominence.guns.98678478ca23",
+      "fallback": "§e壟 §eStreet Fighter"
+    },
+    "description": {
+      "translate": "prominence.guns.b8564e4cb2ca",
+      "fallback": "§7Close range is your element. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f牢 §2-30% §7recoil\n§f凌 §c-25% §7damage to targets farther than 30 blocks"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -322,8 +376,14 @@
     "size": 1.4
   },
   "b2_1": {
-    "title": "§f凌 §eЛёгкий ствол",
-    "description": "§7Отдача почти не чувствуется.\n \n§f牢 §2-15% §7отдачи",
+    "title": {
+      "translate": "prominence.guns.b54fc4479aa7",
+      "fallback": "§f凌 §eLight Barrel"
+    },
+    "description": {
+      "translate": "prominence.guns.d57ff4b51b27",
+      "fallback": "§7You barely feel the recoil.\n \n§f牢 §2-15% §7recoil"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -349,8 +409,14 @@
     ]
   },
   "b2_2": {
-    "title": "§f鹿 §eДобивание",
-    "description": "§7Раненый враг не уйдёт.\n \n§f凌 §2+20% §7к урону по целям с запасом здоровья ниже 30%",
+    "title": {
+      "translate": "prominence.guns.7597f6dad18a",
+      "fallback": "§f鹿 §eFinisher"
+    },
+    "description": {
+      "translate": "prominence.guns.7d65dd91478f",
+      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -377,8 +443,14 @@
     "size": 1.2
   },
   "b2_f1": {
-    "title": "§e壟 §eПоследний патрон",
-    "description": "§7Каждое попадание придаёт сил. Урон чуть ниже.\n \n§f鹿 §25% §7урона восстанавливает здоровье (до 3 сердец за попадание)\n§f凌 §2+10% §7к урону по целям с запасом здоровья ниже 30%\n§f凌 §c-10% §7к урону",
+    "title": {
+      "translate": "prominence.guns.1de054311e18",
+      "fallback": "§e壟 §eLast Round"
+    },
+    "description": {
+      "translate": "prominence.guns.e581d0ec0747",
+      "fallback": "§7Every hit gives you strength. Slightly lower damage.\n \n§f鹿 §25% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §2+10% §7damage to targets below 30% health\n§f凌 §c-10% §7damage"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -421,8 +493,14 @@
     "size": 1.4
   },
   "b2_f2": {
-    "title": "§e壟 §eСчастливчик",
-    "description": "§7Удача любит смелых. Выстрелы в голову слабее.\n \n§f鹿 §220% §7шанс не потратить патрон\n§f磊 §25% §7шанс критического выстрела (§f×1.5§7 урона)\n§f磊 §c-15% §7к урону в голову",
+    "title": {
+      "translate": "prominence.guns.75d5821ce2b6",
+      "fallback": "§e壟 §eLucky Shot"
+    },
+    "description": {
+      "translate": "prominence.guns.0fec668f9922",
+      "fallback": "§7Fortune favors the bold. Weaker headshots.\n \n§f鹿 §220% §7chance not to use a round\n§f磊 §25% §7chance of a critical shot (§f×1.5§7 damage)\n§f磊 §c-15% §7headshot damage"
+    },
     "frame": {
       "type": "texture",
       "data": {

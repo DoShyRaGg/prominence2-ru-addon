@@ -2,7 +2,10 @@
   "unlocked_by_default": true,
   "exclusive_root": false,
   "spent_points_limit": 8,
-  "title": "Пистолеты",
+  "title": {
+    "translate": "prominence.guns.9c2ff30f9c08",
+    "fallback": "Pistols"
+  },
   "icon": {
     "type": "texture",
     "data": {

@@ -49,7 +49,7 @@ cp = [
     newest(os.path.join(LIBS, 'com', 'mojang', 'datafixerupper', '*', '*.jar')),  # Registry implements Keyable
     newest(os.path.join(LIBS, 'com', 'mojang', 'brigadier', '*', '*.jar')),  # Text extends brigadier Message
 ]
-cp += nested(newest(os.path.join(MC, 'mods', 'fabric-api-*.jar')), ('fabric-api-base', 'fabric-item-api-v1'), tmp)
+cp += nested(newest(os.path.join(MC, 'mods', 'fabric-api-*.jar')), ('fabric-api-base', 'fabric-item-api-v1', 'fabric-screen-api-v1'), tmp)
 srcs = glob.glob(os.path.join(HERE, 'src', '**', '*.java'), recursive=True)
 
 def _zput(z, path, arc):

@@ -14,7 +14,6 @@
 | Prominence_tierify_extra | `tools/tierify_extra.py` | 37 предметов в теги Tierify |
 | Prominence_qol_recipes, _qol_compat, _seasons_compat, _quest_tags, _atlas_tags | `../resourcepack/tools/` (`recipes_pack.py`, `qol_compat_pack.py`, `seasons_pack.py`, `quest_lib.py`) | рецепты, теги, сезоны урожая |
 | Prominence_RU_advancements | `../resourcepack/tools/advancements.py` | достижения с ключами перевода |
-| Prominence_RU_data | `../resourcepack/tools/datafix.py` | 8 описаний книг Patchouli |
 
 Книги в структурах, диалог NPC и имена мини-боссов не лежат здесь файлами: их собирает у игрока скрипт установки
 в `Prominence_RU_local.zip` из файлов его модов (`scripts/gen_addon_data.py`, раздел data).

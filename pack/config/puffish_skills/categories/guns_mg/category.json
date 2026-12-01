@@ -2,7 +2,10 @@
   "unlocked_by_default": true,
   "exclusive_root": false,
   "spent_points_limit": 8,
-  "title": "Пулемёты",
+  "title": {
+    "translate": "prominence.guns.49759b57e593",
+    "fallback": "Machine Guns"
+  },
   "icon": {
     "type": "texture",
     "data": {

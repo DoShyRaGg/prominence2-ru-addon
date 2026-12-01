@@ -12,7 +12,7 @@ preserve = true
 
 [[files]]
 file = "config/ftbquests/quests/chapters/firearms.snbt"
-hash = "2146d7c4d12a577e1c68d6fe60e1684e579d1898db6338e3c3dfcf047557ffb3"
+hash = "617ccafdc3bdf9de0c2f12edce6a68981e57d74bdc3c35179ea866f90e6aa890"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/odds_and_ends.snbt"
@@ -79,10 +79,6 @@ file = "config/paxi/datapacks/Prominence_RU_advancements.zip"
 hash = "7afada6cd9ed4e5c7020b9d5cd95b2a2211899e7f5e0f96a8154ea9223c23538"
 
 [[files]]
-file = "config/paxi/datapacks/Prominence_RU_data.zip"
-hash = "0e3c53b197b5fe9000af1a5eb02a9e235c6503ff75a7b7297474dc5532176811"
-
-[[files]]
 file = "config/paxi/datapacks/Prominence_alloy_ores.zip"
 hash = "3535757a5abd55f91914f7a0faeeeba3cdcc878653131a3a50a853ef00919c1b"
 
@@ -144,7 +140,7 @@ preserve = true
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/category.json"
-hash = "7b88c10449a37d6440a5933e63bf49c1fa623b94155bb8b69fd676f8d5a864a5"
+hash = "6a5829e6c9d3b541ddb7fe6e8f7e919c02782a113a7f8be8b27c8d8f1b2065e3"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/connections.json"
@@ -152,7 +148,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/definitions.json"
-hash = "37a95d29d0286499b5e8ab432e79bf7b396449c2d700bea0421c6d7ef5e3d518"
+hash = "fec73eaafd8ff8a817597d7a8ef103ca6c4c0e66b9966f19e2e4959f174f79ea"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/experience.json"
@@ -164,7 +160,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/category.json"
-hash = "2be9f91c3af3f86c568ea08e0cc2cff9076cab0a07838781aae116bdc8ebe934"
+hash = "9a68b19f579a696e4cfc01a4d2f7d44e3b565c6e5252fbe2790da84718c7e4a5"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/connections.json"
@@ -172,7 +168,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/definitions.json"
-hash = "7010b9d05453e7a66fe801c41249bfaf126239a75a865d5be22b19c06391f167"
+hash = "58c12c5ee7b2a5e62848717e9a2d3f535a9c30e591ca6355f067cb1676aad649"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/experience.json"
@@ -184,7 +180,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/category.json"
-hash = "373a9f7241ef4698941f4b1512fb7715d4e09cd899c1a4739e58fed5eb5def19"
+hash = "a1fba720c9114afc2a9de25edb377c6b6a9dfc2365854cd72bb34e0a989598cd"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/connections.json"
@@ -192,7 +188,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/definitions.json"
-hash = "6de72e24a2362e89304974b530c8bea9fd0e1cb19a0b3380e4e31a0d1f5203c8"
+hash = "8eb33a19ad91af7b7f3488fd9ce9738b8e05fb1057ee4a48b1093622ce05911a"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/experience.json"
@@ -204,7 +200,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/category.json"
-hash = "33ce5d0ca2ac4650bfdf2415cf14e2f71570c252e8706fac4d7f0c9cca967f7d"
+hash = "d198a4fec769eaa087079b4853f6f888004c972b2f3718cb8955df43871c6de5"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/connections.json"
@@ -212,7 +208,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/definitions.json"
-hash = "d7842f789ff2c862df5d1e65290b2f5d16574b5cd25988a3c745a857fd492433"
+hash = "ed4ae2ef3a43f363bcda9dde6f3f492b0a636a235f692042433b35a18f8dfec0"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/experience.json"
@@ -224,7 +220,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/category.json"
-hash = "a57322c9a049bed22baf849b31edff37a4a43ef73d17301e84f419f293ea9ce8"
+hash = "36a7c1956c7e74bf234cac006fdaafbeaf62380030af79861a7d62cfa1dac277"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/connections.json"
@@ -232,7 +228,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/definitions.json"
-hash = "2ad8159f3ee96bd6276b1065d6762b6bf8963d76b4d4434e43ab233cc686a7c8"
+hash = "b4881dff9f7d4e2beb761292e0e4955bf728cf0fdb2eb40bff2bd3ffa5a6c4ac"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/experience.json"
@@ -244,7 +240,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/category.json"
-hash = "c761fd262e8b237ba063ce8ed4fa5412ab7b2a1469382aaa755cde1762bf232c"
+hash = "adc3f1a5b3ee9f7772c6e3226f452dc4d453696cd69b7fd2f35cfe85966894cd"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/connections.json"
@@ -252,7 +248,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/definitions.json"
-hash = "fe161feff5d14d8fb245571709f46a88a59b34e81a67e7851319d54dab18d580"
+hash = "415f1edaee6fe6c344a258eebd5f5237f55692357f3779a0fead37156ae6c306"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/experience.json"
@@ -264,7 +260,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/category.json"
-hash = "407e94df71ee3af6e3741ea2b0d228e54eb9dbd5ed8c43dd1fc871e57940b398"
+hash = "36f4a5168562a4799b0b28b30f633d920ad8996d5a32fa55f4368f3614309f31"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/connections.json"
@@ -272,7 +268,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/definitions.json"
-hash = "be70fbfd8e9167d67e785490c8ec1ad55613a776c97962ce813cb1cfd5157239"
+hash = "eece9031a62a20c921d44585f904fbd80f6daba5e8d62380630dadee840f2a94"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/experience.json"
@@ -729,7 +725,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-tooltips.pw.toml"
-hash = "211f21411c51c5ac8aa7ddbd0201927557365481662e467161a0117d72bc1801"
+hash = "3a9b730d06c40427c73560b0761de5539aa79abaf963d8743a7c67a3d1a7ed5a"
 metafile = true
 
 [[files]]
@@ -899,7 +895,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "5aadcc0cf06ced63c6b01a67a29bf9ce27b0538f64dd6a1d78863ab4c8931827"
+hash = "ebf63948cee955783e7279f5c9f9f643318f019331f1ddcfb961f4da3af74394"
 metafile = true
 
 [[files]]
@@ -908,7 +904,7 @@ hash = "6d235c2bf436349d4b214a4ba7dc56eb1821e88251c3b0756e63910727032c91"
 
 [[files]]
 file = "prominence-addon/data_i18n.json"
-hash = "3bb4e8e258876652301bd02944f5b1cfd16c8d944f8a2a6fde7f94d2bec01fa7"
+hash = "d6d0dc6337d46bafc775fcd5dace0e8886bf8a611dc2622dacb200197ea8d843"
 
 [[files]]
 file = "prominence-addon/keys.json"
@@ -916,7 +912,7 @@ hash = "473a4bef7c65e60952127164f75c38f204dff64bd2d7815f2fa5e61450d4462e"
 
 [[files]]
 file = "prominence-addon/patches.json"
-hash = "4d8dd4b63da28455c37f191c2e4c4589c3e29e83d90be49204e6597aca1456ef"
+hash = "090017465be37932bfc3780848d16de5a937ac98113d2e61a83a9f2b6ef42d56"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
@@ -1151,496 +1147,8 @@ file = "resourcepacks/Prominence_RU/assets/ae2-emi-crafting/lang/ru_ru.json"
 hash = "0541cb0b8f1da6c62f5893f3dfdef8e6fe1dc3888155c5b26a2295c5bd93c223"
 
 [[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/ae2-mechanics-index.md"
-hash = "bdcbbe76d68c34412798abcd2987448728b97431d7ccd0b59ff0e736c6c895a7"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/autocrafting.md"
-hash = "07be692bc426034fc42ab42c175a13eeddf2e4ca5d515e15b0047d8908c0981c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/bytes-and-types.md"
-hash = "6ef51a4605e7219217c48e0995b26045c45a28efb246dc5acf91d2120ec60d58"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/cable-subparts.md"
-hash = "a343b877b4a2f3618f7bd3b9b2ca1589e2601d0a16442bff36ff77e07c85c7a4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/certus-growth.md"
-hash = "cabdd1658268070143d99f335af57cdacae633d0fe108d1379a6ee50b4174456"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/channels.md"
-hash = "1cad1578e6029834c2e5fad047b59e34a1e80d5b99a3779ecdeb6607ed49e663"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/devices.md"
-hash = "d48ea3caab93c0ff26e57d0c2a47b3fdf30af5e566b7b3cf5d404a2e52f1e1c5"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/energy.md"
-hash = "4488d5a9f37bbb36298700e8929ce846af0908df16af46b68bc7ea890f4253e4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/import-export-storage.md"
-hash = "faf0ea3a4db435b014873487caf5d1cadf6ae18eb9951ed241a07cf3acef73e0"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/me-network-connections.md"
-hash = "99c3c34ba218edf5dfc14459496bac3157b0cde66275455aaddcd7aa19e1b2c2"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/meteorites.md"
-hash = "6e172b8c822f3bf343fc88ac4645bd4d8d9807dd320c2cd788a1d7eafa39e02e"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/p2p-tunnels.md"
-hash = "d6d3139b0a28a2011489124e89b730fa8e4a32fe81339550c39e642b91f1da3b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/quantum-bridge.md"
-hash = "251f973d8457e81ed481252de74504998a0a0726ee40dd5b99c17b21bfacc799"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/spatial-io.md"
-hash = "6c1ad012bd164979babfa39d80b79ff9d9201ee346e38722d03aec6dce4befba"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/ae2-mechanics/subnetworks.md"
-hash = "2b1d2613a996b3b192d93e23bed78575c3b3c8d9c3c5c611c72c7a060ac51357"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/advanced-certus-farm.md"
-hash = "75598094fd1410d9b7d54ae3b3c3c5b88d91ecc9d2d00dc9b4f458e8e39a39d6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/amethyst-farm.md"
-hash = "47513787126e2d37647b0d5c8dedf3e9c1bd45b66691562830d10fc57234617b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/cell-dumper-filler.md"
-hash = "d3ed9a4e4b860fda17e2c1ec28755fd3aa6731a052f4bbdefbf2414cedf5f954"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/charger-automation.md"
-hash = "11abbeb1a98668cddbebe328180d41a3043f944289f6cdae6541bf83a193a92f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/example-setups-index.md"
-hash = "091f71ed733b8b3c5bd76aed80047e6cbd577e58743b0559ce49b1e4638d271f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/furnace-automation.md"
-hash = "deb505b16ef959a0df142777dd073fd0a6bc86cb5463f047404191413263e4b9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/interface-autostocking.md"
-hash = "a3de740bf3e2ca084063d63d91a6393f820bfd6b0031757058cf9b6d63c0ce68"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/level-emitter-autostocking.md"
-hash = "cacb28c0f349c110e8ad7009fdd8e3627075493e8ee40321cd046f065d0de962"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/main-network.md"
-hash = "05c1ec0d444710b4d799096200633cb696e005bd7aca94529e9c8b7dbc9db796"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/ore-fortuner.md"
-hash = "992d12eeea57268eedd7fbd3006f85c8b550b04e90cff049208cac945075e2cb"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/pipe-subnet.md"
-hash = "e9f0fe0e5cdce23957b5289c4e3816f33873e9b5eb189d9883a6b3f4bbc26383"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/processor-automation.md"
-hash = "66e78d72e60f520c162eac9481fc460b964ab52bcca5cf862cfc57731ac278fb"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/regulated-cobble-gen.md"
-hash = "d5ea2e21800439d3bde4c85049f434e0b6166faa1028e5dcee47c3aa61037ca6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/semiauto-certus-farm.md"
-hash = "ee80faa7806ad2e4026aa76a28d1b8729d3c1575f8ae9c33d3f884ec5bc6bdd3"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/simple-certus-farm.md"
-hash = "a2a656623330074b6032a8ab009561edce31a9f232e0b9b1dbe1ee6477625018"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/specialized-local-storage.md"
-hash = "77e53b41d7620c9a9f8d42f73bd98dd9514ec21fed44f260473392a2703994b2"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/example-setups/throw-in-water-automation.md"
-hash = "887c48ac0dfa3e5945b575fa6081d8174d63785a24c2f1d98497cb8f7d6cc957"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/getting-started.md"
-hash = "96c82593d011091fac47fdee5b90a5e2cce924a421cb8d279d3f9b9d79d1b5e0"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/index.md"
-hash = "4ea90d468a5c5d4188c2eb1749634159f0f94c86dfd42754c8894e6b1381a7d9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/annihilation_plane.md"
-hash = "6acee7ca36e673ef0eff63d9cafe9c7348402bdcb6b374cea1e83d2d9560bd4d"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/budding_certus.md"
-hash = "4f7dab665c2276466a77c24eb63c870554dd74b21f1c40e9d5d679befa6b65a0"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cable_anchor.md"
-hash = "a75367f659ed780ed7bbca0255388742953ca1e3dcce23a64157c7e49416e750"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cables.md"
-hash = "75cfb2dc7af1dba70a7839f628c7d491a5238c532a3d588c9c9c78caf8a9bf61"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cell_workbench.md"
-hash = "36754167759602f2a6c0f45cc07eb6e57b20a74d7d017a46bc62fdf31ded1b00"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal.md"
-hash = "0db23168e5f6ab1500ebe85d7cb1ac91bca14d2092c9445afc74a5d6c8932bd8"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal_charged.md"
-hash = "cd326040b54a44f92823f80f7ff6b31510448dc23ebc01b10ad80122b63bb499"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_dust.md"
-hash = "b1b35658e52cb0379640345a023dc1dadd18ee850e838091354e4c85f16e1da7"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/charged_staff.md"
-hash = "285b598ac36623c63ae27a6a07121bd6fe55823d4e75bf9bf9b0496bbd330dc9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/charger.md"
-hash = "12182afd93db4c8e5c6434c9116dd2d4c8c2a61d3c2388b6189933ee79f9f53b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/chest.md"
-hash = "5c0487e9f16a086f8083b430051c0f70b4b057641b2852bf6bb84adbed726551"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/color_applicator.md"
-hash = "7d33b34f6833aa68f7fa0d061d123dc22a0cffa65127a3b39671f08c92c43da0"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/condenser.md"
-hash = "69dbed645195c531a88bc1f129f791c29fa3ac0e78d0b3434740292958f49aa3"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/controller.md"
-hash = "ac99a2cb3ed985546fb64047caaa265098839fee7521dedc0775fe12ed1cc343"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crafting_cpu_multiblock.md"
-hash = "1ab56cdf1c0e65fb84089d57d83166db93166fd3ba6654508f7d670fb8d8e1f4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crank.md"
-hash = "4c2c659f87a296a5571a67be45024c6b4650f9b7e416109fe0bf9ad3e12fbb80"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/crystal_resonance_generator.md"
-hash = "daf645129de0eab039cbe46ab0913297798871d1776a00fa388a3eb2b84c3ca9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/cutting_knives.md"
-hash = "ac595f399c3f55f2162f83219cfc2e7d35b22dcb92f5c648e4760014c4d759db"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_certus.md"
-hash = "af7825d7a2a52e953f7d2750f5a66a8d6fabd9adabfef801e644917b720ce4a7"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_fluix.md"
-hash = "9fff841c293ffe70d308ed4df6797ab6c3a4cd37cbb22d6e0c420077890ca823"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/decorative_sky_stone.md"
-hash = "87afaf8d23d641aa83cde88e5e7f08cf41a1d4e6fb8bdc17b39fa7e80be75128"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/drive.md"
-hash = "5de8363ac14fa107fb5bca60b78324cd0c4c08caa0b8a9a2fb290d6f7391d91f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/ender_dust.md"
-hash = "1ebf9e4ff44fbdb02c7761aad7460b104300cd6d033a422d0d050c1f7312e968"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/energy_acceptor.md"
-hash = "57ecb488b916c501d7f92c611f6679a83bceb890e23c6ff9484df37539bbc8d1"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/energy_cells.md"
-hash = "46a718328a63c1ce55484082a316cf12851dcc4d23671a85c220690a667d05b6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/entropy_manipulator.md"
-hash = "590e0bbe12ce3e331a2ab5da9f13e423ac31ad536f0d51d88f789ff54b7a1c75"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/export_bus.md"
-hash = "5f9107252fb7682ecab7700a38ea08f919016a4cec9773e2f7911428df8efbc8"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/facades.md"
-hash = "aec48963fff8130cf26eaf25bec2a808f09c47fe39d3c46220733d9c3764b358"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_block.md"
-hash = "00641f2b40afd453ad6f4729c93383602f45e7104707e44339bc3106a1796df5"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_crystal.md"
-hash = "4c470dd80a21e6d70f9c1938ff410715a5e93b28f1ed7b4e8f0320ed521a21e5"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_dust.md"
-hash = "532a64165aa1959488a90d08665bb69ae989f3e354f34f2546e9252b771f89a7"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_pearl.md"
-hash = "4c59df9062c2213c3014382a981249a427f74daea6ec1929dee7ad315ddd4fb4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md"
-hash = "d288c4db549165d10f650567f70d832103e41685e34db97706003ddd4edf3a47"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/fluix_upgrade_smithing_template.md"
-hash = "489a9c99f774c002d5022181a45e2107457439e2234f3674383338c6f5161eb9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/formation_annihilation_core.md"
-hash = "b3623a942078009cfbbc103113f5d655ae3afc03a4d6ed2af0a2634ef8b73cda"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/formation_plane.md"
-hash = "71d21672c4aac06039be0373c52568174a7004a51813e35816dbc155801ac40e"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/growth_accelerator.md"
-hash = "f57ccc962ab301db8056f1e70c95b8aa92c3aad83ef407c5af87d05a0566a9ee"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/guide.md"
-hash = "31bac9aa75949cb999ae7903d9fd717ed2a4d9190fe321e14dfe4ce023532448"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/illuminated_panels.md"
-hash = "6e6cf2dfc05823ab58003bf32792324b43b953b88bc8b71719ee643a9b0ccf85"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/import_bus.md"
-hash = "1e4d9872f1aa8a80f8a03517ff020cf04da9eac92255438214bf9793c35226fd"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/inscriber.md"
-hash = "b51ea9b3349b856e5f8b649c6029348f9e0e259f8793cd262dbe18c086fdd070"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/interface.md"
-hash = "d5ed80a78b6b2ce3cb41d8efa5def409d9644858f9f0ebe975a202925715f35b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/io_port.md"
-hash = "f4a10556b3e0b787e0b874fd97858690e7db2b6c21f84b6e920ea8b812e259c9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/items-blocks-machines-index.md"
-hash = "7dfb0dc168b1f1685da75d5378dea8967d8e888e24bdd6b7c30993de823b211e"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/level_emitter.md"
-hash = "cad0c9530574e09f34d53832db1f1cbbc3cb6164f1552d52b49fbd927262903b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/matter_ball.md"
-hash = "67903a0e988d8eecc5eb0a074f718a4eb1c1e5314ebc9074e394d37e9c4a3599"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md"
-hash = "40171e75384d8addfd920944c2ec55a1bb138a662f4f6e2605aa24b62637b951"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/memory_card.md"
-hash = "72d39df74a7ca27d4442d9435dc1014d78d0b9ad507cc0daa198b996ad0666b3"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/meteorite_compass.md"
-hash = "059e1ce5e01cfeefb94be6c4fff2deae17c9076525a77230cde8ca4bd3a119b3"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/molecular_assembler.md"
-hash = "8698cb2aefa53d25deb4b0201315057eecb043c83786b46557aaae821aa6ad4a"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/monitors.md"
-hash = "09248d6bcee920ea32229fcac0bc490d6a756a9fc7f6589a397dee875af9d53b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/mysterious_cube.md"
-hash = "19baf599c58b610de2af0adcb1f9e02c54d411e0fe9bb820e9cc3e5718af2f7c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/network_tool.md"
-hash = "0492c7f8d01c54fceabe61a2615e0f3fc061d3136bde48ef50dedc4f60246081"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/p2p_tunnels.md"
-hash = "21950572039f50d72da99dbc5ce727af21edf8bf3bde8bb88143baa575e921d0"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/paintballs.md"
-hash = "d1593d67c15c1edf4975de3ba17972f2039909a08b82d1d68f681ecd10f04e6f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/pattern_provider.md"
-hash = "dc66cab9d0568272014aeb4cde57beb86a7560636bf5f349b40c2ccab7b443f1"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/patterns.md"
-hash = "29ab7d1a3ba8cac0e6d30a8ea9e69ab17f3b37d7ad952d1e9e652f43bd972a72"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/presses.md"
-hash = "5c76fa6ef38e14fba757c0084398d930e5965feb2f57a14bdcae843197ae22e4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/processors.md"
-hash = "c6e849bd9ea27cc4fd2dd944c6a2658cf00d259690ac78a81d74a011d5c22b71"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quantum_bridge.md"
-hash = "abc5bf7ad45be8e6137a08108bdeb036c5363f11dcf0b47f27beae72f2fa586d"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_block.md"
-hash = "48de8dbc508e9c66f6f32d314862fff2995aef366b7d4a28224a72d99e2f1d17"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_fiber.md"
-hash = "c9d76e61d75efd53bf659e33fed051c434560ebc8779fdf640bb06611d843dd1"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_fixture.md"
-hash = "01e9cdcb01aca1ff63de0bf6dc9f3d120480941de7094909b10e8c5de7d04688"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_glass.md"
-hash = "3f09fd9726f4a7cd187e94f156581be3e299deec462c31107b13472eb36353b4"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/quartz_tools.md"
-hash = "c1141eb1d295c9bef30bdab54bfeca6a32e3c45a71634bfa6ba5afd89fd8b7fc"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/singularities.md"
-hash = "c10c0eb73c180ed6f7143f8220fb66bf36b45f2b0a2e2e4a134eeb464c7e1418"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_dust.md"
-hash = "d1fa50fc6649f7688e0287587d312da9b52782fbe9885f758355c8242a216c3b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_stone.md"
-hash = "9e17b540492b1ea7e0de1afce8f8816b1c76ae5a1fa419435a6709fd6596f69c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/sky_stone_tank.md"
-hash = "5a113afcec42d1971c625b68c85f286f41e51bb66982f2a9d99fc7a63e01b4da"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_anchor.md"
-hash = "03b6bda6a103f466d88b629cd43479f3a350ab809fe0306c57158bd1973d843e"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md"
-hash = "5cd1d8f30064e06d24dfe7f0c537a31893ba9d1cddcf376018f77dc18804252f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_io_port.md"
-hash = "035cf9af608abac6e9d443794c3f8f21df662cd33ebda75392a4f1f9553802f6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/spatial_pylon.md"
-hash = "c4e37de018cf9ced1992f20705744575c40f1729592cb812014a2aceeace58ec"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/storage_bus.md"
-hash = "bec862236d4821ebd25c61651ccd688730353949d69e80bf36224f8ac1ab9129"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/storage_cells.md"
-hash = "c0aea6708a03071d97b45f6fb1b07dfae52f5206adeecd3204d9adbeece12c6f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/terminals.md"
-hash = "a0a909fe3b1e3e424bc80ff08162746bfa6c09dce41b2b2c15260dd2f7e90ea6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/tiny_tnt.md"
-hash = "c3207fe0e395a64c2e9c30f65b7d054890977a4bd30e8bbca4c590ff217f4149"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/toggle_bus.md"
-hash = "020b311467a3342920e8e86eecaac0f2c9edea649235fa98b6e3d09bd7ca86a1"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/upgrade_cards.md"
-hash = "8bc4df14fdadbd2cdd0c2ccbcb90efc50ecc6b41876f45019173bd22069d9e27"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/vibration_chamber.md"
-hash = "78a43bd6b4d8e776f18e10ddfe9c482cb4c578307c764f8cfa859f2f1228993a"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/view_cell.md"
-hash = "ebd14b30057ea1767e4e888f5341e13eeebf14b48fe2797c0f237422a53c9b62"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_access_point.md"
-hash = "a475e67cbaac1cfc99b3d1a7fe98f8af8ba31fe437f53a7e7c0e245508bae420"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_receiver.md"
-hash = "89144e37cc24ad0ff95e515fcc2c440f1a493e95b14f86157950e9336760945e"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wireless_terminals.md"
-hash = "960a5bbec96a3361293af6edc72775f0b19fd0076502087e4854264ec45652a2"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/items-blocks-machines/wrench.md"
-hash = "96cd41febe01e92ff1f15de06a4ca78bd55e252901d5a7bd7274fd1dcda8c8e2"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2/ae2guide/tips-and-tricks.md"
-hash = "35c717a131416dc148facc2b14ec34ec255185063e73f0f8036719954912ea5c"
-
-[[files]]
 file = "resourcepacks/Prominence_RU/assets/ae2/lang/ru_ru.json"
 hash = "f81de8eac709a5a7ae8db4993b36bcf286cf827567ee5ed7ac9eaaa35d34ad7d"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2things/ae2guide/disk.md"
-hash = "8d34edfd99561bf9b184cd0bf989d69abd8e5db95ad0c2db66faaf4edd2da5f6"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/ae2things/ae2guide/machines.md"
-hash = "fcb7f7bd688f41570e17b1c5b10e35568d9a7d3ab804b16d9a4da8989bf8130c"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/ae2things/lang/ru_ru.json"
@@ -3003,114 +2511,6 @@ file = "resourcepacks/Prominence_RU/assets/explorerscompass/lang/ru_ru.json"
 hash = "f340dc9aa212bcd22ec272882cab33496d915b8add62812c60d75c27e8666e1e"
 
 [[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/active_formation_plane.md"
-hash = "e3f8284634e5d03c0a98822eb8400c00975418687e14f0a8a5eb788f9adb1c47"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/caner.md"
-hash = "a428d9d7b60b7df03506dd4d2e1261b779c882a1161a9de12321f8d9b6e027ad"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/crystal_fixer.md"
-hash = "71f4986f9eaaff094588f5bd94a1ec227c9ea6d891e34c3351e8f5c003a809d8"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/epp_intro-index.md"
-hash = "c5ef826de9257151aa40ff4246764a531dffe86aa09bb967f26d24dc975ea3df"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_charger.md"
-hash = "33db0807dcdeae6cf11ff84be4e5c37d33d3c00403df3c3da059e4164c3c7bf5"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_drive.md"
-hash = "f4449b17b99bf3cfe346b4c6f631ef3e267ed82c2743df2bb627cfc900a8846f"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_inscriber.md"
-hash = "de1cc7ce2f38a6498646cdbbf435e9da2932b25244b5445b3971199db3599962"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_interface.md"
-hash = "cffbcd56b713fb2ab58fa4bd99989f77ca186e61aba9997b2339eb30a9b03480"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_io_bus.md"
-hash = "28977817fbe31707d3599988601914a1f73865c81963b21b61e4ac32e6fdcc92"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_io_port.md"
-hash = "2df11eb3185dd6be64d9fdbaa183dc965e5bc2bf18b2c7d024372196cda45a42"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_modecular_assembler.md"
-hash = "5e67463e04f4af3f21ae41e4a0dc3dd6c0fb6e961a55cb4454635de2fa35ba3c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_pattern_provider.md"
-hash = "f95fba7efef287fb364aab40a687bbee2ed30f797ed56183e4da502c4c533f79"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/extended_pattern_terminal.md"
-hash = "4e470f0e8318c2ac3fd4f99210379110f4e9641dcbbba6acad501186e6d4a36a"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/infinity_cell.md"
-hash = "87b88051d328f24f82955a2928af5560a54ec276836437e747247f068e8590c2"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/ingredient_buffer.md"
-hash = "a0b4f8142cd31e017624123f05b205f2c7b8b531e58a9f4c4f8447553188073c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/mod_export_bus.md"
-hash = "12ef2eac8791ad6d999633a2325b9043e1af485d1d65bbe97be94cc36a46f8fb"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/mod_storage_bus.md"
-hash = "46e8062fc5acbfb01096c8f28b074185aac543b51ccfc3483b5c3f614bee58d3"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/packing_tape.md"
-hash = "4ebbb9818c400d5ebc2198d22fa281cc14fdb5703322a09ad1c134995f571c40"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/pattern_modifier.md"
-hash = "661187bc8302617b5bbc643006fc3eb64813857bf1d8d673a41ea55fbc919a1b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/precise_export_bus.md"
-hash = "131da2500259e9f1bcac9204265e1baea8123d12e6e875a0a174a150230cbb74"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/precise_storage_bus.md"
-hash = "e4a90ade6d0b85e0dfdde48b35e4820d03c3d219abe9773914927af785c4870c"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/tag_export_bus.md"
-hash = "64a09809856ea7f1d37759b4145f631c4668b577435405e52f8d425a88b243b9"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/tag_storage_bus.md"
-hash = "2b912a83a7efe3dcab9965210097b5f8ce4cb61a395ef0c7703d1a3d1c6ea856"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/threshold_export_bus.md"
-hash = "f1aaeea7c1770ad3ed18e064558ccca8f2526765e9ebb39bad25728e082c1996"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/threshold_level_emitter.md"
-hash = "972ce3fb2ff18a6c6b8330ab5d8816aad626136c2d6e1bc5ab192fbb2b92ea26"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/upgrade_items.md"
-hash = "f83925506399310514acd2b883cfb9ed5d9136caaff5c6a4eccc051362cdbd6b"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/extendedae/ae2guide/epp_intro/wireless_connector.md"
-hash = "b10ade8042ef499b6bae4fdb2054f6e81049d3dfa47491514082a444186922ec"
-
-[[files]]
 file = "resourcepacks/Prominence_RU/assets/extendedae/lang/ru_ru.json"
 hash = "1e4fe328c4cdffa8024c32499842add8c1f88dfcf354b24fb9dfda0bcbdc250e"
 
@@ -3772,15 +3172,15 @@ hash = "1bec3273b0ab70ae1736906c03473d7434d47f1edb5ec0e9ce0faca859f4c015"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json"
-hash = "84a041ba705525a87894eed0830f133e6139c3663213aee4c95d220826f95566"
+hash = "4898370304bb474a7564069321bcffa9c6d3eace8f4269ad1763926339a665ae"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
-hash = "2a4d9cda1edd89738bc87964b03f5b1fd9bc6cba2e3fe34f4a59da1ecd69d793"
+hash = "d2ed8302830d58f88afdd2b417708fd30f218fbf61974c5379033aec39597437"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "74cee9f4bbf0db009e70f07528e11bb3bad293e22b513f1fa4bc3e44069e7ded"
+hash = "08e4228df2c2914920cb2986cb19d16f5e081f67cb1f5d4dbc9d7d47a0bdfde4"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
@@ -4309,6 +3709,606 @@ hash = "5ee2048f576a1477449c71ab9fe533b67385b7659c5c942915016e696af79c1e"
 [[files]]
 file = "resourcepacks/Prominence_RU/pack.mcmeta"
 hash = "1c63edb33bc9a6e528f337aeb0c440ed3df842336fc1fc41e2cdc8710c09d9cc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/ae2-mechanics-index.md"
+hash = "bdcbbe76d68c34412798abcd2987448728b97431d7ccd0b59ff0e736c6c895a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/autocrafting.md"
+hash = "07be692bc426034fc42ab42c175a13eeddf2e4ca5d515e15b0047d8908c0981c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/bytes-and-types.md"
+hash = "6ef51a4605e7219217c48e0995b26045c45a28efb246dc5acf91d2120ec60d58"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/cable-subparts.md"
+hash = "a343b877b4a2f3618f7bd3b9b2ca1589e2601d0a16442bff36ff77e07c85c7a4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/certus-growth.md"
+hash = "cabdd1658268070143d99f335af57cdacae633d0fe108d1379a6ee50b4174456"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/channels.md"
+hash = "1cad1578e6029834c2e5fad047b59e34a1e80d5b99a3779ecdeb6607ed49e663"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/devices.md"
+hash = "d48ea3caab93c0ff26e57d0c2a47b3fdf30af5e566b7b3cf5d404a2e52f1e1c5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/energy.md"
+hash = "4488d5a9f37bbb36298700e8929ce846af0908df16af46b68bc7ea890f4253e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/import-export-storage.md"
+hash = "faf0ea3a4db435b014873487caf5d1cadf6ae18eb9951ed241a07cf3acef73e0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/me-network-connections.md"
+hash = "99c3c34ba218edf5dfc14459496bac3157b0cde66275455aaddcd7aa19e1b2c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/meteorites.md"
+hash = "6e172b8c822f3bf343fc88ac4645bd4d8d9807dd320c2cd788a1d7eafa39e02e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/p2p-tunnels.md"
+hash = "d6d3139b0a28a2011489124e89b730fa8e4a32fe81339550c39e642b91f1da3b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/quantum-bridge.md"
+hash = "251f973d8457e81ed481252de74504998a0a0726ee40dd5b99c17b21bfacc799"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/spatial-io.md"
+hash = "6c1ad012bd164979babfa39d80b79ff9d9201ee346e38722d03aec6dce4befba"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/ae2-mechanics/subnetworks.md"
+hash = "2b1d2613a996b3b192d93e23bed78575c3b3c8d9c3c5c611c72c7a060ac51357"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/advanced-certus-farm.md"
+hash = "75598094fd1410d9b7d54ae3b3c3c5b88d91ecc9d2d00dc9b4f458e8e39a39d6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/amethyst-farm.md"
+hash = "47513787126e2d37647b0d5c8dedf3e9c1bd45b66691562830d10fc57234617b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/cell-dumper-filler.md"
+hash = "d3ed9a4e4b860fda17e2c1ec28755fd3aa6731a052f4bbdefbf2414cedf5f954"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/charger-automation.md"
+hash = "11abbeb1a98668cddbebe328180d41a3043f944289f6cdae6541bf83a193a92f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/example-setups-index.md"
+hash = "091f71ed733b8b3c5bd76aed80047e6cbd577e58743b0559ce49b1e4638d271f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/furnace-automation.md"
+hash = "deb505b16ef959a0df142777dd073fd0a6bc86cb5463f047404191413263e4b9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/interface-autostocking.md"
+hash = "a3de740bf3e2ca084063d63d91a6393f820bfd6b0031757058cf9b6d63c0ce68"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/level-emitter-autostocking.md"
+hash = "cacb28c0f349c110e8ad7009fdd8e3627075493e8ee40321cd046f065d0de962"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/main-network.md"
+hash = "05c1ec0d444710b4d799096200633cb696e005bd7aca94529e9c8b7dbc9db796"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/ore-fortuner.md"
+hash = "992d12eeea57268eedd7fbd3006f85c8b550b04e90cff049208cac945075e2cb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/pipe-subnet.md"
+hash = "e9f0fe0e5cdce23957b5289c4e3816f33873e9b5eb189d9883a6b3f4bbc26383"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/processor-automation.md"
+hash = "66e78d72e60f520c162eac9481fc460b964ab52bcca5cf862cfc57731ac278fb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/regulated-cobble-gen.md"
+hash = "d5ea2e21800439d3bde4c85049f434e0b6166faa1028e5dcee47c3aa61037ca6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/semiauto-certus-farm.md"
+hash = "ee80faa7806ad2e4026aa76a28d1b8729d3c1575f8ae9c33d3f884ec5bc6bdd3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/simple-certus-farm.md"
+hash = "a2a656623330074b6032a8ab009561edce31a9f232e0b9b1dbe1ee6477625018"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/specialized-local-storage.md"
+hash = "77e53b41d7620c9a9f8d42f73bd98dd9514ec21fed44f260473392a2703994b2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/example-setups/throw-in-water-automation.md"
+hash = "887c48ac0dfa3e5945b575fa6081d8174d63785a24c2f1d98497cb8f7d6cc957"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/getting-started.md"
+hash = "96c82593d011091fac47fdee5b90a5e2cce924a421cb8d279d3f9b9d79d1b5e0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/index.md"
+hash = "4ea90d468a5c5d4188c2eb1749634159f0f94c86dfd42754c8894e6b1381a7d9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/annihilation_plane.md"
+hash = "6acee7ca36e673ef0eff63d9cafe9c7348402bdcb6b374cea1e83d2d9560bd4d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/budding_certus.md"
+hash = "4f7dab665c2276466a77c24eb63c870554dd74b21f1c40e9d5d679befa6b65a0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/cable_anchor.md"
+hash = "a75367f659ed780ed7bbca0255388742953ca1e3dcce23a64157c7e49416e750"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/cables.md"
+hash = "75cfb2dc7af1dba70a7839f628c7d491a5238c532a3d588c9c9c78caf8a9bf61"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/cell_workbench.md"
+hash = "36754167759602f2a6c0f45cc07eb6e57b20a74d7d017a46bc62fdf31ded1b00"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal.md"
+hash = "0db23168e5f6ab1500ebe85d7cb1ac91bca14d2092c9445afc74a5d6c8932bd8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_crystal_charged.md"
+hash = "cd326040b54a44f92823f80f7ff6b31510448dc23ebc01b10ad80122b63bb499"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/certus_quartz_dust.md"
+hash = "b1b35658e52cb0379640345a023dc1dadd18ee850e838091354e4c85f16e1da7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/charged_staff.md"
+hash = "285b598ac36623c63ae27a6a07121bd6fe55823d4e75bf9bf9b0496bbd330dc9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/charger.md"
+hash = "12182afd93db4c8e5c6434c9116dd2d4c8c2a61d3c2388b6189933ee79f9f53b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/chest.md"
+hash = "5c0487e9f16a086f8083b430051c0f70b4b057641b2852bf6bb84adbed726551"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/color_applicator.md"
+hash = "7d33b34f6833aa68f7fa0d061d123dc22a0cffa65127a3b39671f08c92c43da0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/condenser.md"
+hash = "69dbed645195c531a88bc1f129f791c29fa3ac0e78d0b3434740292958f49aa3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/controller.md"
+hash = "ac99a2cb3ed985546fb64047caaa265098839fee7521dedc0775fe12ed1cc343"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/crafting_cpu_multiblock.md"
+hash = "1ab56cdf1c0e65fb84089d57d83166db93166fd3ba6654508f7d670fb8d8e1f4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/crank.md"
+hash = "4c2c659f87a296a5571a67be45024c6b4650f9b7e416109fe0bf9ad3e12fbb80"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/crystal_resonance_generator.md"
+hash = "daf645129de0eab039cbe46ab0913297798871d1776a00fa388a3eb2b84c3ca9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/cutting_knives.md"
+hash = "ac595f399c3f55f2162f83219cfc2e7d35b22dcb92f5c648e4760014c4d759db"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/decorative_certus.md"
+hash = "af7825d7a2a52e953f7d2750f5a66a8d6fabd9adabfef801e644917b720ce4a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/decorative_fluix.md"
+hash = "9fff841c293ffe70d308ed4df6797ab6c3a4cd37cbb22d6e0c420077890ca823"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/decorative_sky_stone.md"
+hash = "87afaf8d23d641aa83cde88e5e7f08cf41a1d4e6fb8bdc17b39fa7e80be75128"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/drive.md"
+hash = "5de8363ac14fa107fb5bca60b78324cd0c4c08caa0b8a9a2fb290d6f7391d91f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/ender_dust.md"
+hash = "1ebf9e4ff44fbdb02c7761aad7460b104300cd6d033a422d0d050c1f7312e968"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/energy_acceptor.md"
+hash = "57ecb488b916c501d7f92c611f6679a83bceb890e23c6ff9484df37539bbc8d1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/energy_cells.md"
+hash = "46a718328a63c1ce55484082a316cf12851dcc4d23671a85c220690a667d05b6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/entropy_manipulator.md"
+hash = "590e0bbe12ce3e331a2ab5da9f13e423ac31ad536f0d51d88f789ff54b7a1c75"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/export_bus.md"
+hash = "5f9107252fb7682ecab7700a38ea08f919016a4cec9773e2f7911428df8efbc8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/facades.md"
+hash = "aec48963fff8130cf26eaf25bec2a808f09c47fe39d3c46220733d9c3764b358"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_block.md"
+hash = "00641f2b40afd453ad6f4729c93383602f45e7104707e44339bc3106a1796df5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_crystal.md"
+hash = "4c470dd80a21e6d70f9c1938ff410715a5e93b28f1ed7b4e8f0320ed521a21e5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_dust.md"
+hash = "532a64165aa1959488a90d08665bb69ae989f3e354f34f2546e9252b771f89a7"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_pearl.md"
+hash = "4c59df9062c2213c3014382a981249a427f74daea6ec1929dee7ad315ddd4fb4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_tools.md"
+hash = "d288c4db549165d10f650567f70d832103e41685e34db97706003ddd4edf3a47"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/fluix_upgrade_smithing_template.md"
+hash = "489a9c99f774c002d5022181a45e2107457439e2234f3674383338c6f5161eb9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/formation_annihilation_core.md"
+hash = "b3623a942078009cfbbc103113f5d655ae3afc03a4d6ed2af0a2634ef8b73cda"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/formation_plane.md"
+hash = "71d21672c4aac06039be0373c52568174a7004a51813e35816dbc155801ac40e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/growth_accelerator.md"
+hash = "f57ccc962ab301db8056f1e70c95b8aa92c3aad83ef407c5af87d05a0566a9ee"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/guide.md"
+hash = "31bac9aa75949cb999ae7903d9fd717ed2a4d9190fe321e14dfe4ce023532448"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/illuminated_panels.md"
+hash = "6e6cf2dfc05823ab58003bf32792324b43b953b88bc8b71719ee643a9b0ccf85"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/import_bus.md"
+hash = "1e4d9872f1aa8a80f8a03517ff020cf04da9eac92255438214bf9793c35226fd"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/inscriber.md"
+hash = "b51ea9b3349b856e5f8b649c6029348f9e0e259f8793cd262dbe18c086fdd070"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/interface.md"
+hash = "d5ed80a78b6b2ce3cb41d8efa5def409d9644858f9f0ebe975a202925715f35b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/io_port.md"
+hash = "f4a10556b3e0b787e0b874fd97858690e7db2b6c21f84b6e920ea8b812e259c9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/items-blocks-machines-index.md"
+hash = "7dfb0dc168b1f1685da75d5378dea8967d8e888e24bdd6b7c30993de823b211e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/level_emitter.md"
+hash = "cad0c9530574e09f34d53832db1f1cbbc3cb6164f1552d52b49fbd927262903b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/matter_ball.md"
+hash = "67903a0e988d8eecc5eb0a074f718a4eb1c1e5314ebc9074e394d37e9c4a3599"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/matter_cannon.md"
+hash = "40171e75384d8addfd920944c2ec55a1bb138a662f4f6e2605aa24b62637b951"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/memory_card.md"
+hash = "72d39df74a7ca27d4442d9435dc1014d78d0b9ad507cc0daa198b996ad0666b3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/meteorite_compass.md"
+hash = "059e1ce5e01cfeefb94be6c4fff2deae17c9076525a77230cde8ca4bd3a119b3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/molecular_assembler.md"
+hash = "8698cb2aefa53d25deb4b0201315057eecb043c83786b46557aaae821aa6ad4a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/monitors.md"
+hash = "09248d6bcee920ea32229fcac0bc490d6a756a9fc7f6589a397dee875af9d53b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/mysterious_cube.md"
+hash = "19baf599c58b610de2af0adcb1f9e02c54d411e0fe9bb820e9cc3e5718af2f7c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/network_tool.md"
+hash = "0492c7f8d01c54fceabe61a2615e0f3fc061d3136bde48ef50dedc4f60246081"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/p2p_tunnels.md"
+hash = "21950572039f50d72da99dbc5ce727af21edf8bf3bde8bb88143baa575e921d0"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/paintballs.md"
+hash = "d1593d67c15c1edf4975de3ba17972f2039909a08b82d1d68f681ecd10f04e6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/pattern_provider.md"
+hash = "dc66cab9d0568272014aeb4cde57beb86a7560636bf5f349b40c2ccab7b443f1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/patterns.md"
+hash = "29ab7d1a3ba8cac0e6d30a8ea9e69ab17f3b37d7ad952d1e9e652f43bd972a72"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/presses.md"
+hash = "5c76fa6ef38e14fba757c0084398d930e5965feb2f57a14bdcae843197ae22e4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/processors.md"
+hash = "c6e849bd9ea27cc4fd2dd944c6a2658cf00d259690ac78a81d74a011d5c22b71"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quantum_bridge.md"
+hash = "abc5bf7ad45be8e6137a08108bdeb036c5363f11dcf0b47f27beae72f2fa586d"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quartz_block.md"
+hash = "48de8dbc508e9c66f6f32d314862fff2995aef366b7d4a28224a72d99e2f1d17"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quartz_fiber.md"
+hash = "c9d76e61d75efd53bf659e33fed051c434560ebc8779fdf640bb06611d843dd1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quartz_fixture.md"
+hash = "01e9cdcb01aca1ff63de0bf6dc9f3d120480941de7094909b10e8c5de7d04688"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quartz_glass.md"
+hash = "3f09fd9726f4a7cd187e94f156581be3e299deec462c31107b13472eb36353b4"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/quartz_tools.md"
+hash = "c1141eb1d295c9bef30bdab54bfeca6a32e3c45a71634bfa6ba5afd89fd8b7fc"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/singularities.md"
+hash = "c10c0eb73c180ed6f7143f8220fb66bf36b45f2b0a2e2e4a134eeb464c7e1418"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/sky_dust.md"
+hash = "d1fa50fc6649f7688e0287587d312da9b52782fbe9885f758355c8242a216c3b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/sky_stone.md"
+hash = "9e17b540492b1ea7e0de1afce8f8816b1c76ae5a1fa419435a6709fd6596f69c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/sky_stone_tank.md"
+hash = "5a113afcec42d1971c625b68c85f286f41e51bb66982f2a9d99fc7a63e01b4da"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/spatial_anchor.md"
+hash = "03b6bda6a103f466d88b629cd43479f3a350ab809fe0306c57158bd1973d843e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/spatial_cells.md"
+hash = "5cd1d8f30064e06d24dfe7f0c537a31893ba9d1cddcf376018f77dc18804252f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/spatial_io_port.md"
+hash = "035cf9af608abac6e9d443794c3f8f21df662cd33ebda75392a4f1f9553802f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/spatial_pylon.md"
+hash = "c4e37de018cf9ced1992f20705744575c40f1729592cb812014a2aceeace58ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/storage_bus.md"
+hash = "bec862236d4821ebd25c61651ccd688730353949d69e80bf36224f8ac1ab9129"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/storage_cells.md"
+hash = "c0aea6708a03071d97b45f6fb1b07dfae52f5206adeecd3204d9adbeece12c6f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/terminals.md"
+hash = "a0a909fe3b1e3e424bc80ff08162746bfa6c09dce41b2b2c15260dd2f7e90ea6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/tiny_tnt.md"
+hash = "c3207fe0e395a64c2e9c30f65b7d054890977a4bd30e8bbca4c590ff217f4149"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/toggle_bus.md"
+hash = "020b311467a3342920e8e86eecaac0f2c9edea649235fa98b6e3d09bd7ca86a1"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/upgrade_cards.md"
+hash = "8bc4df14fdadbd2cdd0c2ccbcb90efc50ecc6b41876f45019173bd22069d9e27"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/vibration_chamber.md"
+hash = "78a43bd6b4d8e776f18e10ddfe9c482cb4c578307c764f8cfa859f2f1228993a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/view_cell.md"
+hash = "ebd14b30057ea1767e4e888f5341e13eeebf14b48fe2797c0f237422a53c9b62"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/wireless_access_point.md"
+hash = "a475e67cbaac1cfc99b3d1a7fe98f8af8ba31fe437f53a7e7c0e245508bae420"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/wireless_receiver.md"
+hash = "89144e37cc24ad0ff95e515fcc2c440f1a493e95b14f86157950e9336760945e"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/wireless_terminals.md"
+hash = "960a5bbec96a3361293af6edc72775f0b19fd0076502087e4854264ec45652a2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/items-blocks-machines/wrench.md"
+hash = "96cd41febe01e92ff1f15de06a4ca78bd55e252901d5a7bd7274fd1dcda8c8e2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2/ae2guide/tips-and-tricks.md"
+hash = "35c717a131416dc148facc2b14ec34ec255185063e73f0f8036719954912ea5c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2things/ae2guide/disk.md"
+hash = "8d34edfd99561bf9b184cd0bf989d69abd8e5db95ad0c2db66faaf4edd2da5f6"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/ae2things/ae2guide/machines.md"
+hash = "fcb7f7bd688f41570e17b1c5b10e35568d9a7d3ab804b16d9a4da8989bf8130c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/active_formation_plane.md"
+hash = "e3f8284634e5d03c0a98822eb8400c00975418687e14f0a8a5eb788f9adb1c47"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/caner.md"
+hash = "a428d9d7b60b7df03506dd4d2e1261b779c882a1161a9de12321f8d9b6e027ad"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/crystal_fixer.md"
+hash = "71f4986f9eaaff094588f5bd94a1ec227c9ea6d891e34c3351e8f5c003a809d8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/epp_intro-index.md"
+hash = "c5ef826de9257151aa40ff4246764a531dffe86aa09bb967f26d24dc975ea3df"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_charger.md"
+hash = "33db0807dcdeae6cf11ff84be4e5c37d33d3c00403df3c3da059e4164c3c7bf5"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_drive.md"
+hash = "f4449b17b99bf3cfe346b4c6f631ef3e267ed82c2743df2bb627cfc900a8846f"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_inscriber.md"
+hash = "de1cc7ce2f38a6498646cdbbf435e9da2932b25244b5445b3971199db3599962"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_interface.md"
+hash = "cffbcd56b713fb2ab58fa4bd99989f77ca186e61aba9997b2339eb30a9b03480"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_io_bus.md"
+hash = "28977817fbe31707d3599988601914a1f73865c81963b21b61e4ac32e6fdcc92"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_io_port.md"
+hash = "2df11eb3185dd6be64d9fdbaa183dc965e5bc2bf18b2c7d024372196cda45a42"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_modecular_assembler.md"
+hash = "5e67463e04f4af3f21ae41e4a0dc3dd6c0fb6e961a55cb4454635de2fa35ba3c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_pattern_provider.md"
+hash = "f95fba7efef287fb364aab40a687bbee2ed30f797ed56183e4da502c4c533f79"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/extended_pattern_terminal.md"
+hash = "4e470f0e8318c2ac3fd4f99210379110f4e9641dcbbba6acad501186e6d4a36a"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/infinity_cell.md"
+hash = "87b88051d328f24f82955a2928af5560a54ec276836437e747247f068e8590c2"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/ingredient_buffer.md"
+hash = "a0b4f8142cd31e017624123f05b205f2c7b8b531e58a9f4c4f8447553188073c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/mod_export_bus.md"
+hash = "12ef2eac8791ad6d999633a2325b9043e1af485d1d65bbe97be94cc36a46f8fb"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/mod_storage_bus.md"
+hash = "46e8062fc5acbfb01096c8f28b074185aac543b51ccfc3483b5c3f614bee58d3"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/packing_tape.md"
+hash = "4ebbb9818c400d5ebc2198d22fa281cc14fdb5703322a09ad1c134995f571c40"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/pattern_modifier.md"
+hash = "661187bc8302617b5bbc643006fc3eb64813857bf1d8d673a41ea55fbc919a1b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/precise_export_bus.md"
+hash = "131da2500259e9f1bcac9204265e1baea8123d12e6e875a0a174a150230cbb74"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/precise_storage_bus.md"
+hash = "e4a90ade6d0b85e0dfdde48b35e4820d03c3d219abe9773914927af785c4870c"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/tag_export_bus.md"
+hash = "64a09809856ea7f1d37759b4145f631c4668b577435405e52f8d425a88b243b9"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/tag_storage_bus.md"
+hash = "2b912a83a7efe3dcab9965210097b5f8ce4cb61a395ef0c7703d1a3d1c6ea856"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/threshold_export_bus.md"
+hash = "f1aaeea7c1770ad3ed18e064558ccca8f2526765e9ebb39bad25728e082c1996"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/threshold_level_emitter.md"
+hash = "972ce3fb2ff18a6c6b8330ab5d8816aad626136c2d6e1bc5ab192fbb2b92ea26"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/upgrade_items.md"
+hash = "f83925506399310514acd2b883cfb9ed5d9136caaff5c6a4eccc051362cdbd6b"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/assets/extendedae/ae2guide/epp_intro/wireless_connector.md"
+hash = "b10ade8042ef499b6bae4fdb2054f6e81049d3dfa47491514082a444186922ec"
+
+[[files]]
+file = "resourcepacks/Prominence_RU_guides/pack.mcmeta"
+hash = "6a85b806bc036619959be5536a4fd174c4857b1753cc11031268bf7285348021"
 
 [[files]]
 file = "shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip.txt"

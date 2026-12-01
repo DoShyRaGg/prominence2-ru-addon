@@ -26,7 +26,7 @@ The full list with reasons is in [MODS.md](../MODS.md).
 
 ## Translation
 
-Russian translation of every mod in the pack: 115 mods without Russian translated from scratch, 88 completed, 117 keep their own translation. Plus quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures. Mod names stay in English.
+Russian translation of every mod in the pack: 115 mods without Russian translated from scratch, 88 completed, 117 keep their own translation. Plus quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures. Mod names stay in English. The game language decides: in English the mods' own texts stay and our content (quests, firearms skill trees, lore books) is in English; the switch is `config/prominence-addon.json` (see the README, "Language").
 How it was made: [resourcepack/README.md](../resourcepack/README.md).
 
 ## Quests and skill trees
@@ -43,7 +43,8 @@ How it was made: [resourcepack/README.md](../resourcepack/README.md).
 | Prominence_tacz_balance (+ the local `…_local`, built on the player's machine) | TaCZ gun smith recipes fitted to the pack's economy, Ad Astra metals for Helldivers, ammo via Create |
 | Prominence_tacz_loot | period guns in structure chests |
 | Prominence_qol_recipes, _qol_compat, _seasons_compat, _quest_tags, _atlas_tags, _tierify_extra | recipes, tags, crop seasons, Tierify tags |
-| Prominence_RU_advancements, Prominence_RU_data | translations of advancements and book descriptions |
+| Prominence_RU_advancements | advancements with translation keys (English fallback) |
+| Prominence_RU_local (built on the player's machine) | books in structures and loot tables, NPC dialogue and mini-boss names in Russian, or our lore books in English; Patchouli book titles as translation keys |
 | Create Immersive Aircrafts (third-party, from Modrinth) | aircraft recipes via Create |
 
 ## Settings

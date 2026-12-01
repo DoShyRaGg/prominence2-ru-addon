@@ -94,6 +94,23 @@ final class Steps {
                     Map<String, Object> op = (Map<String, Object>) ko;
                     String key = op.get("key").toString(), id = rel + "#" + key;
                     Object ov = op.get("old"), nv = op.get("new");
+                    if (Boolean.TRUE.equals(op.get("retire"))) { // a change we no longer make: undo it where we made it
+                        Object was = done.get(id);
+                        if ("retired".equals(was)) {
+                            already++;
+                            continue;
+                        }
+                        int at = -1;
+                        for (int k = 0; k < lines.size(); k++) if (lines.get(k).startsWith(key + ":")) at = k;
+                        String cur = at < 0 ? null : lines.get(at).substring(key.length() + 1);
+                        if ("applied".equals(was) && at >= 0 && java.util.Objects.equals(cur, String.valueOf(nv)) && ov != null) {
+                            lines.set(at, key + ":" + ov);
+                            applied++;
+                            c.log("patches: " + rel + ": " + key + " back to " + ov + " (the addon no longer changes it)");
+                        }
+                        done.put(id, "retired");
+                        continue;
+                    }
                     if (done.containsKey(id)) {
                         already++;
                         continue;
@@ -224,6 +241,55 @@ final class Steps {
         c.log("packs: " + (added.isEmpty() ? "already on" : "turned on " + added) + " in " + c.rel(opt));
     }
 
+    /**
+     * A resource pack that only the Russian mode uses (AE2/ExtendedAE guides: AE2 15 has no language folders for its
+     * guide pages, so Russian pages replace the English ones for every language). Turned on or off in options.txt only
+     * when the mode differs from the one applied last time, so a player who toggles the pack by hand keeps that choice
+     * until the mode changes again. Placed right after {@code after} when that pack is on the list.
+     */
+    static void languagePack(Ctx c, String pack, String after) throws IOException {
+        Map<String, Object> done = c.section("languagePacks");
+        boolean want = c.russian();
+        if (Boolean.valueOf(want).equals(done.get(pack))) return;
+        if (want && !Files.isDirectory(c.mc.resolve("resourcepacks").resolve(pack.substring("file/".length())))) {
+            c.log("packs: " + pack + " is not installed yet, will retry next launch");
+            return;
+        }
+        Path opt = c.mc.resolve("options.txt");
+        if (!Files.exists(opt)) opt = c.mc.resolve("config/yosbr/options.txt");
+        if (!Files.exists(opt)) {
+            c.log("packs: no options.txt yet, will retry next launch");
+            return;
+        }
+        String text = Ctx.readText(opt), eol = Ctx.eol(opt);
+        String[] lines = text.split("\n", -1);
+        boolean found = false, changed = false;
+        for (int i = 0; i < lines.length; i++) {
+            if (!lines[i].startsWith("resourcePacks:")) continue;
+            found = true;
+            @SuppressWarnings("unchecked")
+            List<Object> l = (List<Object>) Json.parse(lines[i].substring("resourcePacks:".length()));
+            if (want && !l.contains(pack)) {
+                int at = l.indexOf(after);
+                l.add(at < 0 ? l.size() : at + 1, pack);
+                changed = true;
+            } else if (!want && l.contains(pack)) {
+                l.remove(pack);
+                changed = true;
+            }
+            StringBuilder sb = new StringBuilder("resourcePacks:[");
+            for (int k = 0; k < l.size(); k++) sb.append(k > 0 ? "," : "").append(Json.quote(l.get(k).toString()));
+            lines[i] = sb.append(']').toString();
+        }
+        if (!found) {
+            c.log("packs: " + c.rel(opt) + " has no resourcePacks line, will retry next launch");
+            return;
+        }
+        if (changed) c.writeChanged(opt, String.join("\n", lines), eol);
+        done.put(pack, want);
+        c.log("packs: " + pack + (want ? " on" : " off") + (changed ? "" : " (already)") + " in " + c.rel(opt));
+    }
+
     // ------------------------------------------------------------------ rollback / uninstall
     static void rollback(Ctx c, boolean uninstall) throws IOException {
         int restored = 0, back = 0;
@@ -279,13 +345,15 @@ final class Steps {
         Path root = c.mc.resolve("resourcepacks/Prominence_RU_local");
         Files.createDirectories(root.resolve("assets/prominence_local/lang"));
         Files.writeString(root.resolve("pack.mcmeta"), "{\"pack\":{\"pack_format\":15,\"description\":"
-                + Json.quote("§6Prominence II §f— английские строки квестов и меню (создано у вас установщиком аддона)") + "}}\n", StandardCharsets.UTF_8);
-        // FancyMenu's "local" placeholder goes through I18n.get = String.format: '%' (also in its %n% line breaks) must be '%%'.
+                + Json.quote("§6Prominence II §f— English strings of quests, menus and books (made by the addon installer)") + "}}\n", StandardCharsets.UTF_8);
+        // FancyMenu's "local" placeholder goes through I18n.get = String.format: '%' (also in its %n% line breaks) must be '%%';
+        // Patchouli book names/landing texts go through Component.translatable, where '%' starts an argument too.
         // en_harvest.json keeps the player's text as it was; only the language file gets the escaping.
         Map<String, Object> out = new java.util.LinkedHashMap<>();
         for (Map.Entry<String, Object> e : en.entrySet()) {
             Object v = e.getValue();
-            out.put(e.getKey(), e.getKey().startsWith("prominence.menu.") && v instanceof String s ? s.replace("%", "%%") : v);
+            boolean escape = e.getKey().startsWith("prominence.menu.") || e.getKey().startsWith("prominence.book.");
+            out.put(e.getKey(), escape && v instanceof String s ? s.replace("%", "%%") : v);
         }
         Files.writeString(root.resolve("assets/prominence_local/lang/en_us.json"), Json.write(out), StandardCharsets.UTF_8);
     }

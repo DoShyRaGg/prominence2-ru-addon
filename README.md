@@ -14,7 +14,7 @@ and adds performance fixes, about a hundred mods and new content.
 1. In [Prism Launcher](https://prismlauncher.org/) 9.0+, install **Prominence II: Hasturian Era 4.1.9** (Add Instance → Modrinth or CurseForge), start it once to the main menu, close it.
 2. Put two files into the instance's game folder (right-click the instance → Folder): `prominence-addon.jar` from [Releases](../../releases) and `packwiz-installer-bootstrap.jar` from [packwiz-installer-bootstrap](https://github.com/packwiz/packwiz-installer-bootstrap/releases).
 3. Edit Instance → Settings → Custom commands → tick the box, **Pre-launch command**: `"$INST_JAVA" -jar "$INST_MC_DIR/prominence-addon.jar"`
-4. Start the game. The first start downloads about 100 mods (1–2 GB) and takes longer. For Russian: Options → Language.
+4. Start the game. The first start downloads about 100 mods (1–2 GB) and takes longer. For Russian: Options → Language, then restart the game once.
 
 Optional: the World War I gun pack [Gunpowder Revolution](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257) has to be downloaded by hand into the `tacz/` folder. Step-by-step details are in [Installation](#installation).
 
@@ -58,7 +58,26 @@ and a script on your computer adjusts the original pack's files (quests, menus, 
 
 ## Language and translation quality
 
-**Language.** The addon is made for playing in Russian. Most of it (our mods, performance fixes, added mods, settings, balance) works in any game language, but some texts are replaced with Russian whatever language the game uses: loading-screen tips, books in structures, NPC dialogue and mini-boss names, a few Patchouli book descriptions and the AE2 / Lavender guide pages. A language-aware mode is planned for the next version.
+**Language.** The addon works in English and in Russian: the game language (Options → Language) decides. Most texts follow it by themselves; the rest are switched by the addon when the game starts: loading-screen tips, books in structures and chests, NPC dialogue and mini-boss names, the AE2 / ExtendedAE guide pages. In English you get the mods' original texts, and our own content in English: quests, the firearms skill trees and the lore books placed in structures (the last two translated from our Russian with AI assistance). **A language change takes effect on the next start:** change the language, quit the game, start it again.
+
+<details>
+<summary><b>Language switch: <code>config/prominence-addon.json</code></b></summary>
+
+The file is created on the first start with the defaults:
+
+```json
+{
+  "russian": "auto",
+  "profile": "full"
+}
+```
+
+- `russian` — the Russian-only parts (tips, books, NPC texts, AE2 guides): `auto` (default) follow the game language; `on` — always, e.g. an English interface with Russian books; `off` — never. The game language itself is never changed by the addon.
+- `profile` — only `full` for now (the whole addon); a lighter profile is planned.
+
+Every start writes the mode and the reason to `logs/prominence-addon.log` (`language: Russian-only parts ON/OFF …`). Switching back and forth is safe: the Russian parts are switched on or rolled back from the addon's backups, and a start without a change does nothing.
+
+</details>
 
 **How the translation was made.** Machine translation and translation with AI assistance. There was no full proofreading: mistakes were fixed while playing the pack, so what the game shows often (quests, interface, the main mods) is checked better than rarely seen mods. Found a broken line? Open an [issue](../../issues). Of the 36,818 lang strings about 18,900 are machine translation (Google Translate via `resourcepack/tools/mt.py`, with automatic fixes), about 16,300 are translation with AI assistance (`cl_*.json`), and about 1,700 are either of them after automatic fixes.
 
@@ -111,6 +130,14 @@ and a script on your computer adjusts the original pack's files (quests, menus, 
 <!-- slides:end -->
 
 This is an unofficial project; the authors of Prominence II have nothing to do with it. **The translations are unofficial: if you are the author of a mod and object to its translation, open an [issue](../../issues) and it will be removed.**
+
+## Known issues
+
+- Two firearms quests about the optional **Gunpowder Revolution** gun pack (Colt M1873, Madsen) can only be done with that pack installed by hand; without it they show a gunpowder icon and a note ([#8](../../issues/8)).
+- The "hold W" enchantment tooltip is drawn on top of the whole screen since tooltips 1.0.1 ([#7](../../issues/7)), but its semi-transparent background lets the normal tooltip underneath show through ([#15](../../issues/15)).
+- On a normal hover the Accessories slot-group tabs are drawn over long item tooltips. This is a problem of the original pack, not of the addon ([#16](../../issues/16)).
+- Some texts of other mods stay English because the mods don't make them translatable: Integrated Villages advancements ([#1](../../issues/1)), Prominent ability tooltips ([#2](../../issues/2)).
+- The language-dependent parts switch on the next start after a language change (see [Language](#language-and-translation-quality)).
 
 ## Requirements
 
@@ -204,7 +231,7 @@ Chunky together with Distant Horizons and C2ME crashes the world on load, so Dis
 
 5. **Download by hand (optional):** the gun pack **[TacZ] Gunpowder Revolution: Great War** — [file page on CurseForge](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257), file `GunpowderRevolution_gunpack v1.5.4hf1_1.zip`. Its author does not allow downloads by other programs, so packwiz can't fetch it. Put the zip as is into the `tacz/` folder inside the game folder. The game works without it, there just won't be the World War I guns (their recipes and loot are already in the addon).
 6. **Start the game.** The first start takes longer than usual: about 100 mods (1–2 GB) are downloaded and the script translates the quests and settings. Report: `logs/prominence-addon.log`.
-7. **Pick Russian in the game** if it isn't on yet: Options → Language.
+7. **Pick the language in the game:** Options → Language (English or Russian). The addon's language-dependent parts follow it from the next start.
 
 If anything goes wrong (no internet, a failed download, a script error), the game still starts — without updating the addon this time; the reason is in the log.
 
@@ -218,9 +245,10 @@ Before every start `prominence-addon.jar`:
 2. Moves the mods the addon replaces or removes into `mods-disabled/` (list and reasons in [MODS.md](MODS.md)). It deletes nothing and touches only the mods on the list.
 3. Translates quests, skill trees and menus: an English string is replaced with a reference to its translation. The English text stays: for quests and menus in the local resource pack `Prominence_RU_local`, for skill trees right in the file as the fallback.
 4. Changes single setting values, not whole files: AE2 channels, entity model LOD distance and so on. **If you changed such a value yourself, the script leaves it alone** and writes that to the log.
-5. Builds local datapacks from your own mod files: Russian books in structures and loot tables (`Prominence_RU_local`) and the TaCZ gun smith recipe balance (`Prominence_tacz_balance_local`). The repository holds only our numbers, not other people's recipes.
+5. Builds local datapacks from your own mod files: books in structures and loot tables in the current language mode (`Prominence_RU_local`; Russian, or our lore books in English plus translation keys for Patchouli book titles) and the TaCZ gun smith recipe balance (`Prominence_tacz_balance_local`). The repository holds only our numbers, not other people's recipes.
 6. Draws the pictures that cannot be shared ready-made because they are made from other people's textures: the firearms skill tree icons (from TaCZ) and the forge picture for a quest. They go into the local resource pack `Prominence_RU_local`.
-7. Sets key bindings once (the layout and the conflict fixes are in [docs/CONTROLS.md](docs/CONTROLS.md)), only where you still have the pack default. **Keys you rebound yourself are left alone**; every change is written to the log.
+7. Follows the language switch (`config/prominence-addon.json`): loading-screen tips, the books datapack and the Russian AE2 guides pack (`Prominence_RU_guides`) are switched on or rolled back when the mode changes.
+8. Sets key bindings once (the layout and the conflict fixes are in [docs/CONTROLS.md](docs/CONTROLS.md)), only where you still have the pack default. **Keys you rebound yourself are left alone**; every change is written to the log.
 
 Every file it changes is copied to `prominence-addon/backup/` before the first change. Nothing is applied twice; the state is kept in `prominence-addon/state.json`.
 

@@ -8,7 +8,7 @@
 		Count: 1
 		id: "tacz:modern_kinetic_gun"
 		tag: {
-			GunId: "hamster:colt1873"
+			GunId: "antiques:reichs79"
 		}
 	}
 	id: "45C232039B28FCA4"
@@ -28,7 +28,7 @@
 				Count: 1
 				id: "tacz:modern_kinetic_gun"
 				tag: {
-					GunId: "hamster:colt1873"
+					GunId: "antiques:reichs79"
 				}
 			}
 			id: "41DE77A3C972C144"
@@ -365,14 +365,15 @@
 		}
 		{
 			dependencies: ["44574050E42F5616"]
-			description: ["{prominence.quest.f4b1db4f4e2a}"]
+			description: [
+				"{prominence.quest.f4b1db4f4e2a}"
+				""
+				"{prominence.quest.23f28fb2e801}"
+			]
 			hide_until_deps_visible: true
 			icon: {
 				Count: 1
-				id: "tacz:modern_kinetic_gun"
-				tag: {
-					GunId: "hamster:colt1873"
-				}
+				id: "minecraft:gunpowder"
 			}
 			id: "6F80EFD0E4BC0BAB"
 			rewards: [
@@ -406,14 +407,15 @@
 		}
 		{
 			dependencies: ["6F80EFD0E4BC0BAB"]
-			description: ["{prominence.quest.ef73977a6176}"]
+			description: [
+				"{prominence.quest.ef73977a6176}"
+				""
+				"{prominence.quest.23f28fb2e801}"
+			]
 			hide_until_deps_visible: true
 			icon: {
 				Count: 1
-				id: "tacz:modern_kinetic_gun"
-				tag: {
-					GunId: "hamster:madsen"
-				}
+				id: "minecraft:gunpowder"
 			}
 			id: "3258C3D0BEA6CD55"
 			rewards: [

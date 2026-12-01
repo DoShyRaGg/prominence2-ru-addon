@@ -161,24 +161,31 @@ public final class Ctx {
     }
 
     /**
-     * Is the game in Russian? The language from options.txt ("lang:ru_ru"); without options.txt (first start), the one
-     * the pack's default options (yosbr) will apply; otherwise English.
+     * The game language: "lang:" from options.txt; without options.txt (first start), the one the pack's default
+     * options (yosbr) will apply; otherwise the game default en_us.
      */
-    public boolean gameRussian() {
+    public String gameLanguage() {
         for (String f : new String[]{"options.txt", "config/yosbr/options.txt"}) {
             Path p = mc.resolve(f);
             if (!Files.exists(p)) continue;
             try {
                 for (String ln : Files.readAllLines(p, StandardCharsets.UTF_8)) {
-                    if (ln.startsWith("lang:")) return ln.substring(5).trim().toLowerCase().startsWith("ru");
+                    if (ln.startsWith("lang:")) return ln.substring(5).trim().toLowerCase();
                 }
             } catch (IOException e) {
                 error("reading " + f, e);
             }
-            return false;   // options.txt without a lang line: the game default, English
+            return "en_us";   // options.txt without a lang line: the game default
         }
-        return false;
+        return "en_us";
     }
+
+    /** Russian-only parts on? Decided once per run from config/prominence-addon.json (see {@link Settings}). */
+    public boolean russian() {
+        return russian;
+    }
+
+    boolean russian;
 
     // ------------------------------------------------------------------ mods
     private static final Pattern ID = Pattern.compile("\"id\"\\s*:\\s*\"([^\"]+)\"");

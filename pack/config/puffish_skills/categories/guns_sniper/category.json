@@ -2,7 +2,10 @@
   "unlocked_by_default": true,
   "exclusive_root": false,
   "spent_points_limit": 8,
-  "title": "Снайперские винтовки",
+  "title": {
+    "translate": "prominence.guns.81fc9bdb0e1f",
+    "fallback": "Sniper Rifles"
+  },
   "icon": {
     "type": "texture",
     "data": {

@@ -22,55 +22,78 @@ import java.util.zip.ZipOutputStream;
  * jars, strings whose md5 is in data_i18n.json "direct" are replaced by Russian (string lists such as book pages as a
  * whole: key "L" + md5 of the pages joined by \0), our own additions ("puts": lore books in empty lecterns/chests) are
  * placed, and the results go into config/paxi/datapacks/Prominence_RU_local.zip (made on the player's machine).
- * Rebuilt only when the mod jars or data_i18n.json change.
+ * Language modes (config/prominence-addon.json): the Russian replacements only in the Russian mode; in the English mode
+ * our lore books go in English ("lore_en": md5 of a Russian string -> English, translated with AI assistance) and the
+ * rest of the files stay as the mods have them. Per-target "keys" (md5 -> translation key) work in both modes: the
+ * string becomes a key, its English goes to the local en_us (Patchouli book names and landing texts).
+ * Rebuilt only when the mod jars, data_i18n.json or the mode change.
  */
 final class LocalData {
     private final Ctx c;
-    private Map<String, Object> direct;
-    int replaced, added, addSkipped;
+    private final Map<String, Object> en;
+    private final boolean russian;
+    private Map<String, Object> direct, loreEn, keys;
+    int replaced, added, addSkipped, keyed, noEnglish;
     final List<String> skippedAt = new ArrayList<>();
     private String current = "";
 
-    LocalData(Ctx c) {
+    LocalData(Ctx c, Map<String, Object> en) {
         this.c = c;
+        this.en = en;
+        this.russian = c.russian();
     }
 
     @SuppressWarnings("unchecked")
     void run(Map<String, Object> data) throws IOException {
         direct = (Map<String, Object>) data.get("direct");
+        loreEn = (Map<String, Object>) data.getOrDefault("lore_en", Map.of());
         List<Object> targets = (List<Object>) data.get("targets");
         Map<String, List<Path>> jarsById = jarsById();
         Path out = c.mc.resolve("config/paxi/datapacks/Prominence_RU_local.zip");
         // inputs: the jars we read + the data file
         StringBuilder sig = new StringBuilder(Ctx.sha1(Json.write(data).getBytes(StandardCharsets.UTF_8)));
+        sig.append(russian ? "|ru" : "|en");
         for (Object o : targets) {
             String id = ((Map<String, Object>) o).get("modid").toString();
             for (Path j : jarsById.getOrDefault(id, List.of())) sig.append('|').append(j.getFileName()).append(':').append(Files.size(j));
         }
         String inputs = Ctx.sha1(sig.toString().getBytes(StandardCharsets.UTF_8));
-        if (inputs.equals(c.state.get("localDataInputs")) && Files.exists(out)) {
-            c.log("books/data: up to date (" + c.rel(out) + ")");
+        // the English of keyed strings lives in en_harvest.json: rebuild when it lost any of them
+        boolean enComplete = true;
+        for (Object o : targets) {
+            Object k = ((Map<String, Object>) o).get("keys");
+            if (k instanceof Map<?, ?> km && !en.keySet().containsAll(km.values())) enComplete = false;
+        }
+        if (inputs.equals(c.state.get("localDataInputs")) && Files.exists(out) && enComplete) {
+            c.log("books/data: up to date (" + c.rel(out) + ", " + (russian ? "Russian" : "English") + ")");
             return;
         }
-        int done = 0, missing = 0;
+        int done = 0, missing = 0, untouched = 0;
         Files.createDirectories(out.getParent());
         Path tmp = out.resolveSibling("Prominence_RU_local.zip.tmp");
         try (ZipOutputStream zo = new ZipOutputStream(Files.newOutputStream(tmp))) {
             zo.putNextEntry(new ZipEntry("pack.mcmeta"));
-            zo.write(("{\"pack\":{\"pack_format\":15,\"description\":"
-                    + Json.quote("Prominence II — русские книги и тексты (создано у вас установщиком аддона из файлов ваших модов)") + "}}\n")
-                    .getBytes(StandardCharsets.UTF_8));
+            zo.write(("{\"pack\":{\"pack_format\":15,\"description\":" + Json.quote(russian
+                    ? "Prominence II — русские книги и тексты (создано у вас установщиком аддона из файлов ваших модов)"
+                    : "Prominence II addon — lore books and book titles (made on your machine by the addon installer from your mods)")
+                    + "}}\n").getBytes(StandardCharsets.UTF_8));
             zo.closeEntry();
             for (Object o : targets) {
                 Map<String, Object> t = (Map<String, Object>) o;
                 String id = t.get("modid").toString(), path = t.get("path").toString();
+                keys = (Map<String, Object>) t.get("keys");
+                List<Object> puts = (List<Object>) t.getOrDefault("puts", List.of());
+                if (!russian && keys == null && puts.isEmpty()) { // only Russian replacements: the mod's own file stays
+                    untouched++;
+                    continue;
+                }
                 byte[] raw = read(jarsById.getOrDefault(id, List.of()), path);
                 if (raw == null) {
                     missing++;
                     continue;
                 }
                 current = path;
-                List<Object> puts = (List<Object>) t.getOrDefault("puts", List.of());
+                if (!russian) puts = english(puts);
                 byte[] res;
                 if ("nbt".equals(t.get("kind"))) {
                     Nbt.Root r = Nbt.read(raw);
@@ -90,8 +113,10 @@ final class LocalData {
         }
         Files.move(tmp, out, java.nio.file.StandardCopyOption.REPLACE_EXISTING);
         c.state.put("localDataInputs", inputs);
-        c.log("books/data: " + done + " files into " + c.rel(out) + "; " + replaced + " texts replaced by hash, " + added
-                + " of our books/fields added" + (addSkipped > 0 ? ", " + addSkipped + " additions skipped (place changed): " + skippedAt : "")
+        c.log("books/data (" + (russian ? "Russian" : "English") + "): " + done + " files into " + c.rel(out) + "; " + replaced
+                + " texts replaced by hash, " + keyed + " turned into translation keys, " + added + " of our books/fields added"
+                + (russian ? "" : ", " + untouched + " Russian-only files left out")
+                + (noEnglish > 0 ? ", " + noEnglish + " of our books left out (no English text)" : "") + (addSkipped > 0 ? ", " + addSkipped + " additions skipped (place changed): " + skippedAt : "")
                 + (missing > 0 ? ", " + missing + " files not found in your mods (other mod version?)" : ""));
     }
 
@@ -159,7 +184,15 @@ final class LocalData {
 
     // ------------------------------------------------------------------ replacement
     private String str(String s) {
-        Object ru = direct.get(Ctx.md5_12(s));
+        String h = Ctx.md5_12(s);
+        Object key = keys == null ? null : keys.get(h);
+        if (key != null) {
+            en.put(key.toString(), s);
+            keyed++;
+            return key.toString();
+        }
+        if (!russian) return s;
+        Object ru = direct.get(h);
         if (ru != null) {
             replaced++;
             return ru.toString();
@@ -169,6 +202,7 @@ final class LocalData {
 
     @SuppressWarnings("unchecked")
     private List<Object> strList(List<Object> l) {
+        if (!russian) return null;
         List<String> ss = new ArrayList<>();
         for (Object o : l) ss.add(o.toString());
         Object ru = direct.get("L" + Ctx.md5_12(String.join("\0", ss)));
@@ -220,6 +254,45 @@ final class LocalData {
             Map<String, Object> out = new LinkedHashMap<>();
             for (Map.Entry<String, Object> e : ((Map<String, Object>) m).entrySet()) out.put(e.getKey(), json(e.getValue()));
             return out;
+        }
+        return o;
+    }
+
+    // ------------------------------------------------------------------ English mode
+    private static final java.util.regex.Pattern CYR = java.util.regex.Pattern.compile("[\u0400-\u04FF]");
+
+    /** our additions with their Russian strings swapped for English; an addition with a string we have no English for is left out */
+    @SuppressWarnings("unchecked")
+    private List<Object> english(List<Object> puts) {
+        List<Object> out = new ArrayList<>();
+        for (Object o : puts) {
+            Map<String, Object> p = new LinkedHashMap<>((Map<String, Object>) o);
+            boolean[] ok = {true};
+            if (p.containsKey("nbt")) p.put("nbt", englishJson(p.get("nbt"), ok));
+            if (p.containsKey("json")) p.put("json", englishJson(p.get("json"), ok));
+            if (ok[0]) out.add(p);
+            else noEnglish++;
+        }
+        return out;
+    }
+
+    @SuppressWarnings("unchecked")
+    private Object englishJson(Object o, boolean[] ok) {
+        if (o instanceof String s) {
+            if (!CYR.matcher(s).find()) return s;
+            Object e = loreEn.get(Ctx.md5_12(s));
+            if (e == null) ok[0] = false;
+            return e == null ? s : e.toString();
+        }
+        if (o instanceof List<?> l) {
+            List<Object> r = new ArrayList<>();
+            for (Object x : l) r.add(englishJson(x, ok));
+            return r;
+        }
+        if (o instanceof Map<?, ?> m) {
+            Map<String, Object> r = new LinkedHashMap<>();
+            for (Map.Entry<String, Object> e : ((Map<String, Object>) m).entrySet()) r.put(e.getKey(), englishJson(e.getValue(), ok));
+            return r;
         }
         return o;
     }
