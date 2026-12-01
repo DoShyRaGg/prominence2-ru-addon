@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "prominence_tacz_scaling",
-  "version": "1.7.1",
+  "version": "1.8.0",
   "name": "Prominence: TACZ RPG Scaling",
   "description": "Scales TACZ bullet and explosion damage with the Ranged Weapon API damage attribute (same formula as Gun Scaling) and adds per-weapon-class gun skill attributes for the Pufferfish's Skills gun trees; injects the period-gun loot pools into structure chests (data/*/loot_injections). Config: config/prominence_tacz_scaling.json",
   "authors": ["Prominence patches"],

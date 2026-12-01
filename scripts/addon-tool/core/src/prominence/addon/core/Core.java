@@ -85,6 +85,7 @@ public final class Core {
             c.log("language: Russian-only parts " + (s.russian ? "ON" : "OFF") + " (" + s.why + "; " + Settings.FILE + ")"
                     + (prev != null && !prev.equals(mode) ? " — changed since the last launch (was " + prev + "): switching them now" : ""));
         });
+        step(c, "mixin report", () -> MixinWarn.run(c));
         step(c, "remove-list", () -> Steps.removeList(c));
         Set<String> ruQuest = keys(c, "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json");
         Set<String> ruAddon = keys(c, "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json");

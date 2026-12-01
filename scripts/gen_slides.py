@@ -1,9 +1,14 @@
 """gen_slides.py: the 8 slides about how the translation and the addon are made, as static SVG files
-docs/images/method/{en,ru}_N.svg (800x600, large text for phones), and the slide block in README.md / README.ru.md
-between <!-- slides:start --> and <!-- slides:end --> (one <details> per slide: a manual "slider"; GitHub runs
-no scripts in a README).
+docs/images/method/{en,ru}_N.svg (800x600, large text for phones), the same as PNG at 2x (1600x1200, _N.png), and the
+slide block in README.md / README.ru.md between <!-- slides:start --> and <!-- slides:end --> (one <details> per slide:
+a manual "slider"; GitHub runs no scripts in a README). The README shows the SVG; "full size" links to the PNG, because
+the GitHub app and raw.githubusercontent show an SVG file as text.
+PNGs are drawn by headless Microsoft Edge (Windows; env EDGE = path to msedge/chrome elsewhere) from the SVG, so the
+fonts are the ones the slides name (Segoe UI).
   python scripts/gen_slides.py"""
+import glob
 import os
+import subprocess
 from xml.sax.saxutils import escape
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -201,6 +206,23 @@ def slide(lang, i, n, title, kind, lines):
     return ''.join(g)
 
 
+def edge():
+    for p in [os.environ.get('EDGE', '')] + glob.glob('C:/Program Files*/Microsoft/Edge/Application/msedge.exe'):
+        if p and os.path.isfile(p):
+            return p
+    raise SystemExit('no Edge/Chrome for the PNG slides: set EDGE to msedge.exe or a chrome binary')
+
+
+def png(svg):
+    """the SVG drawn at 2x by headless Edge into <name>.png next to it"""
+    out = os.path.abspath(svg[:-4] + '.png')
+    subprocess.run([edge(), '--headless=new', '--disable-gpu', '--hide-scrollbars', '--force-device-scale-factor=2',
+                    f'--window-size={W},{H}', '--screenshot=' + out, 'file:///' + os.path.abspath(svg).replace('\\', '/')],
+                   check=True, capture_output=True)
+    if not os.path.isfile(out):
+        raise SystemExit('Edge wrote no ' + out)
+
+
 README = {'en': ('README.md', 'How the translation and the addon are made — 8 slides', 'open one by one; click a slide to see it full size'),
           'ru': ('README.ru.md', 'Как сделаны перевод и аддон — 8 слайдов', 'открывайте по одному; нажмите на слайд, чтобы открыть его целиком')}
 os.makedirs(os.path.join(OUT, 'method'), exist_ok=True)
@@ -212,8 +234,10 @@ for lang, slides in S.items():
         rel = f'docs/images/method/{lang}_{i + 1}.svg'
         with open(os.path.join(HERE, '..', rel), 'w', encoding='utf-8', newline='\n') as f:
             f.write(slide(lang, i, n, *s))
+        png(os.path.join(HERE, '..', rel))
+        full = rel[:-4] + '.png'
         block += [f'<details{" open" if i == 0 else ""}><summary>{i + 1}. {escape(s[0])}</summary>', '',
-                  f'<a href="{rel}"><img src="{rel}" width="100%" alt="{escape(s[0])}"></a>', '', '</details>']
+                  f'<a href="{full}"><img src="{rel}" width="100%" alt="{escape(s[0])}"></a>', '', '</details>']
     block += ['', '</details>', '<!-- slides:end -->']
     p = os.path.join(HERE, '..', README[lang][0])
     t = open(p, encoding='utf-8').read()

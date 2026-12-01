@@ -1,0 +1,4 @@
+{
+  "prominence.mixins.toast.title": "Prominence addon: %s fix(es) not applied",
+  "prominence.mixins.toast.body.iris": "Distant Horizons LODs may drift from chunks with shaders. Details: logs/latest.log"
+}
