@@ -18,6 +18,9 @@ WRITE = '--write' in sys.argv
 # keys where a value that is exactly a mod name is the mod's name, not a thing in the game
 NAME_KEY = re.compile(r'(itemgroup|creative_?tab|\btab\b|key\.categor|\.category$|categories|mod_?name|modmenu|'
                       r'(^|\.)title2?$|\.root\.title$|\.toast|^text\.autoconfig\.[^.]+\.title$)', re.I)
+# keys that always hold a mod name, even of a mod that is not installed (Spectrum's guidebook lists its integrations:
+# "Applied Energistics" became "Прикладная энергетика", "Go Fish" "Рыбачить")
+ALWAYS_NAME_KEY = re.compile(r'\.mod_integration\.[^.]+\.name$|\.integration\.[^.]+\.mod_?name$')
 THING_KEY = re.compile(r'^(block|item|effect|attribute|entity|enchantment|biome|container|potion|death|subtitles|sound)\.', re.I)
 
 names = set()
@@ -65,7 +68,7 @@ for p in sorted(glob.glob(os.path.join(RP, 'assets', '*', 'lang', 'ru_ru.json'))
         e = en.get(ns, {}).get(k)
         if not isinstance(e, str) or not isinstance(v, str) or e == v:
             continue
-        if (ns, k) not in EXTRA:
+        if (ns, k) not in EXTRA and not ALWAYS_NAME_KEY.search(k):
             if THING_KEY.search(k) or not NAME_KEY.search(k):
                 continue
             if not is_name(e) or ru_jar.get(ns, {}).get(k) == v:  # the mod's own Russian file says so: leave it
