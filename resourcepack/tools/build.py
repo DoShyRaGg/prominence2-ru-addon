@@ -194,6 +194,11 @@ def mc_percent(t):
     return re.sub(r'%%|%', '%%', t) if isinstance(t, str) else t
 
 langs['prominence_quests'] = {k: mc_percent(v) for k, v in langs['prominence_quests'].items()}
+# the safe fixes of lint_ru.py on every string, whatever its source (MT cache, cl_*.json, carried mod files)
+sys.path.insert(0, S)
+import ru_rules  # noqa: E402
+for ns in langs:
+    langs[ns] = {k: ru_rules.autofix(v, k) for k, v in langs[ns].items()}
 quest_en_out = {k: mc_percent(v) for k, v in quest_en_out.items()}
 
 with zipfile.ZipFile(out_zip, 'w', zipfile.ZIP_DEFLATED) as z:
