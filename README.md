@@ -134,7 +134,8 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 ## Known issues
 
 - Two firearms quests about the optional **Gunpowder Revolution** gun pack (Colt M1873, Madsen) can only be done with that pack installed by hand; without it they show a gunpowder icon and a note ([#8](../../issues/8)).
-- The "hold W" enchantment tooltip could be covered by the Accessories slot-group tabs ([#7](../../issues/7)); a fix is being checked in game.
+- The "hold W" enchantment tooltip is drawn on top of the whole screen since tooltips 1.0.1 ([#7](../../issues/7)), but its semi-transparent background lets the normal tooltip underneath show through ([#15](../../issues/15)).
+- On a normal hover the Accessories slot-group tabs are drawn over long item tooltips. This is a problem of the original pack, not of the addon ([#16](../../issues/16)).
 - Some texts of other mods stay English because the mods don't make them translatable: Integrated Villages advancements ([#1](../../issues/1)), Prominent ability tooltips ([#2](../../issues/2)).
 - The language-dependent parts switch on the next start after a language change (see [Language](#language-and-translation-quality)).
 
