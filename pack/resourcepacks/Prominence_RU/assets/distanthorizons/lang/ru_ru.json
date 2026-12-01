@@ -485,6 +485,6 @@
  "distanthorizons.updater.update": "Обновить",
  "distanthorizons.updater.update.@tooltip": "Обновляет мод один раз\n(Обновляется при закрытии игры)",
  "distanthorizons.updater.updateAvailable": "§lДоступно новое обновление!",
- "distanthorizons.updater.updateConfirmation": "§fХотите обновить с %s§fдо %s§f?",
+ "distanthorizons.updater.updateConfirmation": "§fХотите обновить с %s§f до %s§f?",
  "distanthorizons.updater.waitingForClose": "Distant Horizons завершит обновление после перезапуска игры."
 }
