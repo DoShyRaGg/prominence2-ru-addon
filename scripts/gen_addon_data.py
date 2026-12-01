@@ -14,6 +14,8 @@ Writes into pack/:
   resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json  only the keys of OUR quest chapters
   config/ftbquests/quests/chapters/<our chapters>, config/puffish_skills/categories/guns_*/  (our files)
   config/paxi/datapacks/Prominence_RU_data.zip   the 8 Patchouli book.json (approved as files)
+Then run scripts/gen_lang_mode.py (language-mode data: Patchouli books to keys, which also removes that zip again,
+English lore books, the Russian guides pack, yosbr lang retired) and `packwiz refresh` in pack/.
 """
 import difflib, hashlib, io, json, os, re, shutil, sys, zipfile
 sys.stdout.reconfigure(encoding='utf-8')

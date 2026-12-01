@@ -155,7 +155,8 @@
     {
      "key": "lang",
      "old": "en_us",
-     "new": "ru_ru"
+     "new": "ru_ru",
+     "retire": true
     }
    ]
   },

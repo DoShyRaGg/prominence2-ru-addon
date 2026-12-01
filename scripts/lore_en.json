@@ -1,0 +1,320 @@
+{
+ "note": "English text of our lore books (Graveyard stories placed in empty lecterns and chests), translated from our Russian with AI assistance. id = first 12 hex of md5 of the Russian string. Used by scripts/gen_lang_mode.py.",
+ "books": [
+  {
+   "id": "b0a44a68fca6",
+   "ru": "{\"text\": \"День 108: Похорон сегодня не будет. За ночь у семьи умершего жителя появились те же признаки. Сначала кожа приобретает нездоровый цвет. Из-за запавших лиц они похожи на ожившие трупы. Через несколько часов всё тело покрывается гнойниками и\"}",
+   "en": "{\"text\": \"Day 108: There will be no funeral today. Overnight the dead villager's family showed the same signs. First the skin turns an unhealthy colour. Their sunken faces make them look like walking corpses. Within a few hours the whole body is covered in pustules and\"}"
+  },
+  {
+   "id": "e3f8f700417c",
+   "ru": "{\"text\": \"открытыми ранами.\"}",
+   "en": "{\"text\": \"open wounds.\"}"
+  },
+  {
+   "id": "0c6c3a7c8aa0",
+   "ru": "{\"text\": \"На этой стадии надежды, похоже, уже нет. Даже личинки думают, что они уже мертвы.\\n\\nМы отделили семью от остальной деревни и заперли на карантин в их собственных домах. Молюсь за их здоровье.\"}",
+   "en": "{\"text\": \"At this stage there seems to be no hope left. Even the maggots think they are already dead.\\n\\nWe have separated the family from the rest of the village and quarantined them in their own homes. I pray for their health.\"}"
+  },
+  {
+   "id": "cca07c955f30",
+   "ru": "Распространение I",
+   "en": "The Spreading I"
+  },
+  {
+   "id": "816b2b1dd10a",
+   "ru": "{\"text\": \"День 108: Великий творец мира... Я очнулся от глубокого сна. Мир глубок — глубже, чем думал день.\\n\\nМоё предчувствие сбылось. Карантин не помог. Чума охватила деревню. Люди,\"}",
+   "en": "{\"text\": \"Day 108: O great creator of the world... I have woken from a deep sleep. The world is deep, and deeper than the day had thought.\\n\\nMy foreboding came true. The quarantine did not help. The plague has seized the village. People,\"}"
+  },
+  {
+   "id": "6783a3e82c5f",
+   "ru": "{\"text\": \"стонущие от боли, лежат на улицах среди мёртвых родных и друзей. Даже железные големы, похоже, изменились.\\n\\nЯ не знаю, что делать... Я совсем растерян. Все эти несчастные невинные жители...\\n \"}",
+   "en": "{\"text\": \"moaning in pain, lie in the streets among their dead family and friends. Even the iron golems seem to have changed.\\n\\nI do not know what to do... I am completely lost. All these poor innocent villagers...\\n \"}"
+  },
+  {
+   "id": "1e56332e9668",
+   "ru": "{\"text\": \"...\\nГде Он? Я должен найти Его. Он будет знать, что делать. Конечно, будет...\"}",
+   "en": "{\"text\": \"...\\nWhere is He? I must find Him. He will know what to do. Of course He will...\"}"
+  },
+  {
+   "id": "6930d9af93aa",
+   "ru": "Распространение 2",
+   "en": "The Spreading 2"
+  },
+  {
+   "id": "29f2451e8d5b",
+   "ru": "{\"text\": \"День 108:\\nЯ пишу эти строки дрожащими руками, и холод сжимает моё сердце. Его решение неизменно, и хотя всё во мне противится... я поклялся в послушании.\\n\\nСмерть очистит мир!\"}",
+   "en": "{\"text\": \"Day 108:\\nI write these lines with trembling hands, and a chill grips my heart. His decision is final, and although everything in me resists... I swore obedience.\\n\\nDeath will cleanse the world!\"}"
+  },
+  {
+   "id": "9c2c556eb4ff",
+   "ru": "Распространение 3",
+   "en": "The Spreading 3"
+  },
+  {
+   "id": "1f0bc0111114",
+   "ru": "{\"text\": \"Простите меня за то, что я сделаю. Жители заражены. Они превратятся в безмозглых тварей, убивающих всё на своём пути. Я должен это предотвратить... Кто, если не я? ...\\n... все дети, все мои друзья... им придётся умереть... Я должен спасти их! Должен спасти остальных...\"}",
+   "en": "{\"text\": \"Forgive me for what I am about to do. The villagers are infected. They will turn into mindless creatures that kill everything in their path. I must prevent it... Who, if not me? ...\\n... all the children, all my friends... they will have to die... I must save them! I must save the others...\"}"
+  },
+  {
+   "id": "f70e19f952bd",
+   "ru": "{\"text\": \"Кто, если не я?\"}",
+   "en": "{\"text\": \"Who, if not me?\"}"
+  },
+  {
+   "id": "c63ad1f554e2",
+   "ru": "Дневник Роберта",
+   "en": "Roberts Diary"
+  },
+  {
+   "id": "6017c9e325f0",
+   "ru": "{\"text\": \"День 162:\\nОни пришли ночью: выбивали двери наших домов и выволакивали нас в темноту. Это были наши соседи... наши друзья и родные. Я не мог поверить, что Он с ними сотворил.\"}",
+   "en": "{\"text\": \"Day 162:\\nThey came at night: they broke down the doors of our houses and dragged us out into the dark. They were our neighbours... our friends and family. I could not believe what He had done to them.\"}"
+  },
+  {
+   "id": "c0db2fee538b",
+   "ru": "{\"text\": \"Один человек — его звали Робертом — первым забрал моего брата.\"}",
+   "en": "{\"text\": \"One man, his name was Robert, was the first to take my brother.\"}"
+  },
+  {
+   "id": "c1189f822ce3",
+   "ru": "{\"text\": \"Я услышал, как дёрнули рычаг и открылись люки. Я не мог поднять глаза. Просто не мог...\\n\\nМужчины моей деревни перешёптываются. Хотят напасть на стражу, пока та отвлечена...\"}",
+   "en": "{\"text\": \"I heard the lever being pulled and the trapdoors opening. I could not raise my eyes. I just could not...\\n\\nThe men of my village are whispering. They want to attack the guards while they are distracted...\"}"
+  },
+  {
+   "id": "562e06e4d547",
+   "ru": "{\"text\": \"Роберт посмотрел на меня.\\nЯ следующий...\"}",
+   "en": "{\"text\": \"Robert looked at me.\\nI am next...\"}"
+  },
+  {
+   "id": "ba42bd105e1f",
+   "ru": "Последствия",
+   "en": "The Consequence"
+  },
+  {
+   "id": "c62beb0f541a",
+   "ru": "{\"text\": \"--     Мельница     --\\n-- визер-скелетов --\\n\\nВ странствиях я набрёл на старый кирпичный дом с большой трубой на задней стороне. Войти я не решился и разбил лагерь в ближнем лесу.\\nНочью я слышал терзающий душу визг\"}",
+   "en": "{\"text\": \"--  Wither Skeleton  --\\n--        Mill        --\\n\\nOn my travels I came across an old brick house with a large chimney at the back. I did not dare to go in and made camp in the nearby woods.\\nAt night I heard soul-rending screeching\"}"
+  },
+  {
+   "id": "d7b52d3b2c8f",
+   "ru": "{\"text\": \"и\"}",
+   "en": "{\"text\": \"and\"}"
+  },
+  {
+   "id": "de418b4c5201",
+   "ru": "{\"text\": \"стук костей из дома. Вскоре из трубы повалил дым, запахло гнилой плотью и пеплом. Я не сомкнул глаз всю ночь. Завтра рассмотрю всё поближе. Мне нужно знать, что там творится.\\n--\\n\\n \"}",
+   "en": "{\"text\": \"the clatter of bones from the house. Soon smoke poured from the chimney, and it smelled of rotting flesh and ash. I did not sleep a wink all night. Tomorrow I will take a closer look. I need to know what is going on there.\\n--\\n\\n \"}"
+  },
+  {
+   "id": "3c08c1283151",
+   "ru": "{\"text\": \"Все могилы вокруг дома разрыты. Следы на земле говорят о том, что трупы и скелеты тащили к дому.\\nЗачем этим созданиям сжигать скелеты?\\nДнём дом тихо стоит в лесу, и ничто не выдаёт, что в нём кто-то живёт.\"}",
+   "en": "{\"text\": \"All the graves around the house have been dug up. The tracks on the ground show that corpses and skeletons were dragged to the house.\\nWhy would these creatures burn skeletons?\\nBy day the house stands quietly in the woods, and nothing betrays that anyone lives in it.\"}"
+  },
+  {
+   "id": "efc3beffa8d4",
+   "ru": "{\"text\": \"Входная дверь заперта.\\nЭтой ночью я подкрадусь и раскрою мрачную тайну печи.\\n--\\n\\nОни меня увидели... огромные чёрные скелеты... они были в лесу!! Они меня найдут. Надо записать это, чтобы\"}",
+   "en": "{\"text\": \"The front door is locked.\\nTonight I will sneak in and uncover the dark secret of the furnace.\\n--\\n\\nThey saw me... huge black skeletons... they were in the woods!! They will find me. I must write this down so that\"}"
+  },
+  {
+   "id": "8fd24be3a362",
+   "ru": "{\"text\": \"Он узнал, что здесь происходит.\"}",
+   "en": "{\"text\": \"someone finds out what is going on here.\"}"
+  },
+  {
+   "id": "a1c6a611621e",
+   "ru": "{\"text\": \"Они меня найдут... чёрные, иссохшие скелеты...\\nОн у--\\n           \\\\\\n             \\\\\\n\"}",
+   "en": "{\"text\": \"They will find me... black, withered skeletons...\\nHe is--\\n           \\\\\\n             \\\\\\n\"}"
+  },
+  {
+   "id": "669c7fbe9088",
+   "ru": "Записки № 63",
+   "en": "Notes Nr. 63"
+  },
+  {
+   "id": "4265906468ce",
+   "ru": "Свершилось.\n\nОно растлило Его душу и едва не растлило мою. Все эти невинные жизни, что мы отняли... все эти несчастные люди. Какое бы зло мы ни думали побороть... оно завладело нашим разумом и телом. Мы стали тем злом,",
+   "en": "It is done.\n\nIt corrupted His soul and nearly corrupted mine. All those innocent lives we took... all those poor people. Whatever evil we thought we were fighting... it took hold of our minds and bodies. We became the very evil"
+  },
+  {
+   "id": "43162679c6c6",
+   "ru": "которое хотели уничтожить...!",
+   "en": "we wanted to destroy...!"
+  },
+  {
+   "id": "76104a0401ce",
+   "ru": "И я не смог спасти Его. Было слишком поздно. Порча добралась до Его сердца и превратила моего господина, моего друга... в это СУЩЕСТВО!\n\nДругого пути не было. Мой разум прояснился, туман рассеялся — лишь на миг, но этого",
+   "en": "And I could not save Him. It was too late. The corruption reached His heart and turned my master, my friend... into this THING!\n\nThere was no other way. My mind cleared, the fog lifted, only for a moment, but it was enough"
+  },
+  {
+   "id": "40a70ee0856b",
+   "ru": "хватило, чтобы осознать",
+   "en": "to see"
+  },
+  {
+   "id": "d9c4b042856f",
+   "ru": "безумие, которому мы поддались.\n\nПока Он отдыхал, я взял Его посох и обратил его против собственного хозяина. Я... пошёл против своего господина. И из последних сил... я произнёс тёмные слова, которым Он меня научил.",
+   "en": "the madness we had given in to.\n\nWhile He rested, I took His staff and turned it against its own master. I... went against my lord. And with the last of my strength... I spoke the dark words He had taught me."
+  },
+  {
+   "id": "9eae5db122a1",
+   "ru": "Проклятие столь сильное, что ему не противится ни одно создание.",
+   "en": "A curse so strong that no creature can resist it."
+  },
+  {
+   "id": "70662a3e934a",
+   "ru": "Я заточил Его душу в камень. И всё же... Его порча просочилась в землю и окрасила камни в тёмно-серый цвет. Появились трещины, и из них сочатся порабощённые души наших невинных жертв.",
+   "en": "I sealed His soul in stone. And yet... His corruption seeped into the ground and stained the stones dark grey. Cracks appeared, and the enslaved souls of our innocent victims seep out of them."
+  },
+  {
+   "id": "9f1758744f0b",
+   "ru": "Чтобы удержать и остановить распространение Его безумия, я поднял",
+   "en": "To contain His madness and stop it from spreading, I lifted"
+  },
+  {
+   "id": "a3ab879f6ca4",
+   "ru": "это нечестивое место из мира на остров высоко в небе, подальше от любой жизни, на которую оно могло бы положить свой алчный взгляд.\n\nС каждой печатью заточения, что я накладывал на Его темницу, я всё больше становился",
+   "en": "this unholy place out of the world onto an island high in the sky, far from any life it could cast its greedy eye on.\n\nWith every seal of confinement I laid on His prison, I became more and more"
+  },
+  {
+   "id": "fa5f3f732f6b",
+   "ru": "собой прежним. Чужим, но всё же знакомым.",
+   "en": "my old self. A stranger, and yet familiar."
+  },
+  {
+   "id": "709dd2459585",
+   "ru": "Я разломил посох на три части и спрятал их в местах нашего величайшего позора. В разорённых домах наших друзей, которых мы клялись защищать, когда были им нужнее всего... А вместо этого мы обратились против них. Резали их, думая, что МЫ ИХ ЗАЩИЩАЕМ!",
+   "en": "I broke the staff into three pieces and hid them in the places of our greatest shame. In the ruined homes of our friends, whom we swore to protect when they needed us most... And instead we turned against them. We slaughtered them, thinking WE WERE PROTECTING THEM!"
+  },
+  {
+   "id": "131788dda201",
+   "ru": "Мне... противна сама",
+   "en": "The very"
+  },
+  {
+   "id": "4c0649ac980d",
+   "ru": "мысль об этом.\n\nМоих злодеяний уже не исправить. И, думаю, жизни во мне осталось немного. Проклятие взяло своё. И я принимаю последствия.\n\n ",
+   "en": "thought of it sickens me.\n\nMy misdeeds can no longer be undone. And I think there is little life left in me. The curse has taken its toll. And I accept the consequences.\n\n "
+  },
+  {
+   "id": "49891aa63aa5",
+   "ru": "Тебе, кто, быть может, прочтёт это. Держись подальше от этой проклятой земли.\n\nЗдесь лишь скорбь и горе.",
+   "en": "To you who may read this: stay away from this cursed land.\n\nThere is only sorrow and grief here."
+  },
+  {
+   "id": "6baeb6a5632b",
+   "ru": "{\"text\": \"День 102:\\nНаконец-то! После многих дней в земляных норах, когда есть было нечего, кроме семян, мы нашли деревню. Жители, кажется, обрадовались новым лицам, и мы праздновали всю ночь под защитой големов. Даже Ему, похоже, понравилось.\"}",
+   "en": "{\"text\": \"Day 102:\\nFinally! After many days in holes in the ground with nothing to eat but seeds, we found a village. The villagers seemed glad to see new faces, and we celebrated all night under the protection of the golems. Even He seemed to enjoy it.\"}"
+  },
+  {
+   "id": "83aa8d4b7cec",
+   "ru": "{\"text\": \"Надеюсь, мы задержимся\"}",
+   "en": "{\"text\": \"I hope we will stay\"}"
+  },
+  {
+   "id": "e9c32de55323",
+   "ru": "{\"text\": \"здесь и придём в себя. Последние дни выдались тяжёлыми, и спать на земле мне больше не хочется...\"}",
+   "en": "{\"text\": \"here a while and recover. The last days were hard, and I do not want to sleep on the ground any more...\"}"
+  },
+  {
+   "id": "487e791bbb0c",
+   "ru": "Прибытие",
+   "en": "The Arrival"
+  },
+  {
+   "id": "9905b0ee8526",
+   "ru": "{\"text\": \"День 106: Дни пролетели в мгновение ока. Обыденность этой деревни и её размеренная жизнь стали благословением для моих усталых костей. С Ним всё наоборот: с каждым днём Он всё напряжённее и вспыльчивее. Думаю, скоро пора\"}",
+   "en": "{\"text\": \"Day 106: The days have flown by in the blink of an eye. The everyday life of this village and its steady pace have been a blessing for my weary bones. With Him it is the opposite: every day He grows more tense and short-tempered. I think it will soon be time\"}"
+  },
+  {
+   "id": "944583e64fd0",
+   "ru": "{\"text\": \"двигаться дальше.\"}",
+   "en": "{\"text\": \"to move on.\"}"
+  },
+  {
+   "id": "b3203b4ec00c",
+   "ru": "{\"text\": \"День 107: Этим утром заболел один из жителей, и с каждой минутой ему становилось хуже.\\nЕго кожу покрыла гнойная сыпь, из глаз пошла кровь. Через несколько часов он умер. Мы останемся на похороны. Пусть он обретёт покой.\"}",
+   "en": "{\"text\": \"Day 107: This morning one of the villagers fell ill, and he got worse by the minute.\\nA festering rash covered his skin, and his eyes began to bleed. A few hours later he died. We will stay for the funeral. May he find peace.\"}"
+  },
+  {
+   "id": "94e0666828f8",
+   "ru": "Первое знамение",
+   "en": "The First Omen"
+  },
+  {
+   "id": "def4167b7610",
+   "ru": "{\"text\": \"Ритуал воскрешения:\\n\\nЧтобы вернуть к жизни некогда живого человека, нужно собрать флакон крови недавно погибших людей. Жизнь эту следует отнять костяным оружием, ибо лишь эти орудия обладают злой силой ####### #########\"}",
+   "en": "{\"text\": \"Ritual of Resurrection:\\n\\nTo bring a once living person back to life, one must collect a flask of blood of the recently slain. That life must be taken with a bone weapon, for only these tools hold the evil power ####### #########\"}"
+  },
+  {
+   "id": "5b60bb0e2709",
+   "ru": "{\"text\": \"### ###### ## #####\\n##### ## #### ##.\\n\\nКроме того, нужны обломки великого посоха ## ######\\n####.\\n\\nЧтобы начать ритуал, следует вылить кровь в ### #####, пока обломки посоха лежат рядом.\"}",
+   "en": "{\"text\": \"### ###### ## #####\\n##### ## #### ##.\\n\\nThe fragments of the great staff ## ######\\n#### are needed as well.\\n\\nTo begin the ritual, pour the blood into ### ##### while the fragments of the staff lie nearby.\"}"
+  },
+  {
+   "id": "19393cdcb52e",
+   "ru": "{\"text\": \"Начинать этот ритуал советуют лишь ночью, ибо ### ###### ## #####\\n#### #### ## ##### #######.\\n\\n(следующие страницы утеряны)\"}",
+   "en": "{\"text\": \"It is advised to begin this ritual only at night, for ### ###### ## #####\\n#### #### ## ##### #######.\\n\\n(the following pages are lost)\"}"
+  },
+  {
+   "id": "4efa23e35721",
+   "ru": "Книга ритуалов",
+   "en": "Tome of Rituals"
+  },
+  {
+   "id": "5a1dd4140024",
+   "ru": "День 132:\n\nДеревня за деревней. Все, кто хоть раз слышал о первых жертвах порчи. Все до единого. Спасаем их всех. ЕЩЁ!\n\nОн гонит нас вперёд. Ни отдыха, ни сна. Время... сколько его осталось? Можно ли его остановить?",
+   "en": "Day 132:\n\nVillage after village. Everyone who has ever heard of the first victims of the corruption. Every last one. We save them all. MORE!\n\nHe drives us on. No rest, no sleep. Time... how much of it is left? Can it be stopped?"
+  },
+  {
+   "id": "e5cce613caf0",
+   "ru": "Что я здесь делаю? Я должен остановить Его!\n...\nОстановить ЕГО? Ты будешь повиноваться!\n...\nНо... разве они не невинны...?\n...\nНевинны? Посмотри на них! Порча засела глубоко. Слишком",
+   "en": "What am I doing here? I must stop Him!\n...\nStop HIM? You will obey!\n...\nBut... aren't they innocent...?\n...\nInnocent? Look at them! The corruption runs deep. Too"
+  },
+  {
+   "id": "65f6df43d860",
+   "ru": "глубоко, чтобы ты заметил. Но ОН знает!",
+   "en": "deep for you to notice. But HE knows!"
+  },
+  {
+   "id": "7a61498d18f5",
+   "ru": "Он взял кости очищенных и сделал из них посох. Я не понимаю, какой силой он обладает... он ломает волю тех, кто противится Ему. Терзает их разум. Уродует их тела, превращая в чудовищ. И всё это — во имя защиты этого мира.",
+   "en": "He took the bones of the cleansed and made a staff of them. I do not understand what power it holds... it breaks the will of those who resist Him. Torments their minds. Twists their bodies, turning them into monsters. And all of it in the name of protecting this world."
+  },
+  {
+   "id": "b5d3a534be46",
+   "ru": "День 112:\nПервое испытание моей верности. В сумерках Он заметил дым их лагеря. Мой разум всё ещё отказывается принять, что эти люди уже обречены. Возможно, уже поражены порчей. Мы — их спасители, искупающие эти заблудшие души.",
+   "en": "Day 112:\nThe first test of my loyalty. At dusk He spotted the smoke of their camp. My mind still refuses to accept that these people are already doomed. Perhaps already touched by the corruption. We are their saviours, redeeming these lost souls."
+  },
+  {
+   "id": "dfd326136fba",
+   "ru": "...или нет?\n\nВздор! Кто я такой, чтобы сомневаться в Его приказах?\n\nЭтих людей нужно очистить!!",
+   "en": "...or are we?\n\nNonsense! Who am I to question His orders?\n\nThese people must be cleansed!!"
+  },
+  {
+   "id": "d6de983ca1e4",
+   "ru": "День 140:\n\nКровь застилает мне глаза. Стекает с рук на землю.\nМы с лёгкостью сломали их баррикады. Порча ослабила сопротивление. Да они и не могли дать отпор. Не нам. Не Ему.",
+   "en": "Day 140:\n\nBlood clouds my eyes. It runs from my hands onto the ground.\nWe broke their barricades with ease. The corruption had weakened their resistance. Not that they could have fought back. Not against us. Not against Him."
+  },
+  {
+   "id": "77716ff1fa2d",
+   "ru": "Он стоит на коленях у их трупов с костяным кинжалом в руке. Собирает их больную кровь в стеклянный флакон.\nПотом выливает её на костяной посох, который несёт за Ним одно из чудовищ. Из глазниц посоха бьёт слепящий свет, озаряя бойню вокруг нас.",
+   "en": "He kneels by their corpses with a bone dagger in His hand. He collects their sick blood in a glass flask.\nThen He pours it over the bone staff that one of the monsters carries behind Him. A blinding light bursts from the staff's eye sockets, lighting up the slaughter around us."
+  },
+  {
+   "id": "4918380a8298",
+   "ru": "Он берёт посох и облегчённо вздыхает. Оборачивается и смотрит мне в глаза. Его взгляд вгрызается в мой разум.\nРаз...\nДва...\nКогда я снова открываю глаза, Его уже нет.\nНо я чувствую Его",
+   "en": "He takes the staff and sighs with relief. He turns and looks me in the eye. His gaze gnaws into my mind.\nOne...\nTwo...\nWhen I open my eyes again, He is gone.\nBut I can feel His"
+  },
+  {
+   "id": "aab79decfa63",
+   "ru": "присутствие.",
+   "en": "presence."
+  },
+  {
+   "id": "c7a85d072f31",
+   "ru": "Мне стыдно. И что-то ломается во мне. Будто цепи спадают с моего порабощённого тела. Туман рассеивается, и теперь я\nвижу ясно. Хотя бы на \\\n                 |\n                 |\n                /\n              /\n              |",
+   "en": "I am ashamed. And something breaks inside me. As if chains were falling from my enslaved body. The fog lifts, and now I\nsee clearly. At least for a \\\n                 |\n                 |\n                /\n              /\n              |"
+  }
+ ]
+}
