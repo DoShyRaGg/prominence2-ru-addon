@@ -1,0 +1,55 @@
+# CI: everything that can be checked without a game instance.
+# - lint_ru.py on the Russian pack (without --mc: the checks that need the English of the mod jars are skipped)
+# - python syntax of all scripts
+# - build of the addon tools (scripts/build_tools.py: launcher + core, no dependencies)
+# - packwiz hashes (scripts/check_pack.py: pack.toml -> index.toml -> every file, unindexed files, metafiles)
+#   + the built core against the released one (warning only)
+# mods-src/ is NOT built here: each mod compiles against the Fabric-remapped Minecraft jar and ~20 mod jars of the
+# original pack (CurseForge, some excluded from its API), which only exist in an instance (PROMINENCE_MC).
+name: Build
+
+on:
+  push:
+    branches: [dev, main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Python syntax
+        run: python -m compileall -q scripts resourcepack/tools datapacks mods-src > /dev/null
+
+      - name: Translation linter
+        run: python -X utf8 resourcepack/tools/lint_ru.py --report lint_report.txt
+
+      - name: Build addon tools
+        run: python scripts/build_tools.py
+
+      - name: Packwiz hashes
+        run: python scripts/check_pack.py --core build/libs/addon-core.jar
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: build-${{ github.sha }}
+          path: |
+            build/libs/*.jar
+            lint_report.txt
+          if-no-files-found: ignore
