@@ -1,0 +1,20 @@
+{
+  "name": "Форма снаряда",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/projectile_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 4,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_3",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: лёгкий$(br)Стоимость: 0 маны$(br)Множитель маны: +0%$(br)Модификатор силы: −50%$(br)Перезарядка: 0,5 с$(br2)Описание:$(br)Выпускает быстрый, но недолговечный снаряд магической энергии, который летит прямо, без падения."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/projectile_shape.png"
+      ]
+    }
+  ]
+}

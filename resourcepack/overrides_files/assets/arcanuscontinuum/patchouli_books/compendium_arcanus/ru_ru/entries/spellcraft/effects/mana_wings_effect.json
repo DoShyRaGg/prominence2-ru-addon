@@ -1,0 +1,20 @@
+{
+  "name": "Эффект крыльев маны",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/mana_wings_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 407,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_10",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8,5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго даёт цели полёт как на элитрах: пока эффект не кончится, можно делать всё, что умеют элитры. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/mana_wings_effect.png"
+      ]
+    }
+  ]
+}

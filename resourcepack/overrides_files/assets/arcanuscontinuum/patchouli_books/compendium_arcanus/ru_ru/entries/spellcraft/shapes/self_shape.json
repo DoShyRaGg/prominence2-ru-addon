@@ -1,0 +1,20 @@
+{
+  "name": "Форма «На себя»",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/self_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 2,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень лёгкий$(br)Стоимость: 0 маны$(br)Множитель маны: −15%$(br)Модификатор силы: +0%$(br)Перезарядка: 0,65 с$(br2)Описание:$(br)Окутывает заклинателя магической энергией: эффекты применяются прямо к нему, а следующие формы цепочки срабатывают так, будто этой формы нет."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/self_shape.png"
+      ]
+    }
+  ]
+}

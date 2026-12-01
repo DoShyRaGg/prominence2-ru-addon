@@ -1,0 +1,31 @@
+{
+  "name": "Как творить заклинания",
+  "icon": "arcanuscontinuum:crystal_staff",
+  "category": "arcanuscontinuum:basics",
+  "advancement": "arcanuscontinuum:arcane/wizard_level_1",
+  "sortnum": 3,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Итак, вы создали заклинание, привязали его к посоху и готовы колдовать? Отлично! Это просто: возьмите посох в основную руку и нажимайте $(k:key.attack) и $(k:key.use).$(br2)Появится квадрат или круг — смотря какую кнопку вы нажали. $(k:key.attack) даёт квадрат, $(k:key.use) — круг."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/casting.png"
+      ]
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Три таких знака подряд образуют узор заклинания. Каждая ячейка посоха — один такой узор, всего ячеек 8.$(br2)Узоры всех ячеек видны в подсказке посоха, а ещё — если положить его в верстак или на магический верстак."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/spell_slots.png"
+      ]
+    }
+  ]
+}

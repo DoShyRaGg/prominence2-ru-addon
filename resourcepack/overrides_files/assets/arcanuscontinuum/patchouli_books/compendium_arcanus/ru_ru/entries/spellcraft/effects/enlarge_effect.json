@@ -1,0 +1,21 @@
+{
+  "name": "Эффект увеличения",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/enlarge_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 307,
+  "flag": "mod:pehkui",
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)На время делает цель больше. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/enlarge_effect.png"
+      ]
+    }
+  ]
+}

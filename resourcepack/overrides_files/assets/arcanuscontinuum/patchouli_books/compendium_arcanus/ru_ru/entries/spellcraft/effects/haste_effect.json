@@ -1,0 +1,20 @@
+{
+  "name": "Эффект спешки",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/haste_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 204,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_4",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 7 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Цель быстрее добывает блоки и быстрее машет оружием. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/haste_effect.png"
+      ]
+    }
+  ]
+}

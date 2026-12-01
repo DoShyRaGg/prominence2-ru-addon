@@ -1,0 +1,20 @@
+{
+  "name": "Форма кары",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/smite_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 12,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +75%$(br)Модификатор силы: +50%$(br)Перезарядка: 3 с$(br2)Описание:$(br)Призывает с неба широкий луч магического света, который задевает всех существ на своём пути. Ещё он немного усиливает эффекты заклинания."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/smite_shape.png"
+      ]
+    }
+  ]
+}

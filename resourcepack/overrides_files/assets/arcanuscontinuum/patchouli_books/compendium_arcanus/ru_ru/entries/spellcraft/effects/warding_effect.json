@@ -1,0 +1,20 @@
+{
+  "name": "Эффект оберега",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/warding_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 309,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_6",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 4 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Защищает блок-цель: другие не смогут его сломать или использовать. Цепочка ничего не даёт."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/warding_effect.png"
+      ]
+    }
+  ]
+}

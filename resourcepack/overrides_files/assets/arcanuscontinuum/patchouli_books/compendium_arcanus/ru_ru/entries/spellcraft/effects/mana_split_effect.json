@@ -1,0 +1,20 @@
+{
+  "name": "Эффект разделения маны",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/mana_split_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 108,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_6",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 6,5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Складывает ману заклинателя и цели и делит её поровну. Цепочка ничего не даёт."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/mana_split_effect.png"
+      ]
+    }
+  ]
+}

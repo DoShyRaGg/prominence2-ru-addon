@@ -1,0 +1,20 @@
+{
+  "name": "Эффект левитации",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/levitate_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 401,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_6",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 3 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго накладывает на цель левитацию. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/levitate_effect.png"
+      ]
+    }
+  ]
+}

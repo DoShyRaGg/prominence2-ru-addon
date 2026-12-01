@@ -1,0 +1,20 @@
+{
+  "name": "Эффект чувства опасности",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/danger_sense_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 205,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_8",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 5 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Когда в цель вот-вот попадёт снаряд или взрыв, она может телепортироваться в безопасное место. Цепочка повышает шанс."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/danger_sense_effect.png"
+      ]
+    }
+  ]
+}

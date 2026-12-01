@@ -1,0 +1,20 @@
+{
+  "name": "Эффект льда",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/ice_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 103,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_2",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 2 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Начинает замораживать цель: замедляет её и может нанести урон. Цепочка продлевает действие."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/ice_effect.png"
+      ]
+    }
+  ]
+}

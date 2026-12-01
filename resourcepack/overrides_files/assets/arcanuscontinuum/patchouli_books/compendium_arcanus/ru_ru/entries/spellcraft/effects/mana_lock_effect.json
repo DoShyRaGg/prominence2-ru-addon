@@ -1,0 +1,20 @@
+{
+  "name": "Эффект блокировки маны",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/mana_lock_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 105,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_9",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 8 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Ненадолго накладывает на цель блокировку маны и снижает её максимум маны. Цепочка усиливает эффект."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/mana_lock_effect.png"
+      ]
+    }
+  ]
+}

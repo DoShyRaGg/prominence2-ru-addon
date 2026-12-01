@@ -1,0 +1,21 @@
+{
+  "name": "Форма сферы-стража",
+  "icon": "arcanuscontinuum:textures/spell_components/shapes/colored/guardian_orb_shape.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 13,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_10",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: очень тяжёлый$(br)Стоимость: 0 маны$(br)Множитель маны: +50%$(br)Модификатор силы: +0%$(br)Перезарядка: 5 с$(br2)Описание:$(br)Особая форма: сфера цепляется к существу, на которое смотрит заклинатель, а если он ни на кого не смотрит — к нему самому. Каждые 5 секунд она применяет свои эффекты, а когда исчезает, запускает остальную цепочку."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/shapes/guardian_orb_shape.png"
+      ],
+      "text": "Пока сфера существует, она удерживает 8% маны заклинателя за каждый эффект, привязанный прямо к ней."
+    }
+  ]
+}

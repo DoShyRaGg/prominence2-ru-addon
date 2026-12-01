@@ -25,7 +25,8 @@ Machine translation and translation with AI assistance. There was no full proofr
 | `cl_*.json` | translation with AI assistance: quests, skill trees, menus, books, mod interfaces | ≈ 16,300 |
 | `mt_cache.json` (`tools/mt.py`) | **machine translation** (Google Translate, unofficial endpoint) with automatic fixes | ≈ 18,900 |
 | after `build.py` fixes | machine or AI translation changed automatically (abbreviations, numbers, terms) | ≈ 1,700 |
+| `overrides.json`, `overrides_files/` | fixed by hand, in the repository: mod names, brands, proper names, Arcanus terms and its Compendium (67 files), Elite X attachments | 171 + `modnames.py` 158 |
 
-The working dictionaries (`cl_*.json`, `mt_cache.json`) are not in the repository; the pack holds the finished result.
+The working dictionaries (`cl_*.json`, `mt_cache.json`) are not in the repository; the pack holds the finished result, and `tools/build.py --pack` rebuilds it exactly (see [tools/README.md](tools/README.md#rebuilding-the-pack)).
 
 The translations are unofficial. If you are the author of a mod and object to its translation, open an issue in this repository (Issues tab) and it will be removed.

@@ -1,0 +1,20 @@
+{
+  "name": "Эффект энергии",
+  "icon": "arcanuscontinuum:textures/spell_components/effects/colored/power_effect.png",
+  "category": "arcanuscontinuum:spellcraft",
+  "sortnum": 302,
+  "advancement": "arcanuscontinuum:arcane/wizard_level_4",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Вес: нет$(br)Стоимость: 2 маны$(br)Перезарядка: 0 с$(br2)Описание:$(br)Подаёт сигнал редстоуна на блоки-цели, которые могут его принять. Цепочка усиливает сигнал."
+    },
+    {
+      "type": "patchouli:image",
+      "border": true,
+      "images": [
+        "arcanuscontinuum:textures/gui/patchouli/entries/effects/power_effect.png"
+      ]
+    }
+  ]
+}

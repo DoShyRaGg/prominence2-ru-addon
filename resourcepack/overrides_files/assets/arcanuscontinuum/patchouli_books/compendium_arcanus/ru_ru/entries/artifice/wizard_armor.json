@@ -1,0 +1,22 @@
+{
+  "name": "Мантия волшебника",
+  "icon": "arcanuscontinuum:wizard_robes",
+  "category": "arcanuscontinuum:artifice",
+  "advancement": "arcanuscontinuum:arcane/a_magical_crystal",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "Чтобы заслужить уважение в обществе волшебников, нужна лучшая мантия. Большинство волшебников даже не заговорит с тем, кто не одет в полное традиционное облачение."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arcanuscontinuum:wizard_hat",
+      "recipe2": "arcanuscontinuum:wizard_robes"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "arcanuscontinuum:wizard_pants",
+      "recipe2": "arcanuscontinuum:wizard_boots"
+    }
+  ]
+}
