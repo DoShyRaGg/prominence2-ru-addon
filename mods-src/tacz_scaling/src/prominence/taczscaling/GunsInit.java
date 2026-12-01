@@ -15,6 +15,7 @@ public final class GunsInit implements ModInitializer {
         GunPerks.register();
         SkillsCompat.register(); // prominence:gun_<class> item-stack tests for the trees' experience
         SkillsDas.check(); // gun trees out of Simply Skills mob scaling (SkillsDasMixin)
+        MixinReport.check(); // were required mixins: say loudly if one did not apply (log, logs/prominence_mixins_*.json, title toast)
         LootInjector.register(); // period guns in structure chests (data/prominence_tacz/loot_injections, tacz_loot.py)
         ServerLifecycleEvents.SERVER_STARTING.register(server -> GunClasses.clear()); // a new world may have other gun packs
         ServerLifecycleEvents.END_DATA_PACK_RELOAD.register((server, resources, ok) -> GunClasses.clear()); // /reload

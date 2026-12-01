@@ -30,6 +30,11 @@ cp = [
     newest(os.path.join(LIBS, 'com', 'google', 'code', 'gson', 'gson', '2.10*', '*.jar')),
     newest(os.path.join(LIBS, 'org', 'joml', 'joml', '*', '*.jar')),
     newest(os.path.join(MC, 'mods', 'iris-*.jar')),
+    # MixinReport: config plugin (ASM tree types) and log4j
+    newest(os.path.join(LIBS, 'com', 'mojang', 'brigadier', '*', '*.jar')),  # Text implements Message (toast)
+    newest(os.path.join(LIBS, 'org', 'ow2', 'asm', 'asm', '9*', 'asm-9*.jar')),
+    newest(os.path.join(LIBS, 'org', 'ow2', 'asm', 'asm-tree', '9*', 'asm-tree-9*.jar')),
+    newest(os.path.join(LIBS, 'org', 'apache', 'logging', 'log4j', 'log4j-api', '*', 'log4j-api-*.jar')),
 ]
 srcs = glob.glob(os.path.join(HERE, 'src', '**', '*.java'), recursive=True)
 tmp = tempfile.mkdtemp(prefix='iris_dh_fix_')
@@ -58,8 +63,11 @@ try:
             for fn in sorted(files):
                 p = os.path.join(root, fn)
                 _zput(z, p, os.path.relpath(p, classes).replace('\\', '/'))
-        for fn in os.listdir(os.path.join(HERE, 'resources')):
-            z.write(os.path.join(HERE, 'resources', fn), fn)
+        res = os.path.join(HERE, 'resources')  # recursive: assets/ (lang) too
+        for root, _, files in sorted(os.walk(res)):
+            for fn in sorted(files):
+                p = os.path.join(root, fn)
+                _zput(z, p, os.path.relpath(p, res).replace('\\', '/'))
     print('built', OUT, os.path.getsize(OUT), 'bytes')
 finally:
     shutil.rmtree(tmp, ignore_errors=True)

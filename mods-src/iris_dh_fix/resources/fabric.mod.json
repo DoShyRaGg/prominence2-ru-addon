@@ -1,12 +1,13 @@
 {
   "schemaVersion": 1,
   "id": "prominence_iris_dh_fix",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Prominence: Iris DH Projection Fix",
   "description": "Iris 1.7.6 gives shader packs a Distant Horizons projection built from the FOV only, so LODs ignore view bobbing, hurt shake and mod camera animations (TACZ) and drift away from chunks. This keeps the real frame projection and only swaps the depth planes.",
   "authors": ["Prominence patches"],
   "license": "MIT",
   "environment": "client",
+  "entrypoints": {"client": ["prominence.irisdhfix.MixinReport"]},
   "mixins": [{"config": "prominence_iris_dh_fix.mixins.json", "environment": "client"}],
   "depends": {
     "fabricloader": ">=0.15.0",

@@ -254,5 +254,7 @@
   "prominence.compat.type.grip": "Grips",
   "prominence.compat.type.laser": "Lasers",
   "prominence.compat.type.extended_mag": "Magazines",
-  "prominence.compat.type.none": "Other"
+  "prominence.compat.type.none": "Other",
+  "prominence.mixins.toast.title": "Prominence addon: %s fix(es) not applied",
+  "prominence.mixins.toast.body.tacz": "Firearms scaling is affected. Details: logs/latest.log, \"MIXIN NOT APPLIED\""
 }

@@ -45,6 +45,8 @@ cp = [
     newest(os.path.join(LIBS, 'net', 'fabricmc', 'fabric-loader', '*', '*.jar')),
     newest(os.path.join(LIBS, 'com', 'google', 'code', 'gson', 'gson', '2.10*', '*.jar')),
     newest(os.path.join(LIBS, 'org', 'apache', 'logging', 'log4j', 'log4j-api', '*', 'log4j-api-*.jar')),
+    newest(os.path.join(LIBS, 'org', 'ow2', 'asm', 'asm', '9*', 'asm-9*.jar')),  # MixinReport: config plugin
+    newest(os.path.join(LIBS, 'org', 'ow2', 'asm', 'asm-tree', '9*', 'asm-tree-9*.jar')),
     newest(os.path.join(LIBS, 'it', 'unimi', 'dsi', 'fastutil', '*', '*.jar')),
     newest(os.path.join(LIBS, 'org', 'apache', 'commons', 'commons-lang3', '*', '*.jar')),
     newest(os.path.join(LIBS, 'com', 'mojang', 'datafixerupper', '*', '*.jar')),  # Registry implements Keyable

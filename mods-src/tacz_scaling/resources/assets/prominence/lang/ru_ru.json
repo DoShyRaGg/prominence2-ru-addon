@@ -254,5 +254,7 @@
   "prominence.compat.type.grip": "Рукоятки",
   "prominence.compat.type.laser": "Лазерные целеуказатели",
   "prominence.compat.type.extended_mag": "Магазины",
-  "prominence.compat.type.none": "Прочее"
+  "prominence.compat.type.none": "Прочее",
+  "prominence.mixins.toast.title": "Аддон Prominence: не применилось исправлений: %s",
+  "prominence.mixins.toast.body.tacz": "Затронут огнестрел. Подробности: logs/latest.log, «MIXIN NOT APPLIED»"
 }
