@@ -140,7 +140,7 @@ preserve = true
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/category.json"
-hash = "7b88c10449a37d6440a5933e63bf49c1fa623b94155bb8b69fd676f8d5a864a5"
+hash = "6a5829e6c9d3b541ddb7fe6e8f7e919c02782a113a7f8be8b27c8d8f1b2065e3"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/connections.json"
@@ -148,7 +148,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/definitions.json"
-hash = "37a95d29d0286499b5e8ab432e79bf7b396449c2d700bea0421c6d7ef5e3d518"
+hash = "fec73eaafd8ff8a817597d7a8ef103ca6c4c0e66b9966f19e2e4959f174f79ea"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_mg/experience.json"
@@ -160,7 +160,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/category.json"
-hash = "2be9f91c3af3f86c568ea08e0cc2cff9076cab0a07838781aae116bdc8ebe934"
+hash = "9a68b19f579a696e4cfc01a4d2f7d44e3b565c6e5252fbe2790da84718c7e4a5"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/connections.json"
@@ -168,7 +168,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/definitions.json"
-hash = "7010b9d05453e7a66fe801c41249bfaf126239a75a865d5be22b19c06391f167"
+hash = "58c12c5ee7b2a5e62848717e9a2d3f535a9c30e591ca6355f067cb1676aad649"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_pistol/experience.json"
@@ -180,7 +180,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/category.json"
-hash = "373a9f7241ef4698941f4b1512fb7715d4e09cd899c1a4739e58fed5eb5def19"
+hash = "a1fba720c9114afc2a9de25edb377c6b6a9dfc2365854cd72bb34e0a989598cd"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/connections.json"
@@ -188,7 +188,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/definitions.json"
-hash = "6de72e24a2362e89304974b530c8bea9fd0e1cb19a0b3380e4e31a0d1f5203c8"
+hash = "8eb33a19ad91af7b7f3488fd9ce9738b8e05fb1057ee4a48b1093622ce05911a"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rifle/experience.json"
@@ -200,7 +200,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/category.json"
-hash = "33ce5d0ca2ac4650bfdf2415cf14e2f71570c252e8706fac4d7f0c9cca967f7d"
+hash = "d198a4fec769eaa087079b4853f6f888004c972b2f3718cb8955df43871c6de5"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/connections.json"
@@ -208,7 +208,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/definitions.json"
-hash = "d7842f789ff2c862df5d1e65290b2f5d16574b5cd25988a3c745a857fd492433"
+hash = "ed4ae2ef3a43f363bcda9dde6f3f492b0a636a235f692042433b35a18f8dfec0"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_rpg/experience.json"
@@ -220,7 +220,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/category.json"
-hash = "a57322c9a049bed22baf849b31edff37a4a43ef73d17301e84f419f293ea9ce8"
+hash = "36a7c1956c7e74bf234cac006fdaafbeaf62380030af79861a7d62cfa1dac277"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/connections.json"
@@ -228,7 +228,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/definitions.json"
-hash = "2ad8159f3ee96bd6276b1065d6762b6bf8963d76b4d4434e43ab233cc686a7c8"
+hash = "b4881dff9f7d4e2beb761292e0e4955bf728cf0fdb2eb40bff2bd3ffa5a6c4ac"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_shotgun/experience.json"
@@ -240,7 +240,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/category.json"
-hash = "c761fd262e8b237ba063ce8ed4fa5412ab7b2a1469382aaa755cde1762bf232c"
+hash = "adc3f1a5b3ee9f7772c6e3226f452dc4d453696cd69b7fd2f35cfe85966894cd"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/connections.json"
@@ -248,7 +248,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/definitions.json"
-hash = "fe161feff5d14d8fb245571709f46a88a59b34e81a67e7851319d54dab18d580"
+hash = "415f1edaee6fe6c344a258eebd5f5237f55692357f3779a0fead37156ae6c306"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_smg/experience.json"
@@ -260,7 +260,7 @@ hash = "0d0449fa5285d549df1ee1a1cf145bb961a82c97e1118076b162bda6a2377fba"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/category.json"
-hash = "407e94df71ee3af6e3741ea2b0d228e54eb9dbd5ed8c43dd1fc871e57940b398"
+hash = "36f4a5168562a4799b0b28b30f633d920ad8996d5a32fa55f4368f3614309f31"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/connections.json"
@@ -268,7 +268,7 @@ hash = "fb6602feb9d018da281ca2f5e1e752d9b2d435d4ad796a3e288047a09d4618c6"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/definitions.json"
-hash = "be70fbfd8e9167d67e785490c8ec1ad55613a776c97962ce813cb1cfd5157239"
+hash = "eece9031a62a20c921d44585f904fbd80f6daba5e8d62380630dadee840f2a94"
 
 [[files]]
 file = "config/puffish_skills/categories/guns_sniper/experience.json"
@@ -3172,7 +3172,7 @@ hash = "1bec3273b0ab70ae1736906c03473d7434d47f1edb5ec0e9ce0faca859f4c015"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json"
-hash = "ae2fa9494a7888ba6944ca1b28cd5e65f5342bfad5af28b8d670cb605c486c45"
+hash = "4898370304bb474a7564069321bcffa9c6d3eace8f4269ad1763926339a665ae"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"

@@ -1,7 +1,13 @@
 {
   "root": {
-    "title": "§f凌 §6Скорострел",
-    "description": "§7Основы стрельбы очередями.\n \n§f凌 §2+5% §7к урону\n§f牢 §2-10% §7разброса от бедра",
+    "title": {
+      "translate": "prominence.guns.51a5d2ed3a7d",
+      "fallback": "§f凌 §6Rapid Fire"
+    },
+    "description": {
+      "translate": "prominence.guns.a514c627bebb",
+      "fallback": "§7Burst fire basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-10% §7hip-fire spread"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -36,8 +42,14 @@
     "size": 1.3
   },
   "b0_1": {
-    "title": "§f凌 §6Темп",
-    "description": "§7Быстрее спуск, быстрее затвор.\n \n§f籠 §2+6% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.ba9ecef9e2e1",
+      "fallback": "§f凌 §6Tempo"
+    },
+    "description": {
+      "translate": "prominence.guns.4debdfc6a9b4",
+      "fallback": "§7Faster trigger, faster bolt.\n \n§f籠 §2+6% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -63,8 +75,14 @@
     ]
   },
   "b0_2": {
-    "title": "§f鹿 §6Контроль отдачи",
-    "description": "§7Ствол не уводит после очереди.\n \n§f牢 §2-20% §7отдачи",
+    "title": {
+      "translate": "prominence.guns.13c223d73ac1",
+      "fallback": "§f鹿 §6Recoil Control"
+    },
+    "description": {
+      "translate": "prominence.guns.b01dee22bbf4",
+      "fallback": "§7The barrel stays on target after a burst.\n \n§f牢 §2-20% §7recoil"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -91,8 +109,14 @@
     "size": 1.2
   },
   "b0_f1": {
-    "title": "§6壟 §6Свинцовый шквал",
-    "description": "§7Стена огня на короткой дистанции. Дальние цели даются хуже.\n \n§f籠 §2+12% §7к скорострельности\n§f鹿 §210% §7шанс не потратить патрон\n§f凌 §c-25% §7к дальности без потери урона",
+    "title": {
+      "translate": "prominence.guns.979fc7e9a477",
+      "fallback": "§6壟 §6Lead Storm"
+    },
+    "description": {
+      "translate": "prominence.guns.c1bcc9f9b20e",
+      "fallback": "§7A wall of fire at close range. Distant targets are harder.\n \n§f籠 §2+12% §7fire rate\n§f鹿 §210% §7chance not to use a round\n§f凌 §c-25% §7range before damage falloff"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -135,8 +159,14 @@
     "size": 1.4
   },
   "b0_f2": {
-    "title": "§6壟 §6Боевой раж",
-    "description": "§7Каждое убийство разжигает азарт, но первый выстрел даётся хуже.\n \n§f鹿 §7Убийство: §f+6%§7 к урону огнестрела на 8 с, до §f5§7 раз\n§f凌 §c-15% §7к урону по целям с полным здоровьем",
+    "title": {
+      "translate": "prominence.guns.694a39d047dc",
+      "fallback": "§6壟 §6Battle Frenzy"
+    },
+    "description": {
+      "translate": "prominence.guns.d7ad51b3df9b",
+      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -171,8 +201,14 @@
     "size": 1.4
   },
   "b1_1": {
-    "title": "§f凌 §6Налегке",
-    "description": "§7Оружие почти не сковывает движений.\n \n§f牢 §2-30% §7к замедлению от веса оружия",
+    "title": {
+      "translate": "prominence.guns.6db4965f3414",
+      "fallback": "§f凌 §6Light Load"
+    },
+    "description": {
+      "translate": "prominence.guns.2b4174c04890",
+      "fallback": "§7The weapon barely slows you down.\n \n§f牢 §2-30% §7slowdown from weapon weight"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -198,8 +234,14 @@
     ]
   },
   "b1_2": {
-    "title": "§f鹿 §6Стрельба на ходу",
-    "description": "§7Точный огонь без остановки.\n \n§f牢 §2-30% §7разброса в движении",
+    "title": {
+      "translate": "prominence.guns.bdb72d38d85d",
+      "fallback": "§f鹿 §6Run and Gun"
+    },
+    "description": {
+      "translate": "prominence.guns.343326a93237",
+      "fallback": "§7Accurate fire without stopping.\n \n§f牢 §2-30% §7spread while moving"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -226,8 +268,14 @@
     "size": 1.2
   },
   "b1_f1": {
-    "title": "§6壟 §6Призрак",
-    "description": "§7Стреляет на бегу и вскидывает оружие мгновенно. Выстрелы в голову слабее.\n \n§f牢 §2-30% §7разброса в движении\n§f牢 §2-25% §7к времени прицеливания\n§f磊 §c-15% §7к урону в голову",
+    "title": {
+      "translate": "prominence.guns.a7349c86e04e",
+      "fallback": "§6壟 §6Ghost"
+    },
+    "description": {
+      "translate": "prominence.guns.49e507cfbdac",
+      "fallback": "§7Shoots on the run and raises the weapon in an instant. Weaker headshots.\n \n§f牢 §2-30% §7spread while moving\n§f牢 §2-25% §7aim time\n§f磊 §c-15% §7headshot damage"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -270,8 +318,14 @@
     "size": 1.4
   },
   "b1_f2": {
-    "title": "§6壟 §6Налётчик",
-    "description": "§7Врывается в ближний бой и выходит из него живым. Дальние цели почти не страдают.\n \n§f凌 §2+25% §7к урону по целям ближе 6 блоков\n§f鹿 §23% §7урона восстанавливает здоровье (до 3 сердец за попадание)\n§f凌 §c-30% §7к урону по целям дальше 30 блоков",
+    "title": {
+      "translate": "prominence.guns.27103e3e58f9",
+      "fallback": "§6壟 §6Raider"
+    },
+    "description": {
+      "translate": "prominence.guns.9bef20ef140f",
+      "fallback": "§7Rushes into close combat and comes out alive. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-30% §7damage to targets farther than 30 blocks"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -314,8 +368,14 @@
     "size": 1.4
   },
   "b2_1": {
-    "title": "§f凌 §6Бережливость",
-    "description": "§7Ни одного лишнего патрона.\n \n§f鹿 §210% §7шанс не потратить патрон",
+    "title": {
+      "translate": "prominence.guns.dbbcaef7fa4a",
+      "fallback": "§f凌 §6Thrift"
+    },
+    "description": {
+      "translate": "prominence.guns.a527ace644c0",
+      "fallback": "§7Not a single round wasted.\n \n§f鹿 §210% §7chance not to use a round"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -341,8 +401,14 @@
     ]
   },
   "b2_2": {
-    "title": "§f鹿 §6Добивание",
-    "description": "§7Раненый враг не уйдёт.\n \n§f凌 §2+20% §7к урону по целям с запасом здоровья ниже 30%",
+    "title": {
+      "translate": "prominence.guns.275cbc6fb2b4",
+      "fallback": "§f鹿 §6Finisher"
+    },
+    "description": {
+      "translate": "prominence.guns.7d65dd91478f",
+      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -369,8 +435,14 @@
     "size": 1.2
   },
   "b2_f1": {
-    "title": "§6壟 §6Подавитель",
-    "description": "§7Плотный огонь прижимает врага к земле. Темп чуть ниже.\n \n§f鹿 §7Попадание: §fМедлительность I§7 на 1 с\n§f牢 §2-10% §7разброса\n§f籠 §c-8% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.ebd4575ed587",
+      "fallback": "§6壟 §6Suppressive Fire"
+    },
+    "description": {
+      "translate": "prominence.guns.5a64510ac9b8",
+      "fallback": "§7Heavy fire pins the enemy down. Slightly lower rate of fire.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f牢 §2-10% §7spread\n§f籠 §c-8% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -413,8 +485,14 @@
     "size": 1.4
   },
   "b2_f2": {
-    "title": "§6壟 §6Хищник",
-    "description": "§7Добивает раненых точными очередями. Отдача сильнее.\n \n§f凌 §2+20% §7к урону по целям с запасом здоровья ниже 30%\n§f磊 §2+15% §7к урону в голову\n§f牢 §c+20% §7отдачи",
+    "title": {
+      "translate": "prominence.guns.ed75647df66b",
+      "fallback": "§6壟 §6Predator"
+    },
+    "description": {
+      "translate": "prominence.guns.54ad5fd6735c",
+      "fallback": "§7Finishes off the wounded with precise bursts. Stronger recoil.\n \n§f凌 §2+20% §7damage to targets below 30% health\n§f磊 §2+15% §7headshot damage\n§f牢 §c+20% §7recoil"
+    },
     "frame": {
       "type": "texture",
       "data": {

@@ -1,7 +1,13 @@
 {
   "root": {
-    "title": "§f凌 §aСтроевая подготовка",
-    "description": "§7Основы стрельбы из винтовки.\n \n§f凌 §2+5% §7к урону\n§f牢 §2-10% §7отдачи",
+    "title": {
+      "translate": "prominence.guns.abf8f49a2ba1",
+      "fallback": "§f凌 §aDrill Training"
+    },
+    "description": {
+      "translate": "prominence.guns.1a5fb6d3649e",
+      "fallback": "§7Rifle basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-10% §7recoil"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -36,8 +42,14 @@
     "size": 1.3
   },
   "b0_1": {
-    "title": "§f凌 §aКонтроль отдачи",
-    "description": "§7Ствол не уводит после очереди.\n \n§f牢 §2-15% §7отдачи",
+    "title": {
+      "translate": "prominence.guns.c3f01913381c",
+      "fallback": "§f凌 §aRecoil Control"
+    },
+    "description": {
+      "translate": "prominence.guns.be3c8a837a1c",
+      "fallback": "§7The barrel stays on target after a burst.\n \n§f牢 §2-15% §7recoil"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -63,8 +75,14 @@
     ]
   },
   "b0_2": {
-    "title": "§f鹿 §aТемп огня",
-    "description": "§7Быстрее спуск, быстрее затвор.\n \n§f籠 §2+6% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.b5def60857c4",
+      "fallback": "§f鹿 §aRate of Fire"
+    },
+    "description": {
+      "translate": "prominence.guns.4debdfc6a9b4",
+      "fallback": "§7Faster trigger, faster bolt.\n \n§f籠 §2+6% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -91,8 +109,14 @@
     "size": 1.2
   },
   "b0_f1": {
-    "title": "§a壟 §aШтурмовик",
-    "description": "§7Мастер автоматического огня. Дальние цели даются хуже.\n \n§f籠 §2+10% §7к скорострельности\n§f牢 §2-20% §7отдачи\n§f凌 §c-20% §7к дальности без потери урона",
+    "title": {
+      "translate": "prominence.guns.1b052fd918f6",
+      "fallback": "§a壟 §aAssaulter"
+    },
+    "description": {
+      "translate": "prominence.guns.66d3e0a642f0",
+      "fallback": "§7A master of automatic fire. Distant targets are harder.\n \n§f籠 §2+10% §7fire rate\n§f牢 §2-20% §7recoil\n§f凌 §c-20% §7range before damage falloff"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -135,8 +159,14 @@
     "size": 1.4
   },
   "b0_f2": {
-    "title": "§a壟 §aПодавление",
-    "description": "§7Плотный огонь прижимает врага. Выстрелы в голову слабее.\n \n§f鹿 §7Попадание: §fМедлительность I§7 на 1 с\n§f鹿 §210% §7шанс не потратить патрон\n§f磊 §c-15% §7к урону в голову",
+    "title": {
+      "translate": "prominence.guns.a132e0ea608a",
+      "fallback": "§a壟 §aSuppression"
+    },
+    "description": {
+      "translate": "prominence.guns.831ba91fcf78",
+      "fallback": "§7Heavy fire pins the enemy. Weaker headshots.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f鹿 §210% §7chance not to use a round\n§f磊 §c-15% §7headshot damage"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -179,8 +209,14 @@
     "size": 1.4
   },
   "b1_1": {
-    "title": "§f凌 §aТвёрдая рука",
-    "description": "§7Ровный хват и спокойное дыхание.\n \n§f牢 §2-15% §7разброса",
+    "title": {
+      "translate": "prominence.guns.52cdced62ef0",
+      "fallback": "§f凌 §aSteady Hand"
+    },
+    "description": {
+      "translate": "prominence.guns.4ce16ea1e65f",
+      "fallback": "§7A steady grip and calm breathing.\n \n§f牢 §2-15% §7spread"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -206,8 +242,14 @@
     ]
   },
   "b1_2": {
-    "title": "§f鹿 §aТочка попадания",
-    "description": "§7Вы знаете, куда целиться.\n \n§f磊 §2+15% §7к урону в голову",
+    "title": {
+      "translate": "prominence.guns.79def1b53946",
+      "fallback": "§f鹿 §aPoint of Impact"
+    },
+    "description": {
+      "translate": "prominence.guns.8eb0418f3858",
+      "fallback": "§7You know where to aim.\n \n§f磊 §2+15% §7headshot damage"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -234,8 +276,14 @@
     "size": 1.2
   },
   "b1_f1": {
-    "title": "§a壟 §aМарксман",
-    "description": "§7Точный огонь на дальней дистанции. Темп ниже.\n \n§f凌 §2+20% §7к урону по целям дальше 30 блоков\n§f牢 §2-20% §7к времени прицеливания\n§f籠 §c-15% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.e64be8db4876",
+      "fallback": "§a壟 §aMarksman"
+    },
+    "description": {
+      "translate": "prominence.guns.c31d4a2025da",
+      "fallback": "§7Accurate fire at long range. Lower rate of fire.\n \n§f凌 §2+20% §7damage to targets farther than 30 blocks\n§f牢 §2-20% §7aim time\n§f籠 §c-15% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -278,8 +326,14 @@
     "size": 1.4
   },
   "b1_f2": {
-    "title": "§a壟 §aПервый выстрел",
-    "description": "§7Первая пуля решает исход боя. От бедра стрелять сложнее.\n \n§f凌 §2+30% §7к урону по целям с полным здоровьем\n§f磊 §2+10% §7к урону в голову\n§f牢 §c+40% §7разброса от бедра",
+    "title": {
+      "translate": "prominence.guns.4ce863817558",
+      "fallback": "§a壟 §aFirst Shot"
+    },
+    "description": {
+      "translate": "prominence.guns.333bc52d2cfa",
+      "fallback": "§7The first bullet decides the fight. Hip fire is harder.\n \n§f凌 §2+30% §7damage to targets at full health\n§f磊 §2+10% §7headshot damage\n§f牢 §c+40% §7hip-fire spread"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -322,8 +376,14 @@
     "size": 1.4
   },
   "b2_1": {
-    "title": "§f凌 §aНалегке",
-    "description": "§7Винтовка почти не сковывает движений.\n \n§f牢 §2-25% §7к замедлению от веса оружия",
+    "title": {
+      "translate": "prominence.guns.10aecdd11909",
+      "fallback": "§f凌 §aLight Load"
+    },
+    "description": {
+      "translate": "prominence.guns.f00922d63987",
+      "fallback": "§7The rifle barely slows you down.\n \n§f牢 §2-25% §7slowdown from weapon weight"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -349,8 +409,14 @@
     ]
   },
   "b2_2": {
-    "title": "§f鹿 §aБронебойные патроны",
-    "description": "§7Пуля, которую не остановит броня.\n \n§f磊 §2+10% §7к пробитию брони",
+    "title": {
+      "translate": "prominence.guns.2a05400ca764",
+      "fallback": "§f鹿 §aAP Rounds"
+    },
+    "description": {
+      "translate": "prominence.guns.9fd19e1c790b",
+      "fallback": "§7A bullet that armor will not stop.\n \n§f磊 §2+10% §7armor penetration"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -377,8 +443,14 @@
     "size": 1.2
   },
   "b2_f1": {
-    "title": "§a壟 §aБронебой",
-    "description": "§7Пули прошивают броню и строй врагов. Темп ниже.\n \n§f磊 §2+20% §7к пробитию брони\n§f磊 §2+1 §7к числу целей, пробиваемых пулей\n§f籠 §c-10% §7к скорострельности",
+    "title": {
+      "translate": "prominence.guns.e2016ff6e047",
+      "fallback": "§a壟 §aArmor Piercer"
+    },
+    "description": {
+      "translate": "prominence.guns.83229b4a1378",
+      "fallback": "§7Bullets cut through armor and enemy lines. Lower rate of fire.\n \n§f磊 §2+20% §7armor penetration\n§f磊 §2+1 §7targets pierced by a bullet\n§f籠 §c-10% §7fire rate"
+    },
     "frame": {
       "type": "texture",
       "data": {
@@ -421,8 +493,14 @@
     "size": 1.4
   },
   "b2_f2": {
-    "title": "§a壟 §aВетеран",
-    "description": "§7Стреляет на ходу и восстанавливается в бою. Урон чуть ниже.\n \n§f牢 §2-30% §7разброса в движении\n§f鹿 §23% §7урона восстанавливает здоровье (до 3 сердец за попадание)\n§f凌 §c-5% §7к урону",
+    "title": {
+      "translate": "prominence.guns.f5229985e6e8",
+      "fallback": "§a壟 §aVeteran"
+    },
+    "description": {
+      "translate": "prominence.guns.4c0b34ec6ea6",
+      "fallback": "§7Shoots on the move and recovers in combat. Slightly lower damage.\n \n§f牢 §2-30% §7spread while moving\n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-5% §7damage"
+    },
     "frame": {
       "type": "texture",
       "data": {

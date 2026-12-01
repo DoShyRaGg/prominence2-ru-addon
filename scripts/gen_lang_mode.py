@@ -152,5 +152,81 @@ if retired:
     json.dump(patches, open(pp, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
 report['yosbr lang op retired'] = retired
 
+# ---------------------------------------------------------------- 5. firearms skill trees: keys + English fallback
+G = load(os.path.join(HERE, 'guns_en.json'))
+STAT = re.compile(r'^(§f\S+ )(§[0-9a-f])([+-]?\d+(?:\.\d+)?%?) §7(.+)$')
+missing = []
+
+
+def en_title(s):
+    m = re.match(r'^((?:§[0-9a-fk-or]|[^§Ѐ-ӿ])*)([^§]+)$', s)
+    t = G['titles'].get(m.group(2)) if m else None
+    if t is None:
+        missing.append(s)
+        return None
+    return m.group(1) + t
+
+
+def en_line(line):
+    m = re.match(r'^(§f\S+ )(.+)$', line)
+    if m and m.group(2) in G['lines']:
+        return m.group(1) + G['lines'][m.group(2)]
+    m = STAT.match(line)
+    if m and m.group(4) in G['effects']:
+        return f'{m.group(1)}{m.group(2)}{m.group(3)} §7{G["effects"][m.group(4)]}'
+    missing.append(line)
+    return None
+
+
+def en_desc(s):
+    parts = s.split('\n \n')
+    head = parts[0]
+    if not head.startswith('§7') or head[2:] not in G['sentences']:
+        missing.append(head)
+        return None
+    out = ['§7' + G['sentences'][head[2:]]]
+    for p in parts[1:]:
+        lines = [en_line(x) for x in p.split('\n')]
+        if None in lines:
+            return None
+        out.append('\n'.join(lines))
+    return '\n \n'.join(out)
+
+
+def conv(o, k=None):
+    if isinstance(o, str) and k in ('title', 'description') and CYR.search(o):
+        en = en_title(o) if k == 'title' else en_desc(o)
+        if en is None:
+            return o
+        key = 'prominence.guns.' + md5(o)
+        ru_lang[key] = o
+        conv.n += 1
+        return {'translate': key, 'fallback': en}
+    if isinstance(o, list):
+        return [conv(x, k) for x in o]
+    if isinstance(o, dict):
+        return {kk: conv(v, kk) for kk, v in o.items()}
+    return o
+
+
+conv.n = 0
+sk = os.path.join(PACK, 'config', 'puffish_skills', 'categories')
+for d in sorted(os.listdir(sk)):
+    if not d.startswith('guns_'):
+        continue
+    for f in sorted(os.listdir(os.path.join(sk, d))):
+        p = os.path.join(sk, d, f)
+        raw = open(p, 'rb').read()
+        j = json.loads(raw.decode('utf-8'))
+        before = conv.n
+        out = conv(j)
+        if conv.n != before:
+            text = json.dumps(out, ensure_ascii=False, indent=2) + ('\n' if raw.endswith(b'\n') else '')
+            open(p, 'wb').write(text.replace('\n', '\r\n').encode('utf-8') if b'\r\n' in raw else text.encode('utf-8'))
+json.dump(dict(sorted(ru_lang.items())), open(ru_lang_path, 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=1)
+report['firearms trees: strings to keys this run'] = conv.n
+if missing:
+    raise SystemExit('firearms trees: no English for ' + repr(missing[:5]))
+
 for k, v in report.items():
     print(f'{k}: {v}')

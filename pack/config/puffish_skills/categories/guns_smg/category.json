@@ -2,7 +2,10 @@
   "unlocked_by_default": true,
   "exclusive_root": false,
   "spent_points_limit": 8,
-  "title": "Пистолеты-пулемёты",
+  "title": {
+    "translate": "prominence.guns.a47ce6c94d56",
+    "fallback": "SMGs"
+  },
   "icon": {
     "type": "texture",
     "data": {
