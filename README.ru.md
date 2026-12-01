@@ -81,42 +81,42 @@
 
 <details open><summary>1. Как сделан перевод</summary>
 
-<a href="docs/images/method/ru_1.svg"><img src="docs/images/method/ru_1.svg" width="100%" alt="Как сделан перевод"></a>
+<a href="docs/images/method/ru_1.png"><img src="docs/images/method/ru_1.svg" width="100%" alt="Как сделан перевод"></a>
 
 </details>
 <details><summary>2. Архитектура генерации</summary>
 
-<a href="docs/images/method/ru_2.svg"><img src="docs/images/method/ru_2.svg" width="100%" alt="Архитектура генерации"></a>
+<a href="docs/images/method/ru_2.png"><img src="docs/images/method/ru_2.svg" width="100%" alt="Архитектура генерации"></a>
 
 </details>
 <details><summary>3. Откуда строки перевода</summary>
 
-<a href="docs/images/method/ru_3.svg"><img src="docs/images/method/ru_3.svg" width="100%" alt="Откуда строки перевода"></a>
+<a href="docs/images/method/ru_3.png"><img src="docs/images/method/ru_3.svg" width="100%" alt="Откуда строки перевода"></a>
 
 </details>
 <details><summary>4. Не только lang-файлы</summary>
 
-<a href="docs/images/method/ru_4.svg"><img src="docs/images/method/ru_4.svg" width="100%" alt="Не только lang-файлы"></a>
+<a href="docs/images/method/ru_4.png"><img src="docs/images/method/ru_4.svg" width="100%" alt="Не только lang-файлы"></a>
 
 </details>
 <details><summary>5. Проверки качества</summary>
 
-<a href="docs/images/method/ru_5.svg"><img src="docs/images/method/ru_5.svg" width="100%" alt="Проверки качества"></a>
+<a href="docs/images/method/ru_5.png"><img src="docs/images/method/ru_5.svg" width="100%" alt="Проверки качества"></a>
 
 </details>
 <details><summary>6. Бережно к установке игрока</summary>
 
-<a href="docs/images/method/ru_6.svg"><img src="docs/images/method/ru_6.svg" width="100%" alt="Бережно к установке игрока"></a>
+<a href="docs/images/method/ru_6.png"><img src="docs/images/method/ru_6.svg" width="100%" alt="Бережно к установке игрока"></a>
 
 </details>
 <details><summary>7. Воспроизводимая сборка</summary>
 
-<a href="docs/images/method/ru_7.svg"><img src="docs/images/method/ru_7.svg" width="100%" alt="Воспроизводимая сборка"></a>
+<a href="docs/images/method/ru_7.png"><img src="docs/images/method/ru_7.svg" width="100%" alt="Воспроизводимая сборка"></a>
 
 </details>
 <details><summary>8. Нашли кривую строку?</summary>
 
-<a href="docs/images/method/ru_8.svg"><img src="docs/images/method/ru_8.svg" width="100%" alt="Нашли кривую строку?"></a>
+<a href="docs/images/method/ru_8.png"><img src="docs/images/method/ru_8.svg" width="100%" alt="Нашли кривую строку?"></a>
 
 </details>
 

@@ -81,42 +81,42 @@ Every start writes the mode and the reason to `logs/prominence-addon.log` (`lang
 
 <details open><summary>1. How the translation is made</summary>
 
-<a href="docs/images/method/en_1.svg"><img src="docs/images/method/en_1.svg" width="100%" alt="How the translation is made"></a>
+<a href="docs/images/method/en_1.png"><img src="docs/images/method/en_1.svg" width="100%" alt="How the translation is made"></a>
 
 </details>
 <details><summary>2. How the data is generated</summary>
 
-<a href="docs/images/method/en_2.svg"><img src="docs/images/method/en_2.svg" width="100%" alt="How the data is generated"></a>
+<a href="docs/images/method/en_2.png"><img src="docs/images/method/en_2.svg" width="100%" alt="How the data is generated"></a>
 
 </details>
 <details><summary>3. Where the strings come from</summary>
 
-<a href="docs/images/method/en_3.svg"><img src="docs/images/method/en_3.svg" width="100%" alt="Where the strings come from"></a>
+<a href="docs/images/method/en_3.png"><img src="docs/images/method/en_3.svg" width="100%" alt="Where the strings come from"></a>
 
 </details>
 <details><summary>4. Not only lang files</summary>
 
-<a href="docs/images/method/en_4.svg"><img src="docs/images/method/en_4.svg" width="100%" alt="Not only lang files"></a>
+<a href="docs/images/method/en_4.png"><img src="docs/images/method/en_4.svg" width="100%" alt="Not only lang files"></a>
 
 </details>
 <details><summary>5. Quality checks</summary>
 
-<a href="docs/images/method/en_5.svg"><img src="docs/images/method/en_5.svg" width="100%" alt="Quality checks"></a>
+<a href="docs/images/method/en_5.png"><img src="docs/images/method/en_5.svg" width="100%" alt="Quality checks"></a>
 
 </details>
 <details><summary>6. Careful with the player's install</summary>
 
-<a href="docs/images/method/en_6.svg"><img src="docs/images/method/en_6.svg" width="100%" alt="Careful with the player's install"></a>
+<a href="docs/images/method/en_6.png"><img src="docs/images/method/en_6.svg" width="100%" alt="Careful with the player's install"></a>
 
 </details>
 <details><summary>7. Reproducible builds</summary>
 
-<a href="docs/images/method/en_7.svg"><img src="docs/images/method/en_7.svg" width="100%" alt="Reproducible builds"></a>
+<a href="docs/images/method/en_7.png"><img src="docs/images/method/en_7.svg" width="100%" alt="Reproducible builds"></a>
 
 </details>
 <details><summary>8. Found a broken line?</summary>
 
-<a href="docs/images/method/en_8.svg"><img src="docs/images/method/en_8.svg" width="100%" alt="Found a broken line?"></a>
+<a href="docs/images/method/en_8.png"><img src="docs/images/method/en_8.svg" width="100%" alt="Found a broken line?"></a>
 
 </details>
 
