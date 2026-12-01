@@ -1,6 +1,8 @@
 # CI: everything that can be checked without a game instance.
 # - lint_ru.py on the Russian pack (without --mc: the checks that need the English of the mod jars are skipped)
 # - python syntax of all scripts, JSON syntax of every .json file
+# - resourcepack/overrides.json and overrides_files/ against the committed pack (scripts/check_overrides.py; the full
+#   rebuild "build.py --pack leaves the pack unchanged" needs the working data of an instance and is run locally)
 # - build of the addon tools (scripts/build_tools.py: launcher + core, no dependencies)
 # - packwiz hashes (scripts/check_pack.py: pack.toml -> index.toml -> every file, unindexed files, metafiles)
 #   + the built core against the released one (warning only)
@@ -47,6 +49,9 @@ jobs:
 
       - name: Translation linter
         run: python -X utf8 resourcepack/tools/lint_ru.py --report lint_report.txt
+
+      - name: Translation overrides
+        run: python -X utf8 scripts/check_overrides.py
 
       - name: Build addon tools
         run: python scripts/build_tools.py
