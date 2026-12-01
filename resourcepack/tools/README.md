@@ -9,7 +9,7 @@ How to run: from the `minecraft` folder of an instance with Prominence II 4.1.9 
 
 The scripts were written to run inside the instance: some still write their results to `ru_translation_tools/…` and `prominence_patches/…` relative to the `minecraft` folder (where these tools used to live).
 
-**The working data is not in the repository.** That is the translation dictionaries `cl_*.json` (translation with AI assistance), the machine translation cache `mt_cache.json` (`mt.py`), the string lists `scan.json`/`todo.json`, book drafts. Scripts that need them stop with an error without them.
+**The working data is not in the repository.** That is the translation dictionaries `cl_*.json` (translation with AI assistance), the machine translation cache `mt_cache.json` (`mt.py`), the string lists `scan.json`/`todo.json`, book drafts. Scripts that need them stop with an error without them. `build.py` and `mt.py` look for it in the folder set by `RU_TOOLS_DATA` (default: next to the script), so the scripts stay here and the data stays in the instance; the instance copies of `build.py`/`mt.py` are only wrappers that call these.
 
 ⚠ `mt.py` calls an **unofficial** Google Translate endpoint (`translate.googleapis.com`, `client=gtx`). It is not a public API: it may stop working or start refusing requests.
 
