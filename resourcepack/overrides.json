@@ -279,6 +279,87 @@
      "prominence.quest.23f28fb2e801": "§cNeeds the optional Gunpowder Revolution gun pack: download it by hand, see the addon README."
     }
    }
+  },
+  {
+   "why": "Prominence 4.1.10: Vaazkar abilities rebalanced (new damage, healing and cooldowns) and the Skellak confirm dialog; the 4.1.9 Russian kept the old numbers",
+   "set": {
+    "prominent": {
+     "item.prominent.ability.vaazkar.firestorm.desc2": "наносящим врагам поблизости урон огнём: 15% макс. здоровья + 50% силы огня каждые 0,5 с.",
+     "item.prominent.ability.vaazkar.instant_flames.desc1": "После блока щитом Vaazkar окружите себя пламенем, наносящим",
+     "item.prominent.ability.vaazkar.instant_flames.desc2": "врагам поблизости урон огнём: 10% макс. здоровья + 50% силы огня каждые 0,5 с.",
+     "item.prominent.ability.vaazkar.instant_flames.desc4": "Длится до 10 секунд, затем перезаряжается 5 секунд.",
+     "item.prominent.ability.vaazkar.protective_flames.desc2": "восстанавливая игрокам поблизости 5% вашего макс. здоровья каждую секунду.",
+     "item.prominent.ability.vaazkar.wall_of_flames.desc2": "наносящим врагам поблизости урон огнём: 10% макс. здоровья + 50% силы огня каждые 0,5 с.",
+     "item.prominent.ability.vaazkar.wall_of_flames.desc3": "Длится 10 секунд, затем перезаряжается 10 секунд.",
+     "tooltip.prominent.skellak_trade.confirm_smelt": "Это уничтожит %s вместе с вложенными в него очками навыков."
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.10: Vaazkar skill tree texts with new numbers (Firestorm 15% instead of 5%, instant Wall of Flames cooldown 5 s instead of 10, healing flames 5% per second instead of 3%). Skill-tree keys are md5 of the English text; scripts/gen_addon_data.py applies prominence_addon groups (build.py leaves that namespace to it)",
+   "set": {
+    "prominence_addon": {
+     "prominence.skill.5ca8fcb3e905": "§cЗаменяет Стену пламени\n \n§7Направьте внутреннее пламя: Стена пламени запускается сразу после блока, а её перезарядка сокращается до 5 секунд.\n \n§e牢 §c+20 §7к повторному поглощению",
+     "prominence.skill.a7fef908be5c": "§cЗаменяет Стену пламени\n \n§7Пламя Стены пламени больше не ранит врагов, а лечит игроков поблизости на 5% вашего макс. здоровья в секунду.\n \n§f綾 §e+5§7 к силе Света",
+     "prominence.skill.f73beb2b25fd": "§cЗаменяет Стену пламени\n \n§7Высвобождает Стену пламени, вызывая Огненную бурю двойного размера, наносящую 15% макс. здоровья урона в секунду.\n \n§fꦘ §9+20§7 к осквернению"
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.10: strings of mods new or updated in that base (OBE, EMF 3.3, ETF 7.2, Immersive Melodies 0.8, Euphoria Patcher 1.11, Prominent), translated with AI assistance (only keys the mod has no Russian for itself)",
+   "set": {
+    "obe": {
+     "obe.config.category.advanced": "Дополнительно",
+     "obe.config.category.block_entities": "Блоки-сущности",
+     "obe.config.category.brushables": "Подозрительные блоки",
+     "obe.config.category.cushions": "Подушки",
+     "obe.config.category.pipez_pipes": "Трубы Pipez",
+     "obe.config.category.spawners": "Рассадники",
+     "obe.config.category.vaults": "Хранилища",
+     "obe.config.option.block_entity_render_distance": "Прорисовка блоков-сущностей",
+     "obe.config.option.block_entity_render_distance_desc": "Наибольшее расстояние в блоках, на котором рисуются блоки-сущности, не встроенные в чанк. Встроенные — часть чанка, на них эта настройка не действует.",
+     "obe.config.option.cushion_ao": "Мягкое освещение: подушки",
+     "obe.config.option.custom_skulls": "Оптимизировать некоторые особые черепа",
+     "obe.config.option.custom_skulls_desc": "Оптимизирует некоторые особые черепа с серверов и головы игроков; для этого нужен набор ресурсов с текстурами этих черепов.",
+     "obe.config.option.mod_toggle_desc": "Полностью выключает мод.",
+     "obe.config.option.optimised_brushables": "Оптимизировать подозрительные блоки",
+     "obe.config.option.optimised_cushions": "Оптимизировать подушки",
+     "obe.config.option.optimised_models": "Оптимизировать модели",
+     "obe.config.option.optimised_spawners": "Оптимизировать рассадники",
+     "obe.config.option.optimised_vaults": "Оптимизировать хранилища",
+     "obe.config.option.optimized_pipez_pipes": "Оптимизировать трубы Pipez",
+     "obe.config.option.vanillin_compat": "Совместимость с Vanillin"
+    },
+    "entity_model_features": {
+     "entity_model_features.config.allowed_cem": "Разрешённые модели",
+     "entity_model_features.config.allowed_cem.known_only": "Только известные (в основном ванилла / OptiFine)",
+     "entity_model_features.config.allowed_cem.tooltip": "С какими моделями EMF будет пытаться работать. Это не идеально: некоторые моды используют ванильные id, и тут EMF мало что может сделать.",
+     "entity_model_features.config.allowed_cem.unknown_only": "Только неизвестные (в основном из модов)",
+     "entity_model_features.config.asmmaths": "Скомпилированная математика анимаций",
+     "entity_model_features.config.asmmaths.logASM": "Засоряет лог; обычно не нужно, если разработчик не попросил прислать такой лог.",
+     "entity_model_features.config.asmmaths.tooltip": "Почти всегда держите включённым.\nБез неё анимации считаются более затратным деревом выражений — это бывает полезно для отладки.",
+     "entity_model_features.config.logASM": "Писать в лог скомпилированную математику",
+     "entity_model_features.config.parrot_shoulder_animate": "Попугай на плече повторяет анимацию игрока",
+     "entity_model_features.config.parrot_shoulder_animate.tooltip": "По умолчанию попугай на плече сам следует за анимированным положением игрока. Это не то же самое, что точки крепления `parrot_left` и `parrot_right`: они не поворачиваются.",
+     "entity_model_features.config.sulfur_cube_block": "Анимация блоков серного куба по умолчанию",
+     "entity_model_features.config.sulfur_cube_block.tooltip": "По умолчанию блоки внутри серного куба анимируются. Это то же самое, что крепление 'sulfur_cube_block' в части 'cube' модели со смещением 0,0,0."
+    },
+    "entity_texture_features": {
+     "config.entity_texture_features.property_explanation.resourcepack": "Наборы ресурсов\nПроверяет название каждого загруженного набора ресурсов\n§aresourcepack.<n>=<resourcepack_list|regex|pattern>",
+     "config.entity_texture_features.property_explanation.usingShaders": "Шейдеры\nВключены ли шейдеры Iris\n§ausingShaders.<n>=<true/false>"
+    },
+    "euphoria_patcher": {
+     "euphoria_patcher.shader_error.copy": "Скопировать сведения",
+     "euphoria_patcher.shader_error.failed": "Шейдерпак не скомпилировался! Сообщите об ошибке разработчику шейдера. %s",
+     "euphoria_patcher.shader_error.report": "Сообщить разработчику шейдера: %s",
+     "euphoria_patcher.shader_error.report.link": "Сообщить в Discord"
+    },
+    "prominent": {
+     "prominent.gui.cinder_trade.confirm.hint": "Удерживайте Ctrl и нажмите, чтобы подтвердить.",
+     "prominent.gui.cinder_trade.confirm.hint.mac": "Удерживайте Cmd и нажмите, чтобы подтвердить.",
+     "prominent.gui.cinder_trade.confirm.irreversible": "Этот обмен нельзя отменить."
+    }
+   }
   }
  ]
 }

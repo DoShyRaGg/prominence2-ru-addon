@@ -3,7 +3,8 @@ and the original Prominence II mrpack. Nothing of Prominence's own text goes int
 English strings, our Russian text, config hunks of the keys we change, and our own files.
 
   set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.9.mrpack
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.10.mrpack
+  set PROMINENCE_MC_OVERLAY=<dir>               (optional, see OVERLAY below)
   python scripts/gen_addon_data.py
 
 Writes into pack/:
@@ -43,8 +44,13 @@ def orig_text(rel):
     return Z.read(ORIG[rel]).decode('utf-8').replace('\r\n', '\n')
 
 
+OVERLAY = os.environ.get('PROMINENCE_MC_OVERLAY')  # optional: files that stand in for the instance's own while it is still on
+# the previous base (a config the new base changed, merged with our keys by hand); same relative paths as under minecraft/
+
+
 def mine_text(rel):
-    return open(os.path.join(MC, rel), encoding='utf-8').read().replace('\r\n', '\n')
+    p = os.path.join(OVERLAY, rel) if OVERLAY and os.path.exists(os.path.join(OVERLAY, rel)) else os.path.join(MC, rel)
+    return open(p, encoding='utf-8').read().replace('\r\n', '\n')
 
 
 report = {}
@@ -219,6 +225,18 @@ for e, r in MENU_SHORT.items():
         addon_ru['prominence.menu.' + md5(e)] = r
     else:
         print('  !! MENU_SHORT: no such menu text', e)
+# hand fixes kept in the repository (resourcepack/overrides.json, namespace prominence_addon; build.py skips it): e.g. the
+# translated instance still has the old Russian for a text the new base changed. A key that no English text of the base
+# gives any more is reported, not written.
+n_ov = 0
+for g_ov in json.load(open(os.path.join(HERE, '..', 'resourcepack', 'overrides.json'), encoding='utf-8'))['groups']:
+    for k, v in g_ov['set'].get('prominence_addon', {}).items():
+        if k in addon_ru:
+            addon_ru[k] = v
+            n_ov += 1
+        else:
+            print('  !! overrides.json: no such skill/menu text in the base any more:', k)
+report['overrides.json applied'] = n_ov
 os.makedirs(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang'), exist_ok=True)
 json.dump(addon_ru, open(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang', 'ru_ru.json'), 'w', encoding='utf-8', newline='\n'),
           ensure_ascii=False, indent=1, sort_keys=True)

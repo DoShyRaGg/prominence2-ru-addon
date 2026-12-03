@@ -222,18 +222,20 @@ overrides = json.load(open(os.path.join(REPO_RP, 'overrides.json'), encoding='ut
 stale = []
 for g in overrides['groups']:
     for ns, d in g['set'].items():
+        if ns == 'prominence_addon':
+            continue  # skill-tree / menu keys: scripts/gen_addon_data.py owns that lang file and applies these groups
         if g.get('lang', 'ru_ru') == 'en_us':
             assert ns == 'prominence_quests', ns
             target = quest_en_out
         else:
-            target = langs[ns]
+            target = langs.setdefault(ns, {})  # a mod new in the base may have nothing else translated yet
         for k, v in d.items():
             if target.get(k) == v:
                 stale.append(f'{ns} {k}')
             target[k] = v
             stat['overrides'] += 1
 if stale:
-    print('overrides.json: %d stale (the build gives the same value), e.g. %s' % (len(stale), stale[:5]))
+    print('overrides.json: %d stale (the build gives the same value), e.g. %s' % (len(stale), stale if len(stale) <= 20 else stale[:5]))
 
 # every file of the pack: {path in the pack: bytes}
 files = {'pack.mcmeta': json.dumps({'pack': {'pack_format': 15, 'description': '§6Prominence II §f— русский перевод модов и квестов'}},

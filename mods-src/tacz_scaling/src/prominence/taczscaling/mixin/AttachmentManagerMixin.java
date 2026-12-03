@@ -10,7 +10,7 @@ import prominence.taczscaling.GunPerks;
 
 /**
  * AttachmentPropertyEvent has no shooter: remember who postChangeEvent is rebuilding the cache for. Wrapped in
- * try/finally (MixinExtras @WrapMethod, 0.5.5 ships with Fabric Loader 0.20.1), so an exception inside TACZ can't leave
+ * try/finally (MixinExtras @WrapMethod, 0.5.5 ships with Fabric Loader 0.19.5), so an exception inside TACZ can't leave
  * the shooter in the ThreadLocal; the previous value is put back, in case the call is nested.
  */
 @Mixin(value = AttachmentPropertyManager.class, remap = false)

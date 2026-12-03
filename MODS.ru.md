@@ -2,26 +2,26 @@
 
 [English](MODS.md) | **Русский**
 
-Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.1.9](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era); её моды сюда не входят.
+Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.1.10](https://modrinth.com/modpack/prominence-2-fabric/version/wBoOXWbr); её моды сюда не входят.
 
 ## Наши моды
 
 | Мод | Файл | Сторона |
 |---|---|---|
 | Prominence: Anvil prior-work cap | `prominence-anvil-1.0.1.jar` | client |
-| Prominence: Iris DH Projection Fix | `prominence-iris-dh-fix-1.0.0.jar` | client |
+| Prominence: Iris DH Projection Fix | `prominence-iris-dh-fix-1.1.0.jar` | client |
 | Prominence: Performance & Stability Fixes | `prominence-perf-fixes-1.5.3.jar` | client |
 | Prominence: Year-round Scarred Night | `prominence-seasonal-unlock-1.0.0.jar` | client |
 | Prominence: Smooth Frames | `prominence-smooth-1.5.2.jar` | client |
-| Prominence: TACZ RPG Scaling | `prominence-tacz-scaling-1.7.1.jar` | both |
-| Prominence: Tooltips | `prominence-tooltips-1.0.0.jar` | client |
+| Prominence: TACZ RPG Scaling | `prominence-tacz-scaling-1.8.0.jar` | both |
+| Prominence: Tooltips | `prominence-tooltips-1.0.1.jar` | client |
 | Prominence: Trims | `prominence-trims-1.0.0.jar` | both |
 
 Исходники — `mods-src/`, файлы — в Releases.
 
 ## Добавленные моды
 
-81 шт.
+80 шт.
 
 | Мод | Файл | Источник |
 |---|---|---|
@@ -51,7 +51,6 @@
 | [Dungeons and Taverns](https://modrinth.com/project/tpehi7ww) | `dungeons-and-taverns-3.0.3.f.jar` | Modrinth |
 | [Dungeons And Villages: Deeper and Darker](https://modrinth.com/project/dDLO8v94) | `DaV DeeperAndDarker 1.20.1.jar` | Modrinth |
 | [Dynamic FPS](https://modrinth.com/project/LQ3K71Q1) | `dynamic-fps-3.11.4+minecraft-1.20.0-fabric.jar` | Modrinth |
-| [Enhanced Block Entities](https://modrinth.com/project/OVuFYfre) | `enhancedblockentities-0.9+1.20.jar` | Modrinth |
 | [Elite X Quality Guns (TACZ)](https://modrinth.com/project/X4uLYuhT) | `Elite X Quality Guns Fabric Final v6.1 - 1.20.1.jar` | Modrinth |
 | [Enderman Overhaul](https://modrinth.com/project/Lq6ojcWv) | `endermanoverhaul-fabric-1.20.1-1.0.4.jar` | Modrinth |
 | [Enhanced Celestials 2: Default Lunar Events](https://modrinth.com/project/19P0GlZk) | `Enhanced-Celestials-2-Default-Lunar-Events-Fabric-1.20.1-1.0.0.7.jar` | Modrinth |
@@ -150,7 +149,7 @@
 | `inventorysorter` | Inventory Sorter: заменён Inventory Profiles Next |
 | `ktnilcks` | Item Locks: заменён Inventory Profiles Next |
 | `nightconfigfixes` | Night Config Fixes: несовместим с C2ME |
-| `betterbeds` | Better Beds: кровати рисует Enhanced Block Entities |
+| `betterbeds` | Better Beds: кровати рисует Optimized Block Entities (OBE, в сборке с 4.1.10) |
 | `thermoo` | Thermoo: остаток без зависящих модов, ломал Dynamic Resource Bars |
 | `unsafe-world-random-access-detector` | конфликт с C2ME |
 | `fzzy_config` | старая 0.7.0 из сборки; 0.7.7 ставит packwiz |
