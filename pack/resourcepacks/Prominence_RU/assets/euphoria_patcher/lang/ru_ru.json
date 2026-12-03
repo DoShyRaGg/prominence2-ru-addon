@@ -1,3 +1,7 @@
 {
- "euphoria_patcher.donation.line2.highlight": "Эйфория Патчи"
+ "euphoria_patcher.donation.line2.highlight": "Эйфория Патчи",
+ "euphoria_patcher.shader_error.copy": "Скопировать сведения",
+ "euphoria_patcher.shader_error.failed": "Шейдерпак не скомпилировался! Сообщите об ошибке разработчику шейдера. %s",
+ "euphoria_patcher.shader_error.report": "Сообщить разработчику шейдера: %s",
+ "euphoria_patcher.shader_error.report.link": "Сообщить в Discord"
 }

@@ -222,11 +222,13 @@ overrides = json.load(open(os.path.join(REPO_RP, 'overrides.json'), encoding='ut
 stale = []
 for g in overrides['groups']:
     for ns, d in g['set'].items():
+        if ns == 'prominence_addon':
+            continue  # skill-tree / menu keys: scripts/gen_addon_data.py owns that lang file and applies these groups
         if g.get('lang', 'ru_ru') == 'en_us':
             assert ns == 'prominence_quests', ns
             target = quest_en_out
         else:
-            target = langs[ns]
+            target = langs.setdefault(ns, {})  # a mod new in the base may have nothing else translated yet
         for k, v in d.items():
             if target.get(k) == v:
                 stale.append(f'{ns} {k}')

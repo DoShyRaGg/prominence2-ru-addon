@@ -6,9 +6,9 @@ import json
 import glob, os, shutil, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.1.9 + this addon (read only)
+MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.1.10 + this addon (read only)
 if not MC or not os.path.isdir(os.path.join(MC, 'mods')):
-    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.1.9 instance with the addon installed')
+    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.1.10 instance with the addon installed')
 LIBS = os.environ.get('PRISM_LIBRARIES') or os.path.abspath(os.path.join(MC, '..', '..', '..', 'libraries'))  # PrismLauncher/libraries
 JAVAC = os.environ.get('JAVAC', 'javac')
 _VER = json.load(open(os.path.join(HERE, 'resources', 'fabric.mod.json'), encoding='utf-8'))['version']
@@ -57,7 +57,7 @@ cp = [
 ]
 cp += nested(TACZ, ('',), tmp)
 cp += nested(newest(os.path.join(MC, 'mods', 'fabric-api-*.jar')), ('fabric-api-base', 'fabric-lifecycle-events-v1', 'fabric-item-api-v1', 'fabric-loot-api-v2', 'fabric-networking-api-v1'), tmp)
-# MixinExtras (@WrapMethod) ships inside Fabric Loader 0.20.1 as jar-in-jar
+# MixinExtras (@WrapMethod) ships inside Fabric Loader as jar-in-jar (0.5.5 in both 0.19.5 and 0.20.1)
 cp += nested(newest(os.path.join(LIBS, 'net', 'fabricmc', 'fabric-loader', '*', '*.jar')), ('mixinextras-fabric',), tmp)
 srcs = glob.glob(os.path.join(HERE, 'src', '**', '*.java'), recursive=True)
 

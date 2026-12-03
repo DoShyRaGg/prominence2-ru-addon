@@ -4,14 +4,14 @@
 
 **English** | [Русский](README.ru.md)
 
-An addon for the **Prominence II: Hasturian Era 4.1.9** modpack
+An addon for the **Prominence II: Hasturian Era 4.1.10** modpack
 ([CurseForge](https://www.curseforge.com/minecraft/modpacks/prominence-2-hasturian-era), [Modrinth](https://modrinth.com/modpack/prominence-2-fabric))
 in [Prism Launcher](https://prismlauncher.org/). It translates **the whole pack** into Russian — every mod, not only the quests and the interface —
 and adds performance fixes, about a hundred mods and new content.
 
 ## Install in 2 steps
 
-1. In [Prism Launcher](https://prismlauncher.org/) 9.0+, install **Prominence II: Hasturian Era 4.1.9** (Add Instance → Modrinth or CurseForge), start it once to the main menu, then **close Prism**.
+1. In [Prism Launcher](https://prismlauncher.org/) 9.0+, install **Prominence II: Hasturian Era 4.1.10** (Add Instance → Modrinth; the addon is checked against the Modrinth build, the CurseForge archive of the same version differs), start it once to the main menu, then **close Prism**.
 2. Download `prominence-addon.jar` from [Releases](../../releases) and open it with a double click in Explorer (not through Prism's Import): pick the instance and press **Install**.
 
 Then start the game. The first start downloads about 100 mods (1–2 GB) and takes longer. For Russian: Options → Language, then restart the game once.
@@ -136,7 +136,8 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 ## Requirements
 
 - Prism Launcher **9.0 or newer** (since 9.0 Prism downloads the right Java by itself; tested on 11.1).
-- Prominence II: Hasturian Era **4.1.9** (Minecraft 1.20.1, Fabric Loader 0.20.1).
+- Prominence II: Hasturian Era **4.1.10** (Minecraft 1.20.1, Fabric Loader 0.19.5).
+- Addon and pack versions: addon **1.0.0–1.2.x** is for Prominence II **4.1.9**, **1.3.0** and later for **4.1.10**. To stay on 4.1.9, pin the old release in the pre-launch command (Prism → Edit Instance → Settings → Custom commands): `--pack=https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/v1.2.2/pack/pack.toml`.
 - **Java:** everything works on Java 17, which Prism installs by itself; Java 21 with the ZGC garbage collector gives fewer stutters — how to switch is below.
 - **Shaders:** the addon downloads Solas, Photon and Bliss from their Modrinth pages and adds our settings files for them; the shaders themselves are not in this repository.
 - Memory for the game (Prism → Edit Instance → Settings → Java → Memory), the same minimum and maximum:
@@ -211,13 +212,13 @@ Chunky together with Distant Horizons and C2ME crashes the world on load, so Dis
 <details>
 <summary><b>Step by step</b> (the same 2 steps as at the top, with details)</summary>
 
-1. **Install Prominence II 4.1.9** in Prism: Add Instance → CurseForge or Modrinth → "Prominence II: Hasturian Era", version **4.1.9**. Start it once to the main menu, then close the game and **Prism**.
+1. **Install Prominence II 4.1.10** in Prism: Add Instance → Modrinth (the addon is checked against the Modrinth build) → "Prominence II: Hasturian Era", version **4.1.10**. Start it once to the main menu, then close the game and **Prism**.
    - With the Modrinth version you don't need to install the FTB mods (Quests, Library, Teams, XMod) by hand: the addon installs them.
 2. **Run the installer:** download `prominence-addon.jar` from the [Releases](../../releases) of this repository and open it with a double click.
    - The window finds Prism: the installed one (`%APPDATA%\PrismLauncher`), a portable one at the top of a drive (`D:\PrismLauncher`, `D:\Games\PrismLauncher`) or the one the jar lies in. Otherwise press **Choose the Prism folder…** and pick the folder with `prismlauncher.cfg`.
    - Pick the Prominence II instance and press **Install**. The installer copies itself into the instance's game folder and sets the pre-launch command (Edit Instance → Settings → Custom commands). The instance's settings before that are saved as `instance.cfg.prominence-backup`.
    - Prism must be closed: it keeps the instance settings in memory and would write the old ones back. The window checks it.
-   - An instance that is not 4.1.9, or one with its own pre-launch command, gets a warning first; an own command comes back when the addon is removed.
+   - An instance that is not 4.1.10, or one with its own pre-launch command, gets a warning first; an own command comes back when the addon is removed.
    - Open the jar from Explorer, not through Prism: Prism's Import takes only modpacks. The window is dark, English or Russian by the system language, with an RU / EN switch.
    - **An old Java opens jars** (often Java 8): the installer finds a Java 17 or newer on its own (Prism's, `JAVA_HOME`, the usual install folders) and restarts with it. If there is none at all, a window says where to get one (Prism: Settings → Java → Download Java, or adoptium.net).
    - **A double click opens nothing** (or opens an archive program): no Java is registered for `.jar` files. Put `install-prominence-addon.bat` from the same release next to the jar and run it: it finds Java 17 or newer (the one Prism downloaded or is set to use, then `JAVA_HOME`, then `PATH`) and opens the window with it. Windows may warn about an unknown publisher: More info → Run anyway. The file is short and readable in Notepad.
