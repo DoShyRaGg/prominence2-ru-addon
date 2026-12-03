@@ -285,12 +285,10 @@
    "set": {
     "prominent": {
      "item.prominent.ability.vaazkar.firestorm.desc2": "наносящим врагам поблизости урон огнём: 15% макс. здоровья + 50% силы огня каждые 0,5 с.",
-     "item.prominent.ability.vaazkar.firestorm.desc3": "Длится до 10 секунд, затем перезаряжается 10 секунд.",
      "item.prominent.ability.vaazkar.instant_flames.desc1": "После блока щитом Vaazkar окружите себя пламенем, наносящим",
      "item.prominent.ability.vaazkar.instant_flames.desc2": "врагам поблизости урон огнём: 10% макс. здоровья + 50% силы огня каждые 0,5 с.",
      "item.prominent.ability.vaazkar.instant_flames.desc4": "Длится до 10 секунд, затем перезаряжается 5 секунд.",
      "item.prominent.ability.vaazkar.protective_flames.desc2": "восстанавливая игрокам поблизости 5% вашего макс. здоровья каждую секунду.",
-     "item.prominent.ability.vaazkar.protective_flames.desc3": "Длится до 10 секунд, затем перезаряжается 10 секунд.",
      "item.prominent.ability.vaazkar.wall_of_flames.desc2": "наносящим врагам поблизости урон огнём: 10% макс. здоровья + 50% силы огня каждые 0,5 с.",
      "item.prominent.ability.vaazkar.wall_of_flames.desc3": "Длится 10 секунд, затем перезаряжается 10 секунд.",
      "tooltip.prominent.skellak_trade.confirm_smelt": "Это уничтожит %s вместе с вложенными в него очками навыков."
@@ -314,11 +312,8 @@
      "obe.config.category.advanced": "Дополнительно",
      "obe.config.category.block_entities": "Блоки-сущности",
      "obe.config.category.brushables": "Подозрительные блоки",
-     "obe.config.category.compatibility": "Совместимость",
      "obe.config.category.cushions": "Подушки",
-     "obe.config.category.entities": "Сущности",
      "obe.config.category.pipez_pipes": "Трубы Pipez",
-     "obe.config.category.settings": "Настройки",
      "obe.config.category.spawners": "Рассадники",
      "obe.config.category.vaults": "Хранилища",
      "obe.config.option.block_entity_render_distance": "Прорисовка блоков-сущностей",
@@ -337,7 +332,6 @@
     },
     "entity_model_features": {
      "entity_model_features.config.allowed_cem": "Разрешённые модели",
-     "entity_model_features.config.allowed_cem.all": "Все",
      "entity_model_features.config.allowed_cem.known_only": "Только известные (в основном ванилла / OptiFine)",
      "entity_model_features.config.allowed_cem.tooltip": "С какими моделями EMF будет пытаться работать. Это не идеально: некоторые моды используют ванильные id, и тут EMF мало что может сделать.",
      "entity_model_features.config.allowed_cem.unknown_only": "Только неизвестные (в основном из модов)",

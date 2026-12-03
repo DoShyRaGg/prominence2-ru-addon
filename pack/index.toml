@@ -1478,10 +1478,6 @@ file = "resourcepacks/Prominence_RU/assets/archon/patchouli_books/grimoire/ru_ru
 hash = "12010c8aff71dc1d9f7f0235fc5d11375826828b62ce87f8e92b09e5de41186e"
 
 [[files]]
-file = "resourcepacks/Prominence_RU/assets/arrp/lang/ru_ru.json"
-hash = "a12c8c54e4f8a9488e233a8cfc3b903eb2ed92730aa0878deb3e0908a85c603c"
-
-[[files]]
 file = "resourcepacks/Prominence_RU/assets/balm/lang/ru_ru.json"
 hash = "60ff39e529e43ab5fe6cad411698453d3f5555766addca4a870516b8703e0bf1"
 
@@ -1556,10 +1552,6 @@ hash = "c88b14f11a32e42ae3c28061457ed2a907c39a4491f9e8e427f57ad67f7e600b"
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/bettertrims/lang/ru_ru.json"
 hash = "2c0a724872db460147dd172aa59fe199331a0dfec9f8ee23178dc228d17a6048"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/bewitchment/lang/ru_ru.json"
-hash = "b2c07eedb35e53f78664b2c553b538188e267cb1aab7538774abd178a96de803"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/bhmenu/lang/ru_ru.json"
@@ -2466,16 +2458,12 @@ file = "resourcepacks/Prominence_RU/assets/endrem/lang/ru_ru.json"
 hash = "689be0cdf9c620f59a9b5f7921b1ec72278f93e869df9039af4951c9c8cbeefa"
 
 [[files]]
-file = "resourcepacks/Prominence_RU/assets/enhancedblockentities/lang/ru_ru.json"
-hash = "a2b2a8e6299f2cfca7a38bd355cb1e19f117df894be9284263efca405989124d"
-
-[[files]]
 file = "resourcepacks/Prominence_RU/assets/enhancedcelestials2core/lang/ru_ru.json"
 hash = "8093a89622e98b47923e9d39b032b9865d87fcbfdf62664dfd15111536efa9a0"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_model_features/lang/ru_ru.json"
-hash = "da3eb750b6fe8d137e9d30cfe9a35c9ecc8303cd34fb2d269dc85c007c0244b9"
+hash = "ddfd6bb73ee1a8a79ee61fe3433eb31693352175f710e118cf8c45c8a7e1f3c6"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_texture_features/lang/ru_ru.json"
@@ -2664,10 +2652,6 @@ hash = "75e17f97af30aff7c7e84c29603fe0ca22cf56fe28dc889a62a6c46e2e694ff9"
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/immersivelanterns/lang/ru_ru.json"
 hash = "bd95821d1205fad068ee5be314e83d794cbee758e1c4b63820b47a94e0f4d997"
-
-[[files]]
-file = "resourcepacks/Prominence_RU/assets/impersonate/lang/ru_ru.json"
-hash = "44cb1154a94aa862d9b482729b4b2323cf029dcc2e87f71f6e59e9ed921a067a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/inline/lang/ru_ru.json"
@@ -3071,7 +3055,7 @@ hash = "5e12477f5489ba3a8d02a905b178af350f42d2a8826a0190c048540e96a49f89"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/numismatic-overhaul/lang/ru_ru.json"
-hash = "b78206f5a0a5f6524e173a0ab0060a0f61614da3bfc464a8e5f38cb972daddfe"
+hash = "e8fdad50d3e311f31617566e8b2f835b36f179b20bc1122dc660fc0fb7507ae5"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/obe/lang/ru_ru.json"

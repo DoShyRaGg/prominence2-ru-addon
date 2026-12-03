@@ -235,7 +235,7 @@ for g in overrides['groups']:
             target[k] = v
             stat['overrides'] += 1
 if stale:
-    print('overrides.json: %d stale (the build gives the same value), e.g. %s' % (len(stale), stale[:5]))
+    print('overrides.json: %d stale (the build gives the same value), e.g. %s' % (len(stale), stale if len(stale) <= 20 else stale[:5]))
 
 # every file of the pack: {path in the pack: bytes}
 files = {'pack.mcmeta': json.dumps({'pack': {'pack_format': 15, 'description': '§6Prominence II §f— русский перевод модов и квестов'}},
