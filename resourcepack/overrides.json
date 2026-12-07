@@ -395,6 +395,141 @@
      "text.rpg-minibosses.lavos_horn_2": "Используйте, чтобы поглотить его силу"
     }
    }
+  },
+  {
+   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) now asks for 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.6097d20755c2": "§7Отверженные больше не роняют Рог Лавоса (Prominence 4.1.11), поэтому трофей теперь — сама охота: победите §e8 малых наёмников§7. Раньше рог был у каждого восьмого Отверженного."
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) now asks for 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
+   "lang": "en_us",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.6097d20755c2": "§7The Forsaken no longer drop Lavos' Horn (Prominence 4.1.11), so the trophy is the hunt itself: defeat §e8 Lesser Mercenaries§7. In the old days one Forsaken in eight carried a horn."
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: in-game strings of mods updated or added in that base (Building Wands 3.3, Just Enough Structures 1.3, Vaaz Trader Info, Dreadtide Restored) that neither our pack nor the mod translates; translated with AI assistance",
+   "set": {
+    "dreadtide_restored": {
+     "effect.dreadtide_restored.voidcaller_corruption": "Порча Зова Пустоты"
+    },
+    "justenoughstructures": {
+     "commands.justenoughstructures.reload.all": "Заново строим всё, что хранит Just Enough Structures, начиная с индекса добычи",
+     "commands.justenoughstructures.reload.done": "Индекс добычи построен заново",
+     "commands.justenoughstructures.reload.failed": "Не удалось заново построить индекс добычи. Причина — в логе",
+     "commands.justenoughstructures.reload.loot": "Заново строим индекс добычи и шансы добычи",
+     "commands.justenoughstructures.reload.waiting": "В Pack tools есть изменения, которые ждут /reload. Сначала выполните /reload — он заодно обновит индекс добычи",
+     "config.justenoughstructures.command_only": "Только командой",
+     "config.justenoughstructures.command_only.tooltip": "Ничего не добавляет в игру до /jes open: ни клавиши, ни вкладки просмотрщика рецептов, ни кнопок в окнах других модов. Изменения Pack tools всё равно применяются",
+     "screen.justenoughstructures.config": "%s: настройки",
+     "screen.justenoughstructures.config_failed": "%s: не удалось открыть настройки",
+     "screen.justenoughstructures.config_hint": "Большинство изменений действует только на новые чанки после перезагрузки мира",
+     "screen.justenoughstructures.editor.functions_ignored": "Игра не применяет функции к такой записи. Перенесите их на записи внутри или уберите.",
+     "screen.justenoughstructures.fly_hint": "Esc — выход, %s — движение, %s/%s — вверх/вниз, колесо — скорость",
+     "screen.justenoughstructures.fly_narration": "Полёт по строению. %s",
+     "screen.justenoughstructures.fly_off": "Пролететь насквозь",
+     "screen.justenoughstructures.fly_on": "Остановить полёт",
+     "screen.justenoughstructures.fly_shortcut": "Клавиша: F",
+     "screen.justenoughstructures.fly_speed": "Скорость ×%s",
+     "screen.justenoughstructures.locate_cooldown": "Найти следующее строение можно через %s с",
+     "screen.justenoughstructures.odds_worked_out": "Рассчитано по таблице добычи",
+     "screen.justenoughstructures.tip_kinds": "Выпадает как:",
+     "screen.justenoughstructures.tip_kinds_alike": "Выпадает одним из этих, каждый примерно %s:",
+     "screen.justenoughstructures.tip_kinds_group": "Каждый примерно %s:",
+     "screen.justenoughstructures.tip_kinds_with_alike": "Может выпасть вместе с этими, каждый примерно %s:",
+     "screen.justenoughstructures.unavailable.settings": "Настройки"
+    },
+    "vaaztraderinfo": {
+     "dialogue.guard.loc.beekeeper": "Пасечник",
+     "emi.vaaztraderinfo.adv.prominent.1000_years_later": "Вам, 1000 лет спустя",
+     "emi.vaaztraderinfo.adv.prominent.bosses.fallen_archmage": "Падший верховный маг",
+     "emi.vaaztraderinfo.adv.prominent.level_10": "Открытие дополнения: «Вторжение Пустоты»",
+     "emi.vaaztraderinfo.adv.prominent.level_50": "Открытие дополнения: «Эра Хастура»",
+     "emi.vaaztraderinfo.adv.prominent.voids_invasion.killed_eye": "Последний глаз",
+     "emi.vaaztraderinfo.advancement.have": "§aУ вас есть это достижение",
+     "emi.vaaztraderinfo.advancement.lack": "§cУ вас нет этого достижения",
+     "emi.vaaztraderinfo.advancement.unknown": "§7Неизвестно, есть ли это достижение",
+     "emi.vaaztraderinfo.era": "Место: %s",
+     "emi.vaaztraderinfo.era.past": "Вааз: прошлое",
+     "emi.vaaztraderinfo.era.present": "Вааз: настоящее",
+     "emi.vaaztraderinfo.location": "Место: %s (%s)",
+     "emi.vaaztraderinfo.requires": "Требуется: %s",
+     "emi.vaaztraderinfo.requires_quest": "Требуется: выполненный квест",
+     "emi.vaaztraderinfo.trader": "Торговец: %s",
+     "emi.vaaztraderinfo.unlock.generic": "Загляните к торговцам Вааза",
+     "emi.vaaztraderinfo.unlock.more": "%s и ещё %s",
+     "emi.vaaztraderinfo.unlock.title": "Новые товары в лавках Вааза",
+     "emi.vaaztraderinfo.waypoint": "Поставить метку",
+     "emi.vaaztraderinfo.waypoint.no_server": "На этом сервере не установлен Vaaz Trader Info",
+     "emi.vaaztraderinfo.waypoint.not_in_vaaz": "Отправьтесь в Вааз, чтобы получить метку к этому торговцу",
+     "emi.vaaztraderinfo.waypoint.tooltip": "Отмечает торговца так же, как это делают стражники"
+    },
+    "wands": {
+     "handbook.wands.anim_pause": "Нажмите, чтобы остановить анимацию",
+     "handbook.wands.anim_resume": "Нажмите, чтобы продолжить анимацию",
+     "handbook.wands.back": "Назад",
+     "handbook.wands.chapter.actions": "Действия и состояния",
+     "handbook.wands.chapter.config": "Настройки и советы",
+     "handbook.wands.chapter.controls": "Управление",
+     "handbook.wands.chapter.getting_started": "С чего начать",
+     "handbook.wands.chapter.items": "Предметы и хранение",
+     "handbook.wands.chapter.modes": "Режимы",
+     "handbook.wands.close_search": "Закрыть поиск",
+     "handbook.wands.next_page": "Следующая страница",
+     "handbook.wands.no_results": "Ничего не найдено.",
+     "handbook.wands.prev_page": "Предыдущая страница",
+     "handbook.wands.search": "Поиск (Ctrl+F)",
+     "handbook.wands.search_placeholder": "Поиск...",
+     "handbook.wands.search_title": "Поиск по справочнику",
+     "handbook.wands.unbound_tip": "Не назначено — задайте клавишу в «Управлении»",
+     "item.wands.blueprint": "Чертёж",
+     "item.wands.blueprint.empty": "Пустой чертёж",
+     "item.wands.gold_wand": "Золотая палочка",
+     "item.wands.wooden_wand": "Деревянная палочка",
+     "key.wands.blueprint": "Чертёж (нажатие: следующий, удержание: карусель, Shift: меню)",
+     "key.wands.handbook": "Открыть справочник",
+     "modmenu.descriptionTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
+     "modmenu.summaryTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
+     "option.wands.wooden_wand_durability": "Прочность деревянной палочки",
+     "option.wands.wooden_wand_limit": "Лимит деревянной палочки",
+     "screen.wands.blueprint.empty_hint": "Пустой чертёж (режим копирования + «Сохранить копию»)",
+     "screen.wands.blueprint.in_memory": "Скопированный буфер (в памяти)",
+     "screen.wands.blueprint.name_placeholder": "Название чертежа...",
+     "screen.wands.blueprint.save_copy": "Сохранить копию",
+     "screen.wands.blueprint_carousel.title": "Выбор чертежа",
+     "screen.wands.blueprint_selector.done": "Готово",
+     "screen.wands.blueprint_selector.save_to_selected": "Сохранить копию в выбранный",
+     "screen.wands.blueprint_selector.title": "Выбор чертежа / источника вставки",
+     "screen.wands.blueprints": "Чертежи...",
+     "screen.wands.handbook": "Справочник",
+     "screen.wands.rot_0": "0°",
+     "screen.wands.rot_180": "180°",
+     "screen.wands.rot_270": "270°",
+     "screen.wands.rot_90": "90°",
+     "tooltip.wands.blueprint.replacement_slot": "Нажмите блоком или Shift+клик из инвентаря, чтобы задать замену",
+     "tooltip.wands.blueprint.right_click_clear": "ПКМ, чтобы убрать замену",
+     "tooltip.wands.blueprint.save_copy": "Сохранить скопированные блоки",
+     "tooltip.wands.blueprint.save_copy_desc": "Перезаписать этот чертёж блоками из буфера копирования палочки",
+     "tooltip.wands.blueprints": "Открыть выбор чертежа: сменить активный или сохранить скопированные блоки",
+     "tooltip.wands.handbook": "Открыть встроенный справочник Building Wands",
+     "tooltip.wands.handbook_hint": "Нажмите [%s] — меню и справочник",
+     "tooltip.wands.handbook_mode": "Открыть страницу этого режима в справочнике",
+     "tooltip.wands.handbook_mode_title": "Справочник: %s",
+     "wands.history.blocks": " · блоков: %s",
+     "wands.history.other_world": " · Вернитесь в измерение, где использовали палочку",
+     "wands.history.skipped": " · пропущено: %s (изменены, защищены или не загружены)",
+     "wands.message.material_shortage": "Не хватает: %s — есть %s, нужно %s",
+     "wands.message.no_blueprints": "Нет чертежей и скопированных блоков",
+     "wands.message.tool_low_energy": "%s не хватает энергии, чтобы добыть следующий блок. Зарядите его, чтобы продолжить.",
+     "wands.message.unloaded_chunks": "Выделение заходит в незагруженные чанки"
+    }
+   }
   }
  ]
 }

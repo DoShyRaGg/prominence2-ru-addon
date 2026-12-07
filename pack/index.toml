@@ -24,7 +24,7 @@ hash = "cd7546069669f87529eb6a58949931648aec89058953db4dfc4b70ba78c71e75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pm_atlas.snbt"
-hash = "76dedf651f6e08283955052358b0fdfec26515f2f24023f15c4139e7f43e1692"
+hash = "5ee5085130fdfb8b8e031b21c232d9e674bd99848137d306aaa19b5c2b1085f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pm_bestiary.snbt"
@@ -1794,6 +1794,10 @@ file = "resourcepacks/Prominence_RU/assets/dragonfight/lang/ru_ru.json"
 hash = "43f5a5226fd26fda0495fc55fe22340a6a9f834737be67425eb3014705778af2"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/dreadtide_restored/lang/ru_ru.json"
+hash = "0fd942bbd63cb49f74168494c3c7b6a8207092760e1352973b060ed084dd127e"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/drippyloadingscreen/lang/ru_ru.json"
 hash = "f02c8e69cc3d29ae3e50d95723603e0431af3da747f62f4492e2ba52e30ee0b4"
 
@@ -2703,7 +2707,7 @@ hash = "9ef17a72d02e8b3aaade3043e8d9d75abbe8fdbf0baf82b29d010d43d24f41e5"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/justenoughstructures/lang/ru_ru.json"
-hash = "678723bc540e7a0de12c75dfad334db95252134dc21adb326de685b41da967b9"
+hash = "26ea6af8fe00454934451a4ff39d70ed17c4e6b8a7b087afd7e103a980a1271a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/justhammers/lang/ru_ru.json"
@@ -3159,11 +3163,11 @@ hash = "9856a79302eb38e60f5ccb3ddbe796253b0c296f77e119ad13b567caa04dd1d4"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
-hash = "d2ed8302830d58f88afdd2b417708fd30f218fbf61974c5379033aec39597437"
+hash = "0024de9d7424243566b09b6430cd0efe0064227dc4baac7b049fe2598ab40fb3"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "e157ddcd3754ba146b7c98e65eb383fb1ea68994868f989f21ba83b74d8231e2"
+hash = "182b84d3caa839969b8eef029a8e035e6d4980a41e8351bafdc033908befaf9e"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
@@ -3602,6 +3606,10 @@ file = "resourcepacks/Prominence_RU/assets/unrestrictedench/lang/ru_ru.json"
 hash = "e06a66291e8327d00d0ad200fac6e5973aade498bdbe71996ec4d58988e93ecf"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/vaaztraderinfo/lang/ru_ru.json"
+hash = "4984e734d6ab434c8dd9910cb7e4b2beb8e7ff164102fb5d3e589dde0b3596dc"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/veinmining/lang/ru_ru.json"
 hash = "34aa5ca6973053712eb0d968d1ab4f48f67f3ea3993fadf129e26a68752819be"
 
@@ -3619,7 +3627,7 @@ hash = "868ab26f341fff96b8d2f4d7bb22a1d397da9ee926eaaab475f3ac1f6d183bbb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/wands/lang/ru_ru.json"
-hash = "db8f38275e6e712ae51424ce38eac5e90997c34448436cf5295f3bd9f4b143a6"
+hash = "fc60839ca57a8f86a59dc33041bcfa22821bb1f2fd57d5401aa58512e4dd4ba7"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/weatherglass/lang/ru_ru.json"

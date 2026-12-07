@@ -319,8 +319,10 @@ notes = [
     Q('sn.mage', [kill(RB + 'archmage_fire', 'Forsaken Fire Mage', 'Отверженный маг огня')], [500], shape='pentagon',
       title=('&cForsaken Fire Mage', '&cОтверженный маг огня'), icon=RB + 'poster_mage', deps=['sn.lesser'],
       desc=[('&7Fragile, but burns everything around. Fire resistance potions turn this fight into a walk.', '&7Хрупкий, но сжигает всё вокруг. Зелье огнестойкости превращает этот бой в прогулку.')]),
-    Q('sn.horn', [item(RB + 'lavos_horn')], [300], title=('&6Lavos\' Horn', '&6Рог Лавоса'), icon=RB + 'lavos_horn', deps=['sn.lesser'],
-      desc=[('&7A rare trophy that any Forsaken can drop. Proof that you went down there - and came back.', '&7Редкий трофей, который может выпасть из любого Отверженного. Доказательство, что вы спустились туда — и вернулись.')]),
+    # 4.1.11: the RPG Minibosses fork drops no Lavos' Horn any more (lavosHornDropChance* = 0); same quest id, a kill task instead
+    Q('sn.horn', [kill(RB + 'minor_mercenary', 'Lesser Mercenary', 'Малый наёмник', 8)], [300], title=('&6Lavos\' Horn', '&6Рог Лавоса'), icon=RB + 'lavos_horn', deps=['sn.lesser'],
+      desc=[("&7The Forsaken no longer drop Lavos' Horn (Prominence 4.1.11), so the trophy is the hunt itself: defeat &e8 Lesser Mercenaries&7. In the old days one Forsaken in eight carried a horn.",
+             '&7Отверженные больше не роняют Рог Лавоса (Prominence 4.1.11), поэтому трофей теперь — сама охота: победите &e8 малых наёмников&7. Раньше рог был у каждого восьмого Отверженного.')]),
 ]
 
 chapter('mythic_mounts', EXPLORATION, 7, MM + 'summoning_staff', ('&6 Mythic Mounts', '&6 Мифические скакуны'), mounts, layout={'r1': 3.6},
