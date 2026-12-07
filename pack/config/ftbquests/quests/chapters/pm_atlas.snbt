@@ -899,7 +899,7 @@
 			dependencies: ["55D1BB42B397D27B"]
 			description: ["{prominence.quest.f21136743175}"]
 			hide_until_deps_visible: true
-			icon: "rpg-minibosses:juggernaut_head"
+			icon: "rpg-minibosses:poster_jugg"
 			id: "796824045F7678DB"
 			rewards: [
 				{
@@ -957,7 +957,7 @@
 			dependencies: ["55D1BB42B397D27B"]
 			description: ["{prominence.quest.3af005cd2d72}"]
 			hide_until_deps_visible: true
-			icon: "rpg-minibosses:trickster_head"
+			icon: "rpg-minibosses:poster_rogue"
 			id: "7A8B8D9632E6D188"
 			rewards: [
 				{

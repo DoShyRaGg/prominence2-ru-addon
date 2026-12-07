@@ -360,6 +360,41 @@
      "prominent.gui.cinder_trade.confirm.irreversible": "Этот обмен нельзя отменить."
     }
    }
+  },
+  {
+   "why": "Prominence 4.1.11: the new Christmas quest chapter (a_jolly_christmas) and the new Dreadtide ritual lines of main_story; keys are quests.py md5 of the English, translated with AI assistance",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.067185a69db8": " §bВесёлого Рождества!",
+     "prominence.quest.1bbb584097f7": "§7Надеемся, у вас нет аллергии на орехи!",
+     "prominence.quest.25d0ce7a3b0c": "Рождественский подарок — надежда новичка",
+     "prominence.quest.30e388cb0936": "Рождественский подарок — Гу'мас и имбирный пряник",
+     "prominence.quest.4757e749b54c": "С Рождеством!",
+     "prominence.quest.524048eccd17": "Победите Магуса, чтобы получить этот подарок",
+     "prominence.quest.5c84f4f7bff4": "Победите Гу'маса, чтобы получить этот подарок!",
+     "prominence.quest.61c1d8fe5e32": "Построить ритуал в Первородной бездне",
+     "prominence.quest.81f0cd1f267c": "Победите Конъюнктивиуса, чтобы получить этот подарок!",
+     "prominence.quest.95b51b9579e9": "Рождественская расплавленная звезда",
+     "prominence.quest.a1d195d55359": "Ты это заслужил, дружище!",
+     "prominence.quest.ce823de101ba": "Рождественский подарок — щупальце под омелой",
+     "prominence.quest.d12ad9ed438a": "Создать Прилив ужаса и взять его в руку ",
+     "prominence.quest.e0bad53cb520": "Победите одного из двух первых боссов, чтобы получить это!",
+     "prominence.quest.e1cd322cf3c7": "§7Команда Prominence благодарит вас за игру в сборку. Желаем весёлого Рождества и отличного завершения года!",
+     "prominence.quest.e800f6ca3d47": "Рождественский подарок — весёлый Магус",
+     "prominence.quest.edc1539047a2": "§6Пока ты этим занимаешься, я поищу ещё сведений о ритуале. Только берегись, не сойди с ума: пути назад не будет», §e§o— сказал С'келлак.",
+     "prominence.quest.f2bc217f3298": "Рождественский подарок — первый бой с боссом"
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: strings the RPG Minibosses fork (Anarchy Minibosses For Prominence) added; the fork ships no Russian",
+   "set": {
+    "rpg-minibosses": {
+     "entity.rpg-minibosses.trap": "Ловушка наёмника",
+     "text.rpg-minibosses.lavos_horn": "Сила рога вливается в вас",
+     "text.rpg-minibosses.lavos_horn_2": "Используйте, чтобы поглотить его силу"
+    }
+   }
   }
  ]
 }

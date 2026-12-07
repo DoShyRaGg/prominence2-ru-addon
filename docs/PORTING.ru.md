@@ -36,11 +36,18 @@ python scripts/port/diff_base.py REF/Prominence_v<старая>.mrpack REF/Promi
 
 ## 4. Новые строки
 
-У тестового инстанса новой базы (шаг 5) новые jar. `newstrings` (пока в рабочей папке, перенести сюда) показывает строки, новые или изменённые в обновлённых jar; переводить только то, чего нет в самом моде (многие моды несут свой `ru_ru.json`), — в `overrides.json`.
+У тестового инстанса новой базы новые jar:
+
+```
+python scripts/port/make_test_instance.py <имя> --mrpack REF/Prominence_v<новая>.mrpack --prism <папка Prism> --launcher build/libs/prominence-addon.jar --pack http://localhost:8765/pack.toml
+python scripts/port/new_strings.py INST/mods <папка Prism>/instances/<имя>/minecraft/mods --ru pack/resourcepacks/Prominence_RU --skip <modid из remove-list>
+```
+
+`new_strings.py` показывает строки, новые или изменённые в обновлённых jar, которых нет ни в нашем паке, ни в собственном `ru_ru.json` мода; их — в `overrides.json`. Новый или изменённый текст квестов: прогнать копию новых глав через `quests.py` во временной папке и перевести новые ключи (`prominence_quests` в `overrides.json`).
 
 ## 5. Тесты
 
-- Свежий инстанс новой базы плюс аддон с локального `packwiz serve`: главное меню на английском и на русском. Для Java 21 Prism нужен `IgnoreJavaCompatibility=true`.
+- Свежий инстанс новой базы (`make_test_instance.py`) плюс аддон с локального `packwiz serve`: главное меню на английском и на русском. Скрипт ставит `IgnoreJavaCompatibility=true`: без него Prism молча не запускает Java 21.
 - Обновление игрока: инстанс на старой базе + последний релиз, база обновлена так, как это делает Prism, затем новый аддон: убранные моды уходят, remove-list держит свои моды выключенными.
 - Проверка в мире человеком, если менялся рендер (4.1.10: сундуки, кровати, таблички, колокола).
 

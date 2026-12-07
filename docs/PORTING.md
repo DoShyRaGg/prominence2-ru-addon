@@ -36,11 +36,18 @@ python scripts/port/diff_base.py REF/Prominence_v<old>.mrpack REF/Prominence_v<n
 
 ## 4. New strings
 
-A test instance of the new base (step 5) has the new jars. `newstrings` (in the work folder, to move here) lists strings new or changed in updated jars; translate only what the mod does not translate itself (many mods ship their own `ru_ru.json`), into `overrides.json`.
+A test instance of the new base has the new jars:
+
+```
+python scripts/port/make_test_instance.py <name> --mrpack REF/Prominence_v<new>.mrpack --prism <Prism folder> --launcher build/libs/prominence-addon.jar --pack http://localhost:8765/pack.toml
+python scripts/port/new_strings.py INST/mods <Prism folder>/instances/<name>/minecraft/mods --ru pack/resourcepacks/Prominence_RU --skip <remove-list mod ids>
+```
+
+`new_strings.py` lists strings new or changed in updated jars that neither our pack nor the mod's own `ru_ru.json` translates; those go into `overrides.json`. New or changed quest text: key a copy of the new chapters with `quests.py` in a temp folder and translate the new keys (`prominence_quests` in `overrides.json`).
 
 ## 5. Tests
 
-- A fresh instance of the new base plus the addon from a local `packwiz serve`: main menu in English and in Russian. Prism needs `IgnoreJavaCompatibility=true` for Java 21.
+- A fresh instance of the new base (`make_test_instance.py`) plus the addon from a local `packwiz serve`: main menu in English and in Russian. The script sets `IgnoreJavaCompatibility=true`: without it Prism silently refuses Java 21.
 - A player's update: an instance on the old base + the last release, the base updated as Prism does it, then the new addon: removed mods leave, the remove-list keeps its mods out.
 - A world check by a person when rendering changed (4.1.10: chests, beds, signs, bells).
 
