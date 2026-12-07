@@ -710,7 +710,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-smooth.pw.toml"
-hash = "3355aba18f078af67dd0dcf4235fc9a827bced1684674985f2de2eca427a66c7"
+hash = "f5b0f1a827c97817383a0116f9b495cdd62d07c0aab30bfc06fcc121caf1a2ad"
 metafile = true
 
 [[files]]
@@ -890,7 +890,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "8e89e0d69f989607815a006a21945f935c2a50b8ee164d0029efc4ead9e2202e"
+hash = "fa6d5a37c6cf77d093a4d8efbf6668f7f8775a61eac057518fec7ddc895efa7e"
 metafile = true
 
 [[files]]
