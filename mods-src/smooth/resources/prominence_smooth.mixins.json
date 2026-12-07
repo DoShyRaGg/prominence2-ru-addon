@@ -4,7 +4,7 @@
   "package": "prominence.smooth.mixin",
   "compatibilityLevel": "JAVA_17",
   "mixins": ["ServerTickMixin", "ServerStopMixin", "SavedDataMixin", "BlockswapRetrogenMixin", "IdListMixin", "DhNoWorldGenMixin"],
-  "client": ["ClientFrameMixin", "WorldReloadMixin", "SeasonReloadMixin", "PauseSaveMixin", "AmbientRebuildMixin", "FtbMinimapMixin", "SeasonColorMixin", "ParticleRainBiomeMixin", "IrisBlockIdMixin", "AmbientCatchUpMixin", "ParticleRainPrecipMixin", "SeasonRainAtMixin", "ViewportGuardMixin", "WorldViewportScopeMixin", "FramebufferClearMixin", "EstrogenViewportMixin", "SpriteContentsAccessor", "XaeroColourMixin", "GgtuViewportMixin"],
+  "client": ["ClientFrameMixin", "WorldReloadMixin", "SeasonReloadMixin", "PauseSaveMixin", "AmbientRebuildMixin", "FtbMinimapMixin", "SeasonColorMixin", "ParticleRainBiomeMixin", "IrisBlockIdMixin", "AmbientCatchUpMixin", "ParticleRainPrecipMixin", "SeasonRainAtMixin", "ViewportGuardMixin", "WorldViewportScopeMixin", "FramebufferClearMixin", "EstrogenViewportMixin", "SpriteContentsAccessor", "XaeroColourMixin", "GgtuViewportMixin", "GgtuMotionThreadMixin"],
   "injectors": {
     "defaultRequire": 0
   }
