@@ -2666,6 +2666,10 @@ file = "resourcepacks/Prominence_RU/assets/integrated_stronghold/lang/ru_ru.json
 hash = "398d9149bdcb61b65241ccaaf6aa4f52f8979b5f278b08ca16af5bc61c8ba5af"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/integrated_villages/lang/ru_ru.json"
+hash = "6c4c2e5f2250cf504593c9901b2511ff1f9da9f7647abe6b9e52ced8f08a80f1"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/inventoryprofilesnext/lang/ru_ru.json"
 hash = "3185bad7111aeb0dcd30132b553eb250c367d06e205b72bbfafffb694e9c6618"
 
