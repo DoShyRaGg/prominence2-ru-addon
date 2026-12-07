@@ -25,7 +25,7 @@ import java.util.concurrent.TimeUnit;
  * --rollback / --uninstall / --reapply / --enable / --status (packwiz is skipped for those).
  */
 public final class Launcher {
-    static final String VERSION = "1.1.1";
+    static final String VERSION = "1.1.2";
     private static Path log;
 
     public static void main(String[] args) {

@@ -1,0 +1,79 @@
+"""bump_base.py: the addon's base version in every place that names it (step 3.2 of docs/PORTING.md).
+
+  python scripts/port/bump_base.py --old 4.1.10 --new 4.1.11 --id <Modrinth version id> --addon 1.4.0 --last v1.3.1 [--go]
+
+- README.md / README.ru.md: the base in the intro, install steps and requirements; the version line gets
+  "<addon series of OLD> for OLD, <addon> and later for NEW", and the pin list gets "<last> for OLD"
+- docs/CHANGES(.ru).md title, MODS generator link (Modrinth version page), remove-list comments, BASE_VERSION of the
+  installer, the build.py / gen_*.py usage notes
+Dry run by default (prints what changes). Run scripts/gen_mods_md.py afterwards."""
+import argparse, os, re, sys
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+PLAIN = ['docs/CHANGES.md', 'docs/CHANGES.ru.md', 'pack/prominence-addon/remove-list.json', 'scripts/gen_addon_data.py', 'scripts/gen_keys.py',
+         'scripts/addon-tool/launcher/src/prominence/addon/Prism.java'] + ['mods-src/%s/build.py' % m for m in (
+          'anvil', 'iris_dh_fix', 'perf_fixes', 'seasonal_unlock', 'smooth', 'tacz_scaling', 'tooltips', 'trims')]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    for x in ('--old', '--new', '--id', '--addon', '--last'):
+        ap.add_argument(x, required=True)
+    ap.add_argument('--go', action='store_true')
+    a = ap.parse_args()
+    sys.stdout.reconfigure(encoding='utf-8')
+    O, N = re.escape(a.old), a.new
+    series = lambda v: '.'.join(v.lstrip('v').split('.')[:2]) + '.x'
+    changes = {}
+
+    def sub(rel, fn):
+        p = os.path.join(ROOT, rel)
+        raw = open(p, 'rb').read().decode('utf-8')
+        new = fn(raw)
+        if new != raw:
+            changes[rel] = (raw, new)
+
+    # plain files: the old base number where it stands as a version (not inside a longer number)
+    for rel in PLAIN:
+        sub(rel, lambda t: re.sub(r'(?<![\d.])%s(?![\d])' % O, N, t)
+            .replace('(OBE, в сборке с %s)' % N, '(OBE, в сборке с 4.1.10)').replace('(OBE, in the pack since %s)' % N, '(OBE, in the pack since 4.1.10)'))
+    sub('scripts/gen_mods_md.py', lambda t: re.sub(r'\[Prominence II: Hasturian Era %s\]\(https://modrinth\.com/modpack/prominence-2-fabric/version/[A-Za-z0-9]+\)' % O,
+                                                    '[Prominence II: Hasturian Era %s](https://modrinth.com/modpack/prominence-2-fabric/version/%s)' % (N, a.id), t))
+
+    def readme(t, ru):
+        lines = t.split('\n')
+        out = []
+        for l in lines:
+            if l.startswith('- Addon and pack versions:') or l.startswith('- Версии аддона и сборки:'):
+                if ru:
+                    l = re.sub(r'\*\*([\d.]+)\*\* и новее — для \*\*%s\*\*' % O,
+                               lambda m: '**%s** — для **%s**, **%s** и новее — для **%s**' % (series(m.group(1)), a.old, a.addon, N), l)
+                    l = re.sub(r'\(([^()]*v[\d.]+ для [\d.]+)\)\.$', lambda m: '(%s, %s для %s).' % (m.group(1), a.last, a.old), l)
+                else:
+                    l = re.sub(r'\*\*([\d.]+)\*\* and later for \*\*%s\*\*' % O,
+                               lambda m: '**%s** for **%s**, **%s** and later for **%s**' % (series(m.group(1)), a.old, a.addon, N), l)
+                    l = re.sub(r'\(([^()]*v[\d.]+ for [\d.]+)\)\.$', lambda m: '(%s, %s for %s).' % (m.group(1), a.last, a.old), l)
+            else:
+                l = re.sub(r'(?<![\d.])%s(?![\d])' % O, N, l)
+            out.append(l)
+        return '\n'.join(out)
+    sub('README.md', lambda t: readme(t, False))
+    sub('README.ru.md', lambda t: readme(t, True))
+
+    for rel, (raw, new) in changes.items():
+        ol, nl = raw.split('\n'), new.split('\n')
+        print('== %s' % rel)
+        for x, y in zip(ol, nl):
+            if x != y:
+                print('  - ' + x.strip()[:150])
+                print('  + ' + y.strip()[:150])
+    if a.go:
+        for rel, (raw, new) in changes.items():
+            open(os.path.join(ROOT, rel), 'wb').write(new.encode('utf-8'))
+        print('written: %d files' % len(changes))
+    else:
+        print('DRY RUN: %d files (add --go)' % len(changes))
+
+
+if __name__ == '__main__':
+    main()

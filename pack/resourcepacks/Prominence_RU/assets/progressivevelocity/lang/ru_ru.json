@@ -28,7 +28,7 @@
  "progressivevelocity.transfer.controls": "Esc, чтобы отменить подготовку",
  "progressivevelocity.transfer.destination": "Присоединение %s",
  "progressivevelocity.transfer.entering": "Загрузка мира назначения",
- "progressivevelocity.transfer.failed": "Не удалось связаться с сервером. Вы все еще находитесь в хабе.",
+ "progressivevelocity.transfer.failed": "Не удалось связаться с сервером. Вы остаётесь на текущем сервере.",
  "progressivevelocity.transfer.handoff": "Переключение регионального прокси",
  "progressivevelocity.transfer.returning": "Соединение с местом назначения не удалось. Повторное присоединение к вашему хабу.",
  "progressivevelocity.transfer.returning.title": "Возвращаемся в хаб",

@@ -899,7 +899,7 @@
 			dependencies: ["55D1BB42B397D27B"]
 			description: ["{prominence.quest.f21136743175}"]
 			hide_until_deps_visible: true
-			icon: "rpg-minibosses:juggernaut_head"
+			icon: "rpg-minibosses:poster_jugg"
 			id: "796824045F7678DB"
 			rewards: [
 				{
@@ -957,7 +957,7 @@
 			dependencies: ["55D1BB42B397D27B"]
 			description: ["{prominence.quest.3af005cd2d72}"]
 			hide_until_deps_visible: true
-			icon: "rpg-minibosses:trickster_head"
+			icon: "rpg-minibosses:poster_rogue"
 			id: "7A8B8D9632E6D188"
 			rewards: [
 				{
@@ -1042,7 +1042,7 @@
 		}
 		{
 			dependencies: ["55D1BB42B397D27B"]
-			description: ["{prominence.quest.8df1e31a68d4}"]
+			description: ["{prominence.quest.6097d20755c2}"]
 			hide_until_deps_visible: true
 			icon: {
 				Count: 1
@@ -1063,18 +1063,14 @@
 			subtitle: "{prominence.quest.955003135088}"
 			tasks: [
 				{
+					entity: "rpg-minibosses:minor_mercenary"
 					id: "533C3AC33C129BFE"
-					item: {
-						Count: 1
-						id: "rpg-minibosses:lavos_horn"
-						tag: {
-							Damage: 0
-						}
-					}
-					type: "item"
+					title: "{prominence.quest.13196a217d13}"
+					type: "kill"
+					value: 8L
 				}
 			]
-			title: "{prominence.quest.035f5648f05e}"
+			title: "{prominence.quest.5863bf976aa8}"
 			x: -3.13d
 			y: 29.78d
 		}

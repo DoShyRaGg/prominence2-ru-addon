@@ -360,6 +360,174 @@
      "prominent.gui.cinder_trade.confirm.irreversible": "Этот обмен нельзя отменить."
     }
    }
+  },
+  {
+   "why": "Prominence 4.1.11: the new Christmas quest chapter (a_jolly_christmas) and the new Dreadtide ritual lines of main_story; keys are quests.py md5 of the English, translated with AI assistance",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.067185a69db8": " §bВесёлого Рождества!",
+     "prominence.quest.1bbb584097f7": "§7Надеемся, у вас нет аллергии на орехи!",
+     "prominence.quest.25d0ce7a3b0c": "Рождественский подарок — надежда новичка",
+     "prominence.quest.30e388cb0936": "Рождественский подарок — Гу'мас и имбирный пряник",
+     "prominence.quest.4757e749b54c": "С Рождеством!",
+     "prominence.quest.524048eccd17": "Победите Магуса, чтобы получить этот подарок",
+     "prominence.quest.5c84f4f7bff4": "Победите Гу'маса, чтобы получить этот подарок!",
+     "prominence.quest.61c1d8fe5e32": "Построить ритуал в Первородной бездне",
+     "prominence.quest.81f0cd1f267c": "Победите Конъюнктивиуса, чтобы получить этот подарок!",
+     "prominence.quest.95b51b9579e9": "Рождественская расплавленная звезда",
+     "prominence.quest.a1d195d55359": "Ты это заслужил, дружище!",
+     "prominence.quest.ce823de101ba": "Рождественский подарок — щупальце под омелой",
+     "prominence.quest.d12ad9ed438a": "Создать Прилив ужаса и взять его в руку ",
+     "prominence.quest.e0bad53cb520": "Победите одного из двух первых боссов, чтобы получить это!",
+     "prominence.quest.e1cd322cf3c7": "§7Команда Prominence благодарит вас за игру в сборку. Желаем весёлого Рождества и отличного завершения года!",
+     "prominence.quest.e800f6ca3d47": "Рождественский подарок — весёлый Магус",
+     "prominence.quest.edc1539047a2": "§6Пока ты этим занимаешься, я поищу ещё сведений о ритуале. Только берегись, не сойди с ума: пути назад не будет», §e§o— сказал С'келлак.",
+     "prominence.quest.f2bc217f3298": "Рождественский подарок — первый бой с боссом"
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: strings the RPG Minibosses fork (Anarchy Minibosses For Prominence) added; the fork ships no Russian",
+   "set": {
+    "rpg-minibosses": {
+     "entity.rpg-minibosses.trap": "Ловушка наёмника",
+     "text.rpg-minibosses.lavos_horn": "Сила рога вливается в вас",
+     "text.rpg-minibosses.lavos_horn_2": "Используйте, чтобы поглотить его силу"
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: in-game strings of mods updated or added in that base (Building Wands 3.3, Just Enough Structures 1.3, Vaaz Trader Info, Dreadtide Restored) that neither our pack nor the mod translates; translated with AI assistance",
+   "set": {
+    "dreadtide_restored": {
+     "effect.dreadtide_restored.voidcaller_corruption": "Порча Зова Пустоты"
+    },
+    "justenoughstructures": {
+     "commands.justenoughstructures.reload.all": "Заново строим всё, что хранит Just Enough Structures, начиная с индекса добычи",
+     "commands.justenoughstructures.reload.done": "Индекс добычи построен заново",
+     "commands.justenoughstructures.reload.failed": "Не удалось заново построить индекс добычи. Причина — в логе",
+     "commands.justenoughstructures.reload.loot": "Заново строим индекс добычи и шансы добычи",
+     "commands.justenoughstructures.reload.waiting": "В Pack tools есть изменения, которые ждут /reload. Сначала выполните /reload — он заодно обновит индекс добычи",
+     "config.justenoughstructures.command_only": "Только командой",
+     "config.justenoughstructures.command_only.tooltip": "Ничего не добавляет в игру до /jes open: ни клавиши, ни вкладки просмотрщика рецептов, ни кнопок в окнах других модов. Изменения Pack tools всё равно применяются",
+     "screen.justenoughstructures.config": "%s: настройки",
+     "screen.justenoughstructures.config_failed": "%s: не удалось открыть настройки",
+     "screen.justenoughstructures.config_hint": "Большинство изменений действует только на новые чанки после перезагрузки мира",
+     "screen.justenoughstructures.editor.functions_ignored": "Игра не применяет функции к такой записи. Перенесите их на записи внутри или уберите.",
+     "screen.justenoughstructures.fly_hint": "Esc — выход, %s — движение, %s/%s — вверх/вниз, колесо — скорость",
+     "screen.justenoughstructures.fly_narration": "Полёт по строению. %s",
+     "screen.justenoughstructures.fly_off": "Пролететь насквозь",
+     "screen.justenoughstructures.fly_on": "Остановить полёт",
+     "screen.justenoughstructures.fly_shortcut": "Клавиша: F",
+     "screen.justenoughstructures.fly_speed": "Скорость ×%s",
+     "screen.justenoughstructures.locate_cooldown": "Найти следующее строение можно через %s с",
+     "screen.justenoughstructures.odds_worked_out": "Рассчитано по таблице добычи",
+     "screen.justenoughstructures.tip_kinds": "Выпадает как:",
+     "screen.justenoughstructures.tip_kinds_alike": "Выпадает одним из этих, каждый примерно %s:",
+     "screen.justenoughstructures.tip_kinds_group": "Каждый примерно %s:",
+     "screen.justenoughstructures.tip_kinds_with_alike": "Может выпасть вместе с этими, каждый примерно %s:"
+    },
+    "vaaztraderinfo": {
+     "dialogue.guard.loc.beekeeper": "Пасечник",
+     "emi.vaaztraderinfo.adv.prominent.level_10": "Открытие дополнения: «Вторжение Пустоты»",
+     "emi.vaaztraderinfo.adv.prominent.level_50": "Открытие дополнения: «Эра Хастура»",
+     "emi.vaaztraderinfo.advancement.have": "§aУ вас есть это достижение",
+     "emi.vaaztraderinfo.advancement.lack": "§cУ вас нет этого достижения",
+     "emi.vaaztraderinfo.advancement.unknown": "§7Неизвестно, есть ли это достижение",
+     "emi.vaaztraderinfo.era": "Место: %s",
+     "emi.vaaztraderinfo.era.past": "Вааз: прошлое",
+     "emi.vaaztraderinfo.era.present": "Вааз: настоящее",
+     "emi.vaaztraderinfo.location": "Место: %s (%s)",
+     "emi.vaaztraderinfo.requires_quest": "Требуется: выполненный квест",
+     "emi.vaaztraderinfo.trader": "Торговец: %s",
+     "emi.vaaztraderinfo.unlock.generic": "Загляните к торговцам Вааза",
+     "emi.vaaztraderinfo.unlock.more": "%s и ещё %s",
+     "emi.vaaztraderinfo.unlock.title": "Новые товары в лавках Вааза",
+     "emi.vaaztraderinfo.waypoint": "Поставить метку",
+     "emi.vaaztraderinfo.waypoint.no_server": "На этом сервере не установлен Vaaz Trader Info",
+     "emi.vaaztraderinfo.waypoint.not_in_vaaz": "Отправьтесь в Вааз, чтобы получить метку к этому торговцу",
+     "emi.vaaztraderinfo.waypoint.tooltip": "Отмечает торговца так же, как это делают стражники"
+    },
+    "wands": {
+     "handbook.wands.anim_pause": "Нажмите, чтобы остановить анимацию",
+     "handbook.wands.anim_resume": "Нажмите, чтобы продолжить анимацию",
+     "handbook.wands.chapter.actions": "Действия и состояния",
+     "handbook.wands.chapter.config": "Настройки и советы",
+     "handbook.wands.chapter.controls": "Управление",
+     "handbook.wands.chapter.getting_started": "С чего начать",
+     "handbook.wands.chapter.items": "Предметы и хранение",
+     "handbook.wands.chapter.modes": "Режимы",
+     "handbook.wands.close_search": "Закрыть поиск",
+     "handbook.wands.no_results": "Ничего не найдено.",
+     "handbook.wands.search": "Поиск (Ctrl+F)",
+     "handbook.wands.search_placeholder": "Поиск...",
+     "handbook.wands.search_title": "Поиск по справочнику",
+     "handbook.wands.unbound_tip": "Не назначено — задайте клавишу в «Управлении»",
+     "item.wands.blueprint.empty": "Пустой чертёж",
+     "item.wands.gold_wand": "Золотая палочка",
+     "item.wands.wooden_wand": "Деревянная палочка",
+     "key.wands.blueprint": "Чертёж (нажатие: следующий, удержание: карусель, Shift: меню)",
+     "key.wands.handbook": "Открыть справочник",
+     "modmenu.descriptionTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
+     "modmenu.summaryTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
+     "option.wands.wooden_wand_durability": "Прочность деревянной палочки",
+     "option.wands.wooden_wand_limit": "Лимит деревянной палочки",
+     "screen.wands.blueprint.empty_hint": "Пустой чертёж (режим копирования + «Сохранить копию»)",
+     "screen.wands.blueprint.in_memory": "Скопированный буфер (в памяти)",
+     "screen.wands.blueprint.name_placeholder": "Название чертежа...",
+     "screen.wands.blueprint.save_copy": "Сохранить копию",
+     "screen.wands.blueprint_carousel.title": "Выбор чертежа",
+     "screen.wands.blueprint_selector.save_to_selected": "Сохранить копию в выбранный",
+     "screen.wands.blueprint_selector.title": "Выбор чертежа / источника вставки",
+     "screen.wands.blueprints": "Чертежи...",
+     "screen.wands.rot_0": "0°",
+     "screen.wands.rot_180": "180°",
+     "screen.wands.rot_270": "270°",
+     "screen.wands.rot_90": "90°",
+     "tooltip.wands.blueprint.replacement_slot": "Нажмите блоком или Shift+клик из инвентаря, чтобы задать замену",
+     "tooltip.wands.blueprint.right_click_clear": "ПКМ, чтобы убрать замену",
+     "tooltip.wands.blueprint.save_copy": "Сохранить скопированные блоки",
+     "tooltip.wands.blueprint.save_copy_desc": "Перезаписать этот чертёж блоками из буфера копирования палочки",
+     "tooltip.wands.blueprints": "Открыть выбор чертежа: сменить активный или сохранить скопированные блоки",
+     "tooltip.wands.handbook": "Открыть встроенный справочник Building Wands",
+     "tooltip.wands.handbook_hint": "Нажмите [%s] — меню и справочник",
+     "tooltip.wands.handbook_mode": "Открыть страницу этого режима в справочнике",
+     "tooltip.wands.handbook_mode_title": "Справочник: %s",
+     "wands.history.blocks": " · блоков: %s",
+     "wands.history.other_world": " · Вернитесь в измерение, где использовали палочку",
+     "wands.history.skipped": " · пропущено: %s (изменены, защищены или не загружены)",
+     "wands.message.material_shortage": "Не хватает: %s — есть %s, нужно %s",
+     "wands.message.no_blueprints": "Нет чертежей и скопированных блоков",
+     "wands.message.tool_low_energy": "%s не хватает энергии, чтобы добыть следующий блок. Зарядите его, чтобы продолжить.",
+     "wands.message.unloaded_chunks": "Выделение заходит в незагруженные чанки"
+    }
+   }
+  },
+  {
+   "why": "Building Wands 3.3 (Prominence 4.1.11) ships mojibake English (\"â€”\", \"Â°\"), so the dictionaries keyed by the English text no longer find our Russian for these 9 strings: kept by hand; the mod name stays English (key category, Mod Menu)",
+   "set": {
+    "wands": {
+     "key.category.wands.wands": "Building Wands",
+     "modmenu.nameTranslation.wands": "Building Wands",
+     "tooltip.wands.area_rot_180": "Повернуть весь узор на 180°",
+     "tooltip.wands.area_rot_270": "Повернуть весь узор на 270° по часовой",
+     "tooltip.wands.area_rot_90": "Повернуть весь узор на 90° по часовой",
+     "tooltip.wands.block_facing.180": "Поворачивать каждый блок на 180°",
+     "tooltip.wands.block_facing.270": "Поворачивать каждый блок на 270° по часовой",
+     "tooltip.wands.block_facing.90": "Поворачивать каждый блок на 90° по часовой",
+     "wands.message.damaged_tool": "Инструмент почти сломан — Замените инструмент в палочке [%s]",
+     "wands.message.no_tool": "Нет инструмента — добавьте инструмент в палочку [%s]",
+     "wands.message.wrong_tool": "Неправильный инструмент — добавьте %1$s к палочке [%2$s]"
+    }
+   }
+  },
+  {
+   "why": "Prominence 4.1.11: Progressive Velocity changed this message (\"still in the hub\" -> \"still on your current server\")",
+   "set": {
+    "progressivevelocity": {
+     "progressivevelocity.transfer.failed": "Не удалось связаться с сервером. Вы остаётесь на текущем сервере."
+    }
+   }
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
-  "_comment": "Моды базовой сборки Prominence II 4.1.10, которые аддон убирает. Скрипт pre-launch переносит jar с этим modid (из fabric.mod.json) в mods-disabled/, если файл не установлен самим packwiz (packwiz.json). Ничего не удаляет; повторный запуск безопасен.",
+  "_comment": "Моды базовой сборки Prominence II 4.1.11, которые аддон убирает. Скрипт pre-launch переносит jar с этим modid (из fabric.mod.json) в mods-disabled/, если файл не установлен самим packwiz (packwiz.json). Ничего не удаляет; повторный запуск безопасен.",
   "remove": [
     {
       "modid": "skinlayers3d",
@@ -47,5 +47,5 @@
       "reason_en": "the old 0.7.0 of the base pack; packwiz installs 0.7.7"
     }
   ],
-  "_comment_en": "Mods of the base Prominence II 4.1.10 the addon removes. The pre-launch script moves jars with this modid (from fabric.mod.json) to mods-disabled/ unless packwiz installed them (packwiz.json). It deletes nothing; running it again is safe."
+  "_comment_en": "Mods of the base Prominence II 4.1.11 the addon removes. The pre-launch script moves jars with this modid (from fabric.mod.json) to mods-disabled/ unless packwiz installed them (packwiz.json). It deletes nothing; running it again is safe."
 }
