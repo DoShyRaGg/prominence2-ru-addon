@@ -187,6 +187,15 @@
      "new": "\t\t{ id: \"3E586F2160161EEA\", title: \"{prominence.quest.68623c5111ec}\" }\n\t\t{ id: \"170A3A84B9870F64\", title: \"{prominence.quest.fb1ac00d9b6a}\" }\n\t\t{ id: \"555B69C1AF8C1C7F\", title: \"{prominence.quest.7e7613f02048}\" }"
     }
    ]
+  },
+  {
+   "file": "essential/essential-loader.properties",
+   "hunks": [
+    {
+     "old": "autoUpdate=with-prompt",
+     "new": "autoUpdate=false"
+    }
+   ]
   }
  ]
 }

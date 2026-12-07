@@ -144,6 +144,15 @@ patches.append({'file': pc, 'json_list_insert': {'path': ['categories'], 'after'
 report.setdefault('patch hunks', {})[pc] = 'insert ' + ', '.join(added)
 cg = 'config/ftbquests/quests/chapter_groups.snbt'
 patches.append({'file': cg, 'after': 'quests', 'hunks': hunks(g['process'](orig_text(cg)), mine_text(cg), ALL, cg)})
+# hand patches for files the pack does not ship (written by a mod at run time), so there is nothing to diff against.
+# Issue #25: Essential's loader waits on a modal "Essential Mod Update!" window before the game loads when an update is
+# pending and autoUpdate=with-prompt (its default); false = load the installed version, ask nothing. Only the default
+# value is replaced (a player's own choice stays); a missing file (Essential not run once yet) is retried next launch.
+HAND_PATCHES = [
+    {'file': 'essential/essential-loader.properties', 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
+]
+patches += HAND_PATCHES
+report.setdefault('patch hunks', {}).update({p['file']: '%d (hand)' % len(p['hunks']) for p in HAND_PATCHES})
 json.dump({'version': 1, 'patches': patches}, open(os.path.join(ADDON, 'patches.json'), 'w', encoding='utf-8', newline='\n'),
           ensure_ascii=False, indent=1)
 
