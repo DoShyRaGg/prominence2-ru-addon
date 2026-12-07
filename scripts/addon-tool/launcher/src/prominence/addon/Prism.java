@@ -21,7 +21,7 @@ final class Prism {
     /** what the addon puts into Edit Instance → Settings → Custom commands → Pre-launch command */
     static final String COMMAND = "\"$INST_JAVA\" -jar \"$INST_MC_DIR/prominence-addon.jar\"";
     /** the Prominence II version the addon is made for */
-    static final String BASE_VERSION = "4.1.10";
+    static final String BASE_VERSION = "4.1.11";
 
     record Instance(Path prism, Path dir, String name, String version, String source, Path mc, String override, String preLaunch) {
         boolean prominence() {

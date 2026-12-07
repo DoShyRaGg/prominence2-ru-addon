@@ -3,7 +3,7 @@ and the original Prominence II mrpack. Nothing of Prominence's own text goes int
 English strings, our Russian text, config hunks of the keys we change, and our own files.
 
   set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.10.mrpack
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.11.mrpack
   set PROMINENCE_MC_OVERLAY=<dir>               (optional, see OVERLAY below)
   python scripts/gen_addon_data.py
 
@@ -300,6 +300,26 @@ def key_of(c, names):
     return None
 
 
+IDENT = re.compile(r'[a-z0-9_:./\-]*')
+
+
+def ident_pair(x, y):
+    """records pairs where both sides look like identifiers (a jigsaw joint, an item or entity id). Some are our own
+    edits (kept), but a NEW one after a base update usually means the base changed a structure or file under our
+    translated copy (4.1.11: Integrated Villages 1.4.0 changed joints "rollable" -> "aligned" under our lore books): the
+    report lists those so the copy gets rebuilt (lore_books.py) instead of the replacement undoing the base's change."""
+    if IDENT.fullmatch(x) and IDENT.fullmatch(y):
+        ident_pairs.append((x, y))
+    return False
+
+
+ident_pairs = []
+try:
+    _prev_direct = json.load(open(os.path.join(ADDON, 'data_i18n.json'), encoding='utf-8')).get('direct', {})
+except Exception:
+    _prev_direct = {}
+
+
 def pair_tree(a, b, segs):
     """a/b: nbtio (type, payload) or json values; segs: path segments (str key, int index, {name: value} match)"""
     if isinstance(a, tuple) and isinstance(b, tuple):  # NBT
@@ -308,7 +328,7 @@ def pair_tree(a, b, segs):
         if ta != tb:
             unpaired.append(segs); return
         if ta == nbtio.STRING:
-            if va != vb:
+            if va != vb and not ident_pair(va, vb):
                 direct[md5(va)] = vb
                 PAIRS[0] += 1
         elif ta == nbtio.LIST:
@@ -346,7 +366,7 @@ def pair_tree(a, b, segs):
             unpaired.append(segs)
         return
     if isinstance(a, str) and isinstance(b, str):
-        if a != b:
+        if a != b and not ident_pair(a, b):
             direct[md5(a)] = b
             PAIRS[0] += 1
     elif isinstance(a, dict) and isinstance(b, dict):
@@ -401,6 +421,10 @@ for dpname, only in LOCAL:
             targets.append(t)
 report['data targets'] = len(targets)
 report['data replacements'] = len(direct)
+new_ids = sorted({p for p in ident_pairs if md5(p[0]) not in _prev_direct})
+report['data: NEW identifier replacements (base changed data under our copy? check before release)'] = new_ids[:10]
+for x, y in new_ids:
+    print('  !! new identifier replacement in data_i18n:', x, '->', y)
 report['data additions (our books/fields)'] = sum(len(t.get('puts', [])) for t in targets)
 report['data structural mismatches (ignored)'] = len(unpaired)
 report['extra tags of other mod versions (ignored)'] = dropped_puts[0]

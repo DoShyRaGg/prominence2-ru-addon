@@ -8,6 +8,7 @@
  "emi.vaaztraderinfo.advancement.have": "§aУ вас есть это достижение",
  "emi.vaaztraderinfo.advancement.lack": "§cУ вас нет этого достижения",
  "emi.vaaztraderinfo.advancement.unknown": "§7Неизвестно, есть ли это достижение",
+ "emi.vaaztraderinfo.coords": "X %s  Y %s  Z %s",
  "emi.vaaztraderinfo.era": "Место: %s",
  "emi.vaaztraderinfo.era.past": "Вааз: прошлое",
  "emi.vaaztraderinfo.era.present": "Вааз: настоящее",

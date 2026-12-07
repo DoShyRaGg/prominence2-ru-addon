@@ -28,6 +28,7 @@
  "key.wands.pin": "Положение штифта",
  "key.wands.toggle_stair_slab": "Переключить ступени/плиты",
  "modmenu.descriptionTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
+ "modmenu.nameTranslation.wands": "Building Wands",
  "modmenu.summaryTranslation.wands": "Строительные палочки с разными режимами в помощь при стройке",
  "option.wands.allow_copper_tools_to_break": "Позвольте медным инструментам сломаться",
  "option.wands.allow_copper_wand_to_break": "Позвольте медной палочке сломаться",

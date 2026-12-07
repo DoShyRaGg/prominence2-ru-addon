@@ -745,6 +745,7 @@
  "screen.justenoughstructures.tip_from": "От:",
  "screen.justenoughstructures.tip_from_table": "%s: %s в каждом (%s)",
  "screen.justenoughstructures.tip_in_all": "Всего около %s в среднем",
+ "screen.justenoughstructures.tip_kind": "%s %s",
  "screen.justenoughstructures.tip_kinds": "Выпадает как:",
  "screen.justenoughstructures.tip_kinds_alike": "Выпадает одним из этих, каждый примерно %s:",
  "screen.justenoughstructures.tip_kinds_group": "Каждый примерно %s:",
