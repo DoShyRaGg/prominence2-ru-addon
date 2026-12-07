@@ -66,6 +66,7 @@ Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.
 | Distant Horizons | generates real chunks in the background in the (not pregenerated) Nether on 4 threads | — | smooth `DhWorldGenFilter` |
 | FTB Chunks | rebuilds its hidden minimap | — | smooth `FtbMinimapMixin` |
 | GGTU (upscaler) + Estrogen | entities and the held item drawn 1.37× too big | — | smooth `ViewportGuard`, `EstrogenViewportMixin`, `GgtuViewportMixin` |
+| GGTU (upscaler) + Optimized Block Entities (original, 4.1.10) | with shaders and temporal upscaling, OBE bakes block entities on a chunk-builder thread and GGTU's motion capture asserts the render thread: `Chunk build failed`, a chunk section stays empty or flickers ([#21](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/21)) | — | smooth `GgtuMotionThreadMixin`: off the render thread GGTU records no motion |
 
 ## Not fixes: `smooth` diagnostics
 

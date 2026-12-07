@@ -66,6 +66,7 @@
 | Distant Horizons | в Незере (не прегенерированном) генерирует настоящие чанки в фоне на 4 потоках | — | smooth `DhWorldGenFilter` |
 | FTB Chunks | перестраивает скрытую мини-карту | — | smooth `FtbMinimapMixin` |
 | GGTU (апскейлер) + Estrogen | сущности и предмет в руке рисуются в 1,37 раза крупнее | — | smooth `ViewportGuard`, `EstrogenViewportMixin`, `GgtuViewportMixin` |
+| GGTU (апскейлер) + Optimized Block Entities (оригинал, 4.1.10) | с шейдерами и временным апскейлом OBE строит блоки-сущности в потоке сборки чанков, а захват движения GGTU требует поток рендера: `Chunk build failed`, секция чанка пустая или мигает ([#21](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/21)) | — | smooth `GgtuMotionThreadMixin`: вне потока рендера GGTU не записывает движение |
 
 ## Не фиксы: диагностика `smooth`
 

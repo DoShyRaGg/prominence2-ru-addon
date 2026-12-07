@@ -33,6 +33,7 @@ final class MixinCheck {
             {"xaeroColour", "xaero.lib.client.level.block.BlockTextureColorUtils", "prominence$atlasColour"},
             {"dhNoGen", "com.seibel.distanthorizons.core.level.AbstractDhServerLevel", "prominence$noWorldGen"},
             {"ggtuVp", "net.minecraft.class_761", "prominence$ggtuIn"},
+            {"ggtuMotion", "com.maxim.resolutionscaler.render.MotionVertexConsumer", "prominence$ggtuMotionCapture"},
     };
 
     private MixinCheck() {
