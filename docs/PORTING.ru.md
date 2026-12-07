@@ -32,7 +32,8 @@ python scripts/port/diff_base.py REF/Prominence_v<старая>.mrpack REF/Promi
 2. Версия базы: `BASE_VERSION` в `scripts/addon-tool/launcher/.../Prism.java`, README/README.ru (требования, таблица версий), CHANGES, ссылка в `gen_mods_md.py`.
 3. Ручные переводы изменившихся текстов — в `resourcepack/overrides.json` (одна группа на причину). Тексты деревьев навыков и меню ключуются md5 английского: их — в `prominence_addon`, их применяет `scripts/gen_addon_data.py`.
 4. Данные под новую базу: `PROMINENCE_MRPACK=<новая> PROMINENCE_MC=INST [PROMINENCE_MC_OVERLAY=<папка>] python scripts/gen_addon_data.py`, затем `scripts/gen_lang_mode.py`. Пока INST на старой версии, конфиг, который поменяла новая база, подставляется через overlay (новый файл с нашими ключами), иначе его hunks отменят изменение сборки. При спокойном обновлении `patches.json` и `data_i18n.json` не меняются.
-5. `python scripts/gen_keys.py --report` (новые клавиши), `packwiz refresh`, `check_pack.py`, `check_overrides.py`.
+5. **Наши главы квестов** («Атлас», гайды, бестиарий...) генерируются в переведённом инстансе, а `gen_addon_data.py` копирует их из INST в пак. Правка в них (предмет, который новая база убрала, квест, который больше не выполняется) идёт в генератор в `resourcepack/tools/` (например `adventure_quests.py`) и, пока INST на старой версии, вручную в главу в `pack/config/ftbquests/quests/chapters/`, а её тексты — в `overrides.json` (`prominence_quests` и группа `en_us` для английского запасного текста). На шаге 6, до нового запуска `gen_addon_data.py`, прогнать генераторы в INST по порядку: генератор главы, `quests.py` (ключи), `merge_chapters.py`; иначе `gen_addon_data.py` скопирует старую главу обратно в пак. Временные overrides после этого станут лишними (`build.py` о них сообщит) — убрать.
+6. `python scripts/gen_keys.py --report` (новые клавиши), `packwiz refresh`, `check_pack.py`, `check_overrides.py`.
 
 ## 4. Новые строки
 
@@ -48,12 +49,12 @@ python scripts/port/new_strings.py INST/mods <папка Prism>/instances/<им�
 ## 5. Тесты
 
 - Свежий инстанс новой базы (`make_test_instance.py`) плюс аддон с локального `packwiz serve`: главное меню на английском и на русском. Скрипт ставит `IgnoreJavaCompatibility=true`: без него Prism молча не запускает Java 21.
-- Обновление игрока: инстанс на старой базе + последний релиз, база обновлена так, как это делает Prism, затем новый аддон: убранные моды уходят, remove-list держит свои моды выключенными.
+- Обновление игрока: инстанс на старой базе + последний релиз, база обновлена так, как это делает Prism (`python scripts/port/emulate_base_update.py <инстанс> OLD.mrpack NEW.mrpack --prism <папка Prism> --go`), затем новый аддон: убранные моды уходят, remove-list держит свои моды выключенными.
 - Проверка в мире человеком, если менялся рендер (4.1.10: сундуки, кровати, таблички, колокола).
 
 ## 6. Переведённый инстанс
 
-Сначала бэкап (mods, config, defaultconfigs, options.txt, instance.cfg, mmc-pack.json, мир без LOD Distant Horizons). Потом по файлам из нового `.mrpack`, никогда не кнопкой обновления Prism: заменённые jar со сверкой sha512, конфиги по сверке трёх версий, квесты ключуются тем же способом, загрузчик и `ManagedPackVersion*` в файлах Prism. Вход в копию мира, сравнение игрока (инвентарь, опыт, компоненты, прогресс квестов) и лога с прошлой сессией. Затем пересборка перевода из инстанса (`scan.py` → `scan.json`, `scan2.py` → `todo.json`, `build.py --pack`): повторный запуск должен писать 0 файлов.
+Сначала бэкап (mods, config, defaultconfigs, options.txt, instance.cfg, mmc-pack.json, мир без LOD Distant Horizons). Потом по файлам из нового `.mrpack`, никогда не кнопкой обновления Prism: заменённые jar со сверкой sha512, конфиги по сверке трёх версий, квесты ключуются тем же способом, загрузчик и `ManagedPackVersion*` в файлах Prism. Вход в копию мира, сравнение игрока (инвентарь, опыт, компоненты, прогресс квестов) и лога с прошлой сессией. Прогнать в инстансе генераторы наших глав (шаг 3.5: генератор, `quests.py`, `merge_chapters.py`) до `gen_addon_data.py`. Затем пересборка перевода из инстанса (`scan.py` → `scan.json`, `scan2.py` → `todo.json`, `build.py --pack`): повторный запуск должен писать 0 файлов.
 
 ## 7. Релиз
 

@@ -397,18 +397,20 @@
    }
   },
   {
-   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) now asks for 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
+   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) is now Mercenary Hunt: 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
    "set": {
     "prominence_quests": {
+     "prominence.quest.5863bf976aa8": "§6Охота на наёмников",
      "prominence.quest.6097d20755c2": "§7Отверженные больше не роняют Рог Лавоса (Prominence 4.1.11), поэтому трофей теперь — сама охота: победите §e8 малых наёмников§7. Раньше рог был у каждого восьмого Отверженного."
     }
    }
   },
   {
-   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) now asks for 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
+   "why": "Prominence 4.1.11: our Atlas quest Lavos' Horn (id 7D2893CE3BD62837) is now Mercenary Hunt: 8 Lesser Mercenaries (the fork drops no horn); new description until the generator (adventure_quests.py) runs in the translated instance",
    "lang": "en_us",
    "set": {
     "prominence_quests": {
+     "prominence.quest.5863bf976aa8": "§6Mercenary Hunt",
      "prominence.quest.6097d20755c2": "§7The Forsaken no longer drop Lavos' Horn (Prominence 4.1.11), so the trophy is the hunt itself: defeat §e8 Lesser Mercenaries§7. In the old days one Forsaken in eight carried a horn."
     }
    }

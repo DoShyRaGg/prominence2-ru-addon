@@ -24,7 +24,7 @@ hash = "cd7546069669f87529eb6a58949931648aec89058953db4dfc4b70ba78c71e75"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pm_atlas.snbt"
-hash = "5ee5085130fdfb8b8e031b21c232d9e674bd99848137d306aaa19b5c2b1085f2"
+hash = "14bf977c94220628dfde5de0b9de5d71ba8da7c02b836e27574fab654fcf81ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pm_bestiary.snbt"
@@ -3163,11 +3163,11 @@ hash = "9856a79302eb38e60f5ccb3ddbe796253b0c296f77e119ad13b567caa04dd1d4"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
-hash = "0024de9d7424243566b09b6430cd0efe0064227dc4baac7b049fe2598ab40fb3"
+hash = "8072d27b60540a8dc571409b5019f5d340971097682ce6f4e447c54edcb754aa"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "182b84d3caa839969b8eef029a8e035e6d4980a41e8351bafdc033908befaf9e"
+hash = "c39bd6de321e3d47f86d231d74bea0636bcc09401c7dd8ea9315206108d13481"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"

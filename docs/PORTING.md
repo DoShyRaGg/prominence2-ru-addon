@@ -32,7 +32,8 @@ python scripts/port/diff_base.py REF/Prominence_v<old>.mrpack REF/Prominence_v<n
 2. Base version: `scripts/addon-tool/launcher/.../Prism.java` `BASE_VERSION`, README/README.ru (requirements, version table), CHANGES, `gen_mods_md.py` link.
 3. Hand translations of changed texts go into `resourcepack/overrides.json` (one group per reason). Skill-tree and menu texts are keyed by the md5 of the English: put them under `prominence_addon`, `scripts/gen_addon_data.py` applies them.
 4. Data against the new base: `PROMINENCE_MRPACK=<new> PROMINENCE_MC=INST [PROMINENCE_MC_OVERLAY=<dir>] python scripts/gen_addon_data.py`, then `scripts/gen_lang_mode.py`. While INST is still on the old version, a config the new base changed must stand in through the overlay (the new file with our keys), or its hunks would undo the pack's change. `patches.json` and `data_i18n.json` should not change for a quiet update.
-5. `python scripts/gen_keys.py --report` (new key bindings), `packwiz refresh`, `check_pack.py`, `check_overrides.py`.
+5. **Our quest chapters** (Atlas, guides, bestiary...) are generated in the translated instance and `gen_addon_data.py` copies them from INST into the pack. A change to them (an item the new base dropped, a quest that no longer works) goes into the generator under `resourcepack/tools/` (e.g. `adventure_quests.py`) and, while INST is on the old version, by hand into the chapter under `pack/config/ftbquests/quests/chapters/` with its texts in `overrides.json` (`prominence_quests`, plus the `en_us` group for the English fallback). In step 6, before `gen_addon_data.py` runs again, run the generators in INST in this order: the chapter generator, `quests.py` (keys), `merge_chapters.py`; otherwise `gen_addon_data.py` copies the old chapter back over the pack. The temporary overrides then become stale (`build.py` reports them): remove them.
+6. `python scripts/gen_keys.py --report` (new key bindings), `packwiz refresh`, `check_pack.py`, `check_overrides.py`.
 
 ## 4. New strings
 
@@ -48,12 +49,12 @@ python scripts/port/new_strings.py INST/mods <Prism folder>/instances/<name>/min
 ## 5. Tests
 
 - A fresh instance of the new base (`make_test_instance.py`) plus the addon from a local `packwiz serve`: main menu in English and in Russian. The script sets `IgnoreJavaCompatibility=true`: without it Prism silently refuses Java 21.
-- A player's update: an instance on the old base + the last release, the base updated as Prism does it, then the new addon: removed mods leave, the remove-list keeps its mods out.
+- A player's update: an instance on the old base + the last release, the base updated as Prism does it (`python scripts/port/emulate_base_update.py <instance> OLD.mrpack NEW.mrpack --prism <Prism folder> --go`), then the new addon: removed mods leave, the remove-list keeps its mods out.
 - A world check by a person when rendering changed (4.1.10: chests, beds, signs, bells).
 
 ## 6. The translated instance
 
-Backup first (mods, config, defaultconfigs, options.txt, instance.cfg, mmc-pack.json, the world without Distant Horizons LODs). Then file by file from the new `.mrpack`, never Prism's update button: replaced jars with sha512 checked, configs by the 3-way result, quests keyed the same way, loader and `ManagedPackVersion*` in Prism's files. Enter a copy of the world, compare the player (inventory, XP, components, quest progress) and the log against an older session. Then rebuild the translation from the instance (`scan.py` → `scan.json`, `scan2.py` → `todo.json`, `build.py --pack`): a second run must write 0 files.
+Backup first (mods, config, defaultconfigs, options.txt, instance.cfg, mmc-pack.json, the world without Distant Horizons LODs). Then file by file from the new `.mrpack`, never Prism's update button: replaced jars with sha512 checked, configs by the 3-way result, quests keyed the same way, loader and `ManagedPackVersion*` in Prism's files. Enter a copy of the world, compare the player (inventory, XP, components, quest progress) and the log against an older session. Run our chapter generators in the instance (step 3.5: generator, `quests.py`, `merge_chapters.py`) before `gen_addon_data.py`. Then rebuild the translation from the instance (`scan.py` → `scan.json`, `scan2.py` → `todo.json`, `build.py --pack`): a second run must write 0 files.
 
 ## 7. Release
 

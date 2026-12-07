@@ -320,7 +320,7 @@ notes = [
       title=('&cForsaken Fire Mage', '&cОтверженный маг огня'), icon=RB + 'poster_mage', deps=['sn.lesser'],
       desc=[('&7Fragile, but burns everything around. Fire resistance potions turn this fight into a walk.', '&7Хрупкий, но сжигает всё вокруг. Зелье огнестойкости превращает этот бой в прогулку.')]),
     # 4.1.11: the RPG Minibosses fork drops no Lavos' Horn any more (lavosHornDropChance* = 0); same quest id, a kill task instead
-    Q('sn.horn', [kill(RB + 'minor_mercenary', 'Lesser Mercenary', 'Малый наёмник', 8)], [300], title=('&6Lavos\' Horn', '&6Рог Лавоса'), icon=RB + 'lavos_horn', deps=['sn.lesser'],
+    Q('sn.horn', [kill(RB + 'minor_mercenary', 'Lesser Mercenary', 'Малый наёмник', 8)], [300], title=('&6Mercenary Hunt', '&6Охота на наёмников'), icon=RB + 'lavos_horn', deps=['sn.lesser'],
       desc=[("&7The Forsaken no longer drop Lavos' Horn (Prominence 4.1.11), so the trophy is the hunt itself: defeat &e8 Lesser Mercenaries&7. In the old days one Forsaken in eight carried a horn.",
              '&7Отверженные больше не роняют Рог Лавоса (Prominence 4.1.11), поэтому трофей теперь — сама охота: победите &e8 малых наёмников&7. Раньше рог был у каждого восьмого Отверженного.')]),
 ]
