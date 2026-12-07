@@ -528,6 +528,40 @@
      "progressivevelocity.transfer.failed": "Не удалось связаться с сервером. Вы остаётесь на текущем сервере."
     }
    }
+  },
+  {
+   "why": "Issue #1: Integrated Villages 1.4 (Prominence 4.1.11) gives its advancements {\"translate\": <English text>} with no lang file, so the English text itself is the key; translated with AI assistance (the root title is the mod name and stays English)",
+   "set": {
+    "integrated_villages": {
+     "A colorful village hidden within the vast yellow sands": "Красочная деревня, затерянная среди бескрайних жёлтых песков",
+     "A desert kingdom": "Пустынное королевство",
+     "A secluded village in the cozy woods": "Уединённая деревня в уютном лесу",
+     "A village of rich commerce": "Деревня бойкой торговли",
+     "A village of rich culture within the savanna": "Деревня богатой культуры посреди саванны",
+     "A village tucked away in the cherry blossoms": "Деревня, укрытая в цветущих вишнях",
+     "Airship Village": "Деревня дирижаблей",
+     "Another cog in the machine": "Ещё один винтик в механизме",
+     "Building and living over the still waters": "Строить и жить над тихой водой",
+     "Cabin Village": "Деревня хижин",
+     "Clockwork Village": "Заводная деревня",
+     "Hop between the docks of the mangroves": "Прыгайте с причала на причал среди мангров",
+     "In the days of their peace and prosperity they were a merry folk": "В дни мира и процветания они были весёлым народом",
+     "Is it a bird? Is it a plane? Nope, it's a Minecraft Village.": "Это птица? Это самолёт? Нет, это деревня из Minecraft.",
+     "Kutcha Village": "Деревня кутча",
+     "Mangrove Village": "Мангровая деревня",
+     "Marketstead Village": "Торговая деревня",
+     "Mediterranean Village": "Средиземноморская деревня",
+     "Minka Village": "Деревня минка",
+     "Mossy Mounds": "Мшистые холмы",
+     "Oasis Village": "Деревня-оазис",
+     "Pirate Village": "Пиратская деревня",
+     "Start exploring for villages!": "Отправляйтесь искать деревни!",
+     "Sunken Village": "Затонувшая деревня",
+     "Tavern Village": "Деревня-таверна",
+     "The high seas are where my heart-y be": "Моё сердце — в открытом море, йо-хо!",
+     "Wind Powered Villagers": "Жители на ветряной тяге"
+    }
+   }
   }
  ]
 }

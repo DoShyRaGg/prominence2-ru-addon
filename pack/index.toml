@@ -890,7 +890,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "c7569b2ed50633b157ac0fa06096d9bcfb13da02e6668e67b9f132499ea38baa"
+hash = "394d91ed76501d195299ced4c5da48a466e92d2c34282c83624836eda3b4085e"
 metafile = true
 
 [[files]]
@@ -2664,6 +2664,10 @@ hash = "e2ca597c60e25216cf7e53910ea06dabf9730d399b6632b40ffefdc18f8a38be"
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/integrated_stronghold/lang/ru_ru.json"
 hash = "398d9149bdcb61b65241ccaaf6aa4f52f8979b5f278b08ca16af5bc61c8ba5af"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/integrated_villages/lang/ru_ru.json"
+hash = "6c4c2e5f2250cf504593c9901b2511ff1f9da9f7647abe6b9e52ced8f08a80f1"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/inventoryprofilesnext/lang/ru_ru.json"
