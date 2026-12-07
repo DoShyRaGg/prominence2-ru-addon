@@ -1,0 +1,53 @@
+# Moving the addon to a new Prominence II version
+
+**English** | [Русский](PORTING.ru.md)
+
+Prominence II comes out about once a week. This is the procedure that moved the addon from 4.1.9 to 4.1.10 and is used for later versions: the same steps, the versions are parameters. Tools are in `scripts/port/` (and the existing `scripts/`, `resourcepack/tools/`); each prints what it would do and changes nothing without being asked.
+
+**The base is always the Modrinth build** (project `EGs3lC8D`). The CurseForge archive of the same version is packed differently; hashes, `modrinth.index.json` and every check use the Modrinth `.mrpack`.
+
+Paths below: `REF` = a folder for reference `.mrpack` files, `INST` = the `minecraft` folder of the translated instance (still on the old version until step 6).
+
+## 1. Download and diff (read only)
+
+```
+python scripts/port/fetch_base.py --list
+python scripts/port/fetch_base.py <new> --out REF
+python scripts/port/diff_base.py REF/Prominence_v<old>.mrpack REF/Prominence_v<new>.mrpack --instance INST --out <work dir>
+```
+
+`diff_base.py` writes `diff_<old>_<new>.md/.json`: the Fabric Loader, index mods added / removed / updated (paired by Modrinth project), files moved between the index and overrides (and whether only the jar packaging changed), overrides added / removed / changed with the state of our copy (untouched / local / already new / missing), a 3-way key comparison of the configs we changed, strings and mixins of the jars in overrides, changed datapacks, quest chapters. Stop here and read it.
+
+## 2. What it touches (read only)
+
+- **Our mods:** every target in [FIXES.md](FIXES.md) whose mod was updated: is the mixin target still there (javap the new jar; the mixin reports in `logs/prominence_mixins_*.json` and the smooth "mixin check" line show it at run time).
+- **A replaced or forked mod:** `python scripts/port/mod_refs.py OLD.jar NEW.jar` — ids, strings and data files the new jar dropped, and every place of the addon that still names them (our quest chapters, translations, datapacks).
+- **Rebalances that show numbers:** for Spell Engine spells `python scripts/port/spell_text_numbers.py TWEAKS.zip MOD.jar --ru <our ru_ru.json>` lists numbers written into the text (placeholders like `{damage}` need nothing). For other mods compare the changed en_us strings from step 1 with our Russian.
+- **The pack's loader:** the addon follows it (`pack/pack.toml` `[versions] fabric`, README).
+- **Mods the pack now brings** that we add ourselves (MODS.md) or that do the same job (4.1.10: OBE vs our EBE).
+
+## 3. Changes in the repository (on `dev`)
+
+1. Pack: removed/replaced mods, `remove-list.json` reasons, `pack.toml` loader.
+2. Base version: `scripts/addon-tool/launcher/.../Prism.java` `BASE_VERSION`, README/README.ru (requirements, version table), CHANGES, `gen_mods_md.py` link.
+3. Hand translations of changed texts go into `resourcepack/overrides.json` (one group per reason). Skill-tree and menu texts are keyed by the md5 of the English: put them under `prominence_addon`, `scripts/gen_addon_data.py` applies them.
+4. Data against the new base: `PROMINENCE_MRPACK=<new> PROMINENCE_MC=INST [PROMINENCE_MC_OVERLAY=<dir>] python scripts/gen_addon_data.py`, then `scripts/gen_lang_mode.py`. While INST is still on the old version, a config the new base changed must stand in through the overlay (the new file with our keys), or its hunks would undo the pack's change. `patches.json` and `data_i18n.json` should not change for a quiet update.
+5. `python scripts/gen_keys.py --report` (new key bindings), `packwiz refresh`, `check_pack.py`, `check_overrides.py`.
+
+## 4. New strings
+
+A test instance of the new base (step 5) has the new jars. `newstrings` (in the work folder, to move here) lists strings new or changed in updated jars; translate only what the mod does not translate itself (many mods ship their own `ru_ru.json`), into `overrides.json`.
+
+## 5. Tests
+
+- A fresh instance of the new base plus the addon from a local `packwiz serve`: main menu in English and in Russian. Prism needs `IgnoreJavaCompatibility=true` for Java 21.
+- A player's update: an instance on the old base + the last release, the base updated as Prism does it, then the new addon: removed mods leave, the remove-list keeps its mods out.
+- A world check by a person when rendering changed (4.1.10: chests, beds, signs, bells).
+
+## 6. The translated instance
+
+Backup first (mods, config, defaultconfigs, options.txt, instance.cfg, mmc-pack.json, the world without Distant Horizons LODs). Then file by file from the new `.mrpack`, never Prism's update button: replaced jars with sha512 checked, configs by the 3-way result, quests keyed the same way, loader and `ManagedPackVersion*` in Prism's files. Enter a copy of the world, compare the player (inventory, XP, components, quest progress) and the log against an older session. Then rebuild the translation from the instance (`scan.py` → `scan.json`, `scan2.py` → `todo.json`, `build.py --pack`): a second run must write 0 files.
+
+## 7. Release
+
+`pack.toml` version `<addon>+<base>`; `scripts/build_tools.py`; a pre-release with the changed jars, the core and the launcher; pack entries pointed at the release and checked against the downloaded assets; PR `dev` → `main`, CI; tag `v<addon>` on the merge; release made Latest. Then a menu test of a fresh instance with the pack pinned to the merge commit.
