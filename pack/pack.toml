@@ -1,6 +1,6 @@
 name = "Prominence II Addon"
 author = "Prominence II addon contributors"
-version = "1.3.0+4.1.10"
+version = "1.3.1+4.1.10"
 pack-format = "packwiz:1.1.0"
 
 [index]
