@@ -890,7 +890,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "8121d9e76d38997fa5a2aac3c557ceaf9df31477a5d2276f4128a893891e1a83"
+hash = "c7569b2ed50633b157ac0fa06096d9bcfb13da02e6668e67b9f132499ea38baa"
 metafile = true
 
 [[files]]
@@ -907,7 +907,7 @@ hash = "473a4bef7c65e60952127164f75c38f204dff64bd2d7815f2fa5e61450d4462e"
 
 [[files]]
 file = "prominence-addon/patches.json"
-hash = "090017465be37932bfc3780848d16de5a937ac98113d2e61a83a9f2b6ef42d56"
+hash = "d85da601fb6894a793e69a4d98e5f4dd5ade959d78e07ab88806756a811f25f4"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
