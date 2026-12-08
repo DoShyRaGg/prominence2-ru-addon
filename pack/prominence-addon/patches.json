@@ -208,6 +208,16 @@
      "new": "autoUpdate=false"
     }
    ]
+  },
+  {
+   "file": "essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties",
+   "lite": true,
+   "hunks": [
+    {
+     "old": "autoUpdate=with-prompt",
+     "new": "autoUpdate=false"
+    }
+   ]
   }
  ]
 }
