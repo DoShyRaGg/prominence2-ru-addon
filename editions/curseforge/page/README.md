@@ -25,7 +25,7 @@ Project (Create Project):
 
 - [ ] Project type / Тип: **Mods** (Minecraft Java). Not a resource pack: the jar has code (mixins).
 - [ ] Name / Название: `Prominence II RU — Russian Translation`. English only (CurseForge rule: names in English); no ™, no pack logo. «Русификатор» goes into the summary.
-- [ ] Summary / Краткое описание (English first): `Unofficial Russian translation of Prominence II: items, quests, skills, menus and guides in one client-side mod. Неофициальный русификатор Prominence II.`
+- [x] Summary / Краткое описание (the form requires English only): `Unofficial Russian translation: mods, quests, skill trees. Works on servers.` «Русификатор» stays in the description.
 - [ ] Description / Описание: paste [description.md](description.md) in Markdown mode, preview; banner uploaded to CurseForge (see above).
 - [ ] Icon / Иконка: [icon.png](icon.png).
 - [ ] Categories / Категории: main **Miscellaneous**; extra **Utility & QoL** and **Fabric** if the form offers them. The CurseForge site was behind a bot check, so the names were not checked: pick the closest ones in the form. Do not pick categories of other mods' content (Adventure, Magic and so on).
@@ -43,7 +43,7 @@ First file (Upload File):
 - [ ] Relations / Зависимости: **Fabric API** — required. Nothing else: the other mods it works with are already in the pack.
 - [ ] Changelog / Изменения (required for every file): the translation part of the addon's release notes, plus a link to that release. From then on the `Edition CurseForge` workflow uploads every release's file itself with the release notes as the changelog. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
 
-After the project is approved: put the CurseForge link into the «Also on CurseForge» section of README (EN/RU) and the project id into the repository variable `CURSEFORGE_PROJECT_ID` (Settings → Secrets and variables → Actions → Variables); the token is already the secret `CURSEFORGE_TOKEN`.
+Project created 2026-12-08: id **1862110** (repository variable `CURSEFORGE_PROJECT_ID` set), [author page](https://authors.curseforge.com/#/projects/1862110); the first file `prominence-ru-1.5.1+4.1.11.jar` was uploaded by hand and is under review. Note: the hand-made file is tagged Client and Server, the CI upload tags Client only (the mod is client-side). After approval: put the public CurseForge link into the «Also on CurseForge» section of README (EN/RU).
 
 ## Gallery / Скриншоты
 
