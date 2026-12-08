@@ -1,0 +1,89 @@
+![Russian Translation for Prominence II](https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/main/docs/curseforge/banner.png)
+
+**Русский текст ниже.**
+
+## Russian Translation for Prominence II (unofficial)
+
+A Russian translation of the **Prominence II: Hasturian Era** modpack (Fabric 1.20.1) in one jar. Drop it into the `mods` folder of the pack and pick Russian in Options → Language.
+
+### What is translated
+
+- Items, blocks, mobs, effects and interface of more than 300 mods of the pack, on top of the mods' own Russian files (where a mod has a broken or incomplete one, this translation is used).
+- **Quests** (FTB Quests): titles, subtitles and descriptions, about 4,500 lines.
+- **Skill trees** (Pufferfish's Skills): skill names and descriptions.
+- **Main menu and pause menu** (FancyMenu): buttons, labels and loading tips.
+- In-game books (Patchouli) of 9 mods, among them Ad Astra, Modern Industrialization, BetterEnd and Zenith.
+- The AE2 and ExtendedAE guides: pages in Russian when the game starts with Russian selected.
+
+### Servers
+
+The mod is client-only and registers nothing, so the server needs nothing.
+
+- **Works on any server with Prominence II 4.1.11**, including the official server pack: the quests and skill trees the server sends are translated on your side.
+- **Stays in English:** advancement titles, books found in structures and NPC dialogue. The server's data sends these texts, and a client-side mod can't change it. Quests a server owner rewrote also stay in English.
+
+### Installation
+
+1. Install **Prominence II 4.1.11 from CurseForge**. FTB Quests and FTB Library are already in that pack. The Modrinth version has no FTB mods and does not start without them.
+2. Put the mod's jar into the `mods` folder of the pack (in the CurseForge app: the pack → ⋯ → Open Folder).
+3. Start the game and choose Русский in Options → Language. For the AE2/ExtendedAE guides, restart the game once after switching.
+
+**With our addon:** if the [Prominence II Russian addon](https://github.com/DoShyRaGg/prominence2-ru-addon) (full or lite) is installed, the mod turns itself off and writes this in the log. The addon already has the translation, so nothing is translated twice.
+
+### Versions
+
+The version after `+` is the pack version: `1.0.0+4.1.11` is made for Prominence II 4.1.11. On another version of the pack the game starts normally; texts the pack changed stay in English until a matching update.
+
+### About the translation
+
+Machine translation and AI-assisted translation; mistakes were fixed while playing. The code was written with AI help.
+
+Mistakes and missing lines: [GitHub issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
+
+### License
+
+The code is MIT. The translation is unofficial; the rights to the original texts belong to their authors. If you are an author and want your texts removed, open an issue and they will be removed.
+
+---
+
+## Русский перевод для Prominence II (неофициальный)
+
+Русский перевод сборки **Prominence II: Hasturian Era** (Fabric 1.20.1) одним jar-файлом. Положите его в папку `mods` сборки и выберите русский язык в Настройках → Язык.
+
+### Что переведено
+
+- Предметы, блоки, мобы, эффекты и интерфейс более 300 модов сборки. Перевод ложится поверх собственных русских файлов модов: если у мода файл сломан или неполный, используется этот перевод.
+- **Квесты** (FTB Quests): названия, подзаголовки и описания, около 4500 строк.
+- **Деревья навыков** (Pufferfish's Skills): названия и описания навыков.
+- **Главное меню и меню паузы** (FancyMenu): кнопки, надписи и подсказки при загрузке.
+- Внутриигровые книги (Patchouli) 9 модов, среди них Ad Astra, Modern Industrialization, BetterEnd и Zenith.
+- Справочники AE2 и ExtendedAE: страницы на русском, если игра запущена с русским языком.
+
+### Серверы
+
+Мод только клиентский и ничего не регистрирует, поэтому серверу ничего ставить не нужно.
+
+- **Работает на любом сервере с Prominence II 4.1.11**, в том числе на официальном server pack: квесты и деревья навыков, которые присылает сервер, переводятся у вас.
+- **Остаётся на английском:** названия достижений, книги из структур и диалоги NPC. Эти тексты присылают данные сервера, и клиентский мод их изменить не может. Квесты, которые владелец сервера переписал, тоже останутся английскими.
+
+### Установка
+
+1. Установите **Prominence II 4.1.11 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Версия с Modrinth не содержит модов FTB и без них не запускается.
+2. Положите jar мода в папку `mods` сборки (в приложении CurseForge: сборка → ⋯ → Open Folder).
+3. Запустите игру и выберите Русский в Настройках → Язык. Для справочников AE2/ExtendedAE после смены языка один раз перезапустите игру.
+
+**С нашим аддоном:** если установлен [русский аддон для Prominence II](https://github.com/DoShyRaGg/prominence2-ru-addon) (полный или lite), мод выключается сам и пишет об этом в лог. Перевод уже есть в аддоне, двойного перевода не будет.
+
+### Версии
+
+Число после `+` — версия сборки: `1.0.0+4.1.11` сделан для Prominence II 4.1.11. На другой версии сборки игра запускается как обычно; тексты, которые в сборке изменились, останутся английскими до обновления перевода.
+
+### О переводе
+
+Машинный перевод и перевод с помощью ИИ, ошибки исправлялись по ходу игры; код написан с помощью ИИ.
+
+Ошибки и пропущенные строки: [issues на GitHub](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
+
+### Лицензия
+
+Код — MIT. Перевод неофициальный; права на исходные тексты принадлежат их авторам. Если вы автор и хотите убрать свои тексты, откройте issue — они будут удалены.
