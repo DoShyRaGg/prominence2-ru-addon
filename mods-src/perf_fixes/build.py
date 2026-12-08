@@ -48,6 +48,7 @@ cp = [
     newest(os.path.join(LIBS, 'org', 'apache', 'logging', 'log4j', 'log4j-api', '*', 'log4j-api-*.jar')),
     newest(os.path.join(MC, 'mods', 'fancymenu_fabric_*.jar')),
     newest(os.path.join(MC, 'mods', 'reactivemusic-*.jar')),
+    newest(os.path.join(MC, 'mods', 'ftb-quests-fabric-*.jar')),  # FtbQuestDescriptionMixin calls TextUtils.parseRawText
     newest(os.path.join(MC, 'mods', 'iris-*.jar')),
     newest(os.path.join(MC, 'mods', 'SubtleEffects-fabric-*.jar')),
     nested(newest(os.path.join(MC, 'mods', 'Enhanced-Celestials-2-Core-Fabric-*.jar')), 'META-INF/jars/mixinextras-fabric-*.jar'),

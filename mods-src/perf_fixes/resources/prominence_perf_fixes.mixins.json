@@ -26,7 +26,11 @@
     "SuffixArrayMixin",
     "LazySearchMixin",
     "ModernFixModelCacheMixin",
-    "PatchouliOrdinalMixin"
+    "PatchouliOrdinalMixin",
+    "FtbQuestTextMixin",
+    "FtbQuestDescriptionMixin",
+    "PuffishSkillTextMixin",
+    "PuffishCategoryTextMixin"
   ],
   "injectors": {
     "defaultRequire": 0
