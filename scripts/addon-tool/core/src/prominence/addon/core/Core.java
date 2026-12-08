@@ -71,6 +71,17 @@ public final class Core {
     }
 
     @SuppressWarnings("unchecked")
+    /** "lite" or "full" by the index packwiz installed last (packwiz.json lists its files); null without packwiz.json. */
+    static String installedProfile(Path mc) {
+        try {
+            Path p = mc.resolve("packwiz.json");
+            if (!Files.exists(p)) return null;
+            return Files.readString(p).contains("\"mods/ftb-quests-fabric.lite.pw.toml\"") ? "lite" : "full";
+        } catch (Exception e) {
+            return null;
+        }
+    }
+
     private static void apply(Ctx c) {
         if (Boolean.TRUE.equals(c.state.get("disabled"))) {
             c.log("the addon is switched off (after --rollback); run with --enable to turn it on");
@@ -80,10 +91,18 @@ public final class Core {
         step(c, "settings", () -> {
             Settings s = Settings.load(c);
             c.russian = s.russian;
-            c.lite = s.profile.equals("lite");
-            Object prevProfile = c.state.put("profile", s.profile);
-            c.log("profile: " + s.profile + (c.lite ? " (server-compatible: quests, skill trees, gameplay configs and base mods stay as the base pack has them)" : "")
-                    + (prevProfile != null && !prevProfile.equals(s.profile) ? " — changed since the last launch (was " + prevProfile + ")" : ""));
+            // The files on disk decide: packwiz.json names the index packwiz installed. A launcher older than 1.2.0 always
+            // installs the full index, so "profile": "lite" with it would mix full mods with lite settings.
+            String installed = installedProfile(c.mc);
+            String profile = installed != null ? installed : s.profile;
+            if (installed != null && !installed.equals(s.profile))
+                c.log("WARNING: " + Settings.FILE + " asks for profile " + s.profile + ", but packwiz installed the " + installed
+                        + " pack (launcher older than 1.2.0, or packwiz failed): working as " + installed
+                        + ". To switch, run the installer of the latest release (prominence-addon.jar) and pick the profile there");
+            c.lite = profile.equals("lite");
+            Object prevProfile = c.state.put("profile", profile);
+            c.log("profile: " + profile + (c.lite ? " (server-compatible: quests, skill trees, gameplay configs and base mods stay as the base pack has them)" : "")
+                    + (prevProfile != null && !prevProfile.equals(profile) ? " — changed since the last launch (was " + prevProfile + ")" : ""));
             String mode = s.russian ? "russian" : "english";
             Object prev = c.state.put("languageMode", mode);
             c.log("language: Russian-only parts " + (s.russian ? "ON" : "OFF") + " (" + s.why + "; " + Settings.FILE + ")"

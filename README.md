@@ -27,6 +27,8 @@ The full addon changes the game (its own mods, content and balance), so a server
 
 With Lite you join an ordinary Prominence II 4.1.11 server (the official CurseForge server pack) as is. Not in Lite: the mods and content the addon adds, gameplay changes, Distant Horizons, our quest chapters. In single player Lite is the original Prominence II with the translation and client fixes. The profile can be switched later in the same window; the change applies on the next start (do not open worlds made with the full profile's content in Lite).
 
+A server-side part is not planned; if you need one, open an issue ([#29](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/29)).
+
 ## What the addon does
 
 **Russian for every mod in the pack, including the ones that had no Russian at all.**

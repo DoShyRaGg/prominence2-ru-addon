@@ -42,6 +42,17 @@ final class Settings {
             } catch (Exception e) {
                 c.log("settings: " + FILE + " is not valid JSON (" + e.getMessage() + "), using the defaults; the file is left as is");
             }
+            Object help = defaults().get("help");
+            if (j != null && !help.equals(j.get("help"))) {
+                try { // the help text of an older core: refresh it, the player's values stay
+                    Map<String, Object> out = new LinkedHashMap<>(j);
+                    out.put("help", help);
+                    Files.writeString(f, Json.write(out), StandardCharsets.UTF_8);
+                    c.log("settings: help text in " + FILE + " updated (values kept)");
+                } catch (Exception e) {
+                    c.error("updating the help text in " + FILE, e);
+                }
+            }
         } else {
             try {
                 Files.createDirectories(f.getParent());
@@ -85,8 +96,9 @@ final class Settings {
                 + " Takes effect on the next launch. / auto = русские книги, гайды, советы и тексты NPC только при русском языке игры;"
                 + " on = всегда; off = никогда. Действует со следующего запуска.");
         help.put("profile", "full = the whole addon; lite = translation and client mods only, for joining ordinary Prominence II servers."
-                + " Takes effect on the next launch. / full = весь аддон; lite = только перевод и клиентские моды, чтобы заходить"
-                + " на обычные серверы Prominence II. Действует со следующего запуска.");
+                + " Switch it in the installer window (prominence-addon.jar of the latest release); takes effect on the next launch."
+                + " / full = весь аддон; lite = только перевод и клиентские моды, чтобы заходить на обычные серверы Prominence II."
+                + " Меняется в окне установщика (prominence-addon.jar из последнего релиза); действует со следующего запуска.");
         m.put("help", help);
         return m;
     }
