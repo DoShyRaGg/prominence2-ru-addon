@@ -2,7 +2,8 @@
 # more file of the same GitHub release (prominence-ru-<addon>+<base>.jar). This checks that file against the release's
 # commit: version = pack.toml, every file byte for byte what the base gives, compiled from the current base sources;
 # and the jar matches the release's prominence-ru-<version>.jar.sha256 and GitHub's own digest of the asset.
-# The upload to CurseForge (a separate step with a repository secret) is added later.
+# The upload to CurseForge (a separate step with a repository secret) is added later; it sends the release notes
+# (gh release view --json body) as the file's changelog: CurseForge requires one for every file.
 name: Edition CurseForge
 
 on:

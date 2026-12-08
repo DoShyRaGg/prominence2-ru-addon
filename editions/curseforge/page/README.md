@@ -10,7 +10,7 @@ The page of the CurseForge edition (mod `prominence_ru`, see [../README.md](../R
 | [make_images.py](make_images.py) | Makes both (Pillow, Windows fonts); `python make_images.py <minecraft/screenshots>` also rebuilds the banner |
 | [screenshots/](screenshots) | Gallery images |
 
-The banner in `description.md` is linked from `main` on GitHub, so it shows after this folder is merged to `main`. Or upload `banner.png` in the CurseForge description editor and replace the link.
+The banner in `description.md` is linked from `main` on GitHub (a draft: the link breaks if the file ever moves). On the page, upload `banner.png` to the project (description editor → image upload, or the gallery) and replace the link with CurseForge's own. Paste the description in **Markdown** mode and check the preview before saving.
 
 No AI-made images anywhere on the page: the icon is drawn by code, the banner and the gallery are real screenshots. / Никаких ИИ-картинок на странице: иконка нарисована кодом, баннер и галерея — настоящие скриншоты.
 
@@ -24,9 +24,9 @@ No AI-made images anywhere on the page: the icon is drawn by code, the banner an
 Project (Create Project):
 
 - [ ] Project type / Тип: **Mods** (Minecraft Java). Not a resource pack: the jar has code (mixins).
-- [ ] Name / Название: `Russian Translation for Prominence II (unofficial)`. No ™, no pack logo.
-- [ ] Summary / Краткое описание: `Unofficial Russian translation of Prominence II: items, quests, skills, menus and guides in one client-side mod.`
-- [ ] Description / Описание: paste [description.md](description.md).
+- [ ] Name / Название: `Prominence II RU — Russian Translation`. English only (CurseForge rule: names in English); no ™, no pack logo. «Русификатор» goes into the summary.
+- [ ] Summary / Краткое описание (English first): `Unofficial Russian translation of Prominence II: items, quests, skills, menus and guides in one client-side mod. Неофициальный русификатор Prominence II.`
+- [ ] Description / Описание: paste [description.md](description.md) in Markdown mode, preview; banner uploaded to CurseForge (see above).
 - [ ] Icon / Иконка: [icon.png](icon.png).
 - [ ] Categories / Категории: main **Miscellaneous**; extra **Utility & QoL** and **Fabric** if the form offers them. The CurseForge site was behind a bot check, so the names were not checked: pick the closest ones in the form. Do not pick categories of other mods' content (Adventure, Magic and so on).
 - [ ] License / Лицензия: **MIT License**.
@@ -41,7 +41,7 @@ First file (Upload File):
 - [ ] Release type / Тип: **Release**.
 - [ ] Game version / Версия игры: **1.20.1**; mod loader **Fabric**; Java **17**; environment **Client**.
 - [ ] Relations / Зависимости: **Fabric API** — required. Nothing else: the other mods it works with are already in the pack.
-- [ ] Changelog / Изменения: the translation part of the addon's release notes, plus a link to that release. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
+- [ ] Changelog / Изменения (required for every file): the translation part of the addon's release notes, plus a link to that release. The later CI upload step sends the release notes as the changelog automatically. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
 
 After the project is approved: put the CurseForge link into the «Also on CurseForge» section of README (EN/RU).
 

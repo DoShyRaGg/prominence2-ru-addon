@@ -1,4 +1,4 @@
-![Russian Translation for Prominence II](https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/main/editions/curseforge/page/banner.png)
+![Prominence II RU — Russian Translation](https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/main/editions/curseforge/page/banner.png)
 
 > **This is the translation-only edition of [prominence2-ru-addon](https://github.com/DoShyRaGg/prominence2-ru-addon).** The full project, the sources and the bug tracker are on GitHub.
 >
@@ -6,9 +6,9 @@
 
 **Русский текст ниже.**
 
-## Russian Translation for Prominence II (unofficial)
+## Prominence II RU — Russian Translation (unofficial)
 
-A Russian translation of the **Prominence II: Hasturian Era** modpack (Fabric 1.20.1) in one jar. Drop it into the `mods` folder of the pack and pick Russian in Options → Language.
+A Russian translation of the **Prominence II: Hasturian Era** modpack (Fabric 1.20.1) in one jar. Add it to the pack in the CurseForge app and pick Russian in Options → Language.
 
 ### What is translated
 
@@ -29,7 +29,8 @@ The mod is client-only and registers nothing, so the server needs nothing.
 ### Installation
 
 1. Install **Prominence II 4.1.11 from CurseForge**. FTB Quests and FTB Library are already in that pack. The Modrinth version has no FTB mods and does not start without them.
-2. Put the mod's jar into the `mods` folder of the pack (in the CurseForge app: the pack → ⋯ → Open Folder).
+2. In the CurseForge app open the pack → **Add Content** → search for **Prominence II RU** → **Install**.
+   Or by hand: download the file from the Files tab and put it into the `mods` folder of the pack (the pack → ⋯ → Open Folder).
 3. Start the game and choose Русский in Options → Language. For the AE2/ExtendedAE guides, restart the game once after switching.
 
 **With our addon:** if the [Prominence II Russian addon](https://github.com/DoShyRaGg/prominence2-ru-addon) (full or lite) is installed, the mod turns itself off and writes this in the log. The addon already has the translation, so nothing is translated twice.
@@ -42,7 +43,7 @@ The mod comes out together with the addon's releases and has the addon's version
 
 Machine translation and AI-assisted translation; mistakes were fixed while playing. The code was written with AI help.
 
-Mistakes, missing lines and bugs: [GitHub issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), please not in the CurseForge comments. The translation is maintained there, in the addon; this mod is built from it.
+Mistakes, missing lines and bugs: the easiest place is [GitHub issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues). The translation is maintained there, in the addon; this mod is built from it.
 
 ### License
 
@@ -50,9 +51,9 @@ The code is MIT. The translation is unofficial; the rights to the original texts
 
 ---
 
-## Русский перевод для Prominence II (неофициальный)
+## Prominence II RU — русификатор (неофициальный)
 
-Русский перевод сборки **Prominence II: Hasturian Era** (Fabric 1.20.1) одним jar-файлом. Положите его в папку `mods` сборки и выберите русский язык в Настройках → Язык.
+Русский перевод сборки **Prominence II: Hasturian Era** (Fabric 1.20.1) одним jar-файлом. Добавьте его в сборку в приложении CurseForge и выберите русский язык в Настройках → Язык.
 
 ### Что переведено
 
@@ -73,7 +74,8 @@ The code is MIT. The translation is unofficial; the rights to the original texts
 ### Установка
 
 1. Установите **Prominence II 4.1.11 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Версия с Modrinth не содержит модов FTB и без них не запускается.
-2. Положите jar мода в папку `mods` сборки (в приложении CurseForge: сборка → ⋯ → Open Folder).
+2. В приложении CurseForge откройте сборку → **Add Content** → найдите **Prominence II RU** → **Install**.
+   Или вручную: скачайте файл на вкладке Files и положите его в папку `mods` сборки (сборка → ⋯ → Open Folder).
 3. Запустите игру и выберите Русский в Настройках → Язык. Для справочников AE2/ExtendedAE после смены языка один раз перезапустите игру.
 
 **С нашим аддоном:** если установлен [русский аддон для Prominence II](https://github.com/DoShyRaGg/prominence2-ru-addon) (полный или lite), мод выключается сам и пишет об этом в лог. Перевод уже есть в аддоне, двойного перевода не будет.
@@ -86,7 +88,7 @@ The code is MIT. The translation is unofficial; the rights to the original texts
 
 Машинный перевод и перевод с помощью ИИ, ошибки исправлялись по ходу игры; код написан с помощью ИИ.
 
-Ошибки, пропущенные строки и баги: [issues на GitHub](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), пожалуйста, не в комментариях CurseForge. Перевод ведётся там, в аддоне; этот мод собирается из него.
+Ошибки, пропущенные строки и баги: удобнее всего — [issues на GitHub](https://github.com/DoShyRaGg/prominence2-ru-addon/issues). Перевод ведётся там, в аддоне; этот мод собирается из него.
 
 ### Лицензия
 
