@@ -59,6 +59,9 @@ jobs:
       - name: Packwiz hashes
         run: python scripts/check_pack.py --core build/libs/addon-core.jar
 
+      - name: Translation mod packs (prominence_ru)
+        run: python -X utf8 scripts/ru_mod_pack.py --check
+
       - uses: actions/upload-artifact@v7
         if: always()
         with:
