@@ -5,8 +5,9 @@
 # packwiz entry of the addon, and the edition is not part of the addon.
 # No Gradle: javac against the intermediary Minecraft jar Fabric Loader caches in .fabric/remappedJars,
 # so the sources use intermediary names (class_xxxx/method_xxxx) and the mixins use remap = false.
+# Also writes <jar>.sha256 (sha256sum format) for the release.
 # Run from anywhere; needs JDK 17+ (JAVAC env var or javac on PATH).
-import glob, json, os, shutil, subprocess, sys, tempfile, zipfile
+import glob, hashlib, json, os, shutil, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -96,6 +97,10 @@ try:
     with zipfile.ZipFile(OUT, 'w', zipfile.ZIP_DEFLATED) as z:
         for arc in sorted(entries):
             z.writestr(_zinfo(arc), entries[arc])
-    print('built', OUT, os.path.getsize(OUT), 'bytes,', len(entries), 'entries, sources', info['sources_sha256'][:12])
+    sha = hashlib.sha256(open(OUT, 'rb').read()).hexdigest()
+    # <jar>.sha256 goes into the release next to the jar; the Edition CurseForge workflow checks the pair (sha256sum -c)
+    with open(OUT + '.sha256', 'w', encoding='ascii', newline='\n') as f:
+        f.write(f'{sha}  {os.path.basename(OUT)}\n')
+    print('built', OUT, os.path.getsize(OUT), 'bytes,', len(entries), 'entries, sources', info['sources_sha256'][:12], 'sha256', sha)
 finally:
     shutil.rmtree(tmp, ignore_errors=True)

@@ -88,7 +88,9 @@ def banner(shots):
         sd.line([(x, 0), (x, img.height)], fill=(18, 14, 30, int(215 * max(0.0, 1 - x / 1150))))
     img = Image.alpha_composite(img, shade)
     d = ImageDraw.Draw(img)
-    d.text((70, 78), 'Prominence II', font=font('segoeuib.ttf', 104), fill=(245, 238, 225), anchor='lt')
+    title = font('segoeuib.ttf', 104)  # «RU» at the end of the name: this is the translation, not the original pack
+    d.text((70, 78), 'Prominence II', font=title, fill=(245, 238, 225), anchor='lt')
+    d.text((70 + d.textlength('Prominence II ', font=title), 78), 'RU', font=title, fill=ORANGE, anchor='lt')
     d.text((70, 212), 'Русский перевод  ·  Russian translation', font=font('segoeui.ttf', 54), fill=ORANGE, anchor='lt')
     d.text((70, 292), 'неофициальный  ·  unofficial  ·  Fabric 1.20.1', font=font('segoeuil.ttf', 38),
            fill=(220, 212, 235), anchor='lt')

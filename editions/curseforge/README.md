@@ -5,7 +5,7 @@
 | Path | What it is |
 |---|---|
 | [edition.py](edition.py) | Makes the edition from the base and checks it (`--check`, `--check-jar`) |
-| [build.py](build.py) | Builds `build/prominence-ru-<addon>+<base>.jar` (needs a Prominence II instance, like `mods-src/`) |
+| [build.py](build.py) | Builds `build/prominence-ru-<addon>+<base>.jar` and its `.sha256` (needs a Prominence II instance, like `mods-src/`) |
 | [src/](src) | Only the glue of a standalone mod: entrypoint, turning itself off next to the addon, FancyMenu texts at runtime |
 | [resources/](resources) | `fabric.mod.json` (version filled in at build), the mixin list |
 | [page/](page) | The CurseForge page: description, icon, banner, screenshots, form checklist |
