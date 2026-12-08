@@ -24,6 +24,10 @@ def call(path, token, data=None, ctype=None):
         sys.exit(f'CurseForge {path}: HTTP {e.code}: {e.read().decode("utf-8", "replace")[:1000]}')
 
 
+def vtype(v):  # the API spells it gameVersionTypeID
+    return v.get('gameVersionTypeID', v.get('gameVersionTypeId'))
+
+
 def game_versions(token):
     types = {t['id']: t.get('slug', '') for t in call('/game/version-types', token)}
     versions = call('/game/versions', token)
@@ -31,14 +35,14 @@ def game_versions(token):
     for name, hint in WANT:
         found = [v for v in versions if v.get('name') == name]
         if len(found) > 1:
-            found = [v for v in found if types.get(v.get('gameVersionTypeId'), '').startswith(hint)]
+            found = [v for v in found if types.get(vtype(v), '').startswith(hint)]
         if len(found) != 1:
-            near = sorted({f"{v.get('name')} ({types.get(v.get('gameVersionTypeId'), '?')})" for v in versions
+            near = sorted({f"{v.get('name')} ({types.get(vtype(v), '?')})" for v in versions
                            if name.split()[0].lower() in str(v.get('name', '')).lower()})[:20]
             errors.append(f'game version "{name}": {len(found)} matches; similar: {", ".join(near) or "none"}')
         else:
             ids.append(found[0]['id'])
-            print(f'game version {name} -> {found[0]["id"]} ({types.get(found[0].get("gameVersionTypeId"), "?")})')
+            print(f'game version {name} -> {found[0]["id"]} ({types.get(vtype(found[0]), "?")})')
     if errors:
         sys.exit('\n'.join(errors))
     return ids
