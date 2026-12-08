@@ -5,12 +5,14 @@ The page of the standalone translation mod (`mods-src/ru_translation`, mod id `p
 | File | What it is |
 |---|---|
 | [description.md](description.md) | Page description, EN then RU, ready to paste (CurseForge editor → Markdown) |
-| [icon.png](icon.png) | Project icon, 400×400 |
-| [banner.png](banner.png) | Banner at the top of the description, 1600×400 |
-| [make_images.py](make_images.py) | Draws the icon and the banner (Pillow, Windows fonts) |
+| [icon.png](icon.png) | Project icon, 400×400: pixel art drawn by `make_images.py` (an eldritch tome with an eye, tentacles, «RU») |
+| [banner.png](banner.png) | Banner at the top of the description, 1600×400: an in-game screenshot of the pack (no HUD) with the title |
+| [make_images.py](make_images.py) | Makes both (Pillow, Windows fonts); `python make_images.py <minecraft/screenshots>` also rebuilds the banner |
 | [screenshots/](screenshots) | Gallery images |
 
 The banner in `description.md` is linked from `main` on GitHub, so it shows after this folder is merged to `main`. Or upload `banner.png` in the CurseForge description editor and replace the link.
+
+No AI-made images anywhere on the page: the icon is drawn by code, the banner and the gallery are real screenshots. / Никаких ИИ-картинок на странице: иконка нарисована кодом, баннер и галерея — настоящие скриншоты.
 
 ## Requirements / Требования
 
