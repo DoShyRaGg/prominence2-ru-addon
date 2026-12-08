@@ -148,15 +148,18 @@ patches.append({'file': cg, 'after': 'quests', 'hunks': hunks(g['process'](orig_
 # Issue #25: Essential's loader waits on a modal "Essential Mod Update!" window before the game loads when an update is
 # pending and autoUpdate=with-prompt (its default); false = load the installed version, ask nothing. Only the default
 # value is replaced (a player's own choice stays); a missing file (Essential not run once yet) is retried next launch.
+ESSENTIAL_STAGE2 = 'essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties'
+# The loader itself has the same switch in its stage-2 file ("Essential Loader Update!" window, seen 2026-12-08 with 1.8.3).
 HAND_PATCHES = [
     {'file': 'essential/essential-loader.properties', 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
+    {'file': ESSENTIAL_STAGE2, 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
 ]
 patches += HAND_PATCHES
 # the lite profile (pack/lite.json) applies only client-side patches; the core undoes the others when lite is chosen
 LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/lambdynlights.toml',
                 'config/presencefootsteps/userconfig.json', 'config/resourcepackoverrides.json', 'config/spark/config.json',
                 'config/visuality.json', 'config/xaero/world-map/profiles/default.cfg', 'config/xaeroworldmap.txt',
-                'config/yosbr/options.txt', 'essential/essential-loader.properties'}
+                'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2}
 patches = [dict([('file', p['file'])] + ([('lite', True)] if p['file'] in LITE_PATCHES else []) + [(k, v) for k, v in p.items() if k != 'file'])
            for p in patches]
 report.setdefault('patch hunks', {}).update({p['file']: '%d (hand)' % len(p['hunks']) for p in HAND_PATCHES})

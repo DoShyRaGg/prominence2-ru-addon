@@ -1,0 +1,53 @@
+# CurseForge edition (editions/curseforge): the translation-only mod prominence_ru is released with the addon, as one
+# more file of the same GitHub release (prominence-ru-<addon>+<base>.jar). This checks that file against the release's
+# commit: version = pack.toml, every file byte for byte what the base gives, compiled from the current base sources;
+# and the jar matches the release's prominence-ru-<version>.jar.sha256 and GitHub's own digest of the asset.
+# The upload to CurseForge (a separate step with a repository secret) is added later.
+name: Edition CurseForge
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release tag to check (e.g. v1.5.1)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  check-jar:
+    runs-on: ubuntu-latest
+    env:
+      TAG: ${{ github.event.release.tag_name || inputs.tag }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ env.TAG }}
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Download the edition jar and its sha256 from the release
+        run: |
+          gh release download "$TAG" --repo "${{ github.repository }}" --pattern 'prominence-ru-*.jar' --pattern 'prominence-ru-*.jar.sha256' --dir edition-jar
+          ls -l edition-jar
+          test "$(ls edition-jar/*.jar | wc -l)" = 1 || { echo "::error::expected exactly one prominence-ru-*.jar"; exit 1; }
+
+      - name: Hashes match (release .sha256 file and GitHub's asset digest)
+        working-directory: edition-jar
+        run: |
+          sha256sum -c prominence-ru-*.jar.sha256
+          jar=$(ls *.jar)
+          want=$(gh release view "$TAG" --repo "${{ github.repository }}" --json assets -q ".assets[] | select(.name == \"$jar\") | .digest")
+          got="sha256:$(sha256sum "$jar" | cut -d' ' -f1)"
+          echo "$jar $got (GitHub: ${want:-none})"
+          if [ -n "$want" ] && [ "$want" != "$got" ]; then echo "::error::GitHub digest $want != $got"; exit 1; fi
+          echo "$jar \`$got\`" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: The jar is built from this release's base
+        run: python -X utf8 editions/curseforge/edition.py --check-jar edition-jar/prominence-ru-*.jar

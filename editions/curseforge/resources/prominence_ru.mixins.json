@@ -1,0 +1,21 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "prominence.ru.mixin",
+  "plugin": "prominence.ru.RuPlugin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "FtbQuestTextMixin",
+    "FtbQuestDescriptionMixin",
+    "PuffishSkillTextMixin",
+    "PuffishCategoryTextMixin",
+    "FancyMenuTipsMixin",
+    "LangFileMixin",
+    "TierifyReforgeSoundMixin",
+    "DfrTextMixin",
+    "PatchouliOrdinalMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

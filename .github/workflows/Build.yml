@@ -42,7 +42,7 @@ jobs:
           java-version: '21'
 
       - name: Python syntax
-        run: python -m compileall -q scripts resourcepack/tools datapacks mods-src > /dev/null
+        run: python -m compileall -q scripts resourcepack/tools datapacks mods-src editions > /dev/null
 
       - name: JSON syntax
         run: python -c "import glob, json; [json.load(open(f, encoding='utf-8')) for f in glob.glob('**/*.json', recursive=True)]"
@@ -58,6 +58,9 @@ jobs:
 
       - name: Packwiz hashes
         run: python scripts/check_pack.py --core build/libs/addon-core.jar
+
+      - name: CurseForge edition is made from the base (editions/curseforge)
+        run: python -X utf8 editions/curseforge/edition.py --check
 
       - uses: actions/upload-artifact@v7
         if: always()

@@ -65,6 +65,7 @@ The script changes only single values, and only if you haven't changed them your
 - experience kept on death;
 - Zenith loot tiers for the new dimensions;
 - key bindings: the author's layout and the real conflicts fixed, applied once and only to keys still at the pack default ([CONTROLS.md](CONTROLS.md));
+- Essential update windows are off: `autoUpdate=false` for the mod (`essential/essential-loader.properties`) and for its loader (`essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties`), so the start never waits for "Essential Mod Update!" or "Essential Loader Update!"; Essential is updated together with the pack;
 - menu tips: the Halloween lines the base still shows all year ("Have a Spooky Season!", "Boo!") are removed, in both languages.
 
 Settings of the added mods (Distant Horizons, C2ME, Tectonic, Serene Seasons, Subtle Effects and others) come as our files; packwiz does not overwrite them once they exist, so your own changes stay.
