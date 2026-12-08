@@ -41,9 +41,9 @@ First file (Upload File):
 - [ ] Release type / Тип: **Release**.
 - [ ] Game version / Версия игры: **1.20.1**; mod loader **Fabric**; Java **17**; environment **Client**.
 - [ ] Relations / Зависимости: **Fabric API** — required. Nothing else: the other mods it works with are already in the pack.
-- [ ] Changelog / Изменения (required for every file): the translation part of the addon's release notes, plus a link to that release. The later CI upload step sends the release notes as the changelog automatically. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
+- [ ] Changelog / Изменения (required for every file): the translation part of the addon's release notes, plus a link to that release. From then on the `Edition CurseForge` workflow uploads every release's file itself with the release notes as the changelog. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
 
-After the project is approved: put the CurseForge link into the «Also on CurseForge» section of README (EN/RU).
+After the project is approved: put the CurseForge link into the «Also on CurseForge» section of README (EN/RU) and the project id into the repository variable `CURSEFORGE_PROJECT_ID` (Settings → Secrets and variables → Actions → Variables); the token is already the secret `CURSEFORGE_TOKEN`.
 
 ## Gallery / Скриншоты
 
