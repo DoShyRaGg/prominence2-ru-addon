@@ -137,7 +137,7 @@
 
 - Prism Launcher **9.0 или новее** (с 9.0 Prism сам скачивает нужную Java; проверено на 11.1).
 - Prominence II: Hasturian Era **4.1.11** (Minecraft 1.20.1, Fabric Loader 0.19.5).
-- Версии аддона и сборки: аддон **1.0.0–1.2.x** — для Prominence II **4.1.9**, **1.3.x** — для **4.1.10**, **1.4.0** и новее — для **4.1.11**. Чтобы остаться на старой базе, закрепите её последний релиз в команде перед запуском (Prism → Edit Instance → Settings → Custom commands): `--pack=https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/<релиз>/pack/pack.toml` (v1.2.2 для 4.1.9, v1.3.1 для 4.1.10).
+- Версии аддона и сборки: версия пака — `<аддон>+<Prominence II>`, например `1.4.3+4.1.11`: после `+` стоит версия Prominence, для которой он сделан. Номер аддона растёт, только когда меняется перевод или сам аддон; новая версия Prominence сама по себе меняет только часть после `+`. Чтобы остаться на старой базе, закрепите её последний релиз в команде перед запуском (Prism → Edit Instance → Settings → Custom commands): `--pack=https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/<релиз>/pack/pack.toml` (v1.2.2 для 4.1.9, v1.3.1 для 4.1.10).
 - **Java:** всё работает на Java 17, которую Prism ставит сам; Java 21 со сборщиком мусора ZGC даёт меньше фризов — как переключить, ниже.
 - **Шейдеры:** аддон скачивает Solas, Photon и Bliss с их страниц на Modrinth и кладёт к ним наши файлы настроек; самих шейдеров в репозитории нет.
 - Память для игры (Prism → Edit Instance → Settings → Java → Memory), минимум и максимум одинаковые:

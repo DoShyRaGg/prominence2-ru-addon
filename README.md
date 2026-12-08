@@ -137,7 +137,7 @@ This is an unofficial project; the authors of Prominence II have nothing to do w
 
 - Prism Launcher **9.0 or newer** (since 9.0 Prism downloads the right Java by itself; tested on 11.1).
 - Prominence II: Hasturian Era **4.1.11** (Minecraft 1.20.1, Fabric Loader 0.19.5).
-- Addon and pack versions: addon **1.0.0–1.2.x** is for Prominence II **4.1.9**, **1.3.x** for **4.1.10**, **1.4.0** and later for **4.1.11**. To stay on an older base, pin its last release in the pre-launch command (Prism → Edit Instance → Settings → Custom commands): `--pack=https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/<release>/pack/pack.toml` (v1.2.2 for 4.1.9, v1.3.1 for 4.1.10).
+- Addon and pack versions: the pack version is `<addon>+<Prominence II>`, e.g. `1.4.3+4.1.11`: the part after `+` is the Prominence version it is for. The addon number goes up only when the translation or the addon itself changes; a new Prominence version alone changes only the part after `+`. To stay on an older base, pin its last release in the pre-launch command (Prism → Edit Instance → Settings → Custom commands): `--pack=https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/<release>/pack/pack.toml` (v1.2.2 for 4.1.9, v1.3.1 for 4.1.10).
 - **Java:** everything works on Java 17, which Prism installs by itself; Java 21 with the ZGC garbage collector gives fewer stutters — how to switch is below.
 - **Shaders:** the addon downloads Solas, Photon and Bliss from their Modrinth pages and adds our settings files for them; the shaders themselves are not in this repository.
 - Memory for the game (Prism → Edit Instance → Settings → Java → Memory), the same minimum and maximum:

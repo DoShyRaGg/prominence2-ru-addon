@@ -1,9 +1,11 @@
 """bump_base.py: the addon's base version in every place that names it (step 3.2 of docs/PORTING.md).
 
-  python scripts/port/bump_base.py --old 4.1.10 --new 4.1.11 --id <Modrinth version id> --addon 1.4.0 --last v1.3.1 [--go]
+  python scripts/port/bump_base.py --old 4.1.11 --new 4.1.12 --id <Modrinth version id> --last v1.4.3 [--addon 1.4.4] [--go]
 
-- README.md / README.ru.md: the base in the intro, install steps and requirements; the version line gets
-  "<addon series of OLD> for OLD, <addon> and later for NEW", and the pin list gets "<last> for OLD"
+- pack/pack.toml: version <addon>+NEW. The addon number stays as it is unless --addon is given: it changes only when
+  the translation or the addon itself changes (docs/PORTING.md, step 7)
+- README.md / README.ru.md: the base in the intro, install steps and requirements; the pin list of the version line
+  gets "<last> for OLD"
 - docs/CHANGES(.ru).md title, MODS generator link (Modrinth version page), remove-list comments, BASE_VERSION of the
   installer, the build.py / gen_*.py usage notes
 Dry run by default (prints what changes). Run scripts/gen_mods_md.py afterwards."""
@@ -17,13 +19,13 @@ PLAIN = ['docs/CHANGES.md', 'docs/CHANGES.ru.md', 'pack/prominence-addon/remove-
 
 def main():
     ap = argparse.ArgumentParser()
-    for x in ('--old', '--new', '--id', '--addon', '--last'):
+    for x in ('--old', '--new', '--id', '--last'):
         ap.add_argument(x, required=True)
+    ap.add_argument('--addon', help='new addon number; default: the current one (only the part after + changes)')
     ap.add_argument('--go', action='store_true')
     a = ap.parse_args()
     sys.stdout.reconfigure(encoding='utf-8')
     O, N = re.escape(a.old), a.new
-    series = lambda v: '.'.join(v.lstrip('v').split('.')[:2]) + '.x'
     changes = {}
 
     def sub(rel, fn):
@@ -46,17 +48,19 @@ def main():
         for l in lines:
             if l.startswith('- Addon and pack versions:') or l.startswith('- Версии аддона и сборки:'):
                 if ru:
-                    l = re.sub(r'\*\*([\d.]+)\*\* и новее — для \*\*%s\*\*' % O,
-                               lambda m: '**%s** — для **%s**, **%s** и новее — для **%s**' % (series(m.group(1)), a.old, a.addon, N), l)
-                    l = re.sub(r'\(([^()]*v[\d.]+ для [\d.]+)\)\.$', lambda m: '(%s, %s для %s).' % (m.group(1), a.last, a.old), l)
+                    l = re.sub(r'\(([^()]*v[\d.+]+ для [\d.]+)\)\.$', lambda m: '(%s, %s для %s).' % (m.group(1), a.last, a.old), l)
                 else:
-                    l = re.sub(r'\*\*([\d.]+)\*\* and later for \*\*%s\*\*' % O,
-                               lambda m: '**%s** for **%s**, **%s** and later for **%s**' % (series(m.group(1)), a.old, a.addon, N), l)
-                    l = re.sub(r'\(([^()]*v[\d.]+ for [\d.]+)\)\.$', lambda m: '(%s, %s for %s).' % (m.group(1), a.last, a.old), l)
+                    l = re.sub(r'\(([^()]*v[\d.+]+ for [\d.]+)\)\.$', lambda m: '(%s, %s for %s).' % (m.group(1), a.last, a.old), l)
             else:
                 l = re.sub(r'(?<![\d.])%s(?![\d])' % O, N, l)
             out.append(l)
         return '\n'.join(out)
+    def pack_version(t):
+        m = re.search(r'^version = "([^"+]+)\+%s"' % O, t, re.M)
+        if not m:
+            sys.exit('pack/pack.toml: no version "<addon>+%s"' % a.old)
+        return t[:m.start()] + 'version = "%s+%s"' % (a.addon or m.group(1), N) + t[m.end():]
+    sub('pack/pack.toml', pack_version)
     sub('README.md', lambda t: readme(t, False))
     sub('README.ru.md', lambda t: readme(t, True))
 
