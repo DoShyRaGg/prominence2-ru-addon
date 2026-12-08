@@ -79,6 +79,10 @@ final class InstallerWindow {
     final JButton remove = new JButton(), install = new JButton();
     final JLabel status = new JLabel();
     final JLabel emptyText = new JLabel();
+    final JLabel profileLabel = new JLabel(), profileHint = new JLabel();
+    final javax.swing.JRadioButton fullBtn = new javax.swing.JRadioButton(), liteBtn = new javax.swing.JRadioButton();
+    /** the instance whose profile the radio buttons show (they follow the selection, not every refresh) */
+    Path profileFor;
     final JButton emptyPick = new JButton();
     final CardLayout centerCards = new CardLayout();
     final JPanel center = new JPanel(centerCards);
@@ -225,6 +229,19 @@ final class InstallerWindow {
         mainButtons.add(install);
         remove.addActionListener(e -> doRemove());
         install.addActionListener(e -> doInstall());
+        ButtonGroup pg = new ButtonGroup();
+        pg.add(fullBtn);
+        pg.add(liteBtn);
+        fullBtn.setSelected(true);
+        fullBtn.addActionListener(e -> buttons());
+        liteBtn.addActionListener(e -> buttons());
+        profileHint.setForeground(c("Label.disabledForeground"));
+        JPanel profileRow = new JPanel(new FlowLayout(FlowLayout.LEFT, 10, 0));
+        profileRow.setOpaque(false);
+        profileRow.add(profileLabel);
+        profileRow.add(fullBtn);
+        profileRow.add(liteBtn);
+        profileRow.add(profileHint);
         JPanel actions = new JPanel(new BorderLayout());
         actions.setOpaque(false);
         actions.add(links, BorderLayout.WEST);
@@ -237,7 +254,8 @@ final class InstallerWindow {
         statusLine.add(status, BorderLayout.CENTER);
         JPanel bottom = new JPanel(new BorderLayout(0, 10));
         bottom.setOpaque(false);
-        bottom.add(actions, BorderLayout.NORTH);
+        bottom.add(profileRow, BorderLayout.NORTH);
+        bottom.add(actions, BorderLayout.CENTER);
         bottom.add(statusLine, BorderLayout.SOUTH);
         root.add(bottom, BorderLayout.SOUTH);
 
@@ -292,6 +310,13 @@ final class InstallerWindow {
         tacz.setText(t("Открыть папку tacz", "Open the tacz folder"));
         gr.setText(t("Страница Gunpowder Revolution ↗", "Gunpowder Revolution page ↗"));
         remove.setText(t("Удалить аддон", "Remove the addon"));
+        profileLabel.setText(t("Профиль:", "Profile:"));
+        fullBtn.setText(t("Полный", "Full"));
+        liteBtn.setText(t("Lite — для обычных серверов", "Lite — for ordinary servers"));
+        fullBtn.setToolTipText(t("Весь аддон: перевод, исправления, ~100 модов, свой контент и баланс. Только для одиночной игры и серверов с этим же аддоном.",
+                "The whole addon: translation, fixes, ~100 mods, own content and balance. Single player and servers with the same addon only."));
+        liteBtn.setToolTipText(t("Перевод и клиентские моды: с ним можно заходить на обычные серверы Prominence II без аддона.",
+                "Translation and client mods: joins ordinary Prominence II servers that have no addon."));
         prismLabel();
         buttons();
     }
@@ -338,10 +363,20 @@ final class InstallerWindow {
 
     void buttons() {
         Prism.Instance i = list.getSelectedValue();
+        if (i != null && !i.dir().equals(profileFor)) { // show the selected instance's profile
+            profileFor = i.dir();
+            (Installer.profile(i.mc()).equals("lite") ? liteBtn : fullBtn).setSelected(true);
+        }
+        boolean lite = liteBtn.isSelected();
+        profileHint.setText(lite ? t("перевод и клиентские моды, ~30 модов", "translation and client mods, ~30 mods")
+                : t("весь аддон, ~100 модов", "the whole addon, ~100 mods"));
+        fullBtn.setEnabled(!busy);
+        liteBtn.setEnabled(!busy);
         install.setText(i != null && i.ours() ? t("Обновить", "Update") : t("Установить", "Install"));
         install.setEnabled(i != null && !busy);
         remove.setEnabled(i != null && !busy && (i.ours() || Files.exists(i.mc().resolve("prominence-addon").resolve("addon-core.jar"))));
-        tacz.setEnabled(i != null);
+        tacz.setEnabled(i != null && !lite); // the gun packs belong to the full profile
+        gr.setEnabled(!lite);
         pick.setEnabled(!busy);
     }
 
@@ -417,13 +452,30 @@ final class InstallerWindow {
                         + ":\non another version some changes will not apply and something may not work right.\n\nInstall anyway?"))) return;
         if (i.foreign() && !ask(t("У инстанса уже есть своя команда перед запуском:\n" + i.preLaunch() + "\n\nЗаменить её командой аддона? Старая вернётся при удалении аддона.",
                 "The instance already has a pre-launch command:\n" + i.preLaunch() + "\n\nReplace it with the addon's? The old one comes back when the addon is removed."))) return;
+        String profile = liteBtn.isSelected() ? "lite" : "full";
         try {
             boolean update = i.ours();
-            Installer.install(i);
+            String was = Installer.profile(i.mc());
+            Installer.install(i, profile);
             reload();
-            say(update ? t("Лаунчер обновлён: ", "Launcher updated: ") + i.name() : t("Установлено: ", "Installed: ") + i.name());
+            say((update ? t("Лаунчер обновлён: ", "Launcher updated: ") : t("Установлено: ", "Installed: ")) + i.name() + " (" + profile + ")");
+            String switched = profile.equals(was) || !update ? "" : profile.equals("lite")
+                    ? t("\n\nПрофиль переключён на Lite. При следующем запуске аддон уберёт свой контент и моды, которых нет на обычных\n"
+                            + "серверах, и вернёт файлы квестов и навыков к оригиналу. Миры, где использовался контент полного профиля,\nв Lite не открывайте.",
+                    "\n\nThe profile is now Lite. On the next start the addon removes its content and the mods ordinary servers do not have,\n"
+                            + "and puts the quest and skill files back to the original. Do not open worlds that used the full profile's content in Lite.")
+                    : t("\n\nПрофиль переключён на полный: всё нужное скачается при следующем запуске.",
+                    "\n\nThe profile is now Full: everything it needs is downloaded on the next start.");
+            if (!update && profile.equals("lite")) {
+                message(t("Готово: аддон (Lite) установлен в «" + i.name() + "».\n\nЗапустите Prism и игру. Первый запуск чуть дольше: скачивается около 30 модов.\n\n"
+                                + "С Lite можно заходить на обычные серверы Prominence II " + Prism.BASE_VERSION + ".\n\nРусский язык: Настройки → Язык, затем перезапустите игру.",
+                        "Done: the addon (Lite) is installed into \"" + i.name() + "\".\n\nStart Prism and the game. The first start takes a bit longer: about 30 mods are downloaded.\n\n"
+                                + "With Lite you can join ordinary Prominence II " + Prism.BASE_VERSION + " servers.\n\nFor Russian: Options → Language, then restart the game."),
+                        JOptionPane.INFORMATION_MESSAGE);
+                return;
+            }
             message(update
-                    ? t("Лаунчер аддона в «" + i.name() + "» обновлён.", "The addon launcher in \"" + i.name() + "\" is updated.")
+                    ? t("Лаунчер аддона в «" + i.name() + "» обновлён.", "The addon launcher in \"" + i.name() + "\" is updated.") + switched
                     : t("Готово: аддон установлен в «" + i.name() + "».\n\nЗапустите Prism и игру. Первый запуск дольше обычного:\nскачивается около 100 модов (1–2 ГБ).\n\n"
                             + "Русский язык: Настройки → Язык, затем перезапустите игру.\n\nНеобязательно: ганпак Gunpowder Revolution скачивается вручную\nв папку tacz (ссылки внизу окна).",
                     "Done: the addon is installed into \"" + i.name() + "\".\n\nStart Prism and the game. The first start takes longer:\nabout 100 mods (1–2 GB) are downloaded.\n\n"

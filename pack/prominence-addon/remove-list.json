@@ -1,8 +1,9 @@
 {
-  "_comment": "Моды базовой сборки Prominence II 4.1.11, которые аддон убирает. Скрипт pre-launch переносит jar с этим modid (из fabric.mod.json) в mods-disabled/, если файл не установлен самим packwiz (packwiz.json). Ничего не удаляет; повторный запуск безопасен.",
+  "_comment": "Моды базовой сборки Prominence II 4.1.11, которые аддон убирает. Скрипт pre-launch переносит jar с этим modid (из fabric.mod.json) в mods-disabled/, если файл не установлен самим packwiz (packwiz.json). Ничего не удаляет; повторный запуск безопасен. \"lite\": true — убирается и в профиле lite; lite убирает только моды, которые ничего не регистрируют (иначе обычный сервер не пустит игрока), и возвращает jar, убранные раньше в full.",
   "remove": [
     {
       "modid": "skinlayers3d",
+      "lite": true,
       "reason": "3D Skin Layers: ~0,5% кадра, от него ничего не зависит",
       "reason_en": "3D Skin Layers: ~0.5% of a frame, nothing depends on it"
     },
@@ -13,11 +14,13 @@
     },
     {
       "modid": "inventorysorter",
+      "lite": true,
       "reason": "Inventory Sorter: заменён Inventory Profiles Next",
       "reason_en": "Inventory Sorter: replaced by Inventory Profiles Next"
     },
     {
       "modid": "ktnilcks",
+      "lite": true,
       "reason": "Item Locks: заменён Inventory Profiles Next",
       "reason_en": "Item Locks: replaced by Inventory Profiles Next"
     },
@@ -28,6 +31,7 @@
     },
     {
       "modid": "betterbeds",
+      "lite": true,
       "reason": "Better Beds: кровати рисует Optimized Block Entities (OBE, в сборке с 4.1.10)",
       "reason_en": "Better Beds: beds are drawn by Optimized Block Entities (OBE, in the pack since 4.1.10)"
     },
@@ -47,5 +51,5 @@
       "reason_en": "the old 0.7.0 of the base pack; packwiz installs 0.7.7"
     }
   ],
-  "_comment_en": "Mods of the base Prominence II 4.1.11 the addon removes. The pre-launch script moves jars with this modid (from fabric.mod.json) to mods-disabled/ unless packwiz installed them (packwiz.json). It deletes nothing; running it again is safe."
+  "_comment_en": "Mods of the base Prominence II 4.1.11 the addon removes. The pre-launch script moves jars with this modid (from fabric.mod.json) to mods-disabled/ unless packwiz installed them (packwiz.json). It deletes nothing; running it again is safe. \"lite\": true = removed in the lite profile too; lite removes only mods that register nothing (the rest would make a stock server refuse the player), and puts back jars an earlier full run moved."
 }

@@ -187,6 +187,9 @@ public final class Ctx {
 
     boolean russian;
 
+    /** the lite profile (see {@link Settings}): server-compatible, the core changes only client-side things */
+    boolean lite;
+
     // ------------------------------------------------------------------ mods
     private static final Pattern ID = Pattern.compile("\"id\"\\s*:\\s*\"([^\"]+)\"");
 

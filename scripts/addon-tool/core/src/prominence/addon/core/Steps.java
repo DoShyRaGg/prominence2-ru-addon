@@ -28,7 +28,11 @@ final class Steps {
         }
         List<Object> items = (List<Object>) ((Map<String, Object>) Json.parse(Files.readString(f))).get("remove");
         Set<String> ids = new java.util.HashSet<>();
-        for (Object o : items) ids.add(((Map<String, Object>) o).get("modid").toString());
+        for (Object o : items) {
+            Map<String, Object> m = (Map<String, Object>) o;
+            // lite removes only what registers nothing: the rest would make a stock server refuse the player
+            if (!c.lite || Boolean.TRUE.equals(m.get("lite"))) ids.add(m.get("modid").toString());
+        }
         Set<String> managed = c.packwizFiles();
         Path mods = c.mc.resolve("mods"), off = c.mc.resolve("mods-disabled");
         // mod ids the addon installs itself: another jar with the same id is an older copy of the base pack
@@ -63,7 +67,65 @@ final class Steps {
                 moved++;
             }
         }
-        c.log("remove-list: " + moved + " jar moved" + (moved == 0 ? " (nothing to do)" : ""));
+        // jars moved earlier that this profile (or a newer remove-list) keeps: back to mods/
+        int back = 0;
+        List<Object> movedList = c.list("moved");
+        for (Object o : new ArrayList<>(movedList)) {
+            String[] p = o.toString().split("<-");
+            Path from = c.mc.resolve(p[0]), to = c.mc.resolve(p[1]);
+            if (!Files.exists(from)) {
+                movedList.remove(o); // deleted by the player
+                continue;
+            }
+            String id;
+            try (ZipFile z = new ZipFile(from.toFile())) {
+                id = Ctx.modId(z);
+            } catch (IOException e) {
+                continue;
+            }
+            if (id == null || ids.contains(id) || ours.contains(id) || Files.exists(to)) continue;
+            Files.move(from, to);
+            movedList.remove(o);
+            c.log("remove-list: " + p[1] + " (" + id + ") back from " + p[0] + (c.lite ? " (kept in the lite profile)" : ""));
+            back++;
+        }
+        c.log("remove-list: " + moved + " jar moved" + (back > 0 ? ", " + back + " put back" : "") + (moved + back == 0 ? " (nothing to do)" : ""));
+    }
+
+    /**
+     * Lite profile: quest and skill files go back to the base pack's text (the full profile writes translation keys
+     * into them; in lite the perf-fixes mixins translate by a hash of the English, so the files stay original). The
+     * patch records of those files are cleared, so a switch back to full applies them again.
+     */
+    static void restoreFullOnly(Ctx c) throws IOException {
+        Map<String, Object> done = c.section("patches");
+        int restored = 0;
+        for (Object o : new ArrayList<>(c.list("backups"))) {
+            String rel = o.toString();
+            if (!rel.startsWith("config/ftbquests/") && !rel.startsWith("config/puffish_skills/")) continue;
+            Path f = c.mc.resolve(rel), bak = c.backupDir.resolve(rel);
+            if (!Files.exists(f) || !Files.exists(bak)) continue;
+            if (!java.util.Arrays.equals(Files.readAllBytes(f), Files.readAllBytes(bak)) && c.restoreOriginal(f)) restored++;
+            done.keySet().removeIf(k -> k.startsWith(rel + "#"));
+        }
+        // packwiz deletes the full profile's files but leaves their folders (the gun skill trees): drop the empty ones
+        int dirs = 0;
+        for (String d : new String[] {"config/puffish_skills/categories", "config/ftbquests/quests/chapters"}) {
+            Path root = c.mc.resolve(d);
+            if (!Files.isDirectory(root)) continue;
+            try (DirectoryStream<Path> ds = Files.newDirectoryStream(root)) {
+                for (Path sub : ds) {
+                    if (!Files.isDirectory(sub)) continue;
+                    try (Stream<Path> in = Files.list(sub)) {
+                        if (in.findAny().isPresent()) continue;
+                    }
+                    Files.delete(sub);
+                    dirs++;
+                }
+            }
+        }
+        c.log("lite: " + (restored == 0 ? "quest and skill files already original" : restored + " quest/skill files put back to the base pack's text")
+                + (dirs > 0 ? ", " + dirs + " empty folders of the full profile removed" : ""));
     }
 
     // ------------------------------------------------------------------ config patches
@@ -76,12 +138,16 @@ final class Steps {
             return;
         }
         Map<String, Object> done = c.section("patches");
-        int applied = 0, already = 0, skipped = 0, missing = 0;
+        int applied = 0, already = 0, skipped = 0, missing = 0, undone = 0;
         for (Object o : (List<Object>) ((Map<String, Object>) Json.parse(Files.readString(f))).get("patches")) {
             Map<String, Object> p = (Map<String, Object>) o;
             if (!phase.equals(String.valueOf(p.getOrDefault("after", "configs")))) continue;
             String rel = p.get("file").toString();
             Path file = c.mc.resolve(rel);
+            if (c.lite && !Boolean.TRUE.equals(p.get("lite"))) { // a gameplay/server config: not in lite, undo it
+                if (Files.exists(file)) undone += unapply(c, p, rel, file, done);
+                continue;
+            }
             if (!Files.exists(file)) {
                 missing++;
                 c.log("patches: " + rel + " does not exist yet (mod not run once?), will retry next launch");
@@ -191,7 +257,60 @@ final class Steps {
             if (!text.equals(orig)) c.writeChanged(file, text, eol);
         }
         c.log("patches (" + phase + "): applied " + applied + ", already done " + already + ", left to the player " + skipped
-                + (missing > 0 ? ", files not created yet " + missing : ""));
+                + (missing > 0 ? ", files not created yet " + missing : "") + (undone > 0 ? ", undone (not in the lite profile) " + undone : ""));
+    }
+
+    /** undo the changes of one patch entry recorded as applied; its records are cleared (a later full run applies it again) */
+    @SuppressWarnings("unchecked")
+    private static int unapply(Ctx c, Map<String, Object> p, String rel, Path file, Map<String, Object> done) throws IOException {
+        if (done.keySet().stream().noneMatch(k -> k.startsWith(rel + "#"))) return 0;
+        String text = Ctx.readText(file), eol = Ctx.eol(file), orig = text;
+        int n = 0;
+        if (p.containsKey("kv")) {
+            List<String> lines = new ArrayList<>(List.of(text.split("\n", -1)));
+            for (Object ko : (List<Object>) p.get("kv")) {
+                Map<String, Object> op = (Map<String, Object>) ko;
+                String key = op.get("key").toString();
+                Object ov = op.get("old"), nv = op.get("new");
+                if (!"applied".equals(done.remove(rel + "#" + key))) continue;
+                for (int k = 0; k < lines.size(); k++) {
+                    if (!lines.get(k).startsWith(key + ":") || !lines.get(k).substring(key.length() + 1).equals(String.valueOf(nv))) continue;
+                    if (ov == null) lines.remove(k);
+                    else lines.set(k, key + ":" + ov);
+                    n++;
+                    break;
+                }
+            }
+            text = String.join("\n", lines);
+        } else if (p.containsKey("json_list_insert")) {
+            if ("applied".equals(done.remove(rel + "#insert"))) {
+                Map<String, Object> op = (Map<String, Object>) p.get("json_list_insert");
+                Map<String, Object> j = (Map<String, Object>) Json.parse(text);
+                Object cur = j;
+                for (Object k : (List<Object>) op.get("path")) cur = ((Map<String, Object>) cur).get(k.toString());
+                if (((List<Object>) cur).removeAll((List<Object>) op.get("values"))) {
+                    text = Json.write(j);
+                    n++;
+                }
+            }
+        } else {
+            List<Object> hunks = (List<Object>) p.get("hunks");
+            for (int i = 0; i < hunks.size(); i++) {
+                if (!"applied".equals(done.remove(rel + "#" + i))) continue;
+                Map<String, Object> h = (Map<String, Object>) hunks.get(i);
+                String old = h.get("old").toString(), neu = h.get("new").toString();
+                if (count(text, neu) == 1) {
+                    text = text.replace(neu, old);
+                    n++;
+                } else {
+                    c.log("patches: " + rel + ": could not undo a change (the player edited it), left as is");
+                }
+            }
+        }
+        done.keySet().removeIf(k -> k.startsWith(rel + "#"));
+        if (!text.equals(orig)) c.writeChanged(file, text, eol);
+        if (n > 0) c.log("patches: " + rel + ": " + n + " change(s) undone (not in the lite profile)");
+        return n;
     }
 
     private static int count(String s, String sub) {

@@ -12,6 +12,7 @@
   },
   {
    "file": "config/blur.json",
+   "lite": true,
    "hunks": [
     {
      "old": "    \"dan200.computercraft.client.gui\"",
@@ -30,6 +31,7 @@
   },
   {
    "file": "config/emi_loot_config.toml",
+   "lite": true,
    "hunks": [
     {
      "old": "parseBlockLoot = true",
@@ -39,6 +41,7 @@
   },
   {
    "file": "config/entity_model_features.json",
+   "lite": true,
    "hunks": [
     {
      "old": "  \"animationLODDistance\": 20,\n  \"retainDetailOnLowFps\": true,",
@@ -48,6 +51,7 @@
   },
   {
    "file": "config/lambdynlights.toml",
+   "lite": true,
    "hunks": [
     {
      "old": "mode = \"fancy\"",
@@ -61,6 +65,7 @@
   },
   {
    "file": "config/presencefootsteps/userconfig.json",
+   "lite": true,
    "hunks": [
     {
      "old": "  \"targetEntities\": \"ALL\"",
@@ -70,6 +75,7 @@
   },
   {
    "file": "config/resourcepackoverrides.json",
+   "lite": true,
    "hunks": [
     {
      "old": "    \"file/Archon Reforged.zip\"",
@@ -79,6 +85,7 @@
   },
   {
    "file": "config/spark/config.json",
+   "lite": true,
    "hunks": [
     {
      "old": "  \"backgroundProfiler\": true",
@@ -88,6 +95,7 @@
   },
   {
    "file": "config/visuality.json",
+   "lite": true,
    "hunks": [
     {
      "old": "    \"enabled\": true,",
@@ -97,6 +105,7 @@
   },
   {
    "file": "config/xaero/world-map/profiles/default.cfg",
+   "lite": true,
    "hunks": [
     {
      "old": "display_opac_claims = true",
@@ -106,6 +115,7 @@
   },
   {
    "file": "config/xaeroworldmap.txt",
+   "lite": true,
    "hunks": [
     {
      "old": "biomeBlending:true",
@@ -141,6 +151,7 @@
   },
   {
    "file": "config/yosbr/options.txt",
+   "lite": true,
    "kv": [
     {
      "key": "entityDistanceScaling",
@@ -190,6 +201,7 @@
   },
   {
    "file": "essential/essential-loader.properties",
+   "lite": true,
    "hunks": [
     {
      "old": "autoUpdate=with-prompt",

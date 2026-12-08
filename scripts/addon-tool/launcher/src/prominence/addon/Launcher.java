@@ -21,11 +21,12 @@ import java.util.concurrent.TimeUnit;
  * 2. runs prominence-addon/addon-core.jar (installed and updated by packwiz).
  * Opened by a double click (no Prism variables, no arguments) it is the installer instead: see Installer.
  * Whatever happens (no network, missing files, crashes, timeouts) it logs to logs/prominence-addon.log and exits 0,
- * so Prism always starts the game. Options: --pack=<url to pack.toml>, --no-gui, and core modes
+ * so Prism always starts the game. The lite profile (config/prominence-addon.json) takes pack-lite.toml next to the
+ * pack.toml of the URL. Options: --pack=<url to pack.toml>, --no-gui, and core modes
  * --rollback / --uninstall / --reapply / --enable / --status (packwiz is skipped for those).
  */
 public final class Launcher {
-    static final String VERSION = "1.1.2";
+    static final String VERSION = "1.2.0";
     private static Path log;
 
     public static void main(String[] args) {
@@ -50,7 +51,9 @@ public final class Launcher {
                 else if (a.startsWith("--")) mode = a;
             }
             String java = javaExe();
-            log("launcher " + VERSION + " in " + mc + (mode != null ? ", mode " + mode : ""));
+            String profile = Installer.profile(mc);
+            if (profile.equals("lite") && pack != null && pack.endsWith("/pack.toml")) pack = pack.substring(0, pack.length() - "pack.toml".length()) + "pack-lite.toml";
+            log("launcher " + VERSION + " in " + mc + ", profile " + profile + (mode != null ? ", mode " + mode : ""));
             if (mode == null) {
                 Path boot = bootstrap(mc);
                 if (boot == null) {

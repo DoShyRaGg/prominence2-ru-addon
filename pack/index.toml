@@ -907,11 +907,11 @@ hash = "473a4bef7c65e60952127164f75c38f204dff64bd2d7815f2fa5e61450d4462e"
 
 [[files]]
 file = "prominence-addon/patches.json"
-hash = "d85da601fb6894a793e69a4d98e5f4dd5ade959d78e07ab88806756a811f25f4"
+hash = "6c90150158f1462c7911e11211e9ae49edd0161bbb6e57a90848ec24bddeca4a"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
-hash = "65a485dfbfab036cbb2acbce2af3de8b6a148c3c82316297b75c519c1864338b"
+hash = "bd53db487ea9278b7c2a60264e5e7a6680c108c09432bf27087f23e8ff660597"
 
 [[files]]
 file = "prominence-addon/tacz_balance.json"

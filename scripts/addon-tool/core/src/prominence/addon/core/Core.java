@@ -80,6 +80,10 @@ public final class Core {
         step(c, "settings", () -> {
             Settings s = Settings.load(c);
             c.russian = s.russian;
+            c.lite = s.profile.equals("lite");
+            Object prevProfile = c.state.put("profile", s.profile);
+            c.log("profile: " + s.profile + (c.lite ? " (server-compatible: quests, skill trees, gameplay configs and base mods stay as the base pack has them)" : "")
+                    + (prevProfile != null && !prevProfile.equals(s.profile) ? " — changed since the last launch (was " + prevProfile + ")" : ""));
             String mode = s.russian ? "russian" : "english";
             Object prev = c.state.put("languageMode", mode);
             c.log("language: Russian-only parts " + (s.russian ? "ON" : "OFF") + " (" + s.why + "; " + Settings.FILE + ")"
@@ -98,9 +102,14 @@ public final class Core {
             c.error("reading data_i18n.json", e);
         }
         final Map<String, Object> dataF = data;
-        step(c, "quests", () -> new Quests(en, ruQuest).run(c));
-        step(c, "patches after quests", () -> Steps.patches(c, "quests"));
-        step(c, "skill trees", () -> Texts.skills(c, ruAddon));
+        if (c.lite) {
+            // the perf-fixes mixins translate quests and skill trees by a hash of the English: the files stay original
+            step(c, "lite: quest and skill files", () -> Steps.restoreFullOnly(c));
+        } else {
+            step(c, "quests", () -> new Quests(en, ruQuest).run(c));
+            step(c, "patches after quests", () -> Steps.patches(c, "quests"));
+            step(c, "skill trees", () -> Texts.skills(c, ruAddon));
+        }
         step(c, "FancyMenu", () -> Texts.fancyMenu(c, ruAddon, en, (Map<String, Object>) dataF.getOrDefault("tips", Map.of()),
                 (List<Object>) dataF.getOrDefault("tips_drop", List.of())));
         step(c, "config patches", () -> Steps.patches(c, "configs"));
@@ -109,9 +118,11 @@ public final class Core {
         });
         step(c, "TaCZ recipe balance", () -> {
             Path b = c.addon.resolve("tacz_balance.json");
-            if (Files.exists(b)) new TaczBalance(c).run((Map<String, Object>) Json.parse(Files.readString(b)));
+            if (!c.lite && Files.exists(b)) new TaczBalance(c).run((Map<String, Object>) Json.parse(Files.readString(b)));
+            else if (Files.deleteIfExists(c.mc.resolve(TaczBalance.LOCAL_ZIP))) c.log("TaCZ balance: " + TaczBalance.LOCAL_ZIP + " removed (no TaCZ in this profile)");
         });
         step(c, "pictures", () -> {
+            if (c.lite) return; // the gun skill icons and quest pictures belong to full-only content
             Path a = c.addon.resolve("art.json");
             if (Files.exists(a)) new Art(c).run((Map<String, Object>) Json.parse(Files.readString(a)));
         });

@@ -18,6 +18,15 @@ Then start the game. The first start downloads about 100 mods (1–2 GB) and tak
 
 Nothing opens on a double click? Put `install-prominence-addon.bat` from the same release next to the jar and run it: it opens the same window with the Java that Prism uses. The window also removes the addon and has buttons for the optional World War I gun pack [Gunpowder Revolution](https://www.curseforge.com/minecraft/customization/tacz-gunpowder-revolution-great-war-gunpack/files/9078257), which is downloaded by hand into `tacz/`. Details and the manual way: [Installation](#installation).
 
+## Lite: for ordinary servers
+
+The full addon changes the game (its own mods, content and balance), so a server without the addon does not let such a player in. For servers there is the **Lite** profile: pick it in the installer window (Profile → Lite). Lite is the translation and client-side mods only:
+- the Russian translation of the whole pack, including quests and skill trees that the server sends in English (they are translated by a hash of the English text, so a server needs nothing);
+- our client fixes (performance, tooltips), menu tips, key bindings;
+- about 30 client mods that register nothing (sound, particles, Inventory Profiles Next, Controlling…) and FTB in the versions of the official server pack.
+
+With Lite you join an ordinary Prominence II 4.1.11 server (the official CurseForge server pack) as is. Not in Lite: the mods and content the addon adds, gameplay changes, Distant Horizons, our quest chapters. In single player Lite is the original Prominence II with the translation and client fixes. The profile can be switched later in the same window; the change applies on the next start (do not open worlds made with the full profile's content in Lite).
+
 ## What the addon does
 
 **Russian for every mod in the pack, including the ones that had no Russian at all.**
@@ -67,7 +76,7 @@ The file is created on the first start with the defaults:
 ```
 
 - `russian` — the Russian-only parts (tips, books, NPC texts, AE2 guides): `auto` (default) follow the game language; `on` — always, e.g. an English interface with Russian books; `off` — never. The game language itself is never changed by the addon.
-- `profile` — only `full` for now (the whole addon); a lighter profile is planned.
+- `profile` — `full` (default, the whole addon) or `lite` (translation and client mods, for ordinary servers: [Lite](#lite-for-ordinary-servers)). The installer window sets it; takes effect on the next start.
 
 Every start writes the mode and the reason to `logs/prominence-addon.log` (`language: Russian-only parts ON/OFF …`). Switching back and forth is safe: the Russian parts are switched on or rolled back from the addon's backups, and a start without a change does nothing.
 

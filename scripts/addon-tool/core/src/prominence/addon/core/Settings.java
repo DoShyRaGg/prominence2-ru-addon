@@ -12,8 +12,10 @@ import java.util.Map;
  * <ul>
  * <li>{@code russian}: {@code auto} (default) = the Russian-only parts follow the game language in options.txt;
  * {@code on} = always; {@code off} = never. The game language itself is never changed by the addon.</li>
- * <li>{@code profile}: {@code full} (default). Reserved for a planned {@code lite} profile; any other value is
- * reported in the log and treated as {@code full}.</li>
+ * <li>{@code profile}: {@code full} (default) = the whole addon; {@code lite} = only what keeps the game able to join a
+ * stock Prominence II server (pack-lite.toml: translation, client mods and fixes; the core leaves quest and skill files,
+ * gameplay configs and base mods that register content as the base pack has them). The launcher reads it too, to pick
+ * the pack. Any other value is reported in the log and treated as {@code full}.</li>
  * </ul>
  */
 final class Settings {
@@ -55,8 +57,8 @@ final class Settings {
             ru = "auto";
         }
         String profile = str(j, "profile", "full");
-        if (!profile.equals("full")) {
-            c.log("settings: profile \"" + profile + "\" is not available yet (only full), using full");
+        if (!profile.equals("full") && !profile.equals("lite")) {
+            c.log("settings: profile \"" + profile + "\" is not full/lite, using full");
             profile = "full";
         }
         String lang = c.gameLanguage();
@@ -82,8 +84,9 @@ final class Settings {
         help.put("russian", "auto = Russian books, guides, tips and NPC texts only when the game language is Russian; on = always; off = never."
                 + " Takes effect on the next launch. / auto = русские книги, гайды, советы и тексты NPC только при русском языке игры;"
                 + " on = всегда; off = никогда. Действует со следующего запуска.");
-        help.put("profile", "full = the whole addon (the only value for now; a lighter profile is planned). / full = весь аддон"
-                + " (пока единственное значение; облегчённый профиль запланирован).");
+        help.put("profile", "full = the whole addon; lite = translation and client mods only, for joining ordinary Prominence II servers."
+                + " Takes effect on the next launch. / full = весь аддон; lite = только перевод и клиентские моды, чтобы заходить"
+                + " на обычные серверы Prominence II. Действует со следующего запуска.");
         m.put("help", help);
         return m;
     }

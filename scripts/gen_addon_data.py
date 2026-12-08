@@ -152,6 +152,13 @@ HAND_PATCHES = [
     {'file': 'essential/essential-loader.properties', 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
 ]
 patches += HAND_PATCHES
+# the lite profile (pack/lite.json) applies only client-side patches; the core undoes the others when lite is chosen
+LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/lambdynlights.toml',
+                'config/presencefootsteps/userconfig.json', 'config/resourcepackoverrides.json', 'config/spark/config.json',
+                'config/visuality.json', 'config/xaero/world-map/profiles/default.cfg', 'config/xaeroworldmap.txt',
+                'config/yosbr/options.txt', 'essential/essential-loader.properties'}
+patches = [dict([('file', p['file'])] + ([('lite', True)] if p['file'] in LITE_PATCHES else []) + [(k, v) for k, v in p.items() if k != 'file'])
+           for p in patches]
 report.setdefault('patch hunks', {}).update({p['file']: '%d (hand)' % len(p['hunks']) for p in HAND_PATCHES})
 json.dump({'version': 1, 'patches': patches}, open(os.path.join(ADDON, 'patches.json'), 'w', encoding='utf-8', newline='\n'),
           ensure_ascii=False, indent=1)
