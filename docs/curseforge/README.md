@@ -51,10 +51,10 @@ No logos of the pack or of other projects. Our own content of the addon (mounts 
 
 | File | Title EN / RU |
 |---|---|
+| `screenshots/quest_book_ru.jpg` | A quest of the pack in Russian / Квест сборки на русском |
+| `screenshots/skills_ru.jpg` | Skill tree with a skill tooltip / Дерево навыков с подсказкой навыка |
 | `screenshots/quest_tracker_ru.jpg` | Quest tracker in Russian / Трекер квестов на русском |
 | `screenshots/ae2_guide_ru.jpg` | AE2 guide in Russian / Справочник AE2 на русском |
-| needed: `screenshots/quest_book_ru.jpg` | Quest book with an original quest open / Книга квестов с открытым квестом сборки |
-| needed: `screenshots/skills_ru.jpg` | A skill tree of the pack with a skill tooltip / Дерево навыков сборки с подсказкой навыка |
 
 ## Known issues / Известные проблемы
 
@@ -64,3 +64,5 @@ Found in the in-game check of 1.0.0+4.1.11 (2026-12-08); to be fixed in a later 
 - RU: **Названия достижений остаются на английском** (чат «достиг цели «[A Quest from S'kellak]»», всплывающие уведомления, экран достижений). Аддон переводит их датапаком, который заменяет текст на ключи перевода (`prominence.adv.<md5>`). Датапак — данные сервера, клиентский мод его использовать не может. Ключи в паке уже есть; исправление — клиентский миксин, который ищет текст достижения по хэшу, как у квестов.
 - EN: **The Simply Swords chapter is out of date in the pack itself.** Prominence II 4.1.11 removes the gems and sockets (`config/item_obliterator.json5` lists `runefused_gem` and `netherfused_gem`; `config/simplyswords/general.toml` has `enableUniqueGemSockets = false`), but the original English quests still talk about them: "One of Many Sockets!", "Runefused Gems and Netherfused Gems", "discovering sockets", and the Runic Forge quest gives a `runefused_gem` as a reward. Our translation follows that text. Also "Sockets" was translated as «гнёзда», and the title "Simply Swords!" was kept as the mod's name. To do: rewrite the Russian lines of this chapter to match the game (no gems) and check the rest of the chapter.
 - RU: **Глава Simply Swords устарела в самой сборке.** Prominence II 4.1.11 убирает самоцветы и гнёзда (`item_obliterator.json5`: `runefused_gem`, `netherfused_gem`; `enableUniqueGemSockets = false`), а оригинальные английские квесты всё ещё про них: «One of Many Sockets!», «Runefused/Netherfused Gems», «discovering sockets», а квест Рунической кузни даёт в награду `runefused_gem`. Наш перевод повторяет этот текст; кроме того, «Sockets» переведено как «гнёзда», а название «Simply Swords!» оставлено названием мода. Сделать: переписать русские строки главы под то, что есть в игре (без самоцветов), и проверить остальную главу.
+- EN: **Text pictures in the first quest chapter stay in English** ("PROMINENCE IS A MODPACK FOR EVERYONE…", "THE BASICS", "STORAGE"): they are images (textures), not text, and the Russian pack has no translated textures (the same in the addon). To do: draw Russian versions of these textures.
+- RU: **Надписи-картинки в первой главе квестов остаются на английском** («PROMINENCE IS A MODPACK FOR EVERYONE…», «THE BASICS», «STORAGE»): это изображения (текстуры), а не текст, а в русском паке переведённых текстур нет (так же в аддоне). Сделать: нарисовать русские версии этих текстур.
