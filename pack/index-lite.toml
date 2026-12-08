@@ -221,7 +221,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "04e0846699fbf3dcd88854ce12a2959fb8493962dfd3d54357a9b7a61fbc84db"
+hash = "c3792a4037c1e16edea2289a79a7c2909adf121ba8ee5fa10cc0244742a9e333"
 metafile = true
 
 [[files]]
