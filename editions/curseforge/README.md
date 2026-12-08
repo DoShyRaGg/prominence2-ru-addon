@@ -5,6 +5,7 @@
 | Path | What it is |
 |---|---|
 | [edition.py](edition.py) | Makes the edition from the base and checks it (`--check`, `--check-jar`) |
+| [upload.py](upload.py) | Sends a release's checked jar to CurseForge (run by CI only; `--dry-run` checks the token and versions) |
 | [build.py](build.py) | Builds `build/prominence-ru-<addon>+<base>.jar` and its `.sha256` (needs a Prominence II instance, like `mods-src/`) |
 | [src/](src) | Only the glue of a standalone mod: entrypoint, turning itself off next to the addon, FancyMenu texts at runtime |
 | [resources/](resources) | `fabric.mod.json` (version filled in at build), the mixin list |
@@ -28,7 +29,7 @@ python editions/curseforge/build.py
 python editions/curseforge/edition.py --check-jar editions/curseforge/build/prominence-ru-<version>.jar
 ```
 
-The jar goes into the addon's release (see `docs/PORTING.md`, Release). The `Edition CurseForge` workflow downloads it from the published release and checks it against the release's commit. Upload to CurseForge: by hand for now; a CI step with a repository secret comes later.
+The jar goes into the addon's release (see `docs/PORTING.md`, Release). The `Edition CurseForge` workflow downloads it from the published release and checks it against the release's commit. Then the same workflow uploads that file to CurseForge (`upload.py`, secret `CURSEFORGE_TOKEN`, variable `CURSEFORGE_PROJECT_ID`, GitHub environment `curseforge`) with the release notes as the changelog: automatically when the release becomes a full release, never for a pre-release. By hand: Actions → Edition CurseForge → Run workflow, `tag`; `upload` off = dry run (token and game versions checked, nothing sent), `upload` on needs `confirm_tag` = the tag. The very first file goes by hand if CurseForge does not take API uploads before the project is approved.
 
 Bugs and translation mistakes: [issues of this repository](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), for the addon and the edition alike.
 
@@ -41,6 +42,8 @@ Bugs and translation mistakes: [issues of this repository](https://github.com/Do
 - **Перевод** берётся из `pack/resourcepacks/Prominence_RU` и `Prominence_RU_guides` (их пишет `resourcepack/tools/build.py --pack` из `resourcepack/overrides.json` и остальной основы), подсказки меню — из `pack/prominence-addon/data_i18n.json`.
 - **Код** перевода квестов и навыков по хэшу и текстовые исправления генерируются при сборке из `mods-src/perf_fixes` (список `SHARED` в `edition.py`). В `src/` только связующий код отдельного мода.
 - **Версия** — версия аддона из `pack/pack.toml` (`1.5.1+4.1.11`). Jar выходит вместе с аддоном, отдельным файлом в том же релизе GitHub.
+
+**Выпуск:** jar прикладывается к релизу аддона (`docs/PORTING.ru.md`). Workflow `Edition CurseForge` сверяет хэши и основу, затем загружает этот же файл на CurseForge (`upload.py`, секрет `CURSEFORGE_TOKEN`, переменная `CURSEFORGE_PROJECT_ID`, environment `curseforge`) с заметками релиза как списком изменений: автоматически, когда релиз становится полным, для предрелиза никогда. Вручную: Actions → Edition CurseForge → Run workflow, `tag`; `upload` выключен — пробный запуск (проверка токена и версий, ничего не отправляется), `upload` включён — нужен `confirm_tag`, равный тегу. Самый первый файл — вручную, если CurseForge не принимает загрузку через API до одобрения проекта.
 
 **Правило:** правки перевода — только в основе (`resourcepack/overrides.json` и т.д.), никогда в этой папке. Общий код тоже правится в `mods-src/perf_fixes`. `edition.py --check` (CI) падает, если здесь появится языковой файл, файл overrides или копия класса основы.
 

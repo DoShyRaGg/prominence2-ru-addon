@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "prominence_ru",
   "version": "${version}",
-  "name": "Russian Translation for Prominence II (unofficial)",
+  "name": "Prominence II RU — Russian Translation (unofficial)",
   "description": "Russian translation of the Prominence II modpack in one client-side jar: the mods' texts, Patchouli books and AE2 guides (a built-in resource pack above the mods' own Russian), FTB Quests and Pufferfish's Skills texts translated by a hash of the English (works with what any server sends), the main menu and its tips. Registers nothing, so it joins any Prominence II server of the same version. Turns itself off when the full Prominence II RU addon is installed.",
   "authors": [
     "DoShyRaGg"

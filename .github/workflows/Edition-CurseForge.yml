@@ -1,28 +1,43 @@
 # CurseForge edition (editions/curseforge): the translation-only mod prominence_ru is released with the addon, as one
-# more file of the same GitHub release (prominence-ru-<addon>+<base>.jar). This checks that file against the release's
-# commit: version = pack.toml, every file byte for byte what the base gives, compiled from the current base sources;
-# and the jar matches the release's prominence-ru-<version>.jar.sha256 and GitHub's own digest of the asset.
-# The upload to CurseForge (a separate step with a repository secret) is added later.
+# more file of the same GitHub release (prominence-ru-<addon>+<base>.jar + .sha256).
+# check-jar: the jar matches the release's .sha256 and GitHub's asset digest, its version = pack.toml, every file is
+#   byte for byte what the base gives, compiled from the current base sources. Runs when a release (or pre-release)
+#   is published and when a pre-release becomes a release.
+# upload: sends that same file to CurseForge (editions/curseforge/upload.py, secret CURSEFORGE_TOKEN, variable
+#   CURSEFORGE_PROJECT_ID) with the release notes as the changelog. Automatically only when the release becomes a full
+#   release ("released": a direct publish or a pre-release made Latest), never for a pre-release.
+#   By hand (Actions -> Edition CurseForge -> Run workflow): upload = false is a dry run (token checked, game versions
+#   resolved, nothing sent); upload = true needs confirm_tag = tag, against a second upload by mistake.
+#   The job runs in the GitHub environment "curseforge": required reviewers there make every run wait for approval.
 name: Edition CurseForge
 
 on:
   release:
-    types: [published]
+    types: [published, released]
   workflow_dispatch:
     inputs:
       tag:
-        description: Release tag to check (e.g. v1.5.1)
+        description: Release tag (e.g. v1.5.1)
         required: true
+      upload:
+        description: Upload to CurseForge (off = dry run, nothing is sent)
+        type: boolean
+        default: false
+      confirm_tag:
+        description: With upload on, type the tag again
+        required: false
+        default: ''
 
 permissions:
   contents: read
 
+env:
+  TAG: ${{ github.event.release.tag_name || inputs.tag }}
+  GH_TOKEN: ${{ github.token }}
+
 jobs:
   check-jar:
     runs-on: ubuntu-latest
-    env:
-      TAG: ${{ github.event.release.tag_name || inputs.tag }}
-      GH_TOKEN: ${{ github.token }}
     steps:
       - uses: actions/checkout@v7
         with:
@@ -51,3 +66,44 @@ jobs:
 
       - name: The jar is built from this release's base
         run: python -X utf8 editions/curseforge/edition.py --check-jar edition-jar/prominence-ru-*.jar
+
+  upload:
+    needs: check-jar
+    if: (github.event_name == 'release' && github.event.action == 'released' && !github.event.release.prerelease) || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    environment: curseforge
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+
+      - name: Upload or dry run
+        id: mode
+        env:
+          UPLOAD: ${{ inputs.upload }}
+          CONFIRM: ${{ inputs.confirm_tag }}
+        run: |
+          if [ "${{ github.event_name }}" = release ]; then mode=upload
+          elif [ "$UPLOAD" = true ]; then
+            [ "$CONFIRM" = "$TAG" ] || { echo "::error::upload is on: confirm_tag must be the tag ($TAG)"; exit 1; }
+            mode=upload
+          else mode=dry; fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"; echo "mode: $mode"
+
+      - name: The same jar as checked (release .sha256 again)
+        run: |
+          gh release download "$TAG" --repo "${{ github.repository }}" --pattern 'prominence-ru-*.jar' --pattern 'prominence-ru-*.jar.sha256' --dir edition-jar
+          cd edition-jar && sha256sum -c prominence-ru-*.jar.sha256
+
+      - name: Changelog = the release notes
+        run: |
+          gh release view "$TAG" --repo "${{ github.repository }}" --json body,url -q '.body + "\n\n---\nGitHub release: " + .url' > changelog.md
+          wc -c changelog.md
+
+      - name: CurseForge
+        env:
+          CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
+          CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
+        run: python -X utf8 editions/curseforge/upload.py edition-jar/prominence-ru-*.jar --changelog changelog.md ${{ steps.mode.outputs.mode == 'dry' && '--dry-run' || '' }}
