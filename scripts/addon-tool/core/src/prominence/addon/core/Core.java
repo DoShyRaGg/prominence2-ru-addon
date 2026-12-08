@@ -101,7 +101,8 @@ public final class Core {
         step(c, "quests", () -> new Quests(en, ruQuest).run(c));
         step(c, "patches after quests", () -> Steps.patches(c, "quests"));
         step(c, "skill trees", () -> Texts.skills(c, ruAddon));
-        step(c, "FancyMenu", () -> Texts.fancyMenu(c, ruAddon, en, (Map<String, Object>) dataF.getOrDefault("tips", Map.of())));
+        step(c, "FancyMenu", () -> Texts.fancyMenu(c, ruAddon, en, (Map<String, Object>) dataF.getOrDefault("tips", Map.of()),
+                (List<Object>) dataF.getOrDefault("tips_drop", List.of())));
         step(c, "config patches", () -> Steps.patches(c, "configs"));
         step(c, "books/data", () -> {
             if (dataF.containsKey("targets")) new LocalData(c, en).run(dataF);

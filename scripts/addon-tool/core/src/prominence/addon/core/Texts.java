@@ -17,7 +17,9 @@ import java.util.stream.Stream;
  * lang file becomes a translatable reference; everything else stays as it is.
  * - skills: "text" -> {"translate": "prominence.skill.<md5>", "fallback": "text"} (English kept in the file)
  * - FancyMenu: value -> {"placeholder":"local","values":{"key":"prominence.menu.<md5>"}}, English into the local en_us
- * - FancyMenu tips.txt: whole lines replaced by Russian (data_i18n.json "tips") only when the game is in Russian
+ * - FancyMenu tips.txt: whole lines replaced by Russian (data_i18n.json "tips") only when the game is in Russian;
+ *   out-of-date lines (seasonal ones the base forgot; data_i18n.json "tips_drop": md5 of the English line and of our
+ *   old Russian) are removed in both languages
  *   (options.txt lang); in any other language the English original comes back from the backup. FancyMenu reads it raw
  */
 final class Texts {
@@ -98,13 +100,16 @@ final class Texts {
     // ------------------------------------------------------------------ FancyMenu
     private static final Pattern KV = Pattern.compile("^(\\s*)([A-Za-z0-9_.\\-]+)\\s*=\\s?(.*)$");
 
-    static void fancyMenu(Ctx c, Set<String> ruKeys, Map<String, Object> en, Map<String, Object> tips) throws IOException {
+    static void fancyMenu(Ctx c, Set<String> ruKeys, Map<String, Object> en, Map<String, Object> tips, List<Object> tipsDrop)
+            throws IOException {
         Path dir = c.mc.resolve("config/fancymenu");
         if (!Files.isDirectory(dir)) {
             c.log("FancyMenu: no config/fancymenu, skipped");
             return;
         }
-        int matched = 0, left = 0, tipHit = 0, tipLeft = 0, changed = 0, already = 0, tipRu = 0;
+        int matched = 0, left = 0, tipHit = 0, tipLeft = 0, changed = 0, already = 0, tipRu = 0, tipDropped = 0;
+        Set<String> drop = new java.util.HashSet<>();
+        for (Object o : tipsDrop) drop.add(o.toString());
         // tips.txt is read raw by FancyMenu (randomtext placeholder), so it can't follow the language by itself: Russian
         // lines only in the Russian mode (config/prominence-addon.json), otherwise the English original from our backup
         boolean russian = c.russian();
@@ -118,20 +123,25 @@ final class Texts {
             boolean isTips = rel.endsWith("assets/tips.txt");
             if (!isTips && !rel.contains("/customization/") && !rel.endsWith("custom_gui_screens.txt")) continue;
             String text = Ctx.readText(f);
-            if (isTips && !russian) {
-                if (CYR.matcher(text).find()) {
-                    tipsMode = c.restoreOriginal(f) ? "English (original restored from the backup)" : "English, but no backup to restore it from";
-                }
-                continue;
+            if (isTips && !russian && CYR.matcher(text).find()) {
+                tipsMode = c.restoreOriginal(f) ? "English (original restored from the backup)" : "English, but no backup to restore it from";
+                text = Ctx.readText(f);
             }
-            String[] lines = text.split("\n", -1);
+            List<String> lines = new ArrayList<>(List.of(text.split("\n", -1)));
             boolean dirty = false;
-            for (int i = 0; i < lines.length; i++) {
-                String line = lines[i];
+            for (int i = 0; i < lines.size(); i++) {
+                String line = lines.get(i);
                 if (isTips) {
+                    if (drop.contains(Ctx.md5_12(line))) {
+                        lines.remove(i--);
+                        tipDropped++;
+                        dirty = true;
+                        continue;
+                    }
+                    if (!russian) continue;
                     Object ru = tips.get(Ctx.md5_12(line));
                     if (ru != null) {
-                        lines[i] = ru.toString();
+                        lines.set(i, ru.toString());
                         tipHit++;
                         dirty = true;
                     } else if (CYR.matcher(line).find()) {
@@ -151,7 +161,7 @@ final class Texts {
                 String k = "prominence.menu." + Ctx.md5_12(val);
                 if (ruKeys.contains(k)) {
                     en.put(k, val);
-                    lines[i] = line.substring(0, m.start(3)) + "{\"placeholder\":\"local\",\"values\":{\"key\":\"" + k + "\"}}";
+                    lines.set(i, line.substring(0, m.start(3)) + "{\"placeholder\":\"local\",\"values\":{\"key\":\"" + k + "\"}}");
                     matched++;
                     dirty = true;
                 } else if (isMenuText(m.group(2)) && LETTERS.matcher(val).find() && val.contains(" ")
@@ -166,7 +176,7 @@ final class Texts {
         }
         c.log("FancyMenu: " + changed + " files changed; this run " + matched + " texts matched by hash, already translated before: "
                 + already + ", without a translation (stay English): " + left + "; tips (" + tipsMode + "): " + tipHit + " replaced this run, " + tipRu
-                + " already Russian, " + tipLeft + " stay English");
+                + " already Russian, " + tipLeft + " stay English, " + tipDropped + " out-of-date removed");
     }
 
     private static final Pattern CYR = Pattern.compile("[Ѐ-ӿ]");

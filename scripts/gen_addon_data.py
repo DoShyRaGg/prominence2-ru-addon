@@ -216,6 +216,17 @@ for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.end
             print('  !! not a key = value pair', rel, x[:60])
 report['fancymenu strings'] = n_fm
 report['fancymenu tips'] = len(tips)
+# tips the base still shows although they are out of date (Halloween lines left in since 2024, still in 4.1.11): the core
+# removes them in both languages; the md5 of our old Russian goes along, for tips.txt files already translated
+TIPS_DROP = ['Have a Spooky Season!', 'Boo!']
+tips_drop = []
+for e in TIPS_DROP:
+    tips_drop.append(md5(e))
+    if md5(e) in tips:
+        tips_drop.append(md5(tips.pop(md5(e))))
+    else:
+        print('  !! TIPS_DROP: no such tip in the base', e)
+report['fancymenu tips dropped'] = len(TIPS_DROP)
 # shorter Russian for buttons where the full translation doesn't fit (seen on screenshots, v1.1.1); key = the English text
 MENU_SHORT = {
     'Issue Report & Feedback': 'Ошибки и отзывы',
@@ -437,7 +448,7 @@ for x, y in new_ids:
 report['data additions (our books/fields)'] = sum(len(t.get('puts', [])) for t in targets)
 report['data structural mismatches (ignored)'] = len(unpaired)
 report['extra tags of other mod versions (ignored)'] = dropped_puts[0]
-json.dump({'version': 1, 'direct': direct, 'tips': tips, 'targets': targets},
+json.dump({'version': 1, 'direct': direct, 'tips': tips, 'tips_drop': tips_drop, 'targets': targets},
           open(os.path.join(ADDON, 'data_i18n.json'), 'w', encoding='utf-8', newline='\n'), ensure_ascii=False, indent=0)
 
 # ---------------------------------------------------------------- 4. our own files

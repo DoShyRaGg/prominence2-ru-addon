@@ -700,7 +700,7 @@ metafile = true
 
 [[files]]
 file = "mods/prominence-perf-fixes.pw.toml"
-hash = "b2e46953c620386708f27ba53be11e4333b48f58316bf05185dcb975ef72e6e1"
+hash = "f4a2da12131108fa4d3c2587b19a43708cc4852b4b0adfdfe4e816fd06e5cde9"
 metafile = true
 
 [[files]]
@@ -890,7 +890,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "394d91ed76501d195299ced4c5da48a466e92d2c34282c83624836eda3b4085e"
+hash = "1eea5a0d3d9fdd5f5f5f435ade99cb98d94c9a8dae2886bc1fb241fd1ae539d3"
 metafile = true
 
 [[files]]
@@ -899,7 +899,7 @@ hash = "6d235c2bf436349d4b214a4ba7dc56eb1821e88251c3b0756e63910727032c91"
 
 [[files]]
 file = "prominence-addon/data_i18n.json"
-hash = "d6d0dc6337d46bafc775fcd5dace0e8886bf8a611dc2622dacb200197ea8d843"
+hash = "de03a5a3fada301ca5616e78350b32a8f3baddc5514e033670f0b2d36bde567c"
 
 [[files]]
 file = "prominence-addon/keys.json"

@@ -60,7 +60,8 @@ The script changes only single values, and only if you haven't changed them your
 - Xaero map without biome blending and OPAC claims (claims are in FTB Chunks);
 - experience kept on death;
 - Zenith loot tiers for the new dimensions;
-- key bindings: the author's layout and the real conflicts fixed, applied once and only to keys still at the pack default ([CONTROLS.md](CONTROLS.md)).
+- key bindings: the author's layout and the real conflicts fixed, applied once and only to keys still at the pack default ([CONTROLS.md](CONTROLS.md));
+- menu tips: the Halloween lines the base still shows all year ("Have a Spooky Season!", "Boo!") are removed, in both languages.
 
 Settings of the added mods (Distant Horizons, C2ME, Tectonic, Serene Seasons, Subtle Effects and others) come as our files; packwiz does not overwrite them once they exist, so your own changes stay.
 
