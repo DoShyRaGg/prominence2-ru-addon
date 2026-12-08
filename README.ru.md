@@ -331,14 +331,18 @@ Chunky вместе с Distant Horizons и C2ME роняет мир при за�
 - Вся работа идёт в `dev`. `main` защищена: прямые пуши запрещены (и администраторам), force-push и удаление тоже; изменения попадают только через pull request из `dev` (CI падает на PR из любой другой ветки), и слить PR можно только при зелёной проверке **Build** и ветке, актуальной относительно `main`.
 - CI (`.github/workflows/Build.yml`, на каждый пуш в `dev`/`main` и на PR): `resourcepack/tools/lint_ru.py` без инстанса, синтаксис всех Python-скриптов, `python scripts/build_tools.py` и `python scripts/check_pack.py` (packwiz: `pack.toml` → `index.toml` → каждый файл, файлы вне индекса, метафайлы; собранное ядро против выпущенного — предупреждением). `mods-src/` в CI не собирается: нужен переименованный jar Minecraft и jar модов из инстанса; собирайте локально (см. выше).
 - То же локально перед пушем: `python -X utf8 resourcepack/tools/lint_ru.py` и `python scripts/check_pack.py` (после любого изменения в `pack/` — `packwiz refresh` в `pack/`).
-- Релиз: в `dev` поднять версию в `pack/pack.toml`, собрать jar, `python scripts/release_entries.py --tag vX.Y.Z`, выпустить **pre-release** `vX.Y.Z` с jar, проверить меню на обоих языках → PR `dev` → `main`, дождаться зелёного CI, слить → перенести тег на слитый коммит и снять отметку pre-release → `git checkout dev && git merge --ff-only origin/main`, чтобы `dev` содержала коммит слияния.
+- Релиз: в `dev` поднять версию в `pack/pack.toml`, собрать jar, `python scripts/release_entries.py --tag vX.Y.Z`, выпустить **pre-release** `vX.Y.Z` с jar и редакцией для CurseForge (`python editions/curseforge/build.py`, см. [CONTRIBUTING](CONTRIBUTING.ru.md)), проверить меню на обоих языках → PR `dev` → `main`, дождаться зелёного CI, слить → перенести тег на слитый коммит и снять отметку pre-release → `git checkout dev && git merge --ff-only origin/main`, чтобы `dev` содержала коммит слияния.
 
 </details>
+
+## Также на CurseForge: редакция только с переводом
+
+Для тех, кто ставит Prominence II с CurseForge и хочет только русский перевод, без изменений аддона: мод `prominence_ru`, один клиентский jar, собранный из перевода этого аддона и выходящий вместе с ним ([editions/curseforge](editions/curseforge)). Если установлен аддон, мод выключается сам. Ошибки и баги — сюда, в [issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
 
 ## Лицензия
 
 См. [LICENSE](LICENSE). Там две части:
-- **MIT** — только наш код и собственный контент: моды из `mods-src/`, скрипт установки, скрипты и генераторы, документация, наши главы квестов и деревья навыков, лорные книги, картинки.
+- **MIT** — только наш код и собственный контент: моды из `mods-src/` и `editions/`, скрипт установки, скрипты и генераторы, документация, наши главы квестов и деревья навыков, лорные книги, картинки.
 - **Переводы** (lang-файлы, страницы книг, достижения, тексты в датапаках и словарях аддона) — **не под MIT**. Это неофициальные переводы, права на оригинальные тексты принадлежат авторам Prominence II и модов. По просьбе автора перевод будет убран.
 
 Prominence II, моды, ганпаки и шейдеры принадлежат их авторам и скачиваются с их страниц под их лицензиями.

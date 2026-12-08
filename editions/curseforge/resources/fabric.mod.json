@@ -1,18 +1,23 @@
 {
   "schemaVersion": 1,
   "id": "prominence_ru",
-  "version": "1.0.0+4.1.11",
+  "version": "${version}",
   "name": "Russian Translation for Prominence II (unofficial)",
   "description": "Russian translation of the Prominence II modpack in one client-side jar: the mods' texts, Patchouli books and AE2 guides (a built-in resource pack above the mods' own Russian), FTB Quests and Pufferfish's Skills texts translated by a hash of the English (works with what any server sends), the main menu and its tips. Registers nothing, so it joins any Prominence II server of the same version. Turns itself off when the full Prominence II RU addon is installed.",
-  "authors": ["DoShyRaGg"],
+  "authors": [
+    "DoShyRaGg"
+  ],
   "contact": {
     "sources": "https://github.com/DoShyRaGg/prominence2-ru-addon",
-    "issues": "https://github.com/DoShyRaGg/prominence2-ru-addon/issues"
+    "issues": "https://github.com/DoShyRaGg/prominence2-ru-addon/issues",
+    "homepage": "https://github.com/DoShyRaGg/prominence2-ru-addon"
   },
   "license": "MIT",
   "environment": "client",
   "entrypoints": {
-    "client": ["prominence.ru.RuMod"]
+    "client": [
+      "prominence.ru.RuMod"
+    ]
   },
   "mixins": [
     {
@@ -30,5 +35,6 @@
     "ftbquests": "*",
     "puffish_skills": "*",
     "fancymenu": "*"
-  }
+  },
+  "icon": "assets/prominence_ru/icon.png"
 }

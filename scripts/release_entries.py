@@ -18,8 +18,8 @@ libs = os.path.join(ROOT, 'build', 'libs')
 mods = {}
 for f in sorted(glob.glob(os.path.join(libs, 'prominence-*.jar'))):
     name = os.path.basename(f)
-    if name == 'prominence-addon.jar':
-        continue
+    if name == 'prominence-addon.jar' or name.startswith('prominence-ru-'):
+        continue  # the launcher is not a packwiz entry; prominence-ru is the CurseForge edition, not part of the addon
     j = json.loads(zipfile.ZipFile(f).read('fabric.mod.json'))
     slug = name.rsplit('-', 1)[0]
     if slug not in mods or tuple(map(int, re.findall(r'\d+', j['version']))) > mods[slug][1]:

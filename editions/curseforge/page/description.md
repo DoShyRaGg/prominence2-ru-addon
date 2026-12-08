@@ -1,4 +1,8 @@
-![Russian Translation for Prominence II](https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/main/docs/curseforge/banner.png)
+![Russian Translation for Prominence II](https://raw.githubusercontent.com/DoShyRaGg/prominence2-ru-addon/main/editions/curseforge/page/banner.png)
+
+> **This is the translation-only edition of [prominence2-ru-addon](https://github.com/DoShyRaGg/prominence2-ru-addon).** The full project, the sources and the bug tracker are on GitHub.
+>
+> **Это редакция только с переводом проекта [prominence2-ru-addon](https://github.com/DoShyRaGg/prominence2-ru-addon).** Полный проект, исходники и баг-трекер — на GitHub.
 
 **Русский текст ниже.**
 
@@ -32,13 +36,13 @@ The mod is client-only and registers nothing, so the server needs nothing.
 
 ### Versions
 
-The version after `+` is the pack version: `1.0.0+4.1.11` is made for Prominence II 4.1.11. On another version of the pack the game starts normally; texts the pack changed stay in English until a matching update.
+The mod comes out together with the addon's releases and has the addon's version: `1.5.1+4.1.11` is addon 1.5.1, made for Prominence II 4.1.11 (the part after `+`). On another version of the pack the game starts normally; texts the pack changed stay in English until a matching update.
 
 ### About the translation
 
 Machine translation and AI-assisted translation; mistakes were fixed while playing. The code was written with AI help.
 
-Mistakes and missing lines: [GitHub issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
+Mistakes, missing lines and bugs: [GitHub issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), please not in the CurseForge comments. The translation is maintained there, in the addon; this mod is built from it.
 
 ### License
 
@@ -76,13 +80,13 @@ The code is MIT. The translation is unofficial; the rights to the original texts
 
 ### Версии
 
-Число после `+` — версия сборки: `1.0.0+4.1.11` сделан для Prominence II 4.1.11. На другой версии сборки игра запускается как обычно; тексты, которые в сборке изменились, останутся английскими до обновления перевода.
+Мод выходит вместе с релизами аддона и носит его версию: `1.5.1+4.1.11` — аддон 1.5.1 для Prominence II 4.1.11 (часть после `+`). На другой версии сборки игра запускается как обычно; тексты, которые в сборке изменились, останутся английскими до обновления перевода.
 
 ### О переводе
 
 Машинный перевод и перевод с помощью ИИ, ошибки исправлялись по ходу игры; код написан с помощью ИИ.
 
-Ошибки и пропущенные строки: [issues на GitHub](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
+Ошибки, пропущенные строки и баги: [issues на GitHub](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), пожалуйста, не в комментариях CurseForge. Перевод ведётся там, в аддоне; этот мод собирается из него.
 
 ### Лицензия
 

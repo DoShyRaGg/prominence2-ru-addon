@@ -1,49 +1,97 @@
-"""The resource part of the standalone translation mod (mods-src/ru_translation, mod id prominence_ru).
+"""CurseForge edition: the translation-only mod prominence_ru, made from the addon (the base) at build time.
 
-The mod carries the same Russian as the addon: the repository's pack/resourcepacks/Prominence_RU and
-Prominence_RU_guides, which resourcepack/tools/build.py --pack writes. This script turns them into the mod's two
-Fabric built-in packs (resourcepacks/russian, resourcepacks/guides_ru in the jar) and leaves out what belongs to the
-addon only:
-- prominence_quests/lang/en_us.json: the English of our own quest chapters (not in the original pack);
-- guides_ru: the AE2 Things pages (a mod the addon adds; AE2 logs missing icons without it);
-- prominence_addon/lang: only the hash keys stay (prominence.skill.* skill trees, prominence.menu.* FancyMenu); the
-  rest is the addon's own content (firearms trees, lore books);
-and adds the mod's own keys (assets/prominence_ru/lang): the menu tips from pack/prominence-addon/data_i18n.json
-(prominence_ru.tip.<md5> in ru_ru, prominence_ru.tip_drop.<md5> in en_us) and the text fixes copied from
-Performance & Stability Fixes (DFR buttons, Patchouli edition ordinal).
+The base is the rest of this repository. The edition owns no translation and no copy of base code:
+- Russian: pack/resourcepacks/Prominence_RU and Prominence_RU_guides (resourcepack/tools/build.py --pack writes them
+  from resourcepack/overrides.json and the rest of the base) -> the jar's built-in packs resourcepacks/russian and
+  resourcepacks/guides_ru, minus what belongs to the addon only:
+  - prominence_quests/lang/en_us.json: the English of the addon's own quest chapters;
+  - guides_ru: the AE2 Things pages (a mod the addon adds; AE2 logs missing icons without it);
+  - prominence_addon/lang: only the hash keys (prominence.skill.* skill trees, prominence.menu.* FancyMenu);
+  plus assets/prominence_ru/lang made from base data: the menu tips of pack/prominence-addon/data_i18n.json
+  (prominence_ru.tip.<md5> / prominence_ru.tip_drop.<md5>) and the Performance & Stability Fixes keys under the
+  edition's namespace.
+- Code: the hash translators and text fixes of Performance & Stability Fixes (SHARED below) are generated from
+  mods-src/perf_fixes with the package and the mod id changed. The edition's own src/ holds only the glue a
+  standalone mod needs (entrypoint, turning itself off next to the addon, FancyMenu at runtime instead of the
+  core's file edits).
+- Version: the addon's, from pack/pack.toml (<addon>+<base>); the jar is released with the addon, in the same release.
 
-  python scripts/ru_mod_pack.py --check [--jar=<prominence-ru jar>]
-      builds the file list from the current pack and checks it (valid JSON, both packs present, mod version ends with
-      the base version of pack/pack.toml); with --jar, also says whether that jar's packs equal the current ones
-      (a jar built from an older pack -> exit 1). The CI runs it.
-Used by mods-src/ru_translation/build.py (files()).
+  python editions/curseforge/edition.py --check
+      CI: makes the sources and files from the current base, checks them, and checks that the edition holds no
+      translation and no copy of base code.
+  python editions/curseforge/edition.py --check-jar <prominence-ru jar>
+      CI on a release: the jar's version is the pack.toml version, its files are byte for byte the ones the current
+      base gives, and the sources it was compiled from (build.json fingerprint) are the current ones.
+Used by build.py (sources(), files(), build_info()).
 """
-import io
+import hashlib
 import json
 import os
 import re
 import sys
 import zipfile
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, '..', '..'))
 RP = os.path.join(ROOT, 'pack', 'resourcepacks')
-MOD = os.path.join(ROOT, 'mods-src', 'ru_translation')
-PERF_LANG = os.path.join(ROOT, 'mods-src', 'perf_fixes', 'resources', 'assets', 'prominence_perf_fixes', 'lang')
+PERF = os.path.join(ROOT, 'mods-src', 'perf_fixes')
+PERF_SRC = os.path.join(PERF, 'src', 'prominence', 'perffixes')
+PERF_LANG = os.path.join(PERF, 'resources', 'assets', 'prominence_perf_fixes', 'lang')
 DATA_I18N = os.path.join(ROOT, 'pack', 'prominence-addon', 'data_i18n.json')
+PACK_TOML = os.path.join(ROOT, 'pack', 'pack.toml')
+ICON = os.path.join(HERE, 'page', 'icon.png')
+MOD_ID = 'prominence_ru'
+BUILD_INFO = 'META-INF/prominence_ru/build.json'
+
 PACKS = {'russian': 'Prominence_RU', 'guides_ru': 'Prominence_RU_guides'}
 DESCRIPTION = {'russian': '§6Prominence II §f— русский перевод модов, квестов, навыков и меню (мод prominence_ru)',
                'guides_ru': '§6Prominence II §f— русские гайды AE2 и ExtendedAE (мод prominence_ru, при русском языке игры)'}
 KEEP_ADDON = ('prominence.skill.', 'prominence.menu.')
-# guide pages of mods the addon adds (not in the original pack): AE2 logs missing icons for them
 SKIP_PREFIX = ('assets/ae2things/',)
+
+# classes of Performance & Stability Fixes the edition is built with (path under prominence/perffixes)
+SHARED = ['HashText.java',
+          'mixin/FtbQuestTextMixin.java', 'mixin/FtbQuestDescriptionMixin.java',
+          'mixin/PuffishSkillTextMixin.java', 'mixin/PuffishCategoryTextMixin.java',
+          'mixin/LangFileMixin.java', 'mixin/TierifyReforgeSoundMixin.java',
+          'mixin/DfrTextMixin.java', 'mixin/PatchouliOrdinalMixin.java']
+REWRITE = (('prominence.perffixes', 'prominence.ru'), ('prominence_perf_fixes', MOD_ID))
 
 
 def _json(obj):
     return (json.dumps(obj, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
 
 
+def version():
+    """the addon version of pack/pack.toml, e.g. 1.5.1+4.1.11"""
+    m = re.search(r'^version\s*=\s*"([^"]+)"', open(PACK_TOML, encoding='utf-8').read(), re.M)
+    if not m or '+' not in m.group(1):
+        raise SystemExit('pack/pack.toml: no version <addon>+<base>')
+    return m.group(1)
+
+
+def sources():
+    """{path under src/: text}: the shared classes generated from the base + the edition's own glue"""
+    out = {}
+    for rel in SHARED:
+        text = open(os.path.join(PERF_SRC, rel), encoding='utf-8').read()
+        for a, b in REWRITE:
+            text = text.replace(a, b)
+        out['prominence/ru/' + rel] = ('// GENERATED by editions/curseforge/edition.py from mods-src/perf_fixes/src/prominence/perffixes/'
+                                       + rel + ' - edit the base, not this file.\n' + text)
+    own = os.path.join(HERE, 'src')
+    for root, _, names in os.walk(own):
+        for fn in sorted(names):
+            p = os.path.join(root, fn)
+            rel = os.path.relpath(p, own).replace('\\', '/')
+            if rel in out:
+                raise SystemExit('editions/curseforge/src/%s is a copy of a base class: remove it' % rel)
+            out[rel] = open(p, encoding='utf-8').read()
+    return out
+
+
 def files():
-    """{path in the jar: bytes} for both built-in packs and the mod's own lang files"""
+    """{path in the jar: bytes}: both built-in packs, the edition's lang files, fabric.mod.json, mixins, icon"""
     out = {}
     for pack, folder in PACKS.items():
         base = os.path.join(RP, folder)
@@ -67,32 +115,65 @@ def files():
                         out[arc] = _json(kept)
                 else:
                     out[arc] = open(p, 'rb').read()
-    # the mod's own keys, in the always-on pack
     perf_ru = json.load(open(os.path.join(PERF_LANG, 'ru_ru.json'), encoding='utf-8'))
     perf_en = json.load(open(os.path.join(PERF_LANG, 'en_us.json'), encoding='utf-8'))
-    ren = lambda d: {k.replace('prominence_perf_fixes.', 'prominence_ru.'): v for k, v in d.items()}
+    ren = lambda d: {k.replace('prominence_perf_fixes.', MOD_ID + '.'): v for k, v in d.items()}
     i18n = json.load(open(DATA_I18N, encoding='utf-8'))
     ru = ren(perf_ru)
-    ru.update({'prominence_ru.tip.' + h: t for h, t in sorted(i18n.get('tips', {}).items())})
+    ru.update({MOD_ID + '.tip.' + h: t for h, t in sorted(i18n.get('tips', {}).items())})
     en = ren(perf_en)
-    en.update({'prominence_ru.tip_drop.' + h: '' for h in sorted(i18n.get('tips_drop', []))})
-    out['resourcepacks/russian/assets/prominence_ru/lang/ru_ru.json'] = _json(ru)
-    out['resourcepacks/russian/assets/prominence_ru/lang/en_us.json'] = _json(en)
+    en.update({MOD_ID + '.tip_drop.' + h: '' for h in sorted(i18n.get('tips_drop', []))})
+    out['resourcepacks/russian/assets/%s/lang/ru_ru.json' % MOD_ID] = _json(ru)
+    out['resourcepacks/russian/assets/%s/lang/en_us.json' % MOD_ID] = _json(en)
+    # the edition's own resources: fabric.mod.json gets the addon version, the icon comes from the page materials
+    res = os.path.join(HERE, 'resources')
+    for fn in sorted(os.listdir(res)):
+        data = open(os.path.join(res, fn), 'rb').read()
+        if fn == 'fabric.mod.json':
+            data = data.replace(b'${version}', version().encode('utf-8'))
+        out[fn] = data
+    out['assets/%s/icon.png' % MOD_ID] = open(ICON, 'rb').read()
     return out
 
 
-def mod_version():
-    return json.load(open(os.path.join(MOD, 'resources', 'fabric.mod.json'), encoding='utf-8'))['version']
+def _digest(items):
+    h = hashlib.sha256()
+    for k in sorted(items):
+        v = items[k]
+        h.update(k.encode('utf-8') + b'\0' + (v if isinstance(v, bytes) else v.encode('utf-8')) + b'\0')
+    return h.hexdigest()
 
 
-def base_version():
-    m = re.search(r'^version\s*=\s*"[^"+]*\+([^"]+)"', open(os.path.join(ROOT, 'pack', 'pack.toml'), encoding='utf-8').read(), re.M)
-    return m.group(1) if m else None
+def build_info(src=None, f=None):
+    src = sources() if src is None else src
+    f = files() if f is None else f
+    return {'version': version(), 'sources_sha256': _digest(src), 'files_sha256': _digest(f),
+            'shared_from_base': ['mods-src/perf_fixes/src/prominence/perffixes/' + s for s in SHARED]}
 
 
-def check(jar=None):
+def guard():
+    """the edition holds no translation and no copy of base code"""
     errors = []
-    f = files()
+    base_classes = {os.path.basename(s) for s in SHARED}
+    for root, dirs, names in os.walk(HERE):
+        dirs[:] = [d for d in dirs if d not in ('build', '__pycache__')]
+        for fn in names:
+            rel = os.path.relpath(os.path.join(root, fn), HERE).replace('\\', '/')
+            if re.search(r'(^|/)lang/[^/]+\.json$', rel) or fn.startswith('overrides') or '/resourcepacks/' in '/' + rel:
+                errors.append('%s: translation belongs to the base (resourcepack/overrides.json, the pack), not to the edition' % rel)
+            if rel.startswith('src/') and fn in base_classes:
+                errors.append('%s: a copy of a base class; edition.py generates it from mods-src/perf_fixes' % rel)
+    mj = json.load(open(os.path.join(HERE, 'resources', 'fabric.mod.json'), encoding='utf-8'))
+    if mj.get('version') != '${version}':
+        errors.append('resources/fabric.mod.json: version must be "${version}" (the addon version is filled in at build)')
+    return errors
+
+
+def check():
+    errors = guard()
+    if errors:
+        return errors
+    src, f = sources(), files()
     for arc, data in f.items():
         if arc.endswith(('.json', '.mcmeta')):
             try:
@@ -102,28 +183,52 @@ def check(jar=None):
     for pack in PACKS:
         if 'resourcepacks/%s/pack.mcmeta' % pack not in f:
             errors.append('no pack.mcmeta in ' + pack)
-    v, b = mod_version(), base_version()
-    if not v.endswith('+' + str(b)):
-        errors.append('mod version %s does not end with +%s (pack/pack.toml base)' % (v, b))
-    langs = sum(1 for a in f if a.endswith('/ru_ru.json'))
-    print('ru mod %s: %d files (%d ru_ru.json), russian %d, guides_ru %d' % (
-        v, len(f), langs, sum(a.startswith('resourcepacks/russian/') for a in f), sum(a.startswith('resourcepacks/guides_ru/') for a in f)))
-    if jar:
-        with zipfile.ZipFile(jar) as z:
-            have = {n: z.read(n) for n in z.namelist() if n.startswith('resourcepacks/')}
-        diff = sorted(set(have) ^ set(f)) + sorted(n for n in set(have) & set(f) if have[n] != f[n])
-        if diff:
-            errors.append('%s differs from the current pack in %d files (rebuild it), first: %s' % (os.path.basename(jar), len(diff), diff[:5]))
-        else:
-            print('jar %s: packs equal to the current pack' % os.path.basename(jar))
-    for e in errors:
-        print('ERROR', e)
-    return not errors
+    mixins = json.loads(f['prominence_ru.mixins.json'])
+    have = {p.rsplit('/', 1)[-1][:-5] for p in src if p.startswith('prominence/ru/mixin/')}
+    for m in mixins.get('client', []) + mixins.get('mixins', []):
+        if m not in have:
+            errors.append('prominence_ru.mixins.json: no source for mixin ' + m)
+    info = build_info(src, f)
+    print('edition prominence_ru %s: %d sources (%d from the base), %d files (russian %d, guides_ru %d), sources %s' % (
+        info['version'], len(src), len(SHARED), len(f), sum(a.startswith('resourcepacks/russian/') for a in f),
+        sum(a.startswith('resourcepacks/guides_ru/') for a in f), info['sources_sha256'][:12]))
+    return errors
+
+
+def check_jar(jar):
+    errors = []
+    src, f = sources(), files()
+    info = build_info(src, f)
+    with zipfile.ZipFile(jar) as z:
+        names = set(z.namelist())
+        have = {n: z.read(n) for n in names if not n.endswith('.class') and not n.endswith('/') and n != BUILD_INFO}
+        built = json.loads(z.read(BUILD_INFO)) if BUILD_INFO in names else None
+    name = os.path.basename(jar)
+    if built is None:
+        errors.append('%s: no %s (not built by editions/curseforge/build.py)' % (name, BUILD_INFO))
+    else:
+        if built.get('version') != info['version']:
+            errors.append('%s is version %s, the base is %s' % (name, built.get('version'), info['version']))
+        if built.get('sources_sha256') != info['sources_sha256']:
+            errors.append('%s was compiled from other sources than the current base (rebuild it)' % name)
+    diff = sorted(set(have) ^ set(f)) + sorted(n for n in set(have) & set(f) if have[n] != f[n])
+    if diff:
+        errors.append('%s differs from the current base in %d files (rebuild it), first: %s' % (name, len(diff), diff[:5]))
+    if not errors:
+        print('%s: built from the current base (version %s, sources %s, %d files)' % (
+            name, info['version'], info['sources_sha256'][:12], len(f)))
+    return errors
 
 
 if __name__ == '__main__':
     args = sys.argv[1:]
-    jar = next((a.split('=', 1)[1] for a in args if a.startswith('--jar=')), None)
     if '--check' in args:
-        sys.exit(0 if check(jar) else 1)
-    print(__doc__)
+        errs = check()
+    elif '--check-jar' in args and args.index('--check-jar') + 1 < len(args):
+        errs = check_jar(args[args.index('--check-jar') + 1])
+    else:
+        print(__doc__)
+        sys.exit(0)
+    for e in errs:
+        print('ERROR', e)
+    sys.exit(1 if errs else 0)

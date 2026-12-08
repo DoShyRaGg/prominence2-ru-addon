@@ -1,7 +1,7 @@
 # Makes the CurseForge icon and banner of the prominence_ru mod. No AI images, no logos of the pack or of other projects.
 #   icon.png   - pixel art drawn here (an eldritch tome with a slit-pupil eye, tentacles, «RU» ribbon)
 #   banner.png - an in-game screenshot (Prominence II, F1 without HUD) with the title on top
-# usage: python docs/curseforge/make_images.py [screenshots_dir]
+# usage: python editions/curseforge/page/make_images.py [screenshots_dir]
 #   screenshots_dir is the instance's minecraft/screenshots; without it only the icon is redrawn.
 import math
 import os

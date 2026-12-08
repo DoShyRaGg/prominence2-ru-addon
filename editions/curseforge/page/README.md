@@ -1,6 +1,6 @@
 # CurseForge page materials
 
-The page of the standalone translation mod (`mods-src/ru_translation`, mod id `prominence_ru`). The project on CurseForge is created by the repository owner by hand; this folder has everything the form asks for.
+The page of the CurseForge edition (mod `prominence_ru`, see [../README.md](../README.md)): a translation-only edition built from the addon, which stays the base of the project. The project on CurseForge is created by the repository owner by hand; this folder has everything the form asks for.
 
 | File | What it is |
 |---|---|
@@ -31,19 +31,19 @@ Project (Create Project):
 - [ ] Categories / Категории: main **Miscellaneous**; extra **Utility & QoL** and **Fabric** if the form offers them. The CurseForge site was behind a bot check, so the names were not checked: pick the closest ones in the form. Do not pick categories of other mods' content (Adventure, Magic and so on).
 - [ ] License / Лицензия: **MIT License**.
 - [ ] Source / Исходники: `https://github.com/DoShyRaGg/prominence2-ru-addon`
-- [ ] Issues / Баг-трекер: `https://github.com/DoShyRaGg/prominence2-ru-addon/issues`
+- [ ] Issues / Баг-трекер: `https://github.com/DoShyRaGg/prominence2-ru-addon/issues` (issues are taken on GitHub only; the description says so at the top)
 - [ ] Gallery / Галерея: the images from [screenshots/](screenshots) (titles below).
 
 First file (Upload File):
 
-- [ ] File / Файл: `prominence-ru-1.0.0+4.1.11.jar` (`python mods-src/ru_translation/build.py`, or the release asset once there is one).
-- [ ] Display name / Название файла: `prominence-ru 1.0.0+4.1.11`
+- [ ] File / Файл: `prominence-ru-<addon>+<base>.jar` from the addon's GitHub release (the first one: the next addon release, e.g. `prominence-ru-1.5.1+4.1.11.jar`). Never a local build that is not in a release.
+- [ ] Display name / Название файла: `prominence-ru <addon>+<base>` (e.g. `prominence-ru 1.5.1+4.1.11`)
 - [ ] Release type / Тип: **Release**.
 - [ ] Game version / Версия игры: **1.20.1**; mod loader **Fabric**; Java **17**; environment **Client**.
 - [ ] Relations / Зависимости: **Fabric API** — required. Nothing else: the other mods it works with are already in the pack.
-- [ ] Changelog / Изменения: `First release. Translation of Prominence II 4.1.11.` / `Первый выпуск. Перевод Prominence II 4.1.11.`
+- [ ] Changelog / Изменения: the translation part of the addon's release notes, plus a link to that release. First file: `First release: the translation of addon <version>, Prominence II 4.1.11.` / `Первый выпуск: перевод аддона <версия>, Prominence II 4.1.11.`
 
-After the project is approved: add the CurseForge link to README (EN/RU) — point 3.
+After the project is approved: put the CurseForge link into the «Also on CurseForge» section of README (EN/RU).
 
 ## Gallery / Скриншоты
 
@@ -58,7 +58,7 @@ No logos of the pack or of other projects. Our own content of the addon (mounts 
 
 ## Known issues / Известные проблемы
 
-Found in the in-game check of 1.0.0+4.1.11 (2026-12-08); to be fixed in a later version.
+Found in the in-game check of the first build (2026-12-08); to be fixed in a later version.
 
 - EN: **Advancement titles stay in English** (chat "has reached the goal «[A Quest from S'kellak]»", toasts, the advancements screen). The addon translates them with a datapack that replaces the literal texts with translate keys (`prominence.adv.<md5>`, `resourcepack/tools/advancements.py`). A datapack is server data, so a client-only mod can't use it. The keys are already in the pack; the fix is a client mixin that looks up literal advancement texts by hash, like the quests.
 - RU: **Названия достижений остаются на английском** (чат «достиг цели «[A Quest from S'kellak]»», всплывающие уведомления, экран достижений). Аддон переводит их датапаком, который заменяет текст на ключи перевода (`prominence.adv.<md5>`). Датапак — данные сервера, клиентский мод его использовать не может. Ключи в паке уже есть; исправление — клиентский миксин, который ищет текст достижения по хэшу, как у квестов.

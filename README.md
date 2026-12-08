@@ -331,14 +331,18 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 - All work goes to `dev`. `main` is protected: no direct pushes (admins too), no force pushes or deletion; changes come only through a pull request from `dev` (the CI fails a PR from any other branch), and the PR can be merged only when the **Build** check is green and the branch is up to date with `main`.
 - CI (`.github/workflows/Build.yml`, on every push to `dev`/`main` and on PRs): `resourcepack/tools/lint_ru.py` without an instance, Python syntax of all scripts, `python scripts/build_tools.py`, and `python scripts/check_pack.py` (packwiz: `pack.toml` → `index.toml` → every file, files missing from the index, metafiles; the built core against the released one as a warning). `mods-src/` is not built in CI: it needs the remapped Minecraft jar and mod jars from an instance; build it locally (see above).
 - Run the same locally before pushing: `python -X utf8 resourcepack/tools/lint_ru.py` and `python scripts/check_pack.py` (after any change in `pack/`: `packwiz refresh` in `pack/`).
-- Release: on `dev` set the version in `pack/pack.toml`, build the jars, `python scripts/release_entries.py --tag vX.Y.Z`, publish a **pre-release** `vX.Y.Z` with the jars, test the menu in both languages → open a PR `dev` → `main`, wait for green CI, merge → move the tag to the merged commit and remove the pre-release mark → `git checkout dev && git merge --ff-only origin/main` so `dev` contains the merge commit.
+- Release: on `dev` set the version in `pack/pack.toml`, build the jars, `python scripts/release_entries.py --tag vX.Y.Z`, publish a **pre-release** `vX.Y.Z` with the jars and the CurseForge edition (`python editions/curseforge/build.py`, see [CONTRIBUTING](CONTRIBUTING.md)), test the menu in both languages → open a PR `dev` → `main`, wait for green CI, merge → move the tag to the merged commit and remove the pre-release mark → `git checkout dev && git merge --ff-only origin/main` so `dev` contains the merge commit.
 
 </details>
+
+## Also on CurseForge: a translation-only edition
+
+For players who install Prominence II from CurseForge and want only the Russian translation, without the addon's changes: the mod `prominence_ru`, one client-side jar built from this addon's translation and released with it ([editions/curseforge](editions/curseforge)). It turns itself off when the addon is installed. Bugs and mistakes go here, to [issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
 
 ## License
 
 See [LICENSE](LICENSE). It has two parts:
-- **MIT** — only our code and our own content: the mods in `mods-src/`, the install script, scripts and generators, documentation, our quest chapters and skill trees, lore books, pictures.
+- **MIT** — only our code and our own content: the mods in `mods-src/` and `editions/`, the install script, scripts and generators, documentation, our quest chapters and skill trees, lore books, pictures.
 - **Translations** (lang files, book pages, advancements, texts in datapacks and in the addon's dictionaries) — **not MIT**. They are unofficial translations; the rights to the original texts belong to the authors of Prominence II and of the mods. A translation is removed at its author's request.
 
 Prominence II, the mods, gun packs and shaders belong to their authors and are downloaded from their own pages under their own licenses.
