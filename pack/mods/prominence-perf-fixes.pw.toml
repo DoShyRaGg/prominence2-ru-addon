@@ -1,8 +1,8 @@
 name = "Prominence: Performance & Stability Fixes"
-filename = "prominence-perf-fixes-1.5.3.jar"
+filename = "prominence-perf-fixes-1.5.4.jar"
 side = "client"
 
 [download]
-url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.1.2/prominence-perf-fixes-1.5.3.jar"
+url = "https://github.com/DoShyRaGg/prominence2-ru-addon/releases/download/v1.4.3/prominence-perf-fixes-1.5.4.jar"
 hash-format = "sha512"
-hash = "144ca62ffa1b498094d8908f9bced8960b3a9d74b047a7795c46012916812603a63f9b520fbb523f2b382c02ec0695ae61103062028f99e0f6df417f2d74f35b"
+hash = "fcda4af09adf2fb66355a0cd47b302bb2b674a56d4aa8c63f0fc52cf0fa082feb8f64cf1fb208523c9ad9d010befaddc21d7d0c026bab793dcf96aa6e7bc1887"
