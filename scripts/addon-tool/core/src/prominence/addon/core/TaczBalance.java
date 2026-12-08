@@ -21,6 +21,7 @@ import java.util.zip.ZipOutputStream;
  * config/paxi/datapacks/Prominence_tacz_balance_local.zip. Recipes of a gun pack the player does not have are skipped.
  */
 final class TaczBalance {
+    static final String LOCAL_ZIP = "config/paxi/datapacks/Prominence_tacz_balance_local.zip";
     private final Ctx c;
 
     TaczBalance(Ctx c) {
@@ -29,7 +30,7 @@ final class TaczBalance {
 
     @SuppressWarnings("unchecked")
     void run(Map<String, Object> data) throws IOException {
-        Path out = c.mc.resolve("config/paxi/datapacks/Prominence_tacz_balance_local.zip");
+        Path out = c.mc.resolve(LOCAL_ZIP);
         Map<String, Object> sources = (Map<String, Object>) data.get("sources");
         List<Object> recipes = (List<Object>) data.get("recipes");
         // inputs: the jars and gun packs + this data

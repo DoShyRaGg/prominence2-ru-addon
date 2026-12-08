@@ -2,7 +2,7 @@
 
 **English** | [Русский](FIXES.ru.md)
 
-Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.5.4) and **Prominence: Smooth Frames** (`smooth` 1.5.3); sources in `mods-src/perf_fixes` and `mods-src/smooth`. Each fix is its own mixin or class; every mixin is optional (`require = 0`): if the target mod changes, the fix simply does not apply, and `smooth` writes that to `logs/prominence_freezes.log`.
+Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.5.5) and **Prominence: Smooth Frames** (`smooth` 1.5.3); sources in `mods-src/perf_fixes` and `mods-src/smooth`. Each fix is its own mixin or class; every mixin is optional (`require = 0`): if the target mod changes, the fix simply does not apply, and `smooth` writes that to `logs/prominence_freezes.log`.
 
 **How they are split.** By the KT1 inventory, i.e. compared with the original Prominence II 4.1.9 (Modrinth, 459 mods):
 - **Group 1**: the problem happens with the mods of Prominence II itself (Minecraft itself and Windows count too). These fixes help the pack even without the mods we add.
@@ -50,6 +50,7 @@ Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.
 | Tierify 1.2.0 | reforging with a translated (non-Latin) tier label fails right after the re-roll, so reforging is free (10 of 10 in a session) | perf-fixes `TierifyReforgeSoundMixin` |
 | Patchouli | the edition number is an English ordinal made in code ("Издание 3rd") | perf-fixes `PatchouliOrdinalMixin` (translation only) |
 | Distraction Free Recipes | the "Show/Hide Recipes" button is hard-coded English | perf-fixes `DfrTextMixin` (translation only) |
+| FTB Quests + Pufferfish's Skills | quest and skill tree texts are plain English strings in the config files, so the translation had to be written into those files; the files then differ from a server's | perf-fixes `FtbQuestTextMixin`, `FtbQuestDescriptionMixin`, `PuffishSkillTextMixin`, `PuffishCategoryTextMixin`: the translation is found by a hash of the English text (`prominence.quest.*`, `prominence.skill.*` keys), so the original files stay untouched (translation only) |
 | Necronomicon 1.6.0 | its mixin config does not name the refmap that is in its own jar, so both of its mixins fail on every start ("No refMap loaded", [#5](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/5)); no mod of the pack uses its animated item names, only its F3 line is lost | perf-fixes `NecronomiconRefmap`: its config is pointed at that refmap while Mixin loads |
 | Iris + LambDynLights | light from armor, accessories and the backpack light upgrade is invisible to shaders | perf-fixes `IrisEquipmentLightMixin` (an improvement, not a bug) |
 

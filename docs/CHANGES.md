@@ -5,6 +5,10 @@
 A short overview. The exact lists are in [MODS.md](../MODS.md) (mods) and in the install script's data
 (`pack/prominence-addon/`: `patches.json` — which setting values change, `remove-list.json` — which mods are removed).
 
+This page describes the full profile. The **Lite** profile (for ordinary servers, [README](../README.md#lite-for-ordinary-servers)) keeps only
+the translation, our client mods (Performance & Stability Fixes, Smooth Frames, Tooltips), about 30 client mods and the client
+settings: `pack/lite.json` lists its files, entries with `"lite": true` in `patches.json` and `remove-list.json` are its changes.
+
 ## Our mods
 
 | Mod | What it does |

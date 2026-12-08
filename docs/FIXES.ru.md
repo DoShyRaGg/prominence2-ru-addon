@@ -2,7 +2,7 @@
 
 [English](FIXES.md) | **Русский**
 
-Два наших мода: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.5.4) и **Prominence: Smooth Frames** (`smooth` 1.5.3). Исходники в `mods-src/perf_fixes` и `mods-src/smooth`. Каждый фикс — отдельный миксин или класс. Каждый миксин необязательный (`require = 0`): если целевой мод обновился, фикс просто не применится, а `smooth` запишет это в `logs/prominence_freezes.log`.
+Два наших мода: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.5.5) и **Prominence: Smooth Frames** (`smooth` 1.5.3). Исходники в `mods-src/perf_fixes` и `mods-src/smooth`. Каждый фикс — отдельный миксин или класс. Каждый миксин необязательный (`require = 0`): если целевой мод обновился, фикс просто не применится, а `smooth` запишет это в `logs/prominence_freezes.log`.
 
 **Как поделено.** По инвентаризации KT1, то есть по сравнению с оригинальной Prominence II 4.1.9 (Modrinth, 459 модов):
 - **Группа 1** — проблема воспроизводится на модах самой Prominence II (сюда же относится сам Minecraft и Windows). Такие фиксы помогают и в сборке без наших добавленных модов.
@@ -50,6 +50,7 @@
 | Tierify 1.2.0 | перековка с переведённым названием тира (не латиница) падает сразу после переброса свойств — перековка бесплатная (10 из 10 за сессию) | perf-fixes `TierifyReforgeSoundMixin` |
 | Patchouli | номер издания — английский порядковый в коде («Издание 3rd») | perf-fixes `PatchouliOrdinalMixin` (только перевод) |
 | Distraction Free Recipes | кнопка «Show/Hide Recipes» зашита по-английски | perf-fixes `DfrTextMixin` (только перевод) |
+| FTB Quests + Pufferfish's Skills | тексты квестов и деревьев навыков — простые английские строки в файлах конфигов, поэтому перевод приходилось вписывать в сами файлы; такие файлы отличаются от серверных | perf-fixes `FtbQuestTextMixin`, `FtbQuestDescriptionMixin`, `PuffishSkillTextMixin`, `PuffishCategoryTextMixin`: перевод ищется по хэшу английского текста (ключи `prominence.quest.*`, `prominence.skill.*`), исходные файлы не трогаются (только перевод) |
 | Necronomicon 1.6.0 | его конфиг миксинов не ссылается на refmap, который лежит в его же jar, поэтому оба миксина падают при каждом запуске («No refMap loaded», [#5](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/5)); анимированные названия предметов не использует ни один мод сборки, теряется только строка в F3 | perf-fixes `NecronomiconRefmap`: при загрузке Mixin конфигу подставляется этот refmap |
 | Iris + LambDynLights | свет от брони, аксессуаров и улучшения рюкзака не виден шейдерам | perf-fixes `IrisEquipmentLightMixin` (улучшение, не баг) |
 

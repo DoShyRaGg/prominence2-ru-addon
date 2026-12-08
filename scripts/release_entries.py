@@ -2,7 +2,7 @@
 that go to GitHub Releases, with sha512, then run `packwiz refresh`.
   python scripts/release_entries.py --owner <github user/org> --repo <repo> [--tag vX.Y.Z]
 The launcher (prominence-addon.jar) is not a packwiz entry: players put it into the instance once."""
-import argparse, glob, hashlib, json, os, re, subprocess, zipfile
+import argparse, glob, hashlib, json, os, re, subprocess, sys, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.join(HERE, '..')
@@ -41,3 +41,4 @@ open(os.path.join(ROOT, 'pack', 'prominence-addon', 'addon-core.pw.toml'), 'w', 
 print('core addon-core.jar')
 pw = os.path.join(os.environ.get('USERPROFILE', os.path.expanduser('~')), 'go', 'bin', 'packwiz.exe')
 subprocess.run([pw if os.path.exists(pw) else 'packwiz', 'refresh'], cwd=os.path.join(ROOT, 'pack'), check=True, stdin=subprocess.DEVNULL)
+subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'gen_lite.py')], check=True)  # the lite entry point follows the index

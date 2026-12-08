@@ -23,7 +23,8 @@ import java.util.concurrent.TimeUnit;
  * its Prominence II instances, copies itself into the chosen one and sets the pre-launch command in instance.cfg; it
  * also removes the addon again. Without a window (tests, terminals):
  *   --list [--prism=<folder>]          Prism folders and instances found
- *   --install=<instance folder> [--yes]   install (--yes: accept the warnings: other pack version, other command)
+ *   --install=<instance folder> [--yes] [--profile=full|lite]   install (--yes: accept the warnings: other pack
+ *                                      version, other command; --profile: kept as it is when not given, full for a new one)
  *   --remove=<instance folder>         uninstall
  * Prism must be closed for --install / --remove (it writes instance.cfg back from memory); --ignore-running skips that.
  */
@@ -55,7 +56,7 @@ final class Installer {
 
     static int main(String[] args) {
         List<Path> extra = new ArrayList<>();
-        String install = null, remove = null, snapshot = null;
+        String install = null, remove = null, snapshot = null, profile = null;
         boolean list = false, yes = false, ignoreRunning = false, cli = false;
         for (String a : args) {
             if (a.startsWith("--prism=")) extra.add(Path.of(a.substring(8)));
@@ -63,6 +64,7 @@ final class Installer {
             else if (a.startsWith("--remove=")) remove = a.substring(9);
             else if (a.equals("--list")) list = true;
             else if (a.equals("--yes")) yes = true;
+            else if (a.startsWith("--profile=")) profile = a.substring(10);
             else if (a.equals("--ignore-running")) ignoreRunning = true;
             else if (a.startsWith("--snapshot=")) snapshot = a.substring(11);  // the window as a PNG, then exit (tests, README)
             else if (a.startsWith("--lang=")) ru = a.substring(7).equals("ru");
@@ -95,8 +97,9 @@ final class Installer {
             if (install != null) {
                 if (!yes && !in.baseVersion()) throw new IOException("pack version '" + in.version() + "' is not " + Prism.BASE_VERSION + " (--yes to install anyway)");
                 if (!yes && in.foreign()) throw new IOException("the instance has its own pre-launch command: " + in.preLaunch() + " (--yes to replace it)");
-                install(in);
-                System.out.println("installed into " + in.mc());
+                if (profile != null && !profile.equals("full") && !profile.equals("lite")) throw new IOException("--profile is full or lite");
+                install(in, profile != null ? profile : profile(in.mc()));
+                System.out.println("installed into " + in.mc() + " (profile " + profile(in.mc()) + ")");
             } else {
                 System.out.println(uninstall(in, System.out::println));
             }
@@ -123,7 +126,36 @@ final class Installer {
         }
     }
 
-    static void install(Prism.Instance in) throws IOException {
+    // ------------------------------------------------------------------ profile (config/prominence-addon.json, see the core's Settings)
+    static final String SETTINGS = "config/prominence-addon.json";
+    private static final java.util.regex.Pattern PROFILE = java.util.regex.Pattern.compile("\"profile\"\\s*:\\s*\"([^\"]*)\"");
+
+    /** the instance's profile: lite or full (the default, also for an unreadable file) */
+    static String profile(Path mc) {
+        try {
+            Path f = mc.resolve(SETTINGS);
+            if (Files.exists(f)) {
+                java.util.regex.Matcher m = PROFILE.matcher(Files.readString(f, StandardCharsets.UTF_8));
+                if (m.find() && m.group(1).trim().equalsIgnoreCase("lite")) return "lite";
+            }
+        } catch (Exception ignored) {
+        }
+        return "full";
+    }
+
+    /** writes the profile into config/prominence-addon.json, keeping the player's other settings */
+    static void setProfile(Path mc, String profile) throws IOException {
+        Path f = mc.resolve(SETTINGS);
+        Files.createDirectories(f.getParent());
+        String text = Files.exists(f) ? Files.readString(f, StandardCharsets.UTF_8) : null;
+        String q = "\"profile\": \"" + profile + "\"";
+        if (text != null && PROFILE.matcher(text).find()) text = PROFILE.matcher(text).replaceFirst(java.util.regex.Matcher.quoteReplacement(q));
+        else if (text != null && text.contains("{")) text = text.replaceFirst("\\{", java.util.regex.Matcher.quoteReplacement("{\n  " + q + ","));
+        else text = "{\n  \"russian\": \"auto\",\n  " + q + "\n}\n";
+        Files.writeString(f, text, StandardCharsets.UTF_8);
+    }
+
+    static void install(Prism.Instance in, String profile) throws IOException {
         Path me = self();
         if (me == null) throw new IOException(t("не найден сам jar установщика", "the installer jar itself is not found"));
         Path cfg = in.dir().resolve("instance.cfg");
@@ -147,7 +179,10 @@ final class Installer {
             v.put("PreLaunchCommand", Prism.quote(Prism.COMMAND));
             Prism.setRaw(cfg, v);
         }
-        log(in.mc(), "installed launcher " + Launcher.VERSION + " into " + in.dir() + (in.ours() ? " (update)" : ""));
+        String was = profile(in.mc());
+        if (!profile.equals(was) || !Files.exists(in.mc().resolve(SETTINGS))) setProfile(in.mc(), profile);
+        log(in.mc(), "installed launcher " + Launcher.VERSION + " into " + in.dir() + (in.ours() ? " (update)" : "") + ", profile " + profile
+                + (profile.equals(was) ? "" : " (was " + was + ")"));
     }
 
     /** rolls the addon back (core --uninstall), restores instance.cfg, deletes the launcher; returns what to tell */
