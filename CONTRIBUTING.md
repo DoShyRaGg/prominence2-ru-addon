@@ -21,7 +21,7 @@ Open an [issue](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), for t
 
 ## Releases
 
-Changes pile up in `dev`; `main` gets them only with a release.
+Changes pile up in `dev`; `main` gets them only with a release. The one exception: changes of documentation and CI alone (nothing in `pack/`, no jars, no core) may go to `main` without a release. Players' launchers read `pack/` from `main`, so everything else waits for a release.
 
 - **Regular release**: once a week, or for a new base version of Prominence II. Only when `dev` has something for players.
 - **Hotfix**: only when something is broken for players (the game does not start, the install or the update fails, a crash, a lost save, a quest that cannot be completed).
