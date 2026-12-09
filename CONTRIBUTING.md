@@ -19,4 +19,12 @@
 
 Open an [issue](https://github.com/DoShyRaGg/prominence2-ru-addon/issues), for the addon and for the CurseForge edition alike. Pull requests go to `dev`; `main` takes pull requests from `dev` only.
 
-Porting to a new version of Prominence II and releasing: [docs/PORTING.md](docs/PORTING.md).
+## Releases
+
+Changes pile up in `dev`; `main` gets them only with a release. The one exception: changes of documentation and CI alone (nothing in `pack/`, no jars, no core) may go to `main` without a release. Players' launchers read `pack/` from `main`, so everything else waits for a release.
+
+- **Regular release**: once a week, or for a new base version of Prominence II. Only when `dev` has something for players.
+- **Hotfix**: only when something is broken for players (the game does not start, the install or the update fails, a crash, a lost save, a quest that cannot be completed).
+- **Everything in between is a pre-release** on GitHub. A pre-release never goes to CurseForge (the `Edition CurseForge` workflow uploads only full releases).
+
+Porting to a new version of Prominence II and the release steps: [docs/PORTING.md](docs/PORTING.md).

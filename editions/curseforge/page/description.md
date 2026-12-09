@@ -47,7 +47,9 @@ Mistakes, missing lines and bugs: the easiest place is [GitHub issues](https://g
 
 ### License
 
-The code is MIT. The translation is unofficial; the rights to the original texts belong to their authors. If you are an author and want your texts removed, open an issue and they will be removed.
+The code is MIT. The translation (our contribution only) is [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+© 2026 DoShyRaGg — translation; the rights to the original texts belong to their authors. The translation is unofficial. If you are an author and want your texts removed, open an issue and they will be removed.
 
 ---
 
@@ -92,4 +94,6 @@ The code is MIT. The translation is unofficial; the rights to the original texts
 
 ### Лицензия
 
-Код — MIT. Перевод неофициальный; права на исходные тексты принадлежат их авторам. Если вы автор и хотите убрать свои тексты, откройте issue — они будут удалены.
+Код — MIT. Перевод (только наш вклад) — [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+
+© 2026 DoShyRaGg — перевод; права на исходные тексты принадлежат их авторам. Перевод неофициальный. Если вы автор и хотите убрать свои тексты, откройте issue — они будут удалены.

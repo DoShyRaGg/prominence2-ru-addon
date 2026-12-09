@@ -1,20 +1,21 @@
 # CI: everything that can be checked without a game instance.
 # - lint_ru.py on the Russian pack (without --mc: the checks that need the English of the mod jars are skipped)
-# - python syntax of all scripts, JSON syntax of every .json file
+# - python syntax of all scripts, JSON syntax of every .json file (mods-src/ included: plain parsing, no instance needed)
 # - resourcepack/overrides.json and overrides_files/ against the committed pack (scripts/check_overrides.py; the full
 #   rebuild "build.py --pack leaves the pack unchanged" needs the working data of an instance and is run locally)
-# - build of the addon tools (scripts/build_tools.py: launcher + core, no dependencies)
+# - build of the addon tools (scripts/build_tools.py: javac + jar of the launcher and the core; hence setup-java)
 # - packwiz hashes (scripts/check_pack.py: pack.toml -> index.toml -> every file, unindexed files, metafiles)
 #   + the built core against the released one (warning only)
 # mods-src/ is NOT built here: each mod compiles against the Fabric-remapped Minecraft jar and ~20 mod jars of the
-# original pack (CurseForge, some excluded from its API), which only exist in an instance (PROMINENCE_MC).
+# original pack (CurseForge, some excluded from its API), which only exist in an instance (PROMINENCE_MC). CI only parses
+# its Python and JSON and reads mods-src/perf_fixes sources, as text, for the CurseForge edition check.
 name: Build
 
 on:
   push:
     branches: [dev, main]
   pull_request:
-    branches: [main]
+    branches: [dev, main]
   workflow_dispatch:
 
 permissions:
