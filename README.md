@@ -343,7 +343,7 @@ For players who install Prominence II from CurseForge and want only the Russian 
 
 See [LICENSE](LICENSE). It has two parts:
 - **MIT** — only our code and our own content: the mods in `mods-src/` and `editions/`, the install script, scripts and generators, documentation, our quest chapters and skill trees, lore books, pictures.
-- **Translations** (lang files, book pages, advancements, texts in datapacks and in the addon's dictionaries) — **not MIT**. They are unofficial translations; the rights to the original texts belong to the authors of Prominence II and of the mods. A translation is removed at its author's request.
+- **Translations** (lang files, book pages, advancements, texts in datapacks and in the addon's dictionaries) — **not MIT**: our contribution, the translation itself, is under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). © 2026 DoShyRaGg — translation; the rights to the original texts belong to their authors (Prominence II and the mods). The translations are unofficial. A translation is removed at its author's request.
 
 Prominence II, the mods, gun packs and shaders belong to their authors and are downloaded from their own pages under their own licenses.
 

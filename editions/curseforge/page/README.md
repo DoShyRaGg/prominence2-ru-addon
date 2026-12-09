@@ -28,8 +28,8 @@ Project (Create Project):
 - [x] Summary / Краткое описание (the form requires English only): `Unofficial Russian translation: mods, quests, skill trees. Works on servers.` «Русификатор» stays in the description.
 - [ ] Description / Описание: paste [description.md](description.md) in Markdown mode, preview; banner uploaded to CurseForge (see above).
 - [ ] Icon / Иконка: [icon.png](icon.png).
-- [ ] Categories / Категории: main **Miscellaneous**; extra **Utility & QoL** and **Fabric** if the form offers them. The CurseForge site was behind a bot check, so the names were not checked: pick the closest ones in the form. Do not pick categories of other mods' content (Adventure, Magic and so on).
-- [ ] License / Лицензия: **MIT License**.
+- [x] Categories / Категории: main **Utility & QoL**; extra **Map and Information** (as set on CurseForge). Do not pick categories of other mods' content (Adventure, Magic and so on).
+- [ ] License / Лицензия: **MIT License** (the licence of the jar's code; the translation inside it is CC BY-NC-SA 4.0, as the description says).
 - [ ] Source / Исходники: `https://github.com/DoShyRaGg/prominence2-ru-addon`
 - [ ] Issues / Баг-трекер: `https://github.com/DoShyRaGg/prominence2-ru-addon/issues` (issues are taken on GitHub only; the description says so at the top)
 - [ ] Gallery / Галерея: the images from [screenshots/](screenshots) (titles below).

@@ -19,4 +19,12 @@
 
 Открывайте [issue](https://github.com/DoShyRaGg/prominence2-ru-addon/issues) — и для аддона, и для редакции CurseForge. Pull request'ы — в `dev`; `main` принимает pull request'ы только из `dev`.
 
-Переезд на новую версию Prominence II и выпуск релиза: [docs/PORTING.ru.md](docs/PORTING.ru.md).
+## Релизы
+
+Правки копятся в `dev`; в `main` они попадают только с релизом.
+
+- **Обычный релиз** — раз в неделю или под новую версию базы Prominence II. Только если в `dev` есть что-то для игроков.
+- **Хотфикс** — только при поломке у игроков (игра не запускается, не ставится или не обновляется аддон, краш, потеря сохранения, квест нельзя пройти).
+- **Всё промежуточное — pre-release** на GitHub. На CurseForge pre-release не уходит (workflow `Edition CurseForge` загружает только полные релизы).
+
+Переезд на новую версию Prominence II и шаги выпуска релиза: [docs/PORTING.ru.md](docs/PORTING.ru.md).
