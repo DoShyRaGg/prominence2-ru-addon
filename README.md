@@ -339,6 +339,19 @@ You can also run them from a terminal in the game folder: `java -jar prominence-
 
 For players who install Prominence II from CurseForge and want only the Russian translation, without the addon's changes: the mod `prominence_ru`, one client-side jar built from this addon's translation and released with it ([editions/curseforge](editions/curseforge)). It turns itself off when the addon is installed. Bugs and mistakes go here, to [issues](https://github.com/DoShyRaGg/prominence2-ru-addon/issues).
 
+<details>
+<summary><b>How this is developed and tested</b></summary>
+
+- **Who does what.** I write the plan and the requirements and decide what gets released. The code and the smoke tests are written by AI agents (Claude Code).
+- **Review.** New code is reviewed by several agents on different models; Opus brings their findings together. The final decision is mine.
+- **Branches.** Work goes to `dev`. `main` is protected and changes only through a pull request from `dev` with green CI.
+- **CI** (`.github/workflows/`): translation linter, Python and JSON syntax, translation overrides check, build of the core and the launcher, packwiz hashes, the CurseForge edition made from the base; on a release, the edition jar is checked against its sha256 and the release's commit.
+- **Tests.** Launch to the main menu in English and Russian through a wrapper with timeouts that stops at the first crash; a player update test (old version to new, the way Prism does it); joining the official server with Lite. These scripts are local tools, not in the repository. The hands-on UX check in the game is mine, before every release that changes the pack.
+- **Releases.** Pre-release, then the downloaded files are checked against sha256/sha512, then the release. Moves to a new Prominence II version follow [docs/PORTING.md](docs/PORTING.md).
+- **Freeze logger.** Smooth Frames (`mods-src/smooth`, `FreezeRecorder`) writes every frame or server tick over the threshold from its config to `logs/prominence_freezes.log`, with what the game was doing at that moment. It only observes and changes nothing in the game; it is a diagnostic tool and changes only on my decision.
+
+</details>
+
 ## License
 
 See [LICENSE](LICENSE). It has two parts:
