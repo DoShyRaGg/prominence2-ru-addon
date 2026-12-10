@@ -43,3 +43,6 @@ packwiz.json
 *_backup_original/
 backup/
 backups/
+
+# personal notes for Claude (CLAUDE.md is public)
+CLAUDE.local.md
