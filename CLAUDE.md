@@ -4,7 +4,7 @@ This file is public. No personal data here (email addresses, names, local paths 
 
 ## Authorship and attribution
 
-- Commits are authored by the owner's GitHub noreply address, as set in the repository's local git config (`git config user.email`); never any other address. A merge made with `gh pr merge` takes the account's default email, so always pass `--author-email` with that same address.
+- Commits are authored by the owner's GitHub noreply address, as set in the repository's local git config (`git config user.email`); never any other address. A merge made on GitHub (`gh pr merge`) takes the account's default email, and GitHub refuses the noreply address in `--author-email`. So a PR into `dev` is merged locally: `git merge --no-ff <head> -m "Merge pull request #N from <branch>"`, push `dev`, and GitHub marks the PR merged. `main` is protected and is merged only on GitHub: that needs the owner's "Keep my email addresses private" setting, so GitHub uses the noreply address.
 - Add Claude as `Co-Authored-By: Claude <noreply@anthropic.com>` in a commit only where it makes sense, meaning Claude wrote the change.
 - Never add "🤖 Generated with Claude Code" or a `Claude-Session` line to commit messages, PR descriptions or release notes.
 
