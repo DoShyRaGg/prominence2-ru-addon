@@ -907,7 +907,7 @@ hash = "473a4bef7c65e60952127164f75c38f204dff64bd2d7815f2fa5e61450d4462e"
 
 [[files]]
 file = "prominence-addon/patches.json"
-hash = "e6c71e1aa9babcf899e0419e245e254fdf0aaa7ee4ca5d8fc4ed1677e63cb492"
+hash = "36f5777224a131d43932ff054cc10bdd835933f56e9ab83c0ba202bf5e9ecf60"
 
 [[files]]
 file = "prominence-addon/remove-list.json"

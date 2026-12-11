@@ -149,17 +149,21 @@ patches.append({'file': cg, 'after': 'quests', 'hunks': hunks(g['process'](orig_
 # pending and autoUpdate=with-prompt (its default); false = load the installed version, ask nothing. Only the default
 # value is replaced (a player's own choice stays); a missing file (Essential not run once yet) is retried next launch.
 ESSENTIAL_STAGE2 = 'essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties'
+EUPHORIA_SETTINGS = 'config/euphoria_patcher/settings.toml'
 # The loader itself has the same switch in its stage-2 file ("Essential Loader Update!" window, seen 2026-12-08 with 1.8.3).
 HAND_PATCHES = [
     {'file': 'essential/essential-loader.properties', 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
     {'file': ESSENTIAL_STAGE2, 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
+    # 4.1.12 ships Complementary r5.10.1, while Euphoria Patcher 1.11.2 knows only r5.10's hash: its Sodium-style red
+    # "FILE VERIFICATION FAILED" overlay covered the main menu on every launch. Off = the messages go only to the log.
+    {'file': EUPHORIA_SETTINGS, 'hunks': [{'old': 'doPopUpLogging = true', 'new': 'doPopUpLogging = false'}]},
 ]
 patches += HAND_PATCHES
 # the lite profile (pack/lite.json) applies only client-side patches; the core undoes the others when lite is chosen
 LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/lambdynlights.toml',
                 'config/presencefootsteps/userconfig.json', 'config/resourcepackoverrides.json', 'config/spark/config.json',
                 'config/visuality.json', 'config/xaero/world-map/profiles/default.cfg', 'config/xaeroworldmap.txt',
-                'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2}
+                'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2, EUPHORIA_SETTINGS}
 patches = [dict([('file', p['file'])] + ([('lite', True)] if p['file'] in LITE_PATCHES else []) + [(k, v) for k, v in p.items() if k != 'file'])
            for p in patches]
 report.setdefault('patch hunks', {}).update({p['file']: '%d (hand)' % len(p['hunks']) for p in HAND_PATCHES})

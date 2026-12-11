@@ -218,6 +218,16 @@
      "new": "autoUpdate=false"
     }
    ]
+  },
+  {
+   "file": "config/euphoria_patcher/settings.toml",
+   "lite": true,
+   "hunks": [
+    {
+     "old": "doPopUpLogging = true",
+     "new": "doPopUpLogging = false"
+    }
+   ]
   }
  ]
 }
