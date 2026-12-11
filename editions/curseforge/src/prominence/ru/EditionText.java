@@ -14,6 +14,7 @@ import java.util.regex.Pattern;
  */
 public final class EditionText {
     private static final Pattern LETTER = Pattern.compile("[A-Za-z]");
+    private static final Pattern AMP_CODE = Pattern.compile("&([0-9a-fk-orA-FK-OR])");
     private static final org.apache.logging.log4j.Logger LOG = org.apache.logging.log4j.LogManager.getLogger("prominence_ru");
 
     private EditionText() {
@@ -41,12 +42,20 @@ public final class EditionText {
         }
         return MENU.computeIfAbsent(value, v -> {
             String k = "prominence.menu." + md5_12(v);
+            // a label with colour codes may reach us with FancyMenu's '&' already turned into '§' (the key is of the file's
+            // '&'); then the Russian, written with '&' codes too, needs the same '§' or the codes would show as text
+            boolean section = false;
+            if (!lang.method_4678(k) && v.indexOf('§') >= 0) {
+                k = "prominence.menu." + md5_12(v.replace('§', '&'));
+                section = true;
+            }
             if (!lang.method_4678(k)) return v;
             if (!menuLogged) {
                 menuLogged = true;
                 LOG.info("FancyMenu texts translated by hash of the English (first: {})", k);
             }
-            return lang.method_48307(k).replace("%%", "%");
+            String ru = lang.method_48307(k).replace("%%", "%");
+            return section ? AMP_CODE.matcher(ru).replaceAll("§$1") : ru;
         });
     }
 
