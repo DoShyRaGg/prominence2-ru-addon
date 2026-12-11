@@ -1,4 +1,4 @@
-[![Build](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml/badge.svg?branch=main)](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml) [![CodeFactor](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon/badge/main?style=flat-square)](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon)
+[![Build](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml/badge.svg?branch=main)](https://github.com/DoShyRaGg/prominence2-ru-addon/actions/workflows/Build.yml) [![CodeFactor](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon/badge/main?style=flat-square)](https://www.codefactor.io/repository/github/doshyragg/prominence2-ru-addon) [![CurseForge](https://img.shields.io/curseforge/dt/1862110?logo=curseforge&label=CurseForge&color=f16436)](https://www.curseforge.com/minecraft/mc-mods/prominence-ii-ru-russian-translation)
 
 # Prominence II: Hasturian Era — русский перевод и доработки (неофициальный аддон)
 
