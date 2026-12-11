@@ -6,9 +6,9 @@ import json
 import glob, os, shutil, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.1.11 + this addon (read only)
+MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.1.12 + this addon (read only)
 if not MC or not os.path.isdir(os.path.join(MC, 'mods')):
-    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.1.11 instance with the addon installed')
+    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.1.12 instance with the addon installed')
 LIBS = os.environ.get('PRISM_LIBRARIES') or os.path.abspath(os.path.join(MC, '..', '..', '..', 'libraries'))  # PrismLauncher/libraries
 JAVAC = os.environ.get('JAVAC', 'javac')
 _VER = json.load(open(os.path.join(HERE, 'resources', 'fabric.mod.json'), encoding='utf-8'))['version']

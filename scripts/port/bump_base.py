@@ -41,6 +41,12 @@ def main():
             .replace('(OBE, в сборке с %s)' % N, '(OBE, в сборке с 4.1.10)').replace('(OBE, in the pack since %s)' % N, '(OBE, in the pack since 4.1.10)'))
     sub('scripts/gen_mods_md.py', lambda t: re.sub(r'\[Prominence II: Hasturian Era %s\]\(https://modrinth\.com/modpack/prominence-2-fabric/version/[A-Za-z0-9]+\)' % O,
                                                     '[Prominence II: Hasturian Era %s](https://modrinth.com/modpack/prominence-2-fabric/version/%s)' % (N, a.id), t))
+    # MODS.md itself: only the base link (a full gen_mods_md.py run also lists the lite-only FTB jars)
+    for rel in ('MODS.md', 'MODS.ru.md'):
+        sub(rel, lambda t: re.sub(r'\[Prominence II: Hasturian Era %s\]\(https://modrinth\.com/modpack/prominence-2-fabric/version/[A-Za-z0-9]+\)' % O,
+                                  '[Prominence II: Hasturian Era %s](https://modrinth.com/modpack/prominence-2-fabric/version/%s)' % (N, a.id), t))
+    # the CurseForge page: "Prominence II <old>" only (the version example `1.5.1+4.1.11` stays)
+    sub('editions/curseforge/page/description.md', lambda t: re.sub(r'(Prominence II %s)(?![\d])' % O, 'Prominence II ' + N, t))
 
     def readme(t, ru):
         lines = t.split('\n')

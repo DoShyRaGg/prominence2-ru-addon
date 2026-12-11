@@ -16,7 +16,7 @@ T = {
     'en': dict(
         title='# Mods and files of the addon', switch='**English** | [Русский](MODS.ru.md)',
         intro='Generated from the packwiz metadata (`python scripts/gen_mods_md.py`). The base is the original '
-              '[Prominence II: Hasturian Era 4.1.11](https://modrinth.com/modpack/prominence-2-fabric/version/45Zqec47); '
+              '[Prominence II: Hasturian Era 4.1.12](https://modrinth.com/modpack/prominence-2-fabric/version/bKDkeZt4); '
               'its own mods are not listed here.',
         own='## Our mods', own_head='| Mod | File | Side |', own_note='Sources in `mods-src/`, files in Releases.',
         added='## Added mods', libs='## Added libraries', count='{n} in total.', head='| Mod | File | Source |',
@@ -34,7 +34,7 @@ T = {
     'ru': dict(
         title='# Моды и файлы аддона', switch='[English](MODS.md) | **Русский**',
         intro='Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная '
-              '[Prominence II: Hasturian Era 4.1.11](https://modrinth.com/modpack/prominence-2-fabric/version/45Zqec47); '
+              '[Prominence II: Hasturian Era 4.1.12](https://modrinth.com/modpack/prominence-2-fabric/version/bKDkeZt4); '
               'её моды сюда не входят.',
         own='## Наши моды', own_head='| Мод | Файл | Сторона |', own_note='Исходники — `mods-src/`, файлы — в Releases.',
         added='## Добавленные моды', libs='## Добавленные библиотеки', count='{n} шт.', head='| Мод | Файл | Источник |',

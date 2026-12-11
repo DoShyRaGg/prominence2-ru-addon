@@ -1,12 +1,12 @@
 name = "Prominence II Addon"
 author = "Prominence II addon contributors"
-version = "1.5.1+4.1.11"
+version = "1.5.2+4.1.12"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "da6e094355acc350692899bb20ea53255477e7d4b4887257445c36dac56e30a4"
+hash = "5afb627b3b35f86ec8ae89782b7ad5019f3fa8839dc8970323a84ce34255f50d"
 
 [versions]
 fabric = "0.19.5"

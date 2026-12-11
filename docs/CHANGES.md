@@ -1,4 +1,4 @@
-# What the addon changes compared to the original Prominence II 4.1.11
+# What the addon changes compared to the original Prominence II 4.1.12
 
 **English** | [Русский](CHANGES.ru.md)
 

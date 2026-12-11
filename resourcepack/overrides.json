@@ -562,6 +562,48 @@
      "Wind Powered Villagers": "Жители на ветряной тяге"
     }
    }
+  },
+  {
+   "why": "Prominence II 4.1.12: new lines in the base quests (Minecells: the Insufferable Crypt is reached from the Overworld portal; A Jolly Christmas: start and reward conditions)",
+   "set": {
+    "prominence_quests": {
+     "prominence.quest.e2e31446d33e": "§7Чтобы найти Невыносимый склеп, снова воспользуйтесь порталом в Верхнем мире.",
+     "prominence.quest.7c8a53194ec2": "§7В ИЗМЕРЕНИИ ТЮРЬМЫ ЕГО БОЛЬШЕ НЕТ: ЭТО ИЗМЕНЕНО",
+     "prominence.quest.7b73eb80f0c2": "§7Чтобы начать, завершите главу «Начало пути».",
+     "prominence.quest.5aaf976b7e92": "Завершите «Штурм Вааза», чтобы получить это!"
+    }
+   }
+  },
+  {
+   "why": "Prominence II 4.1.12: new and changed strings of updated mods (scripts/port/new_strings.py): Building Wands 3.3.4, Color Wheel 1.3.3, Entity Model Features 3.3.16, TRender in Entity Culling 1.12.3",
+   "set": {
+    "wands": {
+     "wands.message.rs_unavailable": "Связанная сеть Refined Storage отключена или вне зоны беспроводной связи.",
+     "wands.message.ae2_unavailable": "Связанная МЭ-сеть недоступна. Проверьте питание и радиус беспроводной связи.",
+     "wands.tooltip.ae2_linked": "Привязан к МЭ-сети",
+     "option.wands.enable_powered_tools": "Энергоинструменты",
+     "option.wands.enable_powered_tools_tt": "Жезлы могут копать энергоинструментами Forge/NeoForge",
+     "option.wands.powered_tool_energy_per_block": "Энергия энергоинструмента на блок",
+     "option.wands.powered_tool_energy_per_block_tt": "Сколько FE тратится на блок при копании обычными энергоинструментами",
+     "screen.wands.backpack": "Рюкзак",
+     "tooltip.wands.backpack": "Настройки Sophisticated Backpacks для этого жезла",
+     "screen.wands.access_magic_bags": "Доступ к волшебным сумкам",
+     "tooltip.wands.access_magic_bags": "Брать блоки и из волшебных сумок в ваших рюкзаках"
+    },
+    "colorwheel": {
+     "colorwheel.alert.incompatible_pack": "Пакет шейдеров %1$s может работать неправильно",
+     "colorwheel.alert.incompatible_pack.warning": "Этот пакет шейдеров не поддерживает мод: возможны визуальные артефакты и другие графические проблемы.\nЕсли они появятся, обратитесь к разработчику пакета шейдеров.",
+     "colorwheel.alert.incompatible_pack.disable": "Больше не показывать",
+     "colorwheel.alert.broken_pack.disable": "Больше не показывать"
+    },
+    "entity_model_features": {
+     "entity_model_features.config.sodium_vertex_writer": "Быстрая запись вершин Sodium",
+     "entity_model_features.config.sodium_vertex_writer.tooltip": "Записывает кубы пользовательских моделей прямо в вершинные буферы Sodium:\nэто быстрее обычного пути, которым EMF иначе пришлось бы их рисовать.\nДействует только с Sodium (или Embeddium на 1.20.1).\nПри перезагрузке ресурсов всегда пропускается.\nСистемное свойство JVM 'emf.sodiumVertexWriter', если задано, важнее этой настройки."
+    },
+    "trender": {
+     "modmenu.descriptionTranslation.trender": "Библиотека рендеринга для нескольких версий игры на основе CottonMC LibGui"
+    }
+   }
   }
  ]
 }

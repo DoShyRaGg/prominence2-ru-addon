@@ -238,7 +238,7 @@ hash = "e6c71e1aa9babcf899e0419e245e254fdf0aaa7ee4ca5d8fc4ed1677e63cb492"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
-hash = "bd53db487ea9278b7c2a60264e5e7a6680c108c09432bf27087f23e8ff660597"
+hash = "1ef692dd90f1586183a2716731c8905566037fab3c60262ccf45c959bb65e662"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/a_overrides/lang/ru_ru.json"
@@ -958,7 +958,7 @@ hash = "3a188e87cd6c8339e707de9b61b93ceaea5730104c982902cbe15477bf151eeb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/colorwheel/lang/ru_ru.json"
-hash = "eb32a072ef514d1f7617352e6971b00375fb98b63b2d6b0259716cfd1366d961"
+hash = "a9cdfce471209d7ff99c7079fa1ca2e6168cb74187fef1398dfc06ce99c428e6"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/combatroll/lang/ru_ru.json"
@@ -1790,7 +1790,7 @@ hash = "8093a89622e98b47923e9d39b032b9865d87fcbfdf62664dfd15111536efa9a0"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_model_features/lang/ru_ru.json"
-hash = "ddfd6bb73ee1a8a79ee61fe3433eb31693352175f710e118cf8c45c8a7e1f3c6"
+hash = "2e4e1bdbbf58cd6e4da9f1bdf0849a9a6dd8945a209437ead2940c849bfa27a5"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_texture_features/lang/ru_ru.json"
@@ -2486,7 +2486,7 @@ hash = "1bec3273b0ab70ae1736906c03473d7434d47f1edb5ec0e9ce0faca859f4c015"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_addon/lang/ru_ru.json"
-hash = "9856a79302eb38e60f5ccb3ddbe796253b0c296f77e119ad13b567caa04dd1d4"
+hash = "9816c80c8b4bff23d40cbe523850c2f1b200dfd4aa9314369b6f840d51b0c24f"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
@@ -2494,7 +2494,7 @@ hash = "8072d27b60540a8dc571409b5019f5d340971097682ce6f4e447c54edcb754aa"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "4c4e9d55cc7f4fe7e6d6a757316af61a7b745dd432500c77fc83335b8cf783ae"
+hash = "1d394305a99e12fd2e9b7bce788b3627211f930572675ae3a592e5ca99451fb1"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
@@ -2922,7 +2922,7 @@ hash = "410dbf0479c4bfa8d8afd56a15308bd93464b217367737ab2e9595abd60fff79"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/trender/lang/ru_ru.json"
-hash = "962e6d04d3e6d4cc4f7511e4b7605c5585280747e5f8e0be2177cc4b95810324"
+hash = "e8978e4b6e9e72554dcc3f4fa6930b1bf48040255e3d9b5080d3860bff4b89f1"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/twigs/lang/ru_ru.json"
@@ -2954,7 +2954,7 @@ hash = "868ab26f341fff96b8d2f4d7bb22a1d397da9ee926eaaab475f3ac1f6d183bbb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/wands/lang/ru_ru.json"
-hash = "f62113435e9c3f5f8ac8186fa26d7eefe159353105704065476b25e8013745b8"
+hash = "8c5b35d9039956584b57e9ef0b07ca3099fe8eae8dd480fe75f8fbf2f157fbb3"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/weatherglass/lang/ru_ru.json"

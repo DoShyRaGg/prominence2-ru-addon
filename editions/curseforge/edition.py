@@ -6,7 +6,8 @@ The base is the rest of this repository. The edition owns no translation and no 
   resourcepacks/guides_ru, minus what belongs to the addon only:
   - prominence_quests/lang/en_us.json: the English of the addon's own quest chapters;
   - guides_ru: the AE2 Things pages (a mod the addon adds; AE2 logs missing icons without it);
-  - prominence_addon/lang: only the hash keys (prominence.skill.* skill trees, prominence.menu.* FancyMenu);
+  - prominence_addon/lang: the hash keys (prominence.skill.* skill trees, prominence.menu.* FancyMenu) and the base's
+    skill-tree keys since 4.1.12 (prominence.skills.*);
   plus assets/prominence_ru/lang made from base data: the menu tips of pack/prominence-addon/data_i18n.json
   (prominence_ru.tip.<md5> / prominence_ru.tip_drop.<md5>) and the Performance & Stability Fixes keys under the
   edition's namespace.
@@ -46,7 +47,7 @@ BUILD_INFO = 'META-INF/prominence_ru/build.json'
 PACKS = {'russian': 'Prominence_RU', 'guides_ru': 'Prominence_RU_guides'}
 DESCRIPTION = {'russian': '§6Prominence II §f— русский перевод модов, квестов, навыков и меню (мод prominence_ru)',
                'guides_ru': '§6Prominence II §f— русские гайды AE2 и ExtendedAE (мод prominence_ru, при русском языке игры)'}
-KEEP_ADDON = ('prominence.skill.', 'prominence.menu.')
+KEEP_ADDON = ('prominence.skill.', 'prominence.skills.', 'prominence.menu.')
 SKIP_PREFIX = ('assets/ae2things/',)
 
 # classes of Performance & Stability Fixes the edition is built with (path under prominence/perffixes)
