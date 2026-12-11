@@ -211,6 +211,7 @@ report['skill non-text differences'] = nonstr[:10]
 # (the committed ru_ru.json), else the old hash key there. Texts we keep in English (names) fall back to the base.
 SKILL_PACK = 'config/paxi/resourcepacks/Prominence Skill Trees.zip'
 n_sk_keys, sk_missing = 0, []
+SKILL_KEYS = set()  # the base's skill-tree keys and the hash keys of their English: overrides.json may set these
 if SKILL_PACK in ORIG:
     sk_en = json.loads(zipfile.ZipFile(io.BytesIO(Z.read(ORIG[SKILL_PACK]))).read('assets/prominence/lang/en_us.json')
                        .decode('utf-8-sig'))
@@ -218,6 +219,7 @@ if SKILL_PACK in ORIG:
     prev = json.load(open(prev_p, encoding='utf-8')) if os.path.exists(prev_p) else {}
     for k, en in sk_en.items():
         h = 'prominence.skill.' + md5(en)
+        SKILL_KEYS.update((k, h))
         ru = addon_ru.get(h) or prev.get(k) or prev.get(h)
         if ru and ru != en:
             addon_ru[k] = ru
@@ -287,7 +289,7 @@ for e, r in MENU_SHORT.items():
 n_ov = 0
 for g_ov in json.load(open(os.path.join(HERE, '..', 'resourcepack', 'overrides.json'), encoding='utf-8'))['groups']:
     for k, v in g_ov['set'].get('prominence_addon', {}).items():
-        if k in addon_ru:
+        if k in addon_ru or k in SKILL_KEYS:
             addon_ru[k] = v
             n_ov += 1
         else:

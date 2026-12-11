@@ -604,6 +604,33 @@
      "modmenu.descriptionTranslation.trender": "Библиотека рендеринга для нескольких версий игры на основе CottonMC LibGui"
     }
    }
+  },
+  {
+   "why": "Skill tree title \"Fury of a Thousand Fists\" (left in English until v1.5.2): the weapon name stays English like the item, plus a Russian gloss in the style of the other weapon trees (\"Apophis, Божественная длань\"); the 4.1.12 key and the hash key of the English (servers on older bases)",
+   "set": {
+    "prominence_addon": {
+     "prominence.skills.fury_of_a_thousand_fists.title": "Fury of a Thousand Fists, Ярость тысячи кулаков",
+     "prominence.skill.0c5a831923e7": "Fury of a Thousand Fists, Ярость тысячи кулаков"
+    }
+   }
+  },
+  {
+   "why": "lint_ru after the move of the translated instance to 4.1.12: proper names the machine translation broke (the 3Blue1Brown channel, the 9Minecraft site) stay as written; the pre-4.1.11 Lavos' Horn quest lines (old chapter files on older servers) and a Say What You Get chat marker were still English",
+   "set": {
+    "hexcasting": {
+     "hexcasting.page.vectors.11.link_text": "3blue1brown"
+    },
+    "jamlib": {
+     "text.jamlib.renamed_2.1": "9minecraft"
+    },
+    "prominence_quests": {
+     "prominence.quest.035f5648f05e": "§6Рог Лавоса",
+     "prominence.quest.8df1e31a68d4": "§7Редкий трофей, который может выпасть из любого Отверженного. Доказательство того, что вы спустились туда — и вернулись."
+    },
+    "smwyg": {
+     "smwyg.chat.stale_link": "[устаревшая ссылка]"
+    }
+   }
   }
  ]
 }
