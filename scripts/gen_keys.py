@@ -3,7 +3,7 @@
   set PROMINENCE_MC=<instance>/minecraft             the author's instance: its key layout is the preset (read only)
   set PROMINENCE_DEFAULT_OPTIONS=<path>/options.txt   options.txt of an instance that ran the original pack + addon
                                                       once and was never rebound by hand (= the pack's defaults)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.11.mrpack   check: the defaults agree with the pack's yosbr options.txt
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.12.mrpack   check: the defaults agree with the pack's yosbr options.txt
   python scripts/gen_keys.py [--report]
 
 Only key bindings (key_* lines) go into the preset: no mouse, sound, graphics or other personal settings.

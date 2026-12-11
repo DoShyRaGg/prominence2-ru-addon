@@ -3,7 +3,7 @@ and the original Prominence II mrpack. Nothing of Prominence's own text goes int
 English strings, our Russian text, config hunks of the keys we change, and our own files.
 
   set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.11.mrpack
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.1.12.mrpack
   set PROMINENCE_MC_OVERLAY=<dir>               (optional, see OVERLAY below)
   python scripts/gen_addon_data.py
 
@@ -149,17 +149,21 @@ patches.append({'file': cg, 'after': 'quests', 'hunks': hunks(g['process'](orig_
 # pending and autoUpdate=with-prompt (its default); false = load the installed version, ask nothing. Only the default
 # value is replaced (a player's own choice stays); a missing file (Essential not run once yet) is retried next launch.
 ESSENTIAL_STAGE2 = 'essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties'
+EUPHORIA_SETTINGS = 'config/euphoria_patcher/settings.toml'
 # The loader itself has the same switch in its stage-2 file ("Essential Loader Update!" window, seen 2026-12-08 with 1.8.3).
 HAND_PATCHES = [
     {'file': 'essential/essential-loader.properties', 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
     {'file': ESSENTIAL_STAGE2, 'hunks': [{'old': 'autoUpdate=with-prompt', 'new': 'autoUpdate=false'}]},
+    # 4.1.12 ships Complementary r5.10.1, while Euphoria Patcher 1.11.2 knows only r5.10's hash: its Sodium-style red
+    # "FILE VERIFICATION FAILED" overlay covered the main menu on every launch. Off = the messages go only to the log.
+    {'file': EUPHORIA_SETTINGS, 'hunks': [{'old': 'doPopUpLogging = true', 'new': 'doPopUpLogging = false'}]},
 ]
 patches += HAND_PATCHES
 # the lite profile (pack/lite.json) applies only client-side patches; the core undoes the others when lite is chosen
 LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/lambdynlights.toml',
                 'config/presencefootsteps/userconfig.json', 'config/resourcepackoverrides.json', 'config/spark/config.json',
                 'config/visuality.json', 'config/xaero/world-map/profiles/default.cfg', 'config/xaeroworldmap.txt',
-                'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2}
+                'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2, EUPHORIA_SETTINGS}
 patches = [dict([('file', p['file'])] + ([('lite', True)] if p['file'] in LITE_PATCHES else []) + [(k, v) for k, v in p.items() if k != 'file'])
            for p in patches]
 report.setdefault('patch hunks', {}).update({p['file']: '%d (hand)' % len(p['hunks']) for p in HAND_PATCHES})
@@ -201,6 +205,28 @@ for rel in sorted(r for r in ORIG if r.startswith('config/puffish_skills/categor
 report['skill strings'] = n_sk
 report['skill non-text differences'] = nonstr[:10]
 
+# Since 4.1.12 the base keys most skill-tree texts ({"translate": "prominence.skills.<tree>.<node>.title"}) with the
+# English in its Paxi pack config/paxi/resourcepacks/Prominence Skill Trees.zip. Each of those keys gets our Russian:
+# the hash key of the same English made above (instance with literal texts), else the value this script wrote last time
+# (the committed ru_ru.json), else the old hash key there. Texts we keep in English (names) fall back to the base.
+SKILL_PACK = 'config/paxi/resourcepacks/Prominence Skill Trees.zip'
+n_sk_keys, sk_missing = 0, []
+if SKILL_PACK in ORIG:
+    sk_en = json.loads(zipfile.ZipFile(io.BytesIO(Z.read(ORIG[SKILL_PACK]))).read('assets/prominence/lang/en_us.json')
+                       .decode('utf-8-sig'))
+    prev_p = os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang', 'ru_ru.json')
+    prev = json.load(open(prev_p, encoding='utf-8')) if os.path.exists(prev_p) else {}
+    for k, en in sk_en.items():
+        h = 'prominence.skill.' + md5(en)
+        ru = addon_ru.get(h) or prev.get(k) or prev.get(h)
+        if ru and ru != en:
+            addon_ru[k] = ru
+            n_sk_keys += 1
+        else:
+            sk_missing.append(k)
+report['skill tree keys (base Paxi pack)'] = n_sk_keys
+report['skill tree keys left in English'] = sk_missing[:20]
+
 KV = re.compile(r'^(\s*)([A-Za-z0-9_.\-]+)\s*=\s?(.*)$')
 tips = {}
 n_fm = 0
@@ -226,7 +252,7 @@ for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.end
             print('  !! not a key = value pair', rel, x[:60])
 report['fancymenu strings'] = n_fm
 report['fancymenu tips'] = len(tips)
-# tips the base still shows although they are out of date (Halloween lines left in since 2024, still in 4.1.11): the core
+# tips the base still shows although they are out of date (Halloween lines left in since 2024, still in 4.1.12): the core
 # removes them in both languages; the md5 of our old Russian goes along, for tips.txt files already translated
 TIPS_DROP = ['Have a Spooky Season!', 'Boo!']
 tips_drop = []
@@ -336,7 +362,7 @@ IDENT = re.compile(r'[a-z0-9_:./\-]*')
 def ident_pair(x, y):
     """records pairs where both sides look like identifiers (a jigsaw joint, an item or entity id). Some are our own
     edits (kept), but a NEW one after a base update usually means the base changed a structure or file under our
-    translated copy (4.1.11: Integrated Villages 1.4.0 changed joints "rollable" -> "aligned" under our lore books): the
+    translated copy (4.1.12: Integrated Villages 1.4.0 changed joints "rollable" -> "aligned" under our lore books): the
     report lists those so the copy gets rebuilt (lore_books.py) instead of the replacement undoing the base's change."""
     if IDENT.fullmatch(x) and IDENT.fullmatch(y):
         ident_pairs.append((x, y))

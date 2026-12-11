@@ -1,4 +1,4 @@
-# Что аддон меняет относительно оригинальной Prominence II 4.1.11
+# Что аддон меняет относительно оригинальной Prominence II 4.1.12
 
 [English](CHANGES.md) | **Русский**
 
@@ -66,6 +66,7 @@
 - уровни добычи Zenith для новых измерений;
 - клавиши: раскладка автора и закрытые реальные конфликты, ставятся один раз и только там, где стоит умолчание сборки ([CONTROLS.ru.md](CONTROLS.ru.md));
 - окна обновления Essential отключены: `autoUpdate=false` для мода (`essential/essential-loader.properties`) и для его загрузчика (`essential/loader/stage1/fabric/stage2.fabric_1.20.1.properties`), поэтому запуск не ждёт окон «Essential Mod Update!» и «Essential Loader Update!»; Essential обновляется вместе со сборкой;
+- Euphoria Patcher пишет свои сообщения только в лог (`doPopUpLogging = false` в `config/euphoria_patcher/settings.toml`): Prominence II 4.1.12 ставит Complementary r5.10.1, которую Euphoria Patcher 1.11.2 не узнаёт, и его красное окно «FILE VERIFICATION FAILED» закрывало главное меню при каждом запуске;
 - подсказки меню: хэллоуинские строки, которые база показывает круглый год («Жуткого вам сезона!», «Бу!»), убраны на обоих языках.
 
 Настройки добавленных модов (Distant Horizons, C2ME, Tectonic, Serene Seasons, Subtle Effects и др.) приходят нашими файлами; если файл уже есть, packwiz его не перезаписывает, так что ваши изменения остаются.

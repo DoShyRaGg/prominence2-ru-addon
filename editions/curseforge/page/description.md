@@ -23,12 +23,12 @@ A Russian translation of the **Prominence II: Hasturian Era** modpack (Fabric 1.
 
 The mod is client-only and registers nothing, so the server needs nothing.
 
-- **Works on any server with Prominence II 4.1.11**, including the official server pack: the quests and skill trees the server sends are translated on your side.
+- **Works on any server with Prominence II 4.1.12**, including the official server pack: the quests and skill trees the server sends are translated on your side.
 - **Stays in English:** advancement titles, books found in structures and NPC dialogue. The server's data sends these texts, and a client-side mod can't change it. Quests a server owner rewrote also stay in English.
 
 ### Installation
 
-1. Install **Prominence II 4.1.11 from CurseForge**. FTB Quests and FTB Library are already in that pack. The Modrinth version has no FTB mods and does not start without them.
+1. Install **Prominence II 4.1.12 from CurseForge**. FTB Quests and FTB Library are already in that pack. The Modrinth version has no FTB mods and does not start without them.
 2. In the CurseForge app open the pack → **Add Content** → search for **Prominence II RU** → **Install**.
    Or by hand: download the file from the Files tab and put it into the `mods` folder of the pack (the pack → ⋯ → Open Folder).
 3. Start the game and choose Русский in Options → Language. For the AE2/ExtendedAE guides, restart the game once after switching.
@@ -70,12 +70,12 @@ The code is MIT. The translation (our contribution only) is [CC BY-NC-SA 4.0](ht
 
 Мод только клиентский и ничего не регистрирует, поэтому серверу ничего ставить не нужно.
 
-- **Работает на любом сервере с Prominence II 4.1.11**, в том числе на официальном server pack: квесты и деревья навыков, которые присылает сервер, переводятся у вас.
+- **Работает на любом сервере с Prominence II 4.1.12**, в том числе на официальном server pack: квесты и деревья навыков, которые присылает сервер, переводятся у вас.
 - **Остаётся на английском:** названия достижений, книги из структур и диалоги NPC. Эти тексты присылают данные сервера, и клиентский мод их изменить не может. Квесты, которые владелец сервера переписал, тоже останутся английскими.
 
 ### Установка
 
-1. Установите **Prominence II 4.1.11 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Версия с Modrinth не содержит модов FTB и без них не запускается.
+1. Установите **Prominence II 4.1.12 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Версия с Modrinth не содержит модов FTB и без них не запускается.
 2. В приложении CurseForge откройте сборку → **Add Content** → найдите **Prominence II RU** → **Install**.
    Или вручную: скачайте файл на вкладке Files и положите его в папку `mods` сборки (сборка → ⋯ → Open Folder).
 3. Запустите игру и выберите Русский в Настройках → Язык. Для справочников AE2/ExtendedAE после смены языка один раз перезапустите игру.
