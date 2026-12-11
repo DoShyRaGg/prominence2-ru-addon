@@ -958,7 +958,7 @@ hash = "3a188e87cd6c8339e707de9b61b93ceaea5730104c982902cbe15477bf151eeb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/colorwheel/lang/ru_ru.json"
-hash = "a9cdfce471209d7ff99c7079fa1ca2e6168cb74187fef1398dfc06ce99c428e6"
+hash = "d703a78cc726542ae6b941063cff6d4f60d94fbc1e9e842e0de3349a64ec8bea"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/combatroll/lang/ru_ru.json"
@@ -2409,10 +2409,6 @@ file = "resourcepacks/Prominence_RU/assets/opacui/lang/ru_ru.json"
 hash = "a37f054e4414ea8f22db9e712ddb9752fd5af2d9a15e0ac4eb61be313f476ea9"
 
 [[files]]
-file = "resourcepacks/Prominence_RU/assets/openblocks/lang/ru_ru.json"
-hash = "12727e3668ad265e0da975ec1c115d790c301741a2204fe244a1291c16bea092"
-
-[[files]]
 file = "resourcepacks/Prominence_RU/assets/openpartiesandclaims/lang/ru_ru.json"
 hash = "e2271751c1f06fc183de73486bfa5058b7a31e2d20e7bf71dfa792add17a95a9"
 
@@ -2522,7 +2518,7 @@ hash = "6a86ae6a31617ded733abe0956eba3f8259aa2cc430db88e2b64ec875b2304b2"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/railways/lang/ru_ru.json"
-hash = "fadd6d8bfb0c1adf74e5c59250d405aa267a5b1345c43140b84f64e96d72aa3b"
+hash = "c570da752498573ce4ecc954c33deddaa8f23d0cd8c5d57c021d273c55be0a7a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/ranged_weapon/lang/ru_ru.json"

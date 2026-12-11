@@ -1,9 +1,5 @@
 {
  "block.railways.conductor_whistle.tooltip": "СВИСТОК МАШИНИСТА",
- "block.railways.conductor_whistle.tooltip.behaviour1": "_Привязывает_ свисток _и_ к _машинисту_, и к его _поезду_.",
- "block.railways.conductor_whistle.tooltip.behaviour2": "_Приказывает_ _привязанному машинисту_ ехать к выбранным _рельсам_ или _станции_.",
- "block.railways.conductor_whistle.tooltip.behaviour3": "_Приказывает_ _привязанному машинисту_ ехать к выбранной _станции_.",
- "block.railways.conductor_whistle.tooltip.behaviour4": "_Отменяет_ автоматическое расписание _привязанного поезда_.",
  "block.railways.conductor_whistle.tooltip.condition1": "ПКМ по машинисту, едущему в поезде",
  "block.railways.conductor_whistle.tooltip.condition2": "ПКМ по рельсам или железнодорожной станции",
  "block.railways.conductor_whistle.tooltip.condition3": "Использование раздатчиком на станции",
@@ -12,7 +8,6 @@
  "block.railways.track_biomesoplenty_empyreal": "Рельсы из эмпирейского дерева",
  "block.railways.track_biomesoplenty_empyreal_narrow": "Узкие рельсы из эмпирейского дерева",
  "block.railways.track_biomesoplenty_empyreal_wide": "Широкие рельсы из эмпирейского дерева",
- "block.railways.track_biomesoplenty_maple": "Рельсы из клёна",
  "block.railways.track_biomesoplenty_maple_narrow": "Узкие рельсы из клёна",
  "block.railways.track_biomesoplenty_maple_wide": "Широкие рельсы из клёна",
  "block.railways.track_biomesoplenty_pine": "Рельсы из сосны",
