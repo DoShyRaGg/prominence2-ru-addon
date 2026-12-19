@@ -28,7 +28,7 @@ The mod is client-only and registers nothing, so the server needs nothing.
 
 ### Installation
 
-1. Install **Prominence II 4.2.0 from CurseForge**. FTB Quests and FTB Library are already in that pack. The Modrinth version has no FTB mods and does not start without them.
+1. Install **Prominence II 4.2.0 from CurseForge**. FTB Quests and FTB Library are already in that pack. The mod works on the Modrinth version too, but that version has no FTB mods and does not start without them: add FTB Library, FTB Quests, FTB Teams and FTB XMod Compat (Fabric, 1.20.1) to its `mods` folder by hand. With the Modrinth version you can also take the full addon from GitHub instead: it installs the FTB mods itself.
 2. In the CurseForge app open the pack → **Add Content** → search for **Prominence II RU** → **Install**.
    Or by hand: download the file from the Files tab and put it into the `mods` folder of the pack (the pack → ⋯ → Open Folder).
 3. Start the game and choose Русский in Options → Language. For the AE2/ExtendedAE guides, restart the game once after switching.
@@ -75,7 +75,7 @@ The code is MIT. The translation (our contribution only) is [CC BY-NC-SA 4.0](ht
 
 ### Установка
 
-1. Установите **Prominence II 4.2.0 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Версия с Modrinth не содержит модов FTB и без них не запускается.
+1. Установите **Prominence II 4.2.0 с CurseForge**. FTB Quests и FTB Library уже есть в сборке. Мод работает и на версии с Modrinth, но в ней нет модов FTB, и без них она не запускается: положите FTB Library, FTB Quests, FTB Teams и FTB XMod Compat (Fabric, 1.20.1) в её папку `mods` вручную. Для версии с Modrinth можно вместо этого взять полный аддон с GitHub: он сам ставит моды FTB.
 2. В приложении CurseForge откройте сборку → **Add Content** → найдите **Prominence II RU** → **Install**.
    Или вручную: скачайте файл на вкладке Files и положите его в папку `mods` сборки (сборка → ⋯ → Open Folder).
 3. Запустите игру и выберите Русский в Настройках → Язык. Для справочников AE2/ExtendedAE после смены языка один раз перезапустите игру.
