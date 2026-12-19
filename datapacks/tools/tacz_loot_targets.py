@@ -20,6 +20,7 @@ EXCLUDED_NAMESPACES = {
     'deeperdarker', 'pv',  # Deeper and Darker + Dungeons and Villages addon: the Otherside dimension (2026-11-25)
     # 2026-11-25 content mods: other dimensions (Bumblezone, Spectrum's Deeper Down and its lore structures), magic towers, inject tables
     'the_bumblezone', 'spectrum', 'arcanuscontinuum', 'bewitchment',
+    'mns', 'mfr',  # Prominence 4.2.0: Moog's Nether Structures and Fortress Reimagined (the Nether is not themed)
 }
 # artifacts:chests/campsite_chest is the one artifacts table that is a real structure chest (underground campsites)
 SPECIAL = {'artifacts:chests/campsite_chest': 'supply'}
@@ -158,6 +159,27 @@ RULES = [
     (r'^mvs:red_tower/treasure$', 'military_t'),
     (r'^mvs:rare$', 'rare'),
     (r'^mvs:', X),
+    # --- Moog's Mineshafts / Temples / Ocean Structures (Prominence 4.2.0, in place of YUNG's mineshafts and temples) ---
+    (r'^mmr:nether_mineshaft/', X),
+    (r'^mmr:\w+/(treasure(_\d)?|vault|gold_cart|warden_prison)$', 'mine_t'),
+    (r'^mmr:mineshaft/rare$', 'mine_t'),
+    (r'^mmr:\w+/(miner_chest(_\d)?|storage_chest|entrance_chest|start_piece|supply_barrel(_\d)?|furnace_chest|stable)$', 'mine'),
+    (r'^mmr:mineshaft/(common|uncommon)$', 'mine'),
+    (r'^mmr:', X),  # pots, suspicious sand, trial spawners, brewing scraps
+    (r'^mtr:nether_temple_', X),
+    (r'^mtr:(desert_temple_(crypt_chest|lower_chamber)|jungle_temple_(puzzle_treasure|crypt_chest)|badlands_temple_rare)$', 'ruins_t'),
+    (r'^mtr:(desert_temple_(wall_chest|pillar_chest)|jungle_temple_(main_common|main_double|upper_chest|upper_double|corridor|lava_chamber|crypt_barrel_full)|badlands_temple_common)$', 'ruins'),
+    (r'^mtr:stronghold_corridor_rare$', 'rare_t'),
+    (r'^mtr:stronghold_(corridor_(common|uncommon)|mossy_special)$', 'rare'),
+    (r'^mtr:stronghold_barracks_(chest|barrel)$', 'military'),
+    (r'^mtr:', X),  # libraries, pots, suspicious blocks, empty corridors
+    (r'^mos:ships/(travel_ship_captain|sunken_captain)$', 'pirate_t'),
+    (r'^mos:ships/', 'pirate'),
+    (r'^mos:(treasure/buried_treasure_1|ruins/castle_treasure|portal_archway/(portal_treasure|wreck_hold))$', 'pirate_t'),
+    (r'^mos:(ruins/castle_common|houses/(ruined_common|ruined_rare|atlantis_common|atlantis_rare))$', 'ruins'),
+    (r'^mos:houses/atlantis_ultra_rare$', 'ruins_t'),
+    (r'^mos:rafts/wanderer_valuables$', 'frontier'),
+    (r'^mos:', X),  # temples, church, dragon skeletons, rafts, decor
     # --- Graveyard ---
     (r'^graveyard:chests/great_crypt_loot$', 'ruins_t'),
     (r'^graveyard:chests/(crypt_loot|\w+_graveyard_loot)$', 'ruins'),

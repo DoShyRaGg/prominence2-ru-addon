@@ -1,9 +1,7 @@
 {
- "colorwheel.alert.ask_disable": "Отключить это оповещение",
  "colorwheel.alert.broken_pack": "Текущий пакет шейдеров содержит неработающие шейдеры; ожидайте графических проблем.",
  "colorwheel.alert.broken_pack.disable": "Больше не показывать",
  "colorwheel.alert.incompatible_pack": "Пакет шейдеров %1$s может работать неправильно",
- "colorwheel.alert.incompatible_pack.ask_fallback_mode": "Вы можете запросить поддержку Colorwheel у разработчика пакета шейдеров. Вы также можете включить %1$s для полностью автоматической поддержки. БУДЕТ графических проблем и расширенная поддержка НЕ ​​БУДЕТ предоставлена.",
  "colorwheel.alert.incompatible_pack.disable": "Больше не показывать",
  "colorwheel.alert.incompatible_pack.patch_available": "Вместо этого вам следует выбрать %1$s в меню «Пакеты шейдеров».",
  "colorwheel.alert.incompatible_pack.warning": "Этот пакет шейдеров не поддерживает мод: возможны визуальные артефакты и другие графические проблемы.\nЕсли они появятся, обратитесь к разработчику пакета шейдеров.",

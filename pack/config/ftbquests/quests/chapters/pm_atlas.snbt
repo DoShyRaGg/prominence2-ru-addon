@@ -63,7 +63,7 @@
 		}
 		{
 			dependencies: ["27A89DDCB6C9B69C"]
-			description: ["{prominence.quest.c2dcc4bef19f}"]
+			description: ["{prominence.quest.8d78e6b501d4}"]
 			icon: "minecraft:cobweb"
 			id: "5D501BA465E53D0B"
 			rewards: [

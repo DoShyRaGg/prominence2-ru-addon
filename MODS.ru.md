@@ -2,7 +2,7 @@
 
 [English](MODS.md) | **Русский**
 
-Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.1.12](https://modrinth.com/modpack/prominence-2-fabric/version/bKDkeZt4); её моды сюда не входят.
+Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.2.0](https://modrinth.com/modpack/prominence-2-fabric/version/yeYyzK5M); её моды сюда не входят.
 
 ## Наши моды
 

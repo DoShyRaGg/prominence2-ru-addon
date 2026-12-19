@@ -1,0 +1,7 @@
+{
+ "unrestricted_enchanting.category.allowed": "Разрешённые сочетания",
+ "unrestricted_enchanting.category.restricted": "Запрещённые сочетания",
+ "unrestricted_enchanting.config.title": "Unrestricted Enchanting",
+ "unrestricted_enchanting.option.allowed.desc": "Делает чары с этими ID §7(например, §6minecraft:sharpness§7)§f §aсовместимыми§f с выбранными чарами.",
+ "unrestricted_enchanting.option.restricted.desc": "Делает чары с этими ID §7(например, §6minecraft:sharpness§7)§f §cнесовместимыми§f с выбранными чарами; это важнее §6списков сочетаний по умолчанию и разрешённых§f."
+}

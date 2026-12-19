@@ -7,6 +7,8 @@
  "text.nea.enable.clampCrossbowAnimations.tooltip": "Зажимает анимацию",
  "text.nea.enable.customBowRotationLock": "Пользовательский замок вращения лука",
  "text.nea.enable.customBowRotationLock.tooltip": "Помещает тело под углом при использовании пользовательской анимации лука.",
+ "text.nea.enable.holdupLockToFP": "Поднятые предметы только от первого лица",
+ "text.nea.enable.holdupLockToFP.tooltip": "Анимация поднятого предмета только в виде от первого лица, без вида от третьего лица.",
  "text.nea.holdUpItemsMode.CONFIG_INVERTED": "Не элементы конфигурации",
  "text.nea.line.rotationAngle": "Угол поворота",
  "text.nea.maxBlockingAngle": "Угол блокировки",

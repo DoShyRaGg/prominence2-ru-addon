@@ -1,0 +1,6 @@
+{
+ "disable_lightning_render.category.general": "Общие",
+ "disable_lightning_render.config.title": "Disable Lightning Render",
+ "disable_lightning_render.option.hide_lightning": "Скрыть молнии",
+ "disable_lightning_render.option.hide_lightning.desc": "Молнии не отрисовываются. Удар молнии и её звук остаются."
+}
