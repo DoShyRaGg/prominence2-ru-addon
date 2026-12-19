@@ -1,0 +1,20 @@
+{
+ "msat.category.general": "Общие настройки",
+ "msat.config_screen.title": "Mutant Skeleton Armor Tweaks",
+ "msat.group.armor_effects": "Эффекты брони",
+ "msat.group.armor_effects.desc": "Настройка эффектов комплекта скелета мутанта.",
+ "msat.option.enable_boots_effect": "Эффект ботинок",
+ "msat.option.enable_boots_effect.desc": "Даёт Прыгучесть II, пока надеты §6ботинки скелета мутанта§r.",
+ "msat.option.enable_chestplate_crossbow_tweak": "Нагрудник и арбалеты",
+ "msat.option.enable_chestplate_crossbow_tweak.desc": "Быстрое натяжение от §6нагрудника скелета мутанта§r работает и для арбалетов §c(если оно включено)§r.",
+ "msat.option.enable_chestplate_draw_speed": "Быстрое натяжение от нагрудника",
+ "msat.option.enable_chestplate_draw_speed.desc": "Лук натягивается быстрее, пока надет §6нагрудник скелета мутанта§r.",
+ "msat.option.enable_leggings_effect": "Эффект поножей",
+ "msat.option.enable_leggings_effect.desc": "Даёт Скорость II, пока надеты §6поножи скелета мутанта§r.",
+ "msat.option.enable_skull_multishot": "Тройной выстрел от черепа",
+ "msat.option.enable_skull_multishot.desc": "Включает тройной выстрел, пока надет §6череп скелета мутанта§r.\n\n§7Даёт тройной выстрел для луков, причём стрелы летят кучнее, чем с чарами «Тройной выстрел» у арбалетов.§r",
+ "msat.tooltip.chestplate_crossbow.disabled": "§7- Работает с арбалетами",
+ "msat.tooltip.chestplate_crossbow.enabled": "§a- Работает с арбалетами",
+ "msat.tooltip.chestplate_draw_speed.enabled": "§a- Быстрое натяжение",
+ "msat.tooltip.skull_multishot": "Тройной выстрел для луков"
+}

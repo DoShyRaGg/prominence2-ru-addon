@@ -1,0 +1,16 @@
+{
+ "enchantment.vanilla_enchants_expanded.enchanted_tip": "Зачарованный наконечник",
+ "enchantment.vanilla_enchants_expanded.enchanted_tip.desc": "Стрелы и болты ранят даже боссов, неуязвимых для стрел, частью урона: до двух третей, у стрел с эффектом — половиной.",
+ "enchantment.vanilla_enchants_expanded.ender_trick": "Трюк Края",
+ "enchantment.vanilla_enchants_expanded.ender_trick.desc": "Стрелы и болты попадают в эндерменов, а не заставляют их телепортироваться.",
+ "vanilla_enchants_expanded.category.general": "Исключённое оружие",
+ "vanilla_enchants_expanded.config.title": "Vanilla Enchants Expanded",
+ "vanilla_enchants_expanded.option.knowledge_excluded": "Без «Знания веков»",
+ "vanilla_enchants_expanded.option.knowledge_excluded.desc": "Предметы, которые никогда не получают «Знание веков» из Zenith и у которых оно ничего не делает. ID предметов, #теги или namespace:*.",
+ "vanilla_enchants_expanded.option.looting_excluded": "Без «Добычи»",
+ "vanilla_enchants_expanded.option.looting_excluded.desc": "Предметы, которые никогда не получают «Добычу» и у которых она ничего не делает. ID предметов, #теги или namespace:*.",
+ "vanilla_enchants_expanded.option.scavenger_excluded": "Без «Мусорщика»",
+ "vanilla_enchants_expanded.option.scavenger_excluded.desc": "Предметы, которые никогда не получают «Мусорщика» из Zenith и у которых он ничего не делает. ID предметов, #теги или namespace:*.",
+ "vanilla_enchants_expanded.option.smite_excluded": "Без «Небесной кары»",
+ "vanilla_enchants_expanded.option.smite_excluded.desc": "Предметы, которые никогда не получают «Небесную кару» и у которых она ничего не делает. ID предметов, #теги или namespace:*."
+}

@@ -174,8 +174,8 @@ atlas = [
              '&7Огромные подземелья ручной работы: монастыри, литейные, шахты, чумная лечебница, пиратские корабли, бандитские городки, крепости иллагеров. Много этажей, много врагов и одна из лучших добыч вне боссов.')]),
     Q('wa.yung', [structure('#prominence_atlas:yungs', "Enter one of YUNG's structures", "Войти в структуру YUNG's")], [150],
       icon='minecraft:cobweb', deps=['wa.start'], title=("&6YUNG's Reworks", "&6Переделки YUNG's"),
-      desc=[("&7YUNG's mods rebuild vanilla places: dungeons with themed rooms, mineshafts in a dozen biome styles, deeper desert and jungle temples, witch huts and ocean monuments.",
-             "&7Моды YUNG's перестраивают знакомые места: подземелья с тематическими комнатами, шахты в десятке биомных стилей, глубокие пустынные и джунглевые храмы, хижины ведьм и океанские монументы.")]),
+      desc=[("&7YUNG's mods rebuild vanilla places: dungeons with themed rooms, witch huts and ocean monuments. Since Prominence 4.2.0 mineshafts, temples and Nether fortresses are Moog's.",
+             "&7Моды YUNG's перестраивают знакомые места: подземелья с тематическими комнатами, хижины ведьм и океанские монументы. С Prominence 4.2.0 шахты, храмы и адские крепости — от Moog's.")]),
     Q('wa.villages', [structure('#prominence_atlas:villages', 'Visit a reworked village', 'Посетить новую деревню')], [100],
       icon='minecraft:bell', deps=['wa.start'], title=('&aVillages', '&aДеревни'),
       desc=[("&7Villages here come from ChoiceTheorem's, Towns & Towers and Integrated Villages: fortified, biome-styled, pirate, airship, clockwork and tavern villages.",
@@ -344,7 +344,7 @@ def ids(ns, keep=lambda p: True):
 
 tags = {
     'dungeons_arise': ids('dungeons_arise'),
-    'yungs': ids('betterdungeons', lambda p: 'nether' not in p) + ids('bettermineshafts') + ids('betterdeserttemples') + ids('betterjungletemples')
+    'yungs': ids('betterdungeons', lambda p: 'nether' not in p)
     + ids('betteroceanmonuments') + ids('betterwitchhuts'),
     'villages': ids('ctov') + ids('towns_and_towers', lambda p: 'village' in p) + ids('integrated_villages') + ids('skyvillages'),
     'houses': ids('simply_houses'),
