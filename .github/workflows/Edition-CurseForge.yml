@@ -9,6 +9,10 @@
 #   By hand (Actions -> Edition CurseForge -> Run workflow): upload = false is a dry run (token checked, game versions
 #   resolved, nothing sent); upload = true needs confirm_tag = tag, against a second upload by mistake.
 #   The job runs in the GitHub environment "curseforge": required reviewers there make every run wait for approval.
+# changelog: editions/curseforge/changelog/<version>.md (translation-only notes for CurseForge) when it exists in the
+#   checked-out commit, else the release notes; the GitHub release link is added at the end.
+#   By hand with update_file_id (+ upload = true, confirm_tag = tag): only the changelog of that CurseForge file is
+#   replaced (update-file API), no jar is uploaded.
 name: Edition CurseForge
 
 on:
@@ -25,6 +29,10 @@ on:
         default: false
       confirm_tag:
         description: With upload on, type the tag again
+        required: false
+        default: ''
+      update_file_id:
+        description: Only replace the changelog of this CurseForge file id (no jar upload)
         required: false
         default: ''
 
@@ -97,13 +105,19 @@ jobs:
           gh release download "$TAG" --repo "${{ github.repository }}" --pattern 'prominence-ru-*.jar' --pattern 'prominence-ru-*.jar.sha256' --dir edition-jar
           cd edition-jar && sha256sum -c prominence-ru-*.jar.sha256
 
-      - name: Changelog = the release notes
+      - name: Changelog = editions/curseforge/changelog/<version>.md, else the release notes
         run: |
-          gh release view "$TAG" --repo "${{ github.repository }}" --json body,url -q '.body + "\n\n---\nGitHub release: " + .url' > changelog.md
+          own="editions/curseforge/changelog/${TAG#v}.md"
+          url=$(gh release view "$TAG" --repo "${{ github.repository }}" --json url -q .url)
+          if [ -f "$own" ]; then { cat "$own"; printf '\n---\nGitHub release: %s\n' "$url"; } > changelog.md; echo "changelog: $own"
+          else gh release view "$TAG" --repo "${{ github.repository }}" --json body -q '.body + "\n\n---\nGitHub release: '"$url"'"' > changelog.md; echo "changelog: release notes"; fi
           wc -c changelog.md
 
       - name: CurseForge
         env:
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
           CURSEFORGE_PROJECT_ID: ${{ vars.CURSEFORGE_PROJECT_ID }}
-        run: python -X utf8 editions/curseforge/upload.py edition-jar/prominence-ru-*.jar --changelog changelog.md ${{ steps.mode.outputs.mode == 'dry' && '--dry-run' || '' }}
+          UPDATE_FILE_ID: ${{ inputs.update_file_id }}
+        run: |
+          if [ -n "$UPDATE_FILE_ID" ]; then target="--update-file $UPDATE_FILE_ID"; else target=$(ls edition-jar/prominence-ru-*.jar); fi
+          python -X utf8 editions/curseforge/upload.py $target --changelog changelog.md ${{ steps.mode.outputs.mode == 'dry' && '--dry-run' || '' }}
