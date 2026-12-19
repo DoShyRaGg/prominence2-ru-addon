@@ -1,6 +1,8 @@
 # upload.py: sends the checked edition jar of a GitHub release to CurseForge (Upload API). Run by the
 # Edition CurseForge workflow after the hash and base checks; never with a local build.
 #   python upload.py <prominence-ru-<version>.jar> --changelog <file> [--dry-run]
+#   python upload.py --update-file <file id> --changelog <file> [--dry-run]: only the changelog of a file already on
+#     CurseForge (Project File Management API, update-file); nothing is uploaded.
 # env: CURSEFORGE_TOKEN (repository secret; never printed), CURSEFORGE_PROJECT_ID (repository variable).
 # --dry-run: checks the token and resolves the game version ids, prints the metadata, uploads nothing.
 # The file's settings follow page/README.md: Release, Minecraft 1.20.1, Fabric, Client, Java 17, Fabric API required.
@@ -51,11 +53,15 @@ def game_versions(token):
 def main():
     args = sys.argv[1:]
     dry = '--dry-run' in args
-    jar = next(a for a in args if a.endswith('.jar'))
     changelog = open(args[args.index('--changelog') + 1], encoding='utf-8').read().strip()
-    m = re.fullmatch(r'prominence-ru-(.+)\.jar', os.path.basename(jar))
-    if not m:
-        sys.exit(f'{jar}: not a prominence-ru-<version>.jar')
+    update = args[args.index('--update-file') + 1] if '--update-file' in args else None
+    if update is None:
+        jar = next(a for a in args if a.endswith('.jar'))
+        m = re.fullmatch(r'prominence-ru-(.+)\.jar', os.path.basename(jar))
+        if not m:
+            sys.exit(f'{jar}: not a prominence-ru-<version>.jar')
+    elif not update.isdigit():
+        sys.exit(f'--update-file {update}: not a file id')
     token = os.environ.get('CURSEFORGE_TOKEN', '')
     if not token:
         sys.exit('CURSEFORGE_TOKEN is not set (repository secret)')
@@ -65,6 +71,19 @@ def main():
             print('note: CURSEFORGE_PROJECT_ID (repository variable) is not set yet; a real upload would stop here')
         else:
             sys.exit('CURSEFORGE_PROJECT_ID (repository variable) is not set: add the project id first')
+    if update:
+        metadata = {'fileID': int(update), 'changelog': changelog, 'changelogType': 'markdown'}
+        print('update-file:', json.dumps(dict(metadata, changelog=f'<{len(changelog)} characters>')))
+        if dry:
+            print('dry run: nothing changed')
+            return
+        boundary = uuid.uuid4().hex
+        body = (f'--{boundary}\r\nContent-Disposition: form-data; name="metadata"\r\n'
+                f'Content-Type: application/json\r\n\r\n').encode() + json.dumps(metadata).encode('utf-8') + \
+            f'\r\n--{boundary}--\r\n'.encode()
+        r = call(f'/projects/{project}/update-file', token, body, f'multipart/form-data; boundary={boundary}')
+        print(f'changelog of file {r.get("id", update)} in project {project} updated')
+        return
     metadata = {'changelog': changelog, 'changelogType': 'markdown', 'displayName': f'prominence-ru {m.group(1)}',
                 'gameVersions': game_versions(token), 'releaseType': 'release', 'relations': RELATIONS}
     shown = dict(metadata, changelog=f'<{len(changelog)} characters>')
