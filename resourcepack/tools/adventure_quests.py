@@ -1,9 +1,9 @@
 # Tutorial chapters for mechanics the Prominence quests never explain:
 #   mythic_mounts  (Exploration) - Mythic Mounts: where each mount lives, taming food and chance, riding, commands, breeding
 #   night_sky      (Tutorials)   - Enhanced Celestials 2 lunar events and what each one changes
-#   survivor_notes (Tutorials)   - YIGD graves, Sortilege enchantment limit, Ancient Trials minibosses
+#   survivor_notes (Tutorials)   - YIGD graves, the enchantment limit (Sortilege until 4.2.0, Enchanting Limiter since 4.3.0), Ancient Trials minibosses
 # Numbers come from config/MythicMountsConfig.json, the Enhanced Celestials data packs, config/yigd.json,
-# config/sortilege.sol.json and config/rpg-minibosses/server_v6.json5 (checked 2026-11-04).
+# config/sortilege.sol.json (4.3.0: config/enchanting_limiter.json5, same limits) and config/rpg-minibosses/server_v6.json5 (checked 2026-11-04).
 # usage (from minecraft/): python -X utf8 ru_translation_tools/adventure_quests.py, then quests.py and build.py (README steps 3 and 6).
 import glob, re, zipfile
 from quest_lib import *

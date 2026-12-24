@@ -137,54 +137,56 @@
 | Tab | Пополнить последний (Стак) | Crafting Tweaks |
 | X | Загрузить инструменты | Minecraft |
 | Z | Сменить инструмент/Режим шланга | Traveler's Backpack |
-| Левый Ctrl | Обход прокрутки всплывающей подсказки | Smart Tooltip Scroll |
+| Левый Ctrl | Без прокрутки подсказки | Smart Tooltip Scroll |
 | Левый Shift | Показать расширенные подсказки | Custom Tooltip API |
 
 ## Техника, строительство и снаряжение
 
 | Клавиша | Действие | Мод |
 |---|---|---|
-| , | Распространение по диагонали области | Building Wands |
-| . | Переключить ступени/плиты | Building Wands |
+| , | Распространение по диагонали области | BuildingWands |
+| . | Переключить ступени/плиты | BuildingWands |
+| B | Чертёж (нажатие: следующий, удержание: карусель, Shift: меню) | BuildingWands |
 | C | Запрос эфирному хранилищу | Botania |
 | C | Использовать скалковый передатчик ★ | Deeper and Darker |
-| C | Чистая палочка | Building Wands |
+| C | Чистая палочка | BuildingWands |
 | F6 | Включить полёт в костюме ★ | Ad Astra |
 | F7 | Вкл/выкл полёт ★ | Modern Industrialization |
 | F8 | Нано/Квантовый шлем - Переключить ночное видение ★ | Tech Reborn |
 | F9 | Квантовые штаны - Переключить скорость бега ★ | Tech Reborn |
 | G | Открыть руководство по предметам | Applied Energistics 2 |
-| G | Положение штифта | Building Wands |
-| H | Действие | Building Wands |
-| I | Инвертировать | Building Wands |
-| J | Меню палитры | Building Wands |
-| K | Заливка круга | Building Wands |
-| N | Палитра циклов | Building Wands |
+| G | Положение штифта | BuildingWands |
+| H | Действие | BuildingWands |
+| I | Инвертировать | BuildingWands |
+| J | Меню палитры | BuildingWands |
+| K | Заливка круга | BuildingWands |
+| N | Палитра циклов | BuildingWands |
 | P | Просмотр шаблона | ExtendedAE |
-| P | Режим палитры | Building Wands |
-| R | Вращение | Building Wands |
+| P | Режим палитры | BuildingWands |
+| R | Вращение | BuildingWands |
 | R | Открыть радио | Ad Astra |
-| U | Отменить | Building Wands |
-| V | Режим | Building Wands |
+| U | Отменить | BuildingWands |
+| V | Режим | BuildingWands |
 | W | Обдумать (зажать над предметом) | Ponder |
-| X | Ориентация | Building Wands |
-| Y | Меню жезла | Building Wands |
-| Z | Включить блок в выделение | Building Wands |
+| X | Ориентация | BuildingWands |
+| Y | Меню жезла | BuildingWands |
+| Z | Включить блок в выделение | BuildingWands |
 | Левый Alt | Доступ к ящикам для инструментов | Create |
 | Левый Alt | Заполнить весь элемент материалом | Create: Copycats+ |
 | Левый Alt | Открыть меню выбора вагонной тележки | Create: Steam 'n' Rails |
 | Левый Alt | Открыть радиальное меню вариаций блока | Create: Steam 'n' Rails |
 | Левый Alt | Фокусировка на интерфейсе схематики | Create |
 | Левый Ctrl | Ускорение элитр душ ★ | Deeper and Darker |
-| ← | Уменьшение GridM/Mult | Building Wands |
-| ↑ | Увеличение GridN | Building Wands |
-| → | Увеличение GridM/Mult | Building Wands |
-| ↓ | Уменьшение GridN | Building Wands |
+| ← | Уменьшение GridM/Mult | BuildingWands |
+| ↑ | Увеличение GridN | BuildingWands |
+| → | Увеличение GridM/Mult | BuildingWands |
+| ↓ | Уменьшение GridN | BuildingWands |
 
 ## Интерфейс, графика и система
 
 | Клавиша | Действие | Мод |
 |---|---|---|
+| C | Приближение | Telescope |
 | F10 | Presence Footsteps | Presence Footsteps |
 | F11 | Полноэкранный режим | Minecraft |
 | F2 | Сделать снимок экрана | Minecraft |
@@ -199,6 +201,7 @@
 | O | Список наборов шейдеров | Iris |
 | P | Колесо эмоций | Emotecraft |
 | U | Апскейл (Shift) | GGTU |
+| X | Открыть пояс для инструментов | Traveler Tool Belt |
 | Левый Alt | Прицелиться оружием | AzureLib |
 
 ## Как аддон ставит клавиши

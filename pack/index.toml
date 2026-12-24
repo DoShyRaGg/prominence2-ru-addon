@@ -52,7 +52,7 @@ hash = "f9b2dd50b796d3cbc316a1cdf5e1933b9784a9f5f7fd5cd8fc40f201a2bcd0ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/pm_tools.snbt"
-hash = "457e1dd938d4cc9525476e841d24e5d56aa2511fea8d6c11a6b570fb6378cc51"
+hash = "76ea89435fda63ce6f21aa8d5ed8593981bc05f7c5caf74111cb84d4a9980023"
 
 [[files]]
 file = "config/immersive_aircraft.json"
@@ -112,7 +112,7 @@ hash = "fafe7b9a6ed61a6aa77e4dd75c1e3237734811a3fc4513d0aa8f7cc4a67094c1"
 
 [[files]]
 file = "config/paxi/datapacks/Prominence_tacz_loot.zip"
-hash = "734a5907856486a03bdf049520e0c3d13af4f496db4196abd8d71174d12c882a"
+hash = "dd4f6d2d0b6778940efcc07395626c7387dc08d0fa2fb2069f49ad1e353ee53c"
 
 [[files]]
 file = "config/paxi/datapacks/Prominence_tierify_extra.zip"
@@ -624,6 +624,11 @@ hash = "47b9a11af26106b0c0a4030a3bcab91cfa907d4e470e024d65210972d6315a23"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "0ce43bb2f339b5847add58fb596c77dc40084d438ba01c9b38fa5b86603e3794"
+metafile = true
+
+[[files]]
 file = "mods/kambrik.pw.toml"
 hash = "a06e2f058ccc09999d2437517969b248bc7008ea9e990996b11d7458253784f7"
 metafile = true
@@ -890,7 +895,7 @@ metafile = true
 
 [[files]]
 file = "prominence-addon/addon-core.pw.toml"
-hash = "fe562afd7a95c65e956880e4a0f393f2f3d5fa95b864a14d59b10bad277e4869"
+hash = "e7abda57dbd18744dea39446d7d7245802a1b8f5fe74852043699777f0f6bc1a"
 metafile = true
 
 [[files]]
@@ -899,19 +904,19 @@ hash = "6d235c2bf436349d4b214a4ba7dc56eb1821e88251c3b0756e63910727032c91"
 
 [[files]]
 file = "prominence-addon/data_i18n.json"
-hash = "de03a5a3fada301ca5616e78350b32a8f3baddc5514e033670f0b2d36bde567c"
+hash = "8f3ae23276714fd537fef2596a3f12cc5fd58d80d4cb7cea344d959bd228364f"
 
 [[files]]
 file = "prominence-addon/keys.json"
-hash = "473a4bef7c65e60952127164f75c38f204dff64bd2d7815f2fa5e61450d4462e"
+hash = "dc16e4d04dc347e29f8285b08457a0ed05f86b0216eed905408248bd74df6e4d"
 
 [[files]]
 file = "prominence-addon/patches.json"
-hash = "1e492b62483b8728b581a26da4b5687cd3f5ebe4bd7d45bc229c513d4d33e727"
+hash = "24cc9560f14122add5aa60d98282144254332d5de45d26efabbebf197e6988c3"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
-hash = "4ef13971bfdc4edaa6ee0f19f167766707fbbc15765d4a2fdbd55c086b7502c4"
+hash = "8b93b970e760fc276629602e2b36c14bbb755d0f5523de7454b4f6ee8a2700d1"
 
 [[files]]
 file = "prominence-addon/tacz_balance.json"
@@ -1823,7 +1828,7 @@ hash = "440d352dc9292de803b9a11faa877166ce5928ab678de6a67a23e2939a0496f1"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/effect_limiter/lang/ru_ru.json"
-hash = "5993ba1c166489556b4a713d5cb8d9b58934acf39413d0def5da8360d0b75b8d"
+hash = "8f4a83c4b577d77d8cda5e741696e9b60ce1a12d5481dcb190e4d42ba9721729"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/eldritch_end/lang/ru_ru.json"
@@ -2462,6 +2467,10 @@ file = "resourcepacks/Prominence_RU/assets/enchanted/patchouli_books/poppetry/ru
 hash = "a9d86f6fbdd541708a2487c3329caa5ac13982028c785d50d34e9f9e9fce5db1"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/enchanting_limiter/lang/ru_ru.json"
+hash = "e0492a8180bb0c4b7ab279fcecac3018b35e93a4b4eb5d091cc5f42daf3359eb"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/endermanoverhaul/lang/ru_ru.json"
 hash = "3de89584db78066dd3301e39982e897be434884e78011bb32c3794e3e61f41c2"
 
@@ -2475,7 +2484,7 @@ hash = "8093a89622e98b47923e9d39b032b9865d87fcbfdf62664dfd15111536efa9a0"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_model_features/lang/ru_ru.json"
-hash = "2e4e1bdbbf58cd6e4da9f1bdf0849a9a6dd8945a209437ead2940c849bfa27a5"
+hash = "e263ce7fdace9f41792cddd06fbc24bd1b2c71d2059c1b7a920bd342661beb81"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/entity_texture_features/lang/ru_ru.json"
@@ -2719,7 +2728,7 @@ hash = "70c42f1f4b2b27ef5c6e6bc4faae4054fac6519d1b575864899194fe2636d1fb"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/justenoughstructures/lang/ru_ru.json"
-hash = "86d45d3022e24843b0bc9a52963b829fe6f50d175fde20a1c089a0680f8513b2"
+hash = "3610749ec04c2c2d9b4e160eb5c8cf0b621b259a5d819bb2bb583762164d6526"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/justhammers/lang/ru_ru.json"
@@ -2760,6 +2769,10 @@ hash = "6b072b3caa304b1b911cb8d06b1cd76ec2eafe3d79c0bbc425005fdf7609eb6f"
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/lootr/lang/ru_ru.json"
 hash = "08755f5e1bca09baab5a0659a83104ebefc2cfd0b296c5bd3659fb04393ea4ea"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/lootr_additions/lang/ru_ru.json"
+hash = "472b70a2863be47715c081aef16a81e7087d2f367169f39fd8380066c918b0ca"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/magic_resistance/lang/ru_ru.json"
@@ -3103,7 +3116,7 @@ hash = "e8fdad50d3e311f31617566e8b2f835b36f179b20bc1122dc660fc0fb7507ae5"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/obe/lang/ru_ru.json"
-hash = "f43760ef8888c845dd7f627b35707f9e63b7faf487171dc165cdc6922c683b79"
+hash = "e5249fad5ded403e770de69032574cd54fc4e1417be16d784068bf2ca19c3bc3"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/obscure_api/lang/ru_ru.json"
@@ -3159,7 +3172,7 @@ hash = "406ce1b6a09a1645a6e92adef555a811a41bd81b3b4f59449931349a2a6fe46e"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/pingwheel/lang/ru_ru.json"
-hash = "635f301a8e75b3af259630d01c124add0d14e3070f60d3debf3fc8831fe75c77"
+hash = "b5b99b48590a4a66f243326103f362892732871fc1e85b00acf3af5c3f16ea09"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/ponder/lang/ru_ru.json"
@@ -3199,15 +3212,15 @@ hash = "27c2be87e97a60ca55e7566e4f3f17d6de7ffd00240d7ebbb900244a5ca68fc8"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/en_us.json"
-hash = "f4b0382cf89bb97beb466d243caa78a7b1b4f1e908b65a28923e9f555b53450f"
+hash = "255c1b8a28dc483099c4063d827e8e494f3c4cc3bd7a13974248923b8486236a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "59927d6e5b3f905c204f3c79bf5d60f2cc346774f584e7dc055a35f44a7a6b2e"
+hash = "32af4370fec6cce00e01a9a4015c700c92cdfe5650510555e0c8251316f1e141"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
-hash = "86af1feac095b09d3dcf254ae563575fded37d013081e19ebc344c7a5e74e444"
+hash = "2d207d74deae3484bb10350a21e0e8ae2117f9b3bc8ee191efdffcea6774d797"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent_ost/lang/ru_ru.json"
@@ -3366,6 +3379,10 @@ file = "resourcepacks/Prominence_RU/assets/sodium/lang/ru_ru.json"
 hash = "530b3c6a3a52f7f740277114cefe832a477be3545d9534acbb2873614a834e39"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/sodiumdynamiclights/lang/ru_ru.json"
+hash = "acc5ce07be18e39313f4aece0e5c3804bc04c352f0f9d9145a2fac1fd3926b6c"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/sodiumextras/lang/ru_ru.json"
 hash = "0b08decf1a94f5a0a5c5c68ebf6c2f7a890c405dc1b9fb3720de3014e1bc59dc"
 
@@ -3383,7 +3400,7 @@ hash = "30e1a10e5506d504a594d8aba22c795005b91986e9c721675c6a5acc81e231c3"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/soulmaster/lang/ru_ru.json"
-hash = "db03913b1b625f4a6ecb331f0a761e57b956f25572518d365a5916a27b12a4b2"
+hash = "9ee093bea18c121a6d731af2f571840405dbd3901c18bbff20ace748c74ea8fe"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/soulsweapons/lang/ru_ru.json"
@@ -3640,6 +3657,10 @@ hash = "a693b88b47264b3bdc8f84ad7d1e65921ff850521e0fa166c45ea55d7ecc4826"
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/travelerstitles/lang/ru_ru.json"
 hash = "d4b46fc33d4a69a4bfb58e8207e7ed79a936daa188d48325feca56ae21589eb8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/travelertoolbelt/lang/ru_ru.json"
+hash = "34b78ed53bf33997942f95165ab99bc0d8daacd796e54ae04e8e7f8f61adb073"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/treechop/lang/ru_ru.json"

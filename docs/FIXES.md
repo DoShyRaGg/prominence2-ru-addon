@@ -17,7 +17,7 @@ Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.
 | Mod | Problem | What it cost (our measurement) | Fix |
 |---|---|---|---|
 | Satin (inside Blur) | copies the whole depth buffer after every frame, although nothing reads it with a shader pack | 15–17 % Render | perf-fixes `SatinDepthMixin`: the copy is skipped with shaders |
-| Sodium + LambDynLights | chunk rebuilds for dynamic light near the camera become "important" and block the frame | 10.7 % Render | perf-fixes `LdlRebuildMixin` + `SodiumLightRebuildMixin`: light rebuilds go to the background |
+| Sodium + LambDynLights | chunk rebuilds for dynamic light near the camera become "important" and block the frame | 10.7 % Render | perf-fixes `LdlRebuildMixin` + `SodiumLightRebuildMixin`: light rebuilds go to the background (not on 4.3.0: the base replaced LambDynLights with its fork Sodium Dynamic Lights, the fix does not cover the fork yet) |
 | Sodium | every block change within 32 blocks of the camera (snow, crops, water, machines) is meshed while the frame waits | not measured on its own (one of the first session's freeze causes) | smooth `AmbientRebuildMixin`: only the player's own changes stay synchronous |
 | Iris + Complementary Reimagined | entity shadows are off, but the player model is still drawn into the shadow map every frame | 4.9 % Render | perf-fixes `IrisPlayerShadowMixin`: no shadow of the player (a design choice) |
 | More Mob Variants | serializes the whole entity (`writeNbt`) for every mob every frame to read one key for the texture | 1.7 % Render | perf-fixes `MmvFast`: the key is written straight from the field |
@@ -52,7 +52,7 @@ Two mods of ours: **Prominence: Performance & Stability Fixes** (`perf-fixes` 1.
 | Distraction Free Recipes | the "Show/Hide Recipes" button is hard-coded English | perf-fixes `DfrTextMixin` (translation only) |
 | FTB Quests + Pufferfish's Skills | quest and skill tree texts are plain English strings in the config files, so the translation had to be written into those files; the files then differ from a server's | perf-fixes `FtbQuestTextMixin`, `FtbQuestDescriptionMixin`, `PuffishSkillTextMixin`, `PuffishCategoryTextMixin`: the translation is found by a hash of the English text (`prominence.quest.*`, `prominence.skill.*` keys), so the original files stay untouched (translation only) |
 | Necronomicon 1.6.0 | its mixin config does not name the refmap that is in its own jar, so both of its mixins fail on every start ("No refMap loaded", [#5](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/5)); no mod of the pack uses its animated item names, only its F3 line is lost | perf-fixes `NecronomiconRefmap`: its config is pointed at that refmap while Mixin loads |
-| Iris + LambDynLights | light from armor, accessories and the backpack light upgrade is invisible to shaders | perf-fixes `IrisEquipmentLightMixin` (an improvement, not a bug) |
+| Iris + LambDynLights | light from armor, accessories and the backpack light upgrade is invisible to shaders | perf-fixes `IrisEquipmentLightMixin` (an improvement, not a bug; not on 4.3.0, see the row above) |
 
 ## Group 2. Only mods we added
 

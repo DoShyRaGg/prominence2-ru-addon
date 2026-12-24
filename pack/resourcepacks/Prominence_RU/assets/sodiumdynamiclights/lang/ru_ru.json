@@ -1,0 +1,17 @@
+{
+ "sodium.dynamiclights.options.blockentities": "Свет от блоков-сущностей",
+ "sodium.dynamiclights.options.blockentities.desc": "Блоки-сущности дают динамический свет.",
+ "sodium.dynamiclights.options.creeper": "Качество света криперов",
+ "sodium.dynamiclights.options.creeper.desc": "Как часто обновляется свет от криперов.",
+ "sodium.dynamiclights.options.entities": "Свет от сущностей",
+ "sodium.dynamiclights.options.entities.desc": "Сущности (мобы, выброшенные предметы) дают динамический свет.",
+ "sodium.dynamiclights.options.mode": "Режим качества",
+ "sodium.dynamiclights.options.mode.desc": "Как часто обновляются динамические источники света",
+ "sodium.dynamiclights.options.page": "Динамический свет",
+ "sodium.dynamiclights.options.self": "Свет в руке",
+ "sodium.dynamiclights.options.self.desc": "Динамический свет от первого лица. Если у шейдеров свой динамический свет, лучше выключить.",
+ "sodium.dynamiclights.options.tnt": "Качество света динамита",
+ "sodium.dynamiclights.options.tnt.desc": "Как часто обновляется свет от динамита.",
+ "sodium.dynamiclights.options.underwater": "Гаснуть под водой",
+ "sodium.dynamiclights.options.underwater.desc": "Проверка источников света, боящихся воды: некоторые предметы не светят под водой."
+}

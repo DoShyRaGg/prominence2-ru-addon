@@ -253,6 +253,8 @@
  "entity_model_features.config.variable_explanation.rot": "Текущее вращение мира сущностей. Север 0",
  "entity_model_features.config.variable_explanation.rule_index": "Индекс текущего правила сопоставления случайных моделей. По умолчанию 0",
  "entity_model_features.config.variable_explanation.swing_progress": "Как далеко находится сущность от атаки. Считает от 0 до 1",
+ "entity_model_features.config.variable_explanation.swing_progress_left": "Значение swing_progress, если сущность замахивается левой рукой, иначе 0",
+ "entity_model_features.config.variable_explanation.swing_progress_right": "Значение swing_progress, если сущность замахивается правой рукой, иначе 0",
  "entity_model_features.config.variable_explanation.time": "Общее время игры в тиках, не связанное со световым днем.",
  "entity_model_features.config.variable_explanation.true": "Постоянное значение\nистина",
  "entity_model_features.config.variable_explanation.unknown_parts": "Несопоставленные имена деталей:",

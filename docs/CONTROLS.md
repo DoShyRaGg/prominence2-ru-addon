@@ -144,9 +144,10 @@ Key bindings of Prominence II with the addon: the pack's defaults plus the addon
 
 | Key | Action | Mod |
 |---|---|---|
-| , | Area Diagonal Spread | Building Wands |
-| . | Toggle Stairs/Slabs | Building Wands |
-| C | Clear Wand | Building Wands |
+| , | Area Diagonal Spread | BuildingWands |
+| . | Toggle Stairs/Slabs | BuildingWands |
+| B | Blueprint (Tap: Cycle, Hold: Carousel, Shift: Menu) | BuildingWands |
+| C | Clear Wand | BuildingWands |
 | C | Corporea Request | Botania |
 | C | Use Sculk Transmitter ★ | Deeper and Darker |
 | F6 | Toggle Suit Flight ★ | Ad Astra |
@@ -154,37 +155,38 @@ Key bindings of Prominence II with the addon: the pack's defaults plus the addon
 | F8 | Nano/Quantum Suit Helmet - Toggle Night Vision ★ | Tech Reborn |
 | F9 | Quantum Suit Leggings - Toggle Sprint Speed ★ | Tech Reborn |
 | G | Open Guide for Items | Applied Energistics 2 |
-| G | Pin position | Building Wands |
-| H | Action | Building Wands |
-| I | Invert | Building Wands |
-| J | Palette Menu | Building Wands |
-| K | Circle fill | Building Wands |
+| G | Pin position | BuildingWands |
+| H | Action | BuildingWands |
+| I | Invert | BuildingWands |
+| J | Palette Menu | BuildingWands |
+| K | Circle fill | BuildingWands |
 | Left Alt | Access Nearby Toolboxes | Create |
 | Left Alt | Fill Copycat with Material | Create: Copycats+ |
 | Left Alt | Focus Schematic Overlay | Create |
 | Left Alt | Open Bogey Menu | Create: Steam 'n' Rails |
 | Left Alt | Open Cycle Menu | Create: Steam 'n' Rails |
 | Left Ctrl | Boost Soul Elytra ★ | Deeper and Darker |
-| N | Cycle Palette | Building Wands |
-| P | Palette Mode | Building Wands |
+| N | Cycle Palette | BuildingWands |
+| P | Palette Mode | BuildingWands |
 | P | View Pattern | ExtendedAE |
 | R | Open radio | Ad Astra |
-| R | Rotation | Building Wands |
-| U | Undo | Building Wands |
-| V | Mode | Building Wands |
+| R | Rotation | BuildingWands |
+| U | Undo | BuildingWands |
+| V | Mode | BuildingWands |
 | W | Ponder (hold over an item) | Ponder |
-| X | Orientation | Building Wands |
-| Y | Wand Menu | Building Wands |
-| Z | Include block in selection | Building Wands |
-| ← | Pin Left / Grid M Decrease | Building Wands |
-| ↑ | Pin Up or Forward / Grid N Increase | Building Wands |
-| → | Pin Right / Grid M Increase | Building Wands |
-| ↓ | Pin Down or Back / Grid N Decrease | Building Wands |
+| X | Orientation | BuildingWands |
+| Y | Wand Menu | BuildingWands |
+| Z | Include block in selection | BuildingWands |
+| ← | Pin Left / Grid M Decrease | BuildingWands |
+| ↑ | Pin Up or Forward / Grid N Increase | BuildingWands |
+| → | Pin Right / Grid M Increase | BuildingWands |
+| ↓ | Pin Down or Back / Grid N Decrease | BuildingWands |
 
 ## Interface, graphics and system
 
 | Key | Action | Mod |
 |---|---|---|
+| C | Zoom | Telescope |
 | F10 | Open Settings | Presence Footsteps |
 | F11 | Toggle Fullscreen | Minecraft |
 | F2 | Take Screenshot | Minecraft |
@@ -200,6 +202,7 @@ Key bindings of Prominence II with the addon: the pack's defaults plus the addon
 | O | Shaderpack Selection Screen | Iris |
 | P | Emote wheel | Emotecraft |
 | U | Upscaling (Shift) | GGTU |
+| X | Open Tool Belt | Traveler Tool Belt |
 
 ## How the addon sets keys
 
