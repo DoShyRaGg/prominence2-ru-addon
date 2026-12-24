@@ -1,0 +1,17 @@
+{
+ "enchanting_limiter.category.general": "Общие",
+ "enchanting_limiter.config.title": "Enchanting Limiter",
+ "enchanting_limiter.option.curses_add_slots": "Проклятия добавляют ячейки",
+ "enchanting_limiter.option.curses_add_slots.desc": "Выключено: проклятия занимают ячейки, как любые зачарования. Включено: проклятия ячеек не занимают, и каждое проклятие на предмете добавляет одну ячейку.",
+ "enchanting_limiter.option.default_limit": "Лимит зачарований по умолчанию",
+ "enchanting_limiter.option.default_limit.desc": "Сколько зачарований может быть на предмете. -1 выключает ограничение, 0 выключает зачаровывание. У книг и зачарованных книг лимита нет, если его не задаёт отдельное правило.",
+ "enchanting_limiter.option.level_cap": "Предел уровня",
+ "enchanting_limiter.option.level_cap.desc": "Наибольший уровень опыта, которого может достичь игрок. -1 снимает предел, 0 выключает уровни опыта.",
+ "enchanting_limiter.option.override_mode": "Режим отдельных правил",
+ "enchanting_limiter.option.override_mode.desc": "Абсолютный: правило заменяет лимит по умолчанию, а отрицательное правило снимает лимит. Относительный: правило прибавляется к лимиту по умолчанию.",
+ "enchanting_limiter.option.override_mode.value.absolute": "Абсолютный",
+ "enchanting_limiter.option.override_mode.value.relative": "Относительный",
+ "enchanting_limiter.option.overrides": "Отдельные лимиты",
+ "enchanting_limiter.option.overrides.desc": "Лимиты для предмета (modid:item) или тега предметов (#modid:tag). Предмет важнее тега. Из тегов действует первый в списке.",
+ "tooltip.enchanting_limiter.slots": "Зачарований: %s/%s"
+}

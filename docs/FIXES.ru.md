@@ -17,7 +17,7 @@
 | Мод | Проблема | Сколько давала (наш замер) | Фикс |
 |---|---|---|---|
 | Satin (внутри Blur) | после каждого кадра копирует весь буфер глубины, хотя с шейдерпаком его никто не читает | 15–17 % Render | perf-fixes `SatinDepthMixin`: с шейдерами копия пропускается |
-| Sodium + LambDynLights | перестройки чанков ради динамического света рядом с камерой становятся «срочными» и блокируют кадр | 10,7 % Render | perf-fixes `LdlRebuildMixin` + `SodiumLightRebuildMixin`: свет перестраивается в фоне |
+| Sodium + LambDynLights | перестройки чанков ради динамического света рядом с камерой становятся «срочными» и блокируют кадр | 10,7 % Render | perf-fixes `LdlRebuildMixin` + `SodiumLightRebuildMixin`: свет перестраивается в фоне (не на 4.3.0: база заменила LambDynLights его форком Sodium Dynamic Lights, исправление форк пока не покрывает) |
 | Sodium | любое изменение блока в 32 блоках от камеры (снег, посевы, вода, машины) строится синхронно, кадр ждёт | отдельно не замеряли (одна из причин фризов первой сессии) | smooth `AmbientRebuildMixin`: синхронно — только изменения от самого игрока |
 | Iris + Complementary Reimagined | тени сущностей выключены, но модель игрока всё равно рисуется в карту теней каждый кадр | 4,9 % Render | perf-fixes `IrisPlayerShadowMixin`: у игрока нет тени (сознательное решение) |
 | More Mob Variants | чтобы выбрать текстуру, каждый кадр для каждого моба сериализует всю сущность (`writeNbt`) ради одного ключа | 1,7 % Render | perf-fixes `MmvFast`: ключ пишется напрямую из поля |
@@ -52,7 +52,7 @@
 | Distraction Free Recipes | кнопка «Show/Hide Recipes» зашита по-английски | perf-fixes `DfrTextMixin` (только перевод) |
 | FTB Quests + Pufferfish's Skills | тексты квестов и деревьев навыков — простые английские строки в файлах конфигов, поэтому перевод приходилось вписывать в сами файлы; такие файлы отличаются от серверных | perf-fixes `FtbQuestTextMixin`, `FtbQuestDescriptionMixin`, `PuffishSkillTextMixin`, `PuffishCategoryTextMixin`: перевод ищется по хэшу английского текста (ключи `prominence.quest.*`, `prominence.skill.*`), исходные файлы не трогаются (только перевод) |
 | Necronomicon 1.6.0 | его конфиг миксинов не ссылается на refmap, который лежит в его же jar, поэтому оба миксина падают при каждом запуске («No refMap loaded», [#5](https://github.com/DoShyRaGg/prominence2-ru-addon/issues/5)); анимированные названия предметов не использует ни один мод сборки, теряется только строка в F3 | perf-fixes `NecronomiconRefmap`: при загрузке Mixin конфигу подставляется этот refmap |
-| Iris + LambDynLights | свет от брони, аксессуаров и улучшения рюкзака не виден шейдерам | perf-fixes `IrisEquipmentLightMixin` (улучшение, не баг) |
+| Iris + LambDynLights | свет от брони, аксессуаров и улучшения рюкзака не виден шейдерам | perf-fixes `IrisEquipmentLightMixin` (улучшение, не баг; не на 4.3.0, см. строку выше) |
 
 ## Группа 2. Только моды, которые добавили мы
 

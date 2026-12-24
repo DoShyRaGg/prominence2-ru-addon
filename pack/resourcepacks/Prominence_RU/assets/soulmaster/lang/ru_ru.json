@@ -1,5 +1,24 @@
 {
  "attribute.name.generic.soulmaster.soul_fuse_modifier": "Слияние душ",
  "effect.soulmaster.soul_barq_esna": "Пламя Баракиджала",
- "effect.soulmaster.soul_overflow": "Переполнение душ"
+ "effect.soulmaster.soul_overflow": "Переполнение душ",
+ "soulmaster.category.effects": "Эффекты",
+ "soulmaster.category.effects.desc": "Сила эффектов Soulmaster. Каждое значение — на уровень эффекта.",
+ "soulmaster.config_screen.title": "Настройки Soulmaster",
+ "soulmaster.group.soul_barq_esna": "Пламя Баракиджала",
+ "soulmaster.group.soul_barq_esna.desc": "Дебафф, ослабляющий цель и делающий её уязвимой для заклинаний душ.",
+ "soulmaster.group.soul_overflow": "Переполнение душ",
+ "soulmaster.group.soul_overflow.desc": "Бафф, повышающий слияние душ и силу заклинаний душ.",
+ "soulmaster.option.soul_barq_esna_attack_damage_reduction": "Снижение урона атаки",
+ "soulmaster.option.soul_barq_esna_attack_damage_reduction.desc": "На сколько снижается урон атаки цели за уровень (0.15 = -15%).",
+ "soulmaster.option.soul_barq_esna_critical_chance_bonus": "Бонус шанса крита",
+ "soulmaster.option.soul_barq_esna_critical_chance_bonus.desc": "Дополнительный шанс крита заклинаний душ по цели за уровень (0.05 = +5%).",
+ "soulmaster.option.soul_barq_esna_critical_damage_bonus": "Бонус критического урона",
+ "soulmaster.option.soul_barq_esna_critical_damage_bonus.desc": "Дополнительный критический урон заклинаний душ по цели за уровень (0.1 = +10%).",
+ "soulmaster.option.soul_barq_esna_soul_damage_vulnerability": "Уязвимость к душам",
+ "soulmaster.option.soul_barq_esna_soul_damage_vulnerability.desc": "Дополнительный урон от заклинаний душ по цели за уровень (0.2 = +20%).",
+ "soulmaster.option.soul_overflow_soul_fuse_multiply": "Бонус слияния душ",
+ "soulmaster.option.soul_overflow_soul_fuse_multiply.desc": "Слияние душ за уровень (0.15 = +15%).",
+ "soulmaster.option.soul_overflow_soul_power_multiply": "Бонус силы душ",
+ "soulmaster.option.soul_overflow_soul_power_multiply.desc": "Сила заклинаний душ за уровень (0.05 = +5%)."
 }

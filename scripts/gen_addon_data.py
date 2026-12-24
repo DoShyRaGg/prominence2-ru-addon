@@ -3,7 +3,7 @@ and the original Prominence II mrpack. Nothing of Prominence's own text goes int
 English strings, our Russian text, config hunks of the keys we change, and our own files.
 
   set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.2.0.mrpack
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.3.0.mrpack
   set PROMINENCE_MC_OVERLAY=<dir>               (optional, see OVERLAY below)
   python scripts/gen_addon_data.py
 
@@ -63,7 +63,9 @@ PATCH_FILES = {
     'config/custom_entity_attributes/advanced.json5': ALL,
     'config/emi_loot_config.toml': ALL,
     'config/entity_model_features.json': ALL,
-    'config/lambdynlights.toml': lambda old, new: re.search(r'^\s*(self|mode|tnt)\s*=', '\n'.join(old + new), re.M),
+    # LambDynLights until 4.2.0; 4.3.0 replaced it with its fork Sodium Dynamic Lights: the same choice (fast mode, no
+    # first-person light) on the fork's file
+    'config/sodiumdynamiclights-client.toml': lambda old, new: re.search(r'^\s*(self|mode|tnt)\s*=', '\n'.join(old + new), re.M),
     'config/presencefootsteps/userconfig.json': ALL,
     'config/resourcepackoverrides.json': ALL,
     'config/spark/config.json': ALL,
@@ -158,7 +160,7 @@ HAND_PATCHES = [
 ]
 patches += HAND_PATCHES
 # the lite profile (pack/lite.json) applies only client-side patches; the core undoes the others when lite is chosen
-LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/lambdynlights.toml',
+LITE_PATCHES = {'config/blur.json', 'config/emi_loot_config.toml', 'config/entity_model_features.json', 'config/sodiumdynamiclights-client.toml',
                 'config/presencefootsteps/userconfig.json', 'config/resourcepackoverrides.json', 'config/spark/config.json',
                 'config/visuality.json', 'config/xaero/world-map/profiles/default.cfg', 'config/xaeroworldmap.txt',
                 'config/yosbr/options.txt', 'essential/essential-loader.properties', ESSENTIAL_STAGE2}
@@ -224,6 +226,12 @@ if SKILL_PACK in ORIG:
             n_sk_keys += 1
         else:
             sk_missing.append(k)
+# hash keys of literal skill-tree texts from the bases before 4.1.12 (the core turned those texts into
+# {"translate": "prominence.skill.<md5>"} in the instance): no base text gives them any more, they stay for such files
+if SKILL_PACK in ORIG:
+    for h, v in prev.items():
+        if h.startswith('prominence.skill.') and h not in addon_ru:
+            addon_ru[h] = v
 report['skill tree keys (base Paxi pack)'] = n_sk_keys
 report['skill tree keys left in English'] = sk_missing[:20]
 
@@ -252,9 +260,10 @@ for rel in sorted(r for r in ORIG if r.startswith('config/fancymenu/') and r.end
             print('  !! not a key = value pair', rel, x[:60])
 report['fancymenu strings'] = n_fm
 report['fancymenu tips'] = len(tips)
-# tips the base still shows although they are out of date (Halloween lines left in since 2024, still in 4.2.0): the core
-# removes them in both languages; the md5 of our old Russian goes along, for tips.txt files already translated
-TIPS_DROP = ['Have a Spooky Season!', 'Boo!']
+# tips the base still shows although they are out of date: the core removes them in both languages; the md5 of our old
+# Russian goes along, for tips.txt files already translated. (Until 4.2.0: the Halloween lines left in since 2024, "Have a
+# Spooky Season!" and "Boo!"; 4.3.0 rewrote the tips without them.)
+TIPS_DROP = []
 tips_drop = []
 for e in TIPS_DROP:
     tips_drop.append(md5(e))
@@ -299,11 +308,21 @@ json.dump(addon_ru, open(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lan
 
 # ---------------------------------------------------------------- 3. data files: books in structures/loot, dialogue, mini-bosses
 DP = os.path.join(MC, 'config', 'paxi', 'datapacks')
+# while the instance is still on the previous base, OVERLAY/mods (the new base's jars, e.g. a test instance's mods folder)
+# and OVERLAY/config/paxi/datapacks/<our zip> (rebuilt against those jars) stand in for the instance's own
+MODS_DIR = os.path.join(OVERLAY, 'mods') if OVERLAY and os.path.isdir(os.path.join(OVERLAY, 'mods')) else os.path.join(MC, 'mods')
+
+
+def dp_zip(name):
+    o = os.path.join(OVERLAY, 'config', 'paxi', 'datapacks', name) if OVERLAY else None
+    return o if o and os.path.exists(o) else os.path.join(DP, name)
+
+
 mods = {}
-for f in os.listdir(os.path.join(MC, 'mods')):
+for f in os.listdir(MODS_DIR):
     if f.endswith('.jar'):
         try:
-            zz = zipfile.ZipFile(os.path.join(MC, 'mods', f))
+            zz = zipfile.ZipFile(os.path.join(MODS_DIR, f))
             m = re.search(r'"id"\s*:\s*"([^"]+)"', zz.read('fabric.mod.json').decode('utf-8', 'replace'))
             mods[f] = (m.group(1) if m else None, zz)
         except Exception:
@@ -447,7 +466,7 @@ def pair_tree(a, b, segs):
 LOCAL = [('Prominence_RU_books.zip', None),
          ('Prominence_RU_data.zip', re.compile(r'^data/(prominent/prominent/dialogue|zenith/minibosses)/'))]
 for dpname, only in LOCAL:
-    zr = zipfile.ZipFile(os.path.join(DP, dpname))
+    zr = zipfile.ZipFile(dp_zip(dpname))
     for n in sorted(zr.namelist()):
         if n.endswith('/') or n == 'pack.mcmeta' or (only and not only.match(n)):
             continue
@@ -512,7 +531,7 @@ for d in sorted(os.listdir(sdir)):
             shutil.rmtree(t)
         shutil.copytree(os.path.join(sdir, d), t)
 report['our skill trees'] = sorted(d for d in os.listdir(sdir) if d.startswith('guns_'))
-zr = zipfile.ZipFile(os.path.join(DP, 'Prominence_RU_data.zip'))
+zr = zipfile.ZipFile(dp_zip('Prominence_RU_data.zip'))
 with zipfile.ZipFile(os.path.join(PACK, 'config', 'paxi', 'datapacks', 'Prominence_RU_data.zip'), 'w', zipfile.ZIP_DEFLATED) as zw:
     for n in zr.namelist():
         if n == 'pack.mcmeta' or re.match(r'^data/[^/]+/patchouli_books/[^/]+/book\.json$', n):

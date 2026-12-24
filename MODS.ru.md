@@ -2,7 +2,7 @@
 
 [English](MODS.md) | **Русский**
 
-Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.2.0](https://modrinth.com/modpack/prominence-2-fabric/version/yeYyzK5M); её моды сюда не входят.
+Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.3.0](https://modrinth.com/modpack/prominence-2-fabric/version/TSt00E2W); её моды сюда не входят.
 
 ## Наши моды
 
@@ -21,7 +21,7 @@
 
 ## Добавленные моды
 
-80 шт.
+83 шт.
 
 | Мод | Файл | Источник |
 |---|---|---|
@@ -57,6 +57,8 @@
 | [Enhanced Celestials 2: Shader Support](https://modrinth.com/project/6cEnKtmZ) | `Enhanced-Celestials-2-Shaders-Fabric-1.20.1-1.0.0.5.jar` | Modrinth |
 | [FastQuit](https://modrinth.com/project/x1hIzbuY) | `fastquit-3.0.0+1.20+.jar` | Modrinth |
 | [FTB Chunks (Fabric)](https://www.curseforge.com/projects/472657) | `ftb-chunks-fabric-2001.3.8.jar` | CurseForge |
+| [FTB Library (Fabric)](https://www.curseforge.com/projects/438495) | `ftb-library-fabric-2001.2.12.jar` | CurseForge |
+| [FTB Quests (Fabric)](https://www.curseforge.com/projects/438496) | `ftb-quests-fabric-2001.4.18.jar` | CurseForge |
 | [FTB Quests (Fabric)](https://www.curseforge.com/projects/438496) | `ftb-quests-fabric-2001.4.22.jar` | CurseForge |
 | [FTB Teams (Fabric)](https://www.curseforge.com/projects/438497) | `ftb-teams-fabric-2001.3.2.jar` | CurseForge |
 | [FTB XMod Compat](https://www.curseforge.com/projects/889915) | `ftb-xmod-compat-fabric-2.1.3.jar` | CurseForge |
@@ -69,6 +71,7 @@
 | [Create: Interiors](https://modrinth.com/project/r4Knci2k) | `interiors-1.20.1-fabric-0.6.0.jar` | Modrinth |
 | [Inventory Profiles Next](https://modrinth.com/project/O7RBXm3n) | `InventoryProfilesNext-fabric-1.20-1.10.20.jar` | Modrinth |
 | [ItemPhysic Lite](https://modrinth.com/project/OuyCgP8t) | `ItemPhysicLite_FABRIC_v1.6.13_mc1.20.1.jar` | Modrinth |
+| [JamLib](https://modrinth.com/project/IYY9Siz8) | `jamlib-fabric-1.3.6+1.20.1-patch.1.jar` | Modrinth |
 | [Keep XP on Death](https://modrinth.com/project/8eKvVxtS) | `caleb-keep-xp-1.0.0.jar` | Modrinth |
 | [Man of Many Planes](https://modrinth.com/project/9qdTHi0q) | `man_of_many_planes-0.2.1+1.20.1-fabric.jar` | Modrinth |
 | [More Culling](https://modrinth.com/project/51shyZVL) | `moreculling-1.20.1-0.24.6.jar` | Modrinth |

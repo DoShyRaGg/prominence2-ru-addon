@@ -14,6 +14,8 @@
  "obe.config.option.cushion_ao": "Мягкое освещение: подушки",
  "obe.config.option.custom_skulls": "Оптимизировать некоторые особые черепа",
  "obe.config.option.custom_skulls_desc": "Оптимизирует некоторые особые черепа с серверов и головы игроков; для этого нужен набор ресурсов с текстурами этих черепов.",
+ "obe.config.option.generate_cullfaces": "Генерировать грани отсечения",
+ "obe.config.option.lectern_ao": "Мягкое затенение кафедры",
  "obe.config.option.mod_toggle_desc": "Полностью выключает мод.",
  "obe.config.option.optimised_brushables": "Оптимизировать подозрительные блоки",
  "obe.config.option.optimised_cushions": "Оптимизировать подушки",
@@ -21,5 +23,6 @@
  "obe.config.option.optimised_spawners": "Оптимизировать рассадники",
  "obe.config.option.optimised_vaults": "Оптимизировать хранилища",
  "obe.config.option.optimized_pipez_pipes": "Оптимизировать трубы Pipez",
+ "obe.config.option.shulker_box_block_state_culling": "Отсечение шалкеров по состоянию блока",
  "obe.config.option.vanillin_compat": "Совместимость с Vanillin"
 }

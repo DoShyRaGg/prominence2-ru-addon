@@ -1,0 +1,11 @@
+{
+ "lootr_additions.category.general": "Общие",
+ "lootr_additions.config.title": "Lootr Additions",
+ "lootr_additions.message.refresh_ready": "Закройте сундук, чтобы появилась новая добыча",
+ "lootr_additions.option.dimensions": "Измерения",
+ "lootr_additions.option.dimensions.desc": "По строке на измерение. Новые измерения добавляются при запуске мира: обновление выключено, 10 часов.",
+ "lootr_additions.option.dimensions.refresh": "Обновлять контейнеры Lootr",
+ "lootr_additions.option.dimensions.refresh.desc": "Включено: каждый контейнер Lootr в этом измерении обновляется для игрока.",
+ "lootr_additions.option.dimensions.seconds": "Таймер обновления (секунды)",
+ "lootr_additions.option.dimensions.seconds.desc": "Через сколько секунд контейнер обновится. Введите число сами. 36000 — это 10 часов."
+}
