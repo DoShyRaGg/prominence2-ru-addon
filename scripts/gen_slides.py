@@ -23,8 +23,8 @@ S = {
             'В репозитории нет файлов Prominence II. Здесь только наш перевод, наши моды',
             'и «инструкции», которые скрипт выполняет на компьютере игрока поверх его копии сборки.',
             '',
-            '§366 модов с текстом: 143 переведены с нуля, 132 дописаны, у 91 оставлен свой русский.',
-            '§99,9 % из 84 475 строк модов показываются по-русски.',
+            '§372 мода с текстом: 154 переведены с нуля, 132 дописаны, у 86 оставлен свой русский.',
+            '§99,9 % из 85 615 строк модов показываются по-русски.',
             'Квесты (все главы оригинала + 11 наших), деревья навыков, меню, книги, гайды AE2.']),
         ('Архитектура генерации', 'arch', []),
         ('Откуда строки перевода', None, [
@@ -72,8 +72,8 @@ S = {
             'There are no Prominence II files in this repository: only our translation, our mods and',
             '"instructions" a script runs on the player\'s computer over their own copy of the pack.',
             '',
-            '§366 mods with text: 143 translated from scratch, 132 completed, 91 kept as they were.',
-            '§99.9% of the mods\' 84,475 strings show in Russian.',
+            '§372 mods with text: 154 translated from scratch, 132 completed, 86 kept as they were.',
+            '§99.9% of the mods\' 85,615 strings show in Russian.',
             'Quests (every original chapter + 11 of ours), skill trees, menus, books, AE2 guides.']),
         ('How the data is generated', 'arch', []),
         ('Where the strings come from', None, [
