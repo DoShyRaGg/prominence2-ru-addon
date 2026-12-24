@@ -2,6 +2,8 @@
 # (cl_*.json: {english: russian}; no full proofreading, fixed while playing); the cl_ ones win.
 import json, re, os, sys, glob, zipfile, collections
 S = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(S, '..', '..', 'scripts'))
+import icon_glyphs  # noqa: E402  (font icons back after machine translation)
 D = os.environ.get('RU_TOOLS_DATA', S)  # working data (cl_*.json, mt_cache.json, todo.json...): the instance's ru_translation_tools or here
 # usage: build.py <out.zip>                  the pack zip for an instance (resourcepacks/Prominence_RU.zip)
 #        build.py --pack <repo>/pack/resourcepacks
@@ -241,6 +243,7 @@ if stale:
 files = {'pack.mcmeta': json.dumps({'pack': {'pack_format': 15, 'description': '§6Prominence II §f— русский перевод модов и квестов'}},
                                    ensure_ascii=False, indent=2).encode('utf-8')}
 for ns, d in sorted(langs.items()):
+    d = icon_glyphs.restore_tree(d)  # font icons the machine translation turned into common characters
     files[f'assets/{ns}/lang/ru_ru.json'] = json.dumps(d, ensure_ascii=False, indent=1, sort_keys=True).encode('utf-8')
 if PACK_DIR:
     # the repository ships English quest text only for our own chapters (the core makes the rest from the player's files)

@@ -30,7 +30,8 @@
     "FtbQuestTextMixin",
     "FtbQuestDescriptionMixin",
     "PuffishSkillTextMixin",
-    "PuffishCategoryTextMixin"
+    "PuffishCategoryTextMixin",
+    "LiteralTextMixin"
   ],
   "injectors": {
     "defaultRequire": 0

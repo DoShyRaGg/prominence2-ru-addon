@@ -31,6 +31,8 @@ The full list with reasons is in [MODS.md](../MODS.md).
 ## Translation
 
 Russian translation of every mod in the pack: 115 mods without Russian translated from scratch, 88 completed, 117 keep their own translation. Plus quests, skill trees, menus, Patchouli books and AE2/ExtendedAE/Lavender guides, advancements and books in structures. Mod names stay in English. The game language decides: in English the mods' own texts stay and our content (quests, firearms skill trees, lore books) is in English; the switch is `config/prominence-addon.json` (see the README, "Language").
+Text that mods hard-code in English (Prominent artifact and item tooltips, Eldritch End corruption) is translated by perf-fixes ([FIXES.md](FIXES.md)). The stat icons of the font (Prominent) stay icons in the Russian lines: machine translation had turned them into look-alike Chinese characters (`scripts/icon_glyphs.py` puts them back).
+
 How it was made: [resourcepack/README.md](../resourcepack/README.md).
 
 ## Quests and skill trees

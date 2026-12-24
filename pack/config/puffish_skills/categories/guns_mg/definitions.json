@@ -2,11 +2,11 @@
   "root": {
     "title": {
       "translate": "prominence.guns.f9ac80e8b220",
-      "fallback": "§f凌 §9Gun Crew"
+      "fallback": "§f凌 §9Gun Crew"
     },
     "description": {
       "translate": "prominence.guns.f3bc8ff4fc68",
-      "fallback": "§7Machine gun basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-15% §7slowdown from weapon weight"
+      "fallback": "§7Machine gun basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-15% §7slowdown from weapon weight"
     },
     "frame": {
       "type": "texture",
@@ -44,11 +44,11 @@
   "b0_1": {
     "title": {
       "translate": "prominence.guns.0b06b6f91548",
-      "fallback": "§f凌 §9Recoil Control"
+      "fallback": "§f凌 §9Recoil Control"
     },
     "description": {
       "translate": "prominence.guns.764563e4ca9f",
-      "fallback": "§7The gun stays on target after a long burst.\n \n§f牢 §2-15% §7recoil"
+      "fallback": "§7The gun stays on target after a long burst.\n \n§f牢 §2-15% §7recoil"
     },
     "frame": {
       "type": "texture",
@@ -77,11 +77,11 @@
   "b0_2": {
     "title": {
       "translate": "prominence.guns.12f12e101e37",
-      "fallback": "§f鹿 §9Endless Belt"
+      "fallback": "§f鹿 §9Endless Belt"
     },
     "description": {
       "translate": "prominence.guns.8184323cf867",
-      "fallback": "§7The belt lasts longer than you think.\n \n§f鹿 §210% §7chance not to use a round"
+      "fallback": "§7The belt lasts longer than you think.\n \n§f鹿 §210% §7chance not to use a round"
     },
     "frame": {
       "type": "texture",
@@ -111,11 +111,11 @@
   "b0_f1": {
     "title": {
       "translate": "prominence.guns.6a61fe2ff121",
-      "fallback": "§9壟 §9Machine Gunner"
+      "fallback": "§9壟 §9Machine Gunner"
     },
     "description": {
       "translate": "prominence.guns.54d000076010",
-      "fallback": "§7Long bursts without a pause. Headshots are not your thing.\n \n§f鹿 §215% §7chance not to use a round\n§f籠 §2+8% §7fire rate\n§f磊 §c-30% §7headshot damage"
+      "fallback": "§7Long bursts without a pause. Headshots are not your thing.\n \n§f鹿 §215% §7chance not to use a round\n§f籠 §2+8% §7fire rate\n§f磊 §c-30% §7headshot damage"
     },
     "frame": {
       "type": "texture",
@@ -161,11 +161,11 @@
   "b0_f2": {
     "title": {
       "translate": "prominence.guns.08b73c84d9d8",
-      "fallback": "§9壟 §9Suppression"
+      "fallback": "§9壟 §9Suppression"
     },
     "description": {
       "translate": "prominence.guns.387362e9a3bc",
-      "fallback": "§7Heavy fire pins the enemy down. The first shot is harder.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f牢 §2-15% §7spread\n§f凌 §c-10% §7damage to targets at full health"
+      "fallback": "§7Heavy fire pins the enemy down. The first shot is harder.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f牢 §2-15% §7spread\n§f凌 §c-10% §7damage to targets at full health"
     },
     "frame": {
       "type": "texture",
@@ -211,11 +211,11 @@
   "b1_1": {
     "title": {
       "translate": "prominence.guns.0d5f7edcc1ed",
-      "fallback": "§f凌 §9Light Load"
+      "fallback": "§f凌 §9Light Load"
     },
     "description": {
       "translate": "prominence.guns.9b3525f7d3fe",
-      "fallback": "§7The machine gun barely slows you down.\n \n§f牢 §2-25% §7slowdown from weapon weight"
+      "fallback": "§7The machine gun barely slows you down.\n \n§f牢 §2-25% §7slowdown from weapon weight"
     },
     "frame": {
       "type": "texture",
@@ -244,11 +244,11 @@
   "b1_2": {
     "title": {
       "translate": "prominence.guns.51e8cfe9a3c2",
-      "fallback": "§f鹿 §9Run and Gun"
+      "fallback": "§f鹿 §9Run and Gun"
     },
     "description": {
       "translate": "prominence.guns.343326a93237",
-      "fallback": "§7Accurate fire without stopping.\n \n§f牢 §2-30% §7spread while moving"
+      "fallback": "§7Accurate fire without stopping.\n \n§f牢 §2-30% §7spread while moving"
     },
     "frame": {
       "type": "texture",
@@ -278,11 +278,11 @@
   "b1_f1": {
     "title": {
       "translate": "prominence.guns.8bf08bc886fa",
-      "fallback": "§9壟 §9Assault MG"
+      "fallback": "§9壟 §9Assault MG"
     },
     "description": {
       "translate": "prominence.guns.5bffcc47d28b",
-      "fallback": "§7A machine gun handled like a rifle: on the run and from the shoulder. Distant targets are harder.\n \n§f牢 §2-30% §7spread while moving\n§f牢 §2-25% §7aim time\n§f凌 §c-20% §7range before damage falloff"
+      "fallback": "§7A machine gun handled like a rifle: on the run and from the shoulder. Distant targets are harder.\n \n§f牢 §2-30% §7spread while moving\n§f牢 §2-25% §7aim time\n§f凌 §c-20% §7range before damage falloff"
     },
     "frame": {
       "type": "texture",
@@ -328,11 +328,11 @@
   "b1_f2": {
     "title": {
       "translate": "prominence.guns.871ef9ab40fe",
-      "fallback": "§9壟 §9Tank"
+      "fallback": "§9壟 §9Tank"
     },
     "description": {
       "translate": "prominence.guns.a31aaeed6ba3",
-      "fallback": "§7Stands under fire and does not fall. Lower rate of fire.\n \n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f牢 §2+0.2 §7knockback\n§f籠 §c-8% §7fire rate"
+      "fallback": "§7Stands under fire and does not fall. Lower rate of fire.\n \n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f牢 §2+0.2 §7knockback\n§f籠 §c-8% §7fire rate"
     },
     "frame": {
       "type": "texture",
@@ -378,11 +378,11 @@
   "b2_1": {
     "title": {
       "translate": "prominence.guns.bb76391caf41",
-      "fallback": "§f凌 §9Heavy Round"
+      "fallback": "§f凌 §9Heavy Round"
     },
     "description": {
       "translate": "prominence.guns.9fd19e1c790b",
-      "fallback": "§7A bullet that armor will not stop.\n \n§f磊 §2+10% §7armor penetration"
+      "fallback": "§7A bullet that armor will not stop.\n \n§f磊 §2+10% §7armor penetration"
     },
     "frame": {
       "type": "texture",
@@ -411,11 +411,11 @@
   "b2_2": {
     "title": {
       "translate": "prominence.guns.fc397d8e3ccf",
-      "fallback": "§f鹿 §9Through and Through"
+      "fallback": "§f鹿 §9Through and Through"
     },
     "description": {
       "translate": "prominence.guns.d87ebf5b206b",
-      "fallback": "§7The bullet goes right through.\n \n§f磊 §2+1 §7targets pierced by a bullet"
+      "fallback": "§7The bullet goes right through.\n \n§f磊 §2+1 §7targets pierced by a bullet"
     },
     "frame": {
       "type": "texture",
@@ -445,11 +445,11 @@
   "b2_f1": {
     "title": {
       "translate": "prominence.guns.f2873c28cdb9",
-      "fallback": "§9壟 §9Armor Piercer"
+      "fallback": "§9壟 §9Armor Piercer"
     },
     "description": {
       "translate": "prominence.guns.b2008c7fecbf",
-      "fallback": "§7Bullets cut through armor and enemy lines. Stronger recoil.\n \n§f磊 §2+20% §7armor penetration\n§f磊 §2+1 §7targets pierced by a bullet\n§f牢 §c+20% §7recoil"
+      "fallback": "§7Bullets cut through armor and enemy lines. Stronger recoil.\n \n§f磊 §2+20% §7armor penetration\n§f磊 §2+1 §7targets pierced by a bullet\n§f牢 §c+20% §7recoil"
     },
     "frame": {
       "type": "texture",
@@ -495,11 +495,11 @@
   "b2_f2": {
     "title": {
       "translate": "prominence.guns.1d2dc42f7cb2",
-      "fallback": "§9壟 §9Battle Frenzy"
+      "fallback": "§9壟 §9Battle Frenzy"
     },
     "description": {
       "translate": "prominence.guns.d7ad51b3df9b",
-      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
+      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
     },
     "frame": {
       "type": "texture",
