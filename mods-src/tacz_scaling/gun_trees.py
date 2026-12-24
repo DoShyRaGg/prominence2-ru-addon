@@ -14,6 +14,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 MC = os.path.abspath(os.path.join(HERE, '..', '..'))
 sys.path.insert(0, os.path.join(HERE, 'art'))
 import pngio  # noqa: E402
+sys.path.insert(0, os.path.join(HERE, '..', '..', 'scripts'))
+import icon_glyphs  # noqa: E402
 
 CAT_ROOT = os.path.join(MC, 'config', 'puffish_skills', 'categories')
 ASSETS = os.path.join(HERE, 'resources', 'assets', 'prominence')
@@ -378,6 +380,7 @@ def check():
 
 
 def write_json(path, data):
+    data = icon_glyphs.restore_tree(data)  # the stat icons must stay the font's compatibility characters
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as f:
         json.dump(data, f, ensure_ascii=False, indent=2)

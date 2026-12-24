@@ -2,11 +2,11 @@
   "root": {
     "title": {
       "translate": "prominence.guns.4f77b1c256c7",
-      "fallback": "§f凌 §dDemolitionist"
+      "fallback": "§f凌 §dDemolitionist"
     },
     "description": {
       "translate": "prominence.guns.9f7705aff3e3",
-      "fallback": "§7Grenade launcher basics.\n \n§f凌 §2+10% §7explosion damage\n§f凌 §2+10% §7bullet speed"
+      "fallback": "§7Grenade launcher basics.\n \n§f凌 §2+10% §7explosion damage\n§f凌 §2+10% §7bullet speed"
     },
     "frame": {
       "type": "texture",
@@ -44,11 +44,11 @@
   "b0_1": {
     "title": {
       "translate": "prominence.guns.9ea14fb0be6a",
-      "fallback": "§f凌 §dExplosives"
+      "fallback": "§f凌 §dExplosives"
     },
     "description": {
       "translate": "prominence.guns.d6d5ba421686",
-      "fallback": "§7More charge in every shell.\n \n§f凌 §2+15% §7explosion damage"
+      "fallback": "§7More charge in every shell.\n \n§f凌 §2+15% §7explosion damage"
     },
     "frame": {
       "type": "texture",
@@ -77,11 +77,11 @@
   "b0_2": {
     "title": {
       "translate": "prominence.guns.5064e944a33e",
-      "fallback": "§f鹿 §dShockwave"
+      "fallback": "§f鹿 §dShockwave"
     },
     "description": {
       "translate": "prominence.guns.13754fcfa1c4",
-      "fallback": "§7The blast catches more enemies.\n \n§f凌 §2+15% §7explosion radius"
+      "fallback": "§7The blast catches more enemies.\n \n§f凌 §2+15% §7explosion radius"
     },
     "frame": {
       "type": "texture",
@@ -111,11 +111,11 @@
   "b0_f1": {
     "title": {
       "translate": "prominence.guns.30682a7e69f9",
-      "fallback": "§d壟 §dArtilleryman"
+      "fallback": "§d壟 §dArtilleryman"
     },
     "description": {
       "translate": "prominence.guns.bd0745e63105",
-      "fallback": "§7A master of destruction. Slower aiming.\n \n§f凌 §2+25% §7explosion damage\n§f凌 §2+20% §7explosion radius\n§f牢 §c+20% §7aim time"
+      "fallback": "§7A master of destruction. Slower aiming.\n \n§f凌 §2+25% §7explosion damage\n§f凌 §2+20% §7explosion radius\n§f牢 §c+20% §7aim time"
     },
     "frame": {
       "type": "texture",
@@ -161,11 +161,11 @@
   "b0_f2": {
     "title": {
       "translate": "prominence.guns.3e5a3e489d6b",
-      "fallback": "§d壟 §dThermobaric Charge"
+      "fallback": "§d壟 §dThermobaric Charge"
     },
     "description": {
       "translate": "prominence.guns.a695a9dbff39",
-      "fallback": "§7A huge radius, and direct hits set targets on fire. The shell flies slower.\n \n§f凌 §2+30% §7explosion radius\n§f鹿 §7Hits §fset targets on fire\n§f凌 §c-20% §7bullet speed"
+      "fallback": "§7A huge radius, and direct hits set targets on fire. The shell flies slower.\n \n§f凌 §2+30% §7explosion radius\n§f鹿 §7Hits §fset targets on fire\n§f凌 §c-20% §7bullet speed"
     },
     "frame": {
       "type": "texture",
@@ -211,11 +211,11 @@
   "b1_1": {
     "title": {
       "translate": "prominence.guns.df28ddb59c12",
-      "fallback": "§f凌 §dQuick Targeting"
+      "fallback": "§f凌 §dQuick Targeting"
     },
     "description": {
       "translate": "prominence.guns.43730bbcb466",
-      "fallback": "§7Shouldering the tube takes an instant.\n \n§f牢 §2-25% §7aim time"
+      "fallback": "§7Shouldering the tube takes an instant.\n \n§f牢 §2-25% §7aim time"
     },
     "frame": {
       "type": "texture",
@@ -244,11 +244,11 @@
   "b1_2": {
     "title": {
       "translate": "prominence.guns.4afa11ea8035",
-      "fallback": "§f鹿 §dProjectile Speed"
+      "fallback": "§f鹿 §dProjectile Speed"
     },
     "description": {
       "translate": "prominence.guns.63e852d67da6",
-      "fallback": "§7The shell flies faster and truer.\n \n§f凌 §2+25% §7bullet speed"
+      "fallback": "§7The shell flies faster and truer.\n \n§f凌 §2+25% §7bullet speed"
     },
     "frame": {
       "type": "texture",
@@ -278,11 +278,11 @@
   "b1_f1": {
     "title": {
       "translate": "prominence.guns.4d991c82623f",
-      "fallback": "§d壟 §dGrenadier Sniper"
+      "fallback": "§d壟 §dGrenadier Sniper"
     },
     "description": {
       "translate": "prominence.guns.db3e266ae1c5",
-      "fallback": "§7Precise shots at long range. Smaller blast.\n \n§f凌 §2+30% §7bullet speed\n§f牢 §2-30% §7spread\n§f凌 §c-15% §7explosion radius"
+      "fallback": "§7Precise shots at long range. Smaller blast.\n \n§f凌 §2+30% §7bullet speed\n§f牢 §2-30% §7spread\n§f凌 §c-15% §7explosion radius"
     },
     "frame": {
       "type": "texture",
@@ -328,11 +328,11 @@
   "b1_f2": {
     "title": {
       "translate": "prominence.guns.9572dcd0707a",
-      "fallback": "§d壟 §dDirect Hit"
+      "fallback": "§d壟 §dDirect Hit"
     },
     "description": {
       "translate": "prominence.guns.d6f77c2bc28f",
-      "fallback": "§7The shell itself maims the target. Smaller blast.\n \n§f凌 §2+30% §7damage\n§f磊 §2+20% §7headshot damage\n§f凌 §c-20% §7explosion radius"
+      "fallback": "§7The shell itself maims the target. Smaller blast.\n \n§f凌 §2+30% §7damage\n§f磊 §2+20% §7headshot damage\n§f凌 §c-20% §7explosion radius"
     },
     "frame": {
       "type": "texture",
@@ -378,11 +378,11 @@
   "b2_1": {
     "title": {
       "translate": "prominence.guns.bc18524d51d9",
-      "fallback": "§f凌 §dThrift"
+      "fallback": "§f凌 §dThrift"
     },
     "description": {
       "translate": "prominence.guns.a1f3c8f78712",
-      "fallback": "§7One more shot in reserve.\n \n§f鹿 §210% §7chance not to use a round"
+      "fallback": "§7One more shot in reserve.\n \n§f鹿 §210% §7chance not to use a round"
     },
     "frame": {
       "type": "texture",
@@ -411,11 +411,11 @@
   "b2_2": {
     "title": {
       "translate": "prominence.guns.feb5d4fe6048",
-      "fallback": "§f鹿 §dLight Load"
+      "fallback": "§f鹿 §dLight Load"
     },
     "description": {
       "translate": "prominence.guns.8d3950c99c4c",
-      "fallback": "§7The launcher barely slows you down.\n \n§f牢 §2-30% §7slowdown from weapon weight"
+      "fallback": "§7The launcher barely slows you down.\n \n§f牢 §2-30% §7slowdown from weapon weight"
     },
     "frame": {
       "type": "texture",
@@ -445,11 +445,11 @@
   "b2_f1": {
     "title": {
       "translate": "prominence.guns.762f4fbcce32",
-      "fallback": "§d壟 §dWell Stocked"
+      "fallback": "§d壟 §dWell Stocked"
     },
     "description": {
       "translate": "prominence.guns.2c7b9f0860c6",
-      "fallback": "§7The ammo lasts longer than you think. Slightly weaker blasts.\n \n§f鹿 §220% §7chance not to use a round\n§f凌 §c-10% §7explosion damage"
+      "fallback": "§7The ammo lasts longer than you think. Slightly weaker blasts.\n \n§f鹿 §220% §7chance not to use a round\n§f凌 §c-10% §7explosion damage"
     },
     "frame": {
       "type": "texture",
@@ -487,11 +487,11 @@
   "b2_f2": {
     "title": {
       "translate": "prominence.guns.9b1e68932019",
-      "fallback": "§d壟 §dMobile Infantry"
+      "fallback": "§d壟 §dMobile Infantry"
     },
     "description": {
       "translate": "prominence.guns.fdb77fb182f3",
-      "fallback": "§7Shoots on the move and keeps up with the squad. Smaller blast.\n \n§f牢 §2-40% §7slowdown from weapon weight\n§f牢 §2-40% §7spread while moving\n§f凌 §c-10% §7explosion radius"
+      "fallback": "§7Shoots on the move and keeps up with the squad. Smaller blast.\n \n§f牢 §2-40% §7slowdown from weapon weight\n§f牢 §2-40% §7spread while moving\n§f凌 §c-10% §7explosion radius"
     },
     "frame": {
       "type": "texture",

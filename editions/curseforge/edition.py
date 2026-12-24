@@ -51,7 +51,7 @@ KEEP_ADDON = ('prominence.skill.', 'prominence.skills.', 'prominence.menu.')
 SKIP_PREFIX = ('assets/ae2things/',)
 
 # classes of Performance & Stability Fixes the edition is built with (path under prominence/perffixes)
-SHARED = ['HashText.java',
+SHARED = ['HashText.java', 'HardText.java', 'mixin/LiteralTextMixin.java',
           'mixin/FtbQuestTextMixin.java', 'mixin/FtbQuestDescriptionMixin.java',
           'mixin/PuffishSkillTextMixin.java', 'mixin/PuffishCategoryTextMixin.java',
           'mixin/LangFileMixin.java', 'mixin/TierifyReforgeSoundMixin.java',

@@ -23,6 +23,7 @@ sys.stdout.reconfigure(encoding='utf-8')
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(HERE, 'lib'))
 import nbtio  # noqa: E402
+import icon_glyphs  # noqa: E402
 
 MC = os.environ.get('PROMINENCE_MC')
 MRPACK = os.environ.get('PROMINENCE_MRPACK')
@@ -303,6 +304,7 @@ for g_ov in json.load(open(os.path.join(HERE, '..', 'resourcepack', 'overrides.j
             print('  !! overrides.json: no such skill/menu text in the base any more:', k)
 report['overrides.json applied'] = n_ov
 os.makedirs(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang'), exist_ok=True)
+addon_ru = icon_glyphs.restore_tree(addon_ru)  # font icons the machine translation turned into common characters
 json.dump(addon_ru, open(os.path.join(RUPACK, 'assets', 'prominence_addon', 'lang', 'ru_ru.json'), 'w', encoding='utf-8', newline='\n'),
           ensure_ascii=False, indent=1, sort_keys=True)
 

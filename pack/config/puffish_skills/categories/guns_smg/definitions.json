@@ -2,11 +2,11 @@
   "root": {
     "title": {
       "translate": "prominence.guns.51a5d2ed3a7d",
-      "fallback": "§f凌 §6Rapid Fire"
+      "fallback": "§f凌 §6Rapid Fire"
     },
     "description": {
       "translate": "prominence.guns.a514c627bebb",
-      "fallback": "§7Burst fire basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-10% §7hip-fire spread"
+      "fallback": "§7Burst fire basics.\n \n§f凌 §2+5% §7damage\n§f牢 §2-10% §7hip-fire spread"
     },
     "frame": {
       "type": "texture",
@@ -44,11 +44,11 @@
   "b0_1": {
     "title": {
       "translate": "prominence.guns.ba9ecef9e2e1",
-      "fallback": "§f凌 §6Tempo"
+      "fallback": "§f凌 §6Tempo"
     },
     "description": {
       "translate": "prominence.guns.4debdfc6a9b4",
-      "fallback": "§7Faster trigger, faster bolt.\n \n§f籠 §2+6% §7fire rate"
+      "fallback": "§7Faster trigger, faster bolt.\n \n§f籠 §2+6% §7fire rate"
     },
     "frame": {
       "type": "texture",
@@ -77,11 +77,11 @@
   "b0_2": {
     "title": {
       "translate": "prominence.guns.13c223d73ac1",
-      "fallback": "§f鹿 §6Recoil Control"
+      "fallback": "§f鹿 §6Recoil Control"
     },
     "description": {
       "translate": "prominence.guns.b01dee22bbf4",
-      "fallback": "§7The barrel stays on target after a burst.\n \n§f牢 §2-20% §7recoil"
+      "fallback": "§7The barrel stays on target after a burst.\n \n§f牢 §2-20% §7recoil"
     },
     "frame": {
       "type": "texture",
@@ -111,11 +111,11 @@
   "b0_f1": {
     "title": {
       "translate": "prominence.guns.979fc7e9a477",
-      "fallback": "§6壟 §6Lead Storm"
+      "fallback": "§6壟 §6Lead Storm"
     },
     "description": {
       "translate": "prominence.guns.c1bcc9f9b20e",
-      "fallback": "§7A wall of fire at close range. Distant targets are harder.\n \n§f籠 §2+12% §7fire rate\n§f鹿 §210% §7chance not to use a round\n§f凌 §c-25% §7range before damage falloff"
+      "fallback": "§7A wall of fire at close range. Distant targets are harder.\n \n§f籠 §2+12% §7fire rate\n§f鹿 §210% §7chance not to use a round\n§f凌 §c-25% §7range before damage falloff"
     },
     "frame": {
       "type": "texture",
@@ -161,11 +161,11 @@
   "b0_f2": {
     "title": {
       "translate": "prominence.guns.694a39d047dc",
-      "fallback": "§6壟 §6Battle Frenzy"
+      "fallback": "§6壟 §6Battle Frenzy"
     },
     "description": {
       "translate": "prominence.guns.d7ad51b3df9b",
-      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
+      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
     },
     "frame": {
       "type": "texture",
@@ -203,11 +203,11 @@
   "b1_1": {
     "title": {
       "translate": "prominence.guns.6db4965f3414",
-      "fallback": "§f凌 §6Light Load"
+      "fallback": "§f凌 §6Light Load"
     },
     "description": {
       "translate": "prominence.guns.2b4174c04890",
-      "fallback": "§7The weapon barely slows you down.\n \n§f牢 §2-30% §7slowdown from weapon weight"
+      "fallback": "§7The weapon barely slows you down.\n \n§f牢 §2-30% §7slowdown from weapon weight"
     },
     "frame": {
       "type": "texture",
@@ -236,11 +236,11 @@
   "b1_2": {
     "title": {
       "translate": "prominence.guns.bdb72d38d85d",
-      "fallback": "§f鹿 §6Run and Gun"
+      "fallback": "§f鹿 §6Run and Gun"
     },
     "description": {
       "translate": "prominence.guns.343326a93237",
-      "fallback": "§7Accurate fire without stopping.\n \n§f牢 §2-30% §7spread while moving"
+      "fallback": "§7Accurate fire without stopping.\n \n§f牢 §2-30% §7spread while moving"
     },
     "frame": {
       "type": "texture",
@@ -270,11 +270,11 @@
   "b1_f1": {
     "title": {
       "translate": "prominence.guns.a7349c86e04e",
-      "fallback": "§6壟 §6Ghost"
+      "fallback": "§6壟 §6Ghost"
     },
     "description": {
       "translate": "prominence.guns.49e507cfbdac",
-      "fallback": "§7Shoots on the run and raises the weapon in an instant. Weaker headshots.\n \n§f牢 §2-30% §7spread while moving\n§f牢 §2-25% §7aim time\n§f磊 §c-15% §7headshot damage"
+      "fallback": "§7Shoots on the run and raises the weapon in an instant. Weaker headshots.\n \n§f牢 §2-30% §7spread while moving\n§f牢 §2-25% §7aim time\n§f磊 §c-15% §7headshot damage"
     },
     "frame": {
       "type": "texture",
@@ -320,11 +320,11 @@
   "b1_f2": {
     "title": {
       "translate": "prominence.guns.27103e3e58f9",
-      "fallback": "§6壟 §6Raider"
+      "fallback": "§6壟 §6Raider"
     },
     "description": {
       "translate": "prominence.guns.9bef20ef140f",
-      "fallback": "§7Rushes into close combat and comes out alive. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-30% §7damage to targets farther than 30 blocks"
+      "fallback": "§7Rushes into close combat and comes out alive. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f鹿 §23% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-30% §7damage to targets farther than 30 blocks"
     },
     "frame": {
       "type": "texture",
@@ -370,11 +370,11 @@
   "b2_1": {
     "title": {
       "translate": "prominence.guns.dbbcaef7fa4a",
-      "fallback": "§f凌 §6Thrift"
+      "fallback": "§f凌 §6Thrift"
     },
     "description": {
       "translate": "prominence.guns.a527ace644c0",
-      "fallback": "§7Not a single round wasted.\n \n§f鹿 §210% §7chance not to use a round"
+      "fallback": "§7Not a single round wasted.\n \n§f鹿 §210% §7chance not to use a round"
     },
     "frame": {
       "type": "texture",
@@ -403,11 +403,11 @@
   "b2_2": {
     "title": {
       "translate": "prominence.guns.275cbc6fb2b4",
-      "fallback": "§f鹿 §6Finisher"
+      "fallback": "§f鹿 §6Finisher"
     },
     "description": {
       "translate": "prominence.guns.7d65dd91478f",
-      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
+      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
     },
     "frame": {
       "type": "texture",
@@ -437,11 +437,11 @@
   "b2_f1": {
     "title": {
       "translate": "prominence.guns.ebd4575ed587",
-      "fallback": "§6壟 §6Suppressive Fire"
+      "fallback": "§6壟 §6Suppressive Fire"
     },
     "description": {
       "translate": "prominence.guns.5a64510ac9b8",
-      "fallback": "§7Heavy fire pins the enemy down. Slightly lower rate of fire.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f牢 §2-10% §7spread\n§f籠 §c-8% §7fire rate"
+      "fallback": "§7Heavy fire pins the enemy down. Slightly lower rate of fire.\n \n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f牢 §2-10% §7spread\n§f籠 §c-8% §7fire rate"
     },
     "frame": {
       "type": "texture",
@@ -487,11 +487,11 @@
   "b2_f2": {
     "title": {
       "translate": "prominence.guns.ed75647df66b",
-      "fallback": "§6壟 §6Predator"
+      "fallback": "§6壟 §6Predator"
     },
     "description": {
       "translate": "prominence.guns.54ad5fd6735c",
-      "fallback": "§7Finishes off the wounded with precise bursts. Stronger recoil.\n \n§f凌 §2+20% §7damage to targets below 30% health\n§f磊 §2+15% §7headshot damage\n§f牢 §c+20% §7recoil"
+      "fallback": "§7Finishes off the wounded with precise bursts. Stronger recoil.\n \n§f凌 §2+20% §7damage to targets below 30% health\n§f磊 §2+15% §7headshot damage\n§f牢 §c+20% §7recoil"
     },
     "frame": {
       "type": "texture",

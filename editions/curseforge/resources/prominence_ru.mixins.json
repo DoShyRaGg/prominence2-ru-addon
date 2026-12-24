@@ -13,7 +13,8 @@
     "LangFileMixin",
     "TierifyReforgeSoundMixin",
     "DfrTextMixin",
-    "PatchouliOrdinalMixin"
+    "PatchouliOrdinalMixin",
+    "LiteralTextMixin"
   ],
   "injectors": {
     "defaultRequire": 0

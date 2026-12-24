@@ -2,11 +2,11 @@
   "root": {
     "title": {
       "translate": "prominence.guns.4d906670fa3d",
-      "fallback": "§f凌 §bSniper School"
+      "fallback": "§f凌 §bSniper School"
     },
     "description": {
       "translate": "prominence.guns.1172e784c153",
-      "fallback": "§7Sniper rifle basics.\n \n§f凌 §2+5% §7damage\n§f磊 §2+10% §7headshot damage"
+      "fallback": "§7Sniper rifle basics.\n \n§f凌 §2+5% §7damage\n§f磊 §2+10% §7headshot damage"
     },
     "frame": {
       "type": "texture",
@@ -44,11 +44,11 @@
   "b0_1": {
     "title": {
       "translate": "prominence.guns.b0737c9a9d0d",
-      "fallback": "§f凌 §bBreath Control"
+      "fallback": "§f凌 §bBreath Control"
     },
     "description": {
       "translate": "prominence.guns.70409bbe325b",
-      "fallback": "§7Hold your breath before the shot.\n \n§f牢 §2-15% §7spread"
+      "fallback": "§7Hold your breath before the shot.\n \n§f牢 §2-15% §7spread"
     },
     "frame": {
       "type": "texture",
@@ -77,11 +77,11 @@
   "b0_2": {
     "title": {
       "translate": "prominence.guns.f5a779b786f7",
-      "fallback": "§f鹿 §bCold Calculation"
+      "fallback": "§f鹿 §bCold Calculation"
     },
     "description": {
       "translate": "prominence.guns.bbee8e352117",
-      "fallback": "§7The farther the target, the surer the shot.\n \n§f凌 §2+15% §7damage to targets farther than 30 blocks"
+      "fallback": "§7The farther the target, the surer the shot.\n \n§f凌 §2+15% §7damage to targets farther than 30 blocks"
     },
     "frame": {
       "type": "texture",
@@ -111,11 +111,11 @@
   "b0_f1": {
     "title": {
       "translate": "prominence.guns.b53e84bcd7b2",
-      "fallback": "§b壟 §bSniper"
+      "fallback": "§b壟 §bSniper"
     },
     "description": {
       "translate": "prominence.guns.506aa005d9f0",
-      "fallback": "§7One shot, one target. The weapon fires slower, and hip fire is sloppy.\n \n§f磊 §2+35% §7headshot damage\n§f磊 §2+15% §7armor penetration\n§f籠 §c-15% §7fire rate\n§f牢 §c+50% §7hip-fire spread"
+      "fallback": "§7One shot, one target. The weapon fires slower, and hip fire is sloppy.\n \n§f磊 §2+35% §7headshot damage\n§f磊 §2+15% §7armor penetration\n§f籠 §c-15% §7fire rate\n§f牢 §c+50% §7hip-fire spread"
     },
     "frame": {
       "type": "texture",
@@ -169,11 +169,11 @@
   "b0_f2": {
     "title": {
       "translate": "prominence.guns.efc6cbe50fd5",
-      "fallback": "§b壟 §bHeadhunter"
+      "fallback": "§b壟 §bHeadhunter"
     },
     "description": {
       "translate": "prominence.guns.5a9b2e775625",
-      "fallback": "§7Precise kills feed the hunt. Hits other than headshots are weaker.\n \n§f鹿 §7Headshot kill: §f+1 round§7 in the magazine and §fSpeed I§7 for 4 s\n§f磊 §2+15% §7headshot damage\n§f凌 §c-15% §7damage on hits other than headshots"
+      "fallback": "§7Precise kills feed the hunt. Hits other than headshots are weaker.\n \n§f鹿 §7Headshot kill: §f+1 round§7 in the magazine and §fSpeed I§7 for 4 s\n§f磊 §2+15% §7headshot damage\n§f凌 §c-15% §7damage on hits other than headshots"
     },
     "frame": {
       "type": "texture",
@@ -219,11 +219,11 @@
   "b1_1": {
     "title": {
       "translate": "prominence.guns.a774f06a9a47",
-      "fallback": "§f凌 §bLong Shot"
+      "fallback": "§f凌 §bLong Shot"
     },
     "description": {
       "translate": "prominence.guns.4b57215e3c78",
-      "fallback": "§7Zeroed for long range.\n \n§f凌 §2+30% §7range before damage falloff\n§f凌 §2+15% §7bullet speed"
+      "fallback": "§7Zeroed for long range.\n \n§f凌 §2+30% §7range before damage falloff\n§f凌 §2+15% §7bullet speed"
     },
     "frame": {
       "type": "texture",
@@ -260,11 +260,11 @@
   "b1_2": {
     "title": {
       "translate": "prominence.guns.5b585c7dd54f",
-      "fallback": "§f鹿 §bThrough and Through"
+      "fallback": "§f鹿 §bThrough and Through"
     },
     "description": {
       "translate": "prominence.guns.ee305a3ffdd8",
-      "fallback": "§7The bullet goes right through and finds the next target.\n \n§f磊 §2+1 §7targets pierced by a bullet"
+      "fallback": "§7The bullet goes right through and finds the next target.\n \n§f磊 §2+1 §7targets pierced by a bullet"
     },
     "frame": {
       "type": "texture",
@@ -294,11 +294,11 @@
   "b1_f1": {
     "title": {
       "translate": "prominence.guns.b66f0b76f7e2",
-      "fallback": "§b壟 §bArmor Piercer"
+      "fallback": "§b壟 §bArmor Piercer"
     },
     "description": {
       "translate": "prominence.guns.ae12d26e710b",
-      "fallback": "§7Bullets cut through armor and enemy lines. Slower aiming.\n \n§f磊 §2+25% §7armor penetration\n§f磊 §2+1 §7targets pierced by a bullet\n§f牢 §c+20% §7aim time"
+      "fallback": "§7Bullets cut through armor and enemy lines. Slower aiming.\n \n§f磊 §2+25% §7armor penetration\n§f磊 §2+1 §7targets pierced by a bullet\n§f牢 §c+20% §7aim time"
     },
     "frame": {
       "type": "texture",
@@ -344,11 +344,11 @@
   "b1_f2": {
     "title": {
       "translate": "prominence.guns.758126a45035",
-      "fallback": "§b壟 §bHeavy Caliber"
+      "fallback": "§b壟 §bHeavy Caliber"
     },
     "description": {
       "translate": "prominence.guns.013918d7aa47",
-      "fallback": "§7A heavy bullet knocks targets off their feet. Lower rate of fire.\n \n§f凌 §2+15% §7damage\n§f牢 §2+0.3 §7knockback\n§f籠 §c-15% §7fire rate"
+      "fallback": "§7A heavy bullet knocks targets off their feet. Lower rate of fire.\n \n§f凌 §2+15% §7damage\n§f牢 §2+0.3 §7knockback\n§f籠 §c-15% §7fire rate"
     },
     "frame": {
       "type": "texture",
@@ -394,11 +394,11 @@
   "b2_1": {
     "title": {
       "translate": "prominence.guns.df0eca9744c4",
-      "fallback": "§f凌 §bQuick Aim"
+      "fallback": "§f凌 §bQuick Aim"
     },
     "description": {
       "translate": "prominence.guns.af3351337d0c",
-      "fallback": "§7Shouldering the rifle takes an instant.\n \n§f牢 §2-25% §7aim time"
+      "fallback": "§7Shouldering the rifle takes an instant.\n \n§f牢 §2-25% §7aim time"
     },
     "frame": {
       "type": "texture",
@@ -427,11 +427,11 @@
   "b2_2": {
     "title": {
       "translate": "prominence.guns.99b8e3a2408b",
-      "fallback": "§f鹿 §bFirst Shot"
+      "fallback": "§f鹿 §bFirst Shot"
     },
     "description": {
       "translate": "prominence.guns.3e18a1bea422",
-      "fallback": "§7The first bullet decides the fight.\n \n§f凌 §2+25% §7damage to targets at full health"
+      "fallback": "§7The first bullet decides the fight.\n \n§f凌 §2+25% §7damage to targets at full health"
     },
     "frame": {
       "type": "texture",
@@ -461,11 +461,11 @@
   "b2_f1": {
     "title": {
       "translate": "prominence.guns.f056442cfb26",
-      "fallback": "§b壟 §bGhost"
+      "fallback": "§b壟 §bGhost"
     },
     "description": {
       "translate": "prominence.guns.e210c1c5fe3b",
-      "fallback": "§7Strikes from ambush and rarely misses. Worse at finishing off the wounded.\n \n§f凌 §2+25% §7damage to targets at full health\n§f磊 §210% §7chance of a critical shot (§f×1.5§7 damage)\n§f凌 §c-15% §7damage to targets below 30% health"
+      "fallback": "§7Strikes from ambush and rarely misses. Worse at finishing off the wounded.\n \n§f凌 §2+25% §7damage to targets at full health\n§f磊 §210% §7chance of a critical shot (§f×1.5§7 damage)\n§f凌 §c-15% §7damage to targets below 30% health"
     },
     "frame": {
       "type": "texture",
@@ -511,11 +511,11 @@
   "b2_f2": {
     "title": {
       "translate": "prominence.guns.768bbec9f098",
-      "fallback": "§b壟 §bRapid Fire"
+      "fallback": "§b壟 §bRapid Fire"
     },
     "description": {
       "translate": "prominence.guns.930042ae65b4",
-      "fallback": "§7A semi-automatic rifle in a master's hands. Weaker headshots.\n \n§f籠 §2+15% §7fire rate\n§f牢 §2-30% §7recoil\n§f磊 §c-20% §7headshot damage"
+      "fallback": "§7A semi-automatic rifle in a master's hands. Weaker headshots.\n \n§f籠 §2+15% §7fire rate\n§f牢 §2-30% §7recoil\n§f磊 §c-20% §7headshot damage"
     },
     "frame": {
       "type": "texture",

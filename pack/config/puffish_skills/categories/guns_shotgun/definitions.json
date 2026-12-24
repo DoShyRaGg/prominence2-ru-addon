@@ -2,11 +2,11 @@
   "root": {
     "title": {
       "translate": "prominence.guns.9235ae7a9b26",
-      "fallback": "§f凌 §cBuckshot"
+      "fallback": "§f凌 §cBuckshot"
     },
     "description": {
       "translate": "prominence.guns.55028572657a",
-      "fallback": "§7Shotgun basics.\n \n§f凌 §2+5% §7damage\n§f凌 §2+10% §7damage to targets closer than 6 blocks"
+      "fallback": "§7Shotgun basics.\n \n§f凌 §2+5% §7damage\n§f凌 §2+10% §7damage to targets closer than 6 blocks"
     },
     "frame": {
       "type": "texture",
@@ -44,11 +44,11 @@
   "b0_1": {
     "title": {
       "translate": "prominence.guns.78c7479f1ced",
-      "fallback": "§f凌 §cTight Grouping"
+      "fallback": "§f凌 §cTight Grouping"
     },
     "description": {
       "translate": "prominence.guns.d061f38ddfe6",
-      "fallback": "§7The shot flies in a tighter pattern.\n \n§f牢 §2-15% §7spread"
+      "fallback": "§7The shot flies in a tighter pattern.\n \n§f牢 §2-15% §7spread"
     },
     "frame": {
       "type": "texture",
@@ -77,11 +77,11 @@
   "b0_2": {
     "title": {
       "translate": "prominence.guns.b1c64e5bb1f1",
-      "fallback": "§f鹿 §cPoint Blank"
+      "fallback": "§f鹿 §cPoint Blank"
     },
     "description": {
       "translate": "prominence.guns.e021c5bd59b3",
-      "fallback": "§7The shotgun shines at close range.\n \n§f凌 §2+20% §7damage to targets closer than 6 blocks"
+      "fallback": "§7The shotgun shines at close range.\n \n§f凌 §2+20% §7damage to targets closer than 6 blocks"
     },
     "frame": {
       "type": "texture",
@@ -111,11 +111,11 @@
   "b0_f1": {
     "title": {
       "translate": "prominence.guns.f0225e7af8f4",
-      "fallback": "§c壟 §cButcher"
+      "fallback": "§c壟 §cButcher"
     },
     "description": {
       "translate": "prominence.guns.6e7fdfa2d321",
-      "fallback": "§7Every point-blank shot gives you strength. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f鹿 §25% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-40% §7damage to targets farther than 30 blocks"
+      "fallback": "§7Every point-blank shot gives you strength. Distant targets barely suffer.\n \n§f凌 §2+25% §7damage to targets closer than 6 blocks\n§f鹿 §25% §7of damage restores health (up to 3 hearts per hit)\n§f凌 §c-40% §7damage to targets farther than 30 blocks"
     },
     "frame": {
       "type": "texture",
@@ -161,11 +161,11 @@
   "b0_f2": {
     "title": {
       "translate": "prominence.guns.4aa499a19f45",
-      "fallback": "§c壟 §cHurricane"
+      "fallback": "§c壟 §cHurricane"
     },
     "description": {
       "translate": "prominence.guns.e20ae7737a4e",
-      "fallback": "§7An automatic shotgun in a master's hands. Wider spread.\n \n§f籠 §2+15% §7fire rate\n§f牢 §2-25% §7recoil\n§f牢 §c+20% §7spread"
+      "fallback": "§7An automatic shotgun in a master's hands. Wider spread.\n \n§f籠 §2+15% §7fire rate\n§f牢 §2-25% §7recoil\n§f牢 §c+20% §7spread"
     },
     "frame": {
       "type": "texture",
@@ -211,11 +211,11 @@
   "b1_1": {
     "title": {
       "translate": "prominence.guns.718bb2f2e7aa",
-      "fallback": "§f凌 §cStopping Power"
+      "fallback": "§f凌 §cStopping Power"
     },
     "description": {
       "translate": "prominence.guns.7354b7402da1",
-      "fallback": "§7A hit knocks the enemy off their stride.\n \n§f牢 §2+0.3 §7knockback"
+      "fallback": "§7A hit knocks the enemy off their stride.\n \n§f牢 §2+0.3 §7knockback"
     },
     "frame": {
       "type": "texture",
@@ -244,11 +244,11 @@
   "b1_2": {
     "title": {
       "translate": "prominence.guns.00af9763603b",
-      "fallback": "§f鹿 §cHeavy Shot"
+      "fallback": "§f鹿 §cHeavy Shot"
     },
     "description": {
       "translate": "prominence.guns.2c5887681331",
-      "fallback": "§7Heavy shot goes through armor.\n \n§f磊 §2+10% §7armor penetration"
+      "fallback": "§7Heavy shot goes through armor.\n \n§f磊 §2+10% §7armor penetration"
     },
     "frame": {
       "type": "texture",
@@ -278,11 +278,11 @@
   "b1_f1": {
     "title": {
       "translate": "prominence.guns.dd194d25d533",
-      "fallback": "§c壟 §cBattering Ram"
+      "fallback": "§c壟 §cBattering Ram"
     },
     "description": {
       "translate": "prominence.guns.93cc75c08f75",
-      "fallback": "§7Knocks enemies back and pins them. Lower rate of fire.\n \n§f牢 §2+0.5 §7knockback\n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f籠 §c-10% §7fire rate"
+      "fallback": "§7Knocks enemies back and pins them. Lower rate of fire.\n \n§f牢 §2+0.5 §7knockback\n§f鹿 §7On hit: §fSlowness I§7 for 1 s\n§f籠 §c-10% §7fire rate"
     },
     "frame": {
       "type": "texture",
@@ -328,11 +328,11 @@
   "b1_f2": {
     "title": {
       "translate": "prominence.guns.0142608c423c",
-      "fallback": "§c壟 §cSlug Round"
+      "fallback": "§c壟 §cSlug Round"
     },
     "description": {
       "translate": "prominence.guns.3c80281464cc",
-      "fallback": "§7A slug instead of shot: farther and through armor. Weaker at point blank.\n \n§f凌 §2+50% §7range before damage falloff\n§f磊 §2+15% §7armor penetration\n§f凌 §c-15% §7damage to targets closer than 6 blocks"
+      "fallback": "§7A slug instead of shot: farther and through armor. Weaker at point blank.\n \n§f凌 §2+50% §7range before damage falloff\n§f磊 §2+15% §7armor penetration\n§f凌 §c-15% §7damage to targets closer than 6 blocks"
     },
     "frame": {
       "type": "texture",
@@ -378,11 +378,11 @@
   "b2_1": {
     "title": {
       "translate": "prominence.guns.89918363f026",
-      "fallback": "§f凌 §cThrift"
+      "fallback": "§f凌 §cThrift"
     },
     "description": {
       "translate": "prominence.guns.32eb9a41f28d",
-      "fallback": "§7One more shell in the tube magazine.\n \n§f鹿 §210% §7chance not to use a round"
+      "fallback": "§7One more shell in the tube magazine.\n \n§f鹿 §210% §7chance not to use a round"
     },
     "frame": {
       "type": "texture",
@@ -411,11 +411,11 @@
   "b2_2": {
     "title": {
       "translate": "prominence.guns.75001e6ea885",
-      "fallback": "§f鹿 §cFinisher"
+      "fallback": "§f鹿 §cFinisher"
     },
     "description": {
       "translate": "prominence.guns.7d65dd91478f",
-      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
+      "fallback": "§7A wounded enemy will not get away.\n \n§f凌 §2+20% §7damage to targets below 30% health"
     },
     "frame": {
       "type": "texture",
@@ -445,11 +445,11 @@
   "b2_f1": {
     "title": {
       "translate": "prominence.guns.17031aa3f4a0",
-      "fallback": "§c壟 §cDragon's Breath"
+      "fallback": "§c壟 §cDragon's Breath"
     },
     "description": {
       "translate": "prominence.guns.c4ed852e66f9",
-      "fallback": "§7Incendiary shot sets the target on fire. Slightly lower damage without fire.\n \n§f鹿 §7Hits §fset targets on fire\n§f凌 §2+20% §7damage to burning targets\n§f凌 §c-10% §7damage"
+      "fallback": "§7Incendiary shot sets the target on fire. Slightly lower damage without fire.\n \n§f鹿 §7Hits §fset targets on fire\n§f凌 §2+20% §7damage to burning targets\n§f凌 §c-10% §7damage"
     },
     "frame": {
       "type": "texture",
@@ -495,11 +495,11 @@
   "b2_f2": {
     "title": {
       "translate": "prominence.guns.427b27078de3",
-      "fallback": "§c壟 §cBattle Frenzy"
+      "fallback": "§c壟 §cBattle Frenzy"
     },
     "description": {
       "translate": "prominence.guns.d7ad51b3df9b",
-      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
+      "fallback": "§7Every kill fuels the frenzy, but the first shot is harder.\n \n§f鹿 §7Kill: §f+6%§7 firearm damage for 8 s, up to §f5§7 times\n§f凌 §c-15% §7damage to targets at full health"
     },
     "frame": {
       "type": "texture",
