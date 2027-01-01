@@ -1,5 +1,8 @@
 {
  "distraction_free_recipes.configuration.Enable Distraction-Free Mode": "Включить режим без отвлечений",
  "distraction_free_recipes.configuration.Lower Opacity ?": "Меньшая непрозрачность?",
- "distraction_free_recipes.configuration.client": "клиент"
+ "distraction_free_recipes.configuration.client": "клиент",
+ "distraction_free_recipes.hide": "Скрыть рецепты",
+ "distraction_free_recipes.hint": "Введите запрос, чтобы увидеть рецепты",
+ "distraction_free_recipes.show": "Показать рецепты"
 }

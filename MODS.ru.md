@@ -2,7 +2,7 @@
 
 [English](MODS.md) | **Русский**
 
-Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.3.0](https://modrinth.com/modpack/prominence-2-fabric/version/TSt00E2W); её моды сюда не входят.
+Список собран из метаданных packwiz (`python scripts/gen_mods_md.py`). Базовая сборка — оригинальная [Prominence II: Hasturian Era 4.3.1](https://modrinth.com/modpack/prominence-2-fabric/version/g16kPoAj); её моды сюда не входят.
 
 ## Наши моды
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | Prominence: Anvil prior-work cap | `prominence-anvil-1.0.1.jar` | client |
 | Prominence: Iris DH Projection Fix | `prominence-iris-dh-fix-1.1.0.jar` | client |
-| Prominence: Performance & Stability Fixes | `prominence-perf-fixes-1.5.6.jar` | client |
+| Prominence: Performance & Stability Fixes | `prominence-perf-fixes-1.5.7.jar` | client |
 | Prominence: Year-round Scarred Night | `prominence-seasonal-unlock-1.0.0.jar` | client |
 | Prominence: Smooth Frames | `prominence-smooth-1.5.3.jar` | client |
 | Prominence: TACZ RPG Scaling | `prominence-tacz-scaling-1.8.0.jar` | both |

@@ -10,6 +10,7 @@ import org.spongepowered.asm.mixin.injection.ModifyConstant;
  * Distraction Free Recipes 1.2.1 draws its "Show Recipes" / "Hide Recipes" button with hard-coded English strings
  * (GuiHelpers, both for the text and for the button width), so no language file can translate them. Each literal goes
  * through I18n here (keys in this mod's lang files); without a translation the original text stays.
+ * DFR 2.0 (Prominence II 4.3.1) has these texts in its language file and no GuiHelpers: the mixin finds no target there.
  * Intermediary: class_1074 I18n (method_4663 hasTranslation, method_4662 translate).
  */
 @Mixin(targets = "toni.distractionfreerecipes.foundation.GuiHelpers", remap = false)

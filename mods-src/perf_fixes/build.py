@@ -6,9 +6,11 @@ import json
 import glob, os, shutil, subprocess, sys, tempfile, zipfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.3.0 + this addon (read only)
+MC = os.environ.get('PROMINENCE_MC')  # minecraft/ folder of an instance with Prominence II 4.3.1 + this addon (read only)
 if not MC or not os.path.isdir(os.path.join(MC, 'mods')):
-    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.3.0 instance with the addon installed')
+    raise SystemExit('set PROMINENCE_MC to the minecraft folder of a Prominence II 4.3.1 instance with the addon installed')
+# LambDynLights left the base in 4.3.0 (our mixins on it stay for older bases): a folder with its jar, if the instance has none
+LDL_DIR = os.environ.get('PROMINENCE_LDL_DIR') or os.path.join(MC, 'mods')
 LIBS = os.environ.get('PRISM_LIBRARIES') or os.path.abspath(os.path.join(MC, '..', '..', '..', 'libraries'))  # PrismLauncher/libraries
 JAVAC = os.environ.get('JAVAC', 'javac')
 _VER = json.load(open(os.path.join(HERE, 'resources', 'fabric.mod.json'), encoding='utf-8'))['version']
@@ -53,8 +55,8 @@ cp = [
     newest(os.path.join(MC, 'mods', 'SubtleEffects-fabric-*.jar')),
     nested(newest(os.path.join(MC, 'mods', 'Enhanced-Celestials-2-Core-Fabric-*.jar')), 'META-INF/jars/mixinextras-fabric-*.jar'),
     newest(os.path.join(LIBS, 'it', 'unimi', 'dsi', 'fastutil', '8.5.9', '*.jar')) or newest(os.path.join(LIBS, 'it', 'unimi', 'dsi', 'fastutil', '*', '*.jar')),
-    newest(os.path.join(MC, 'mods', 'lambdynamiclights-*.jar')),
-    nested(newest(os.path.join(MC, 'mods', 'lambdynamiclights-*.jar')), 'META-INF/jars/lambdynamiclights-api-*.jar'),
+    newest(os.path.join(LDL_DIR, 'lambdynamiclights-*.jar')),
+    nested(newest(os.path.join(LDL_DIR, 'lambdynamiclights-*.jar')), 'META-INF/jars/lambdynamiclights-api-*.jar'),
     newest(os.path.join(LIBS, 'com', 'mojang', 'brigadier', '*', '*.jar')),  # Text extends brigadier Message (TierifyReforgeSoundMixin)
     # CreateEmiDrainMixin (1.3.0): porting lib transfer (nested in Create) + Fabric transfer API (nested in fabric-api)
     nested(newest(os.path.join(MC, 'mods', 'create-fabric-*.jar')), 'META-INF/jars/transfer-*.jar'),

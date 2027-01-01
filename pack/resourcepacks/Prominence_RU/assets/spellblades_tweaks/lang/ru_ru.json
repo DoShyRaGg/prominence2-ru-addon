@@ -1,0 +1,5 @@
+{
+ "spellblades_tweaks.category.general": "Общие",
+ "spellblades_tweaks.option.spell_damage_attracts_hexblades": "Урон заклинаний привлекает Клинков проклятий",
+ "spellblades_tweaks.option.spell_damage_attracts_hexblades.desc": "Урон от заклинаний считается магией для Клинков проклятий, поэтому колдовство может вызвать их вторжение. Сам мод Spellblades and Such учитывает только обычный магический урон."
+}
