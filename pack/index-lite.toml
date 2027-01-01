@@ -238,7 +238,7 @@ hash = "24cc9560f14122add5aa60d98282144254332d5de45d26efabbebf197e6988c3"
 
 [[files]]
 file = "prominence-addon/remove-list.json"
-hash = "8b93b970e760fc276629602e2b36c14bbb755d0f5523de7454b4f6ee8a2700d1"
+hash = "2b92b89f3dd0ff0563cd55cb42a218944a85e21a694f2430f44ddbf78a88ab04"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/a_overrides/lang/ru_ru.json"
@@ -1054,7 +1054,7 @@ hash = "d79c40526c8c95733211fae60688bd4c5ceed8f4b6fbc646c98cc523e61577d1"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/custom-tooltip-api/lang/ru_ru.json"
-hash = "1798f0f42710de32721232eb05c0e550af8026db8dae6abd0f179f5f8a28d09d"
+hash = "749bf79b14913732e8126a512612a5fa0c1ac713c805cb411d1d4537231f4624"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/cynosure/lang/ru_ru.json"
@@ -1106,7 +1106,7 @@ hash = "e25f943612d424cea29c7814763328df60a5f7a87738102b4f65e4d1ade7d31e"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/distraction_free_recipes/lang/ru_ru.json"
-hash = "d0faa23b55e5b9755cf53a2e5d2dd75294e8fd00d5c979fb6c81ac9ce96f61fb"
+hash = "e5320d7c7eadd8b03906412e9db37222a0d954a95f946dabc1e12f406ff2b734"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/do_a_barrel_roll/lang/ru_ru.json"
@@ -2534,7 +2534,7 @@ hash = "255c1b8a28dc483099c4063d827e8e494f3c4cc3bd7a13974248923b8486236a"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominence_quests/lang/ru_ru.json"
-hash = "32af4370fec6cce00e01a9a4015c700c92cdfe5650510555e0c8251316f1e141"
+hash = "a7ab2cc143a41e502b5086fb08392e328572d3254736d63d0b7ebe9e055274e9"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/prominent/lang/ru_ru.json"
@@ -2622,7 +2622,7 @@ hash = "a407dddaf7f732183c932ab59b2fe586d563bd2c6a7223dd2c21674757eb9cb8"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/s_lib/lang/ru_ru.json"
-hash = "3b6b4d1fe66ade8a6fdb9f9db62ad2d88ea6db6539dfa33d9cc4b550c2975bbc"
+hash = "c638338791a2c302caf089dcd46c72dd5a9db71c4c3d1c507794169eac7f23c7"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/satisfying_buttons/lang/ru_ru.json"
@@ -2673,6 +2673,10 @@ file = "resourcepacks/Prominence_RU/assets/simplytooltips/lang/ru_ru.json"
 hash = "71ca6c5942d8d2f3929412bff51a8d89a52cc7c6923c3f8c7549b3e2163dcfde"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/slot_accents/lang/ru_ru.json"
+hash = "8aaa713276021a03a468d37ab1c04cb54c74f877de9607d20fd27477cbaaeac5"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/smallships/lang/ru_ru.json"
 hash = "4f6f38741b8fb4ed8a14e475e4d91a545cc8ad7062b30691d1361c8bb5c2b76b"
 
@@ -2697,12 +2701,20 @@ file = "resourcepacks/Prominence_RU/assets/sodium/lang/ru_ru.json"
 hash = "530b3c6a3a52f7f740277114cefe832a477be3545d9534acbb2873614a834e39"
 
 [[files]]
+file = "resourcepacks/Prominence_RU/assets/sodium_extras/lang/ru_ru.json"
+hash = "1a222dc6baf0272de61eb1561f00d399304ed5654c6ddf72831d0ec3868b2d24"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/sodium_options_api/lang/ru_ru.json"
+hash = "19cf3040f05ad5d3e741f293055e4fe7994a875acfa1c60f1bdb31ea3559e9cb"
+
+[[files]]
 file = "resourcepacks/Prominence_RU/assets/sodiumdynamiclights/lang/ru_ru.json"
 hash = "acc5ce07be18e39313f4aece0e5c3804bc04c352f0f9d9145a2fac1fd3926b6c"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/sodiumextras/lang/ru_ru.json"
-hash = "0b08decf1a94f5a0a5c5c68ebf6c2f7a890c405dc1b9fb3720de3014e1bc59dc"
+hash = "1a222dc6baf0272de61eb1561f00d399304ed5654c6ddf72831d0ec3868b2d24"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/sollib/lang/ru_ru.json"
@@ -2758,7 +2770,11 @@ hash = "8e2e830b4fd28d7e5fd5038a3fac2d40b66b99d450904999ced915ac5eb82711"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/spellbladenext/lang/ru_ru.json"
-hash = "1847f9818770f1dbc6d8acebe41e4506e90ac87caa3fd438102fb3707a4d5bb9"
+hash = "974e4f28507534ba6e0e8c1687b923bcfa74ea37e321d2de3d560449c3c839a8"
+
+[[files]]
+file = "resourcepacks/Prominence_RU/assets/spellblades_tweaks/lang/ru_ru.json"
+hash = "48702bc7ac26219d9d96651de53894b80edd9d86f603b2fe9b83d103d2cb2887"
 
 [[files]]
 file = "resourcepacks/Prominence_RU/assets/spelunkery/lang/ru_ru.json"

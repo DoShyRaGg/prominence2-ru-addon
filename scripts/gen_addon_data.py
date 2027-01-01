@@ -3,7 +3,7 @@ and the original Prominence II mrpack. Nothing of Prominence's own text goes int
 English strings, our Russian text, config hunks of the keys we change, and our own files.
 
   set PROMINENCE_MC=<instance>/minecraft      (translated instance, read only)
-  set PROMINENCE_MRPACK=<path>/Prominence_v4.3.0.mrpack
+  set PROMINENCE_MRPACK=<path>/Prominence_v4.3.1.mrpack
   set PROMINENCE_MC_OVERLAY=<dir>               (optional, see OVERLAY below)
   python scripts/gen_addon_data.py
 
@@ -331,19 +331,39 @@ for f in os.listdir(MODS_DIR):
             pass
 
 
+_nested = None  # {path inside a nested jar: [(mod file, nested jar name)]}, built once: reopening every nested jar per path took minutes
+_inner = {}
+
+
+def _nested_index():
+    idx = {}
+    for f, (mid, zz) in mods.items():
+        if f.startswith('prominence-'):
+            continue
+        for n in zz.namelist():  # jar-in-jar
+            if n.startswith('META-INF/jars/') and n.endswith('.jar'):
+                for path in zipfile.ZipFile(io.BytesIO(zz.read(n))).NameToInfo:
+                    if path.startswith(('data/', 'assets/')):
+                        idx.setdefault(path, {}).setdefault(f, []).append(n)
+    return idx
+
+
 def find_in_mods(path):
+    global _nested
+    if _nested is None:
+        _nested = _nested_index()
     out = []
     for f, (mid, zz) in sorted(mods.items()):
         if f.startswith('prominence-'):
             continue
         if path in zz.NameToInfo:
             out.append((mid, zz)); continue
-        for n in zz.namelist():  # jar-in-jar
-            if n.startswith('META-INF/jars/') and n.endswith('.jar'):
+        for n in _nested.get(path, {}).get(f, ()):
+            if (f, n) not in _inner:
                 inner = zipfile.ZipFile(io.BytesIO(zz.read(n)))
-                if path in inner.NameToInfo:
-                    m = re.search(r'"id"\s*:\s*"([^"]+)"', inner.read('fabric.mod.json').decode('utf-8', 'replace'))
-                    out.append((m.group(1) if m else mid, inner))
+                m = re.search(r'"id"\s*:\s*"([^"]+)"', inner.read('fabric.mod.json').decode('utf-8', 'replace'))
+                _inner[(f, n)] = (m.group(1) if m else mid, inner)
+            out.append(_inner[(f, n)])
     return out
 
 

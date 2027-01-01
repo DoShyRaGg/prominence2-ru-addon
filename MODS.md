@@ -2,7 +2,7 @@
 
 **English** | [Русский](MODS.ru.md)
 
-Generated from the packwiz metadata (`python scripts/gen_mods_md.py`). The base is the original [Prominence II: Hasturian Era 4.3.0](https://modrinth.com/modpack/prominence-2-fabric/version/TSt00E2W); its own mods are not listed here.
+Generated from the packwiz metadata (`python scripts/gen_mods_md.py`). The base is the original [Prominence II: Hasturian Era 4.3.1](https://modrinth.com/modpack/prominence-2-fabric/version/g16kPoAj); its own mods are not listed here.
 
 ## Our mods
 
